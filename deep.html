@@ -14,7 +14,7 @@
   <article class="notebook" id="deep"><p>Loading…</p></article>
   <nav class="row" id="back"></nav>
 </main>
-<script src="data/lessons.js?v=8410ad7d"></script>
+<script src="data/lessons.js?v=43ca3eb0"></script>
 <script src="assets/sims.js?v=1a7c357f"></script>
 <script src="assets/core.js?v=77472d13"></script>
 <script>
@@ -32,7 +32,7 @@ class DeepPage {
     let html = Site.md(src);
     return html.replace(/@@MATH(\d+)@@/g, (_, i) => {
       const m = math[+i];
-      try { return window.katex ? katex.renderToString(m.tex, {displayMode: m.display, throwOnError: false}) : esc(m.tex); }
+      try { return window.katex ? katex.renderToString(m.tex, {displayMode: m.display, throwOnError: false, strict: false}) : esc(m.tex); }
       catch (e) { return esc(m.tex); }
     });
   }

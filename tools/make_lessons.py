@@ -98,6 +98,7 @@ PLAN = [
 EXTRAS = [
  ("maxwell", "Maxwell's equations", "Οι εξισώσεις του Maxwell", ["3.02", "3.10", "3.11", "3.13", "3.15"]),
  ("em-vectors", "Vector calculus and the potentials", "Διανυσματική ανάλυση και δυναμικά", ["3.02", "3.03", "3.10", "3.11"]),
+ ("em-vector-maxwell", "From vector calculus to Maxwell: six worked examples", "Από τη διανυσματική ανάλυση στον Maxwell: έξι λυμένα παραδείγματα", ["3.02", "3.09", "3.10", "3.11", "3.13"]),
  ("em-poynting", "Where the energy really flows: the Poynting vector", "Πού ρέει η ενέργεια: το διάνυσμα Poynting", ["3.03", "3.08", "3.13"]),
  ("em-skin", "Skin effect, eddy currents and eddy-current NDT", "Επιδερμικό φαινόμενο, δινορρεύματα και έλεγχος NDT", ["3.11", "3.13", "3.15"]),
  ("em-hysteresis", "Ferromagnetism and the hysteresis loop", "Σιδηρομαγνητισμός και βρόχος υστέρησης", ["3.10", "3.15"]),

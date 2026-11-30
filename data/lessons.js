@@ -857,6 +857,21 @@ window.M3_LESSONS = {
    "deep": "deep/em-vectors.md"
   },
   {
+   "id": "em-vector-maxwell",
+   "title": {
+    "en": "From vector calculus to Maxwell: six worked examples",
+    "el": "Από τη διανυσματική ανάλυση στον Maxwell: έξι λυμένα παραδείγματα"
+   },
+   "topics": [
+    "3.02",
+    "3.09",
+    "3.10",
+    "3.11",
+    "3.13"
+   ],
+   "deep": "deep/em-vector-maxwell.md"
+  },
+  {
    "id": "em-poynting",
    "title": {
     "en": "Where the energy really flows: the Poynting vector",

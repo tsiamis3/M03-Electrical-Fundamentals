@@ -342,9 +342,37 @@ class EMPlots:
         self.save(fig, "solenoid")
 
 
+    def maxwell_profiles(self):
+        """Inside linear, outside inverse power: what Gauss and Stokes give for a sphere, a thick wire and a solenoid."""
+        fig, axs = plt.subplots(1, 3, figsize=(11, 3.6))
+        k = 1 / (4 * np.pi * EPS0)
+        Q, R = 10e-9, 0.10
+        r = np.linspace(0, 3 * R, 400)
+        E = np.where(r < R, k * Q * r / R**3, k * Q / np.maximum(r, 1e-12) ** 2)
+        axs[0].plot(r * 100, E / 1e3, color=self.RED, lw=2.2)
+        axs[0].set_xlabel("r (cm)"); axs[0].set_ylabel("E (kV/m)")
+        axs[0].set_title("φορτισμένη σφαίρα: E ∝ r, μετά 1/r²", fontsize=10)
+        a, I = 2e-3, 50.0
+        s_ = np.linspace(0, 4 * a, 400)
+        B = np.where(s_ < a, MU0 * I * s_ / (2 * np.pi * a**2), MU0 * I / (2 * np.pi * np.maximum(s_, 1e-12)))
+        axs[1].plot(s_ * 1e3, B * 1e3, color=self.BLUE, lw=2.2)
+        axs[1].set_xlabel("s (mm)"); axs[1].set_ylabel("B (mT)")
+        axs[1].set_title("χοντρό σύρμα 50 A: B ∝ s, μετά 1/s", fontsize=10)
+        Rs, B0, w = 0.02, 1.5, 2 * np.pi * 400
+        s2 = np.linspace(0, 4 * Rs, 400)
+        Ei = np.where(s2 < Rs, s2 / 2 * B0 * w, Rs**2 / (2 * np.maximum(s2, 1e-12)) * B0 * w)
+        axs[2].plot(s2 * 100, Ei, color=self.COPPER, lw=2.2)
+        axs[2].set_xlabel("s (cm)"); axs[2].set_ylabel("πλάτος E (V/m)")
+        axs[2].set_title("σωληνοειδές 400 Hz: επαγόμενο E", fontsize=10)
+        for ax, x0 in zip(axs, (R * 100, a * 1e3, Rs * 100)):
+            ax.axvline(x0, color=self.GREY, ls="--", lw=1)
+        fig.tight_layout()
+        self.save(fig, "maxwell-profiles")
+
+
 if __name__ == "__main__":
     plots = EMPlots()
-    names = ["poynting", "skin", "hysteresis", "paschen", "lightning", "antenna", "tdr", "shielding", "relativity", "vectors", "solenoid"]
+    names = ["poynting", "skin", "hysteresis", "paschen", "lightning", "antenna", "tdr", "shielding", "relativity", "vectors", "solenoid", "maxwell_profiles"]
     want = sys.argv[1:]
     for n in names:
         if not want or any(w in n for w in want):
