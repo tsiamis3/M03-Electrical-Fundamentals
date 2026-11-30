@@ -43,7 +43,7 @@ def unit_of(topics):
     return UNIT_OF[max(topics)]
 
 # Dates are not written here: lessons run on weekdays from START, one per day, skipping BREAKS.
-START = "2026-12-02"
+START = "2026-12-01"
 BREAKS = [("2026-12-24", "2027-01-06", "Christmas break")]
 
 def schedule(n):
@@ -58,7 +58,7 @@ def schedule(n):
 
 # (topics, slides, title EN, title EL, kind)   kind: lesson | exercises | test
 PLAN = [
- (["3.01"], "1–14", "Introduction and electron theory", "Εισαγωγή και θεωρία ηλεκτρονίων", "lesson"),
+ (["3.01"], "1–14", "Introduction to electricity and magnetism; electron theory", "Εισαγωγή στον ηλεκτρισμό και τον μαγνητισμό· θεωρία ηλεκτρονίων", "lesson"),
  (["3.02"], "1–17", "Static electricity and conduction", "Στατικός ηλεκτρισμός και αγωγή", "lesson"),
  (["3.03"], "1–21", "Electrical terminology and SI prefixes", "Ηλεκτρική ορολογία και προθέματα SI", "lesson"),
  (["3.04"], "1–9", "Generation of electricity + quiz A", "Παραγωγή ηλεκτρισμού + quiz Α", "lesson"),
