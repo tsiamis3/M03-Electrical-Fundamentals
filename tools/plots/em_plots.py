@@ -280,9 +280,71 @@ class EMPlots:
         self.save(fig, "relativity")
 
 
+    # ---------------------------------------------------------------- 10. Vector analysis
+    def vectors(self):
+        """Four faces of a vector field: gradient, divergence, curl, and a curl-free field that has no global potential."""
+        fig, axs = plt.subplots(2, 2, figsize=(9, 9))
+        g = np.linspace(-2, 2, 17)
+        X, Y = np.meshgrid(g, g)
+        gf = np.linspace(-2, 2, 300)
+        XF, YF = np.meshgrid(gf, gf)
+        # (a) gradient: a dipole potential, E = −∇V is perpendicular to the equipotentials
+        def V(x, y):
+            return 1 / np.hypot(x - 0.6, y) - 1 / np.hypot(x + 0.6, y)
+        ax = axs[0, 0]
+        ax.contour(XF, YF, np.clip(V(XF, YF), -6, 6), levels=np.linspace(-4, 4, 17), colors=self.BLUE, linewidths=1.1)
+        Ey, Ex = np.gradient(-np.clip(V(XF, YF), -30, 30), gf, gf)
+        ax.streamplot(XF, YF, Ex, Ey, color=self.COPPER, density=0.7, linewidth=0.8, arrowsize=0.8)
+        ax.plot([0.6], [0], "o", color=self.RED, ms=8); ax.plot([-0.6], [0], "o", color=self.BLUE, ms=8)
+        ax.set_title("(α) κλίση: E = −∇V κάθετο στις ισοδυναμικές", fontsize=10)
+        # (b) divergence: a source, flux out of any closed curve around it
+        ax = axs[0, 1]
+        R = np.hypot(X, Y) + 1e-9
+        m = np.where(R > 0.2, 1 / np.maximum(R, 0.45) ** 2, 0)
+        ax.quiver(X, Y, X / R * m, Y / R * m, color=self.COPPER, scale=22, width=0.006)
+        ax.add_patch(plt.Circle((0, 0), 1.2, fill=False, color=self.BLUE, lw=1.5, ls="--"))
+        ax.plot([0], [0], "o", color=self.RED, ms=8)
+        ax.set_title("(β) απόκλιση: πηγή, ∇·E = ρ/ε₀", fontsize=10)
+        # (c) curl: rigid rotation v = ω × r, curl = 2ω everywhere
+        ax = axs[1, 0]
+        ax.quiver(X, Y, -Y, X, color=self.BLUE, scale=40, width=0.005)
+        ax.set_title("(γ) στροβιλισμός: ∇×v = 2ω παντού", fontsize=10)
+        # (d) the field around a wire: curl-free except on the axis, yet no single-valued potential
+        ax = axs[1, 1]
+        phi = np.arctan2(YF, XF)
+        ax.pcolormesh(XF, YF, phi, cmap="twilight", shading="auto", rasterized=True, alpha=0.55)
+        Rr = np.hypot(X, Y) + 1e-9
+        m = np.where(Rr > 0.2, 1 / np.maximum(Rr, 0.45), 0)
+        ax.quiver(X, Y, -Y / Rr * m, X / Rr * m, color=self.INK, scale=22, width=0.006)
+        ax.plot([-2, 0], [0, 0], color=self.RED, lw=2.5)
+        ax.text(-1.95, -0.3, "τομή: εδώ το φ «πηδά» 2π", color=self.RED, fontsize=9)
+        ax.plot([0], [0], "o", color=self.COPPER, ms=9)
+        ax.set_title("(δ) B γύρω από σύρμα: ∇×B = 0, αλλά ∮B·dl ≠ 0", fontsize=10)
+        for a in axs.flat:
+            a.set_aspect("equal"); a.set_xlim(-2, 2); a.set_ylim(-2, 2); a.set_xticks([]); a.set_yticks([]); a.grid(False)
+        self.save(fig, "vectors")
+
+    def solenoid(self):
+        """Ideal long solenoid of radius R: B only inside, but A (and the induced E) also outside."""
+        R, B0, w = 0.02, 1.5, 2 * np.pi * 400
+        r = np.linspace(0, 0.08, 600)
+        B = np.where(r < R, B0, 0.0)
+        A = np.where(r < R, B0 * r / 2, B0 * R**2 / (2 * np.maximum(r, 1e-12)))
+        fig, ax = plt.subplots(figsize=(8.5, 4.2))
+        ax.plot(r * 100, B, color=self.BLUE, lw=2.2, label="B (T): μόνο μέσα")
+        ax.plot(r * 100, A * 100, color=self.COPPER, lw=2.2, label="A_φ (×100, T·m): και έξω, ως 1/r")
+        ax.plot(r * 100, A * w / 50, color=self.RED, lw=1.6, ls="--", label="πλάτος επαγόμενου E = ωA (÷50, V/m)")
+        ax.axvspan(0, R * 100, color=self.BLUE, alpha=0.07)
+        ax.text(R * 100 / 2, 1.62, "πυρήνας", ha="center", color=self.BLUE, fontsize=9)
+        ax.set_xlabel("απόσταση από τον άξονα r (cm)"); ax.set_ylim(0, 1.8)
+        ax.set_title("ιδανικό σωληνοειδές, 400 Hz, B₀ = 1,5 T, R = 2 cm", fontsize=11)
+        ax.legend(fontsize=9, loc="upper right")
+        self.save(fig, "solenoid")
+
+
 if __name__ == "__main__":
     plots = EMPlots()
-    names = ["poynting", "skin", "hysteresis", "paschen", "lightning", "antenna", "tdr", "shielding", "relativity"]
+    names = ["poynting", "skin", "hysteresis", "paschen", "lightning", "antenna", "tdr", "shielding", "relativity", "vectors", "solenoid"]
     want = sys.argv[1:]
     for n in names:
         if not want or any(w in n for w in want):
