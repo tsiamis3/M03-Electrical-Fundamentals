@@ -843,6 +843,20 @@ window.M3_LESSONS = {
    "deep": "deep/maxwell.md"
   },
   {
+   "id": "em-vectors",
+   "title": {
+    "en": "Vector calculus and the potentials",
+    "el": "Διανυσματική ανάλυση και δυναμικά"
+   },
+   "topics": [
+    "3.02",
+    "3.03",
+    "3.10",
+    "3.11"
+   ],
+   "deep": "deep/em-vectors.md"
+  },
+  {
    "id": "em-poynting",
    "title": {
     "en": "Where the energy really flows: the Poynting vector",

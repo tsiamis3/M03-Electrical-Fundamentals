@@ -212,3 +212,6 @@ footer { max-width: 980px; margin: 0 auto 30px; padding: 0 16px; color: var(--mu
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 @media print { body { background: #fff; color: #000; } .lab-head, .site-nav, footer, #exercises { display: none; } .notebook { box-shadow: none; } }
+
+/* long display equations: slightly smaller on phones (they still scroll if needed) */
+@media (max-width: 560px) { .notebook .katex-display > .katex { font-size: 0.98em; } }
