@@ -215,3 +215,9 @@ footer { max-width: 980px; margin: 0 auto 30px; padding: 0 16px; color: var(--mu
 
 /* long display equations: slightly smaller on phones (they still scroll if needed) */
 @media (max-width: 560px) { .notebook .katex-display > .katex { font-size: 0.98em; } }
+
+/* language tabs on the going-deeper pages (EN+ΕΛ mode) */
+.notebook .lang-tabs { display: flex; gap: 6px; margin: 0 0 12px; }
+.notebook .lang-tabs button { font: 600 14px var(--mono); padding: 6px 14px; min-height: 36px; border: 1px solid rgba(34, 32, 27, .4);
+  background: transparent; color: var(--paper-ink); border-radius: 2px; cursor: pointer; }
+.notebook .lang-tabs button[aria-selected="true"] { background: #b8622b; border-color: #b8622b; color: #fff; }

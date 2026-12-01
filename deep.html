@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="el">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Going deeper · M03</title>
-<link rel="stylesheet" href="assets/lab.css?v=af987d52">
+<link rel="stylesheet" href="assets/lab.css?v=98c7c129">
 <link rel="stylesheet" href="assets/vendor/katex/katex.min.css?v=d0d6077d">
 <script src="assets/vendor/katex/katex.min.js?v=f4e1ebdc"></script>
 <script src="assets/vendor/marked.min.js?v=b7319d77"></script>
@@ -15,7 +15,7 @@
   <nav class="row" id="back"></nav>
 </main>
 <script src="data/lessons.js?v=43ca3eb0"></script>
-<script src="assets/sims.js?v=1a7c357f"></script>
+<script src="assets/sims.js?v=fc2e37b8"></script>
 <script src="assets/core.js?v=77472d13"></script>
 <script>
 // "Going deeper" page: deep/Lxx.md, the physics behind a lesson, for the curious. Maths in $…$ / $$…$$ is drawn with KaTeX.
@@ -50,15 +50,36 @@ class DeepPage {
       document.title = `L${l.n} going deeper · M03`;
       $('back').innerHTML = `<a class="btn alt" href="lesson.html?id=${l.id}">Back to lesson ${l.n}</a>`;
     }
-    const src = x ? x.deep : l.deep;
-    try {
-      const r = await fetch(src, {cache: 'no-cache'});
-      if (!r.ok) throw new Error(r.status);
-      $('deep').innerHTML = this.render(await r.text());
-      if (typeof Sims !== 'undefined') Sims.mount($('deep'));   // interactive figures (assets/sims.js)
-    } catch (e) {
-      $('deep').innerHTML = `<p>The file ${esc(src)} could not be loaded. Open the site through a web server, not as a local file.</p>`;
+    this.src = x ? x.deep : l.deep;                       // Greek text: deep/<id>.md
+    await this.load();
+    // Follow the site's language switch (EN / ΕΛ / EN+ΕΛ) without reloading the page.
+    document.addEventListener('langchange', () => this.load());
+  }
+  // English text lives in deep/en/<id>.md, Greek in deep/<id>.md. EN+ΕΛ shows tabs, English first.
+  file(lang) { return lang === 'el' ? this.src : this.src.replace(/^deep\//, 'deep/en/'); }
+  async load() {
+    const mode = Lang.get();
+    let lang = mode === 'el' ? 'el' : 'en';
+    if (mode === 'both') lang = this.tab || 'en';
+    document.documentElement.lang = lang;
+    const tabs = mode === 'both'
+      ? `<p class="lang-tabs" role="tablist">${[['en', 'English'], ['el', 'Ελληνικά']].map(([k, name]) =>
+          `<button type="button" role="tab" data-tab="${k}" aria-selected="${k === lang}">${name}</button>`).join('')}</p>`
+      : '';
+    let text = null, used = lang;
+    for (const l of (lang === 'en' ? ['en', 'el'] : ['el', 'en'])) {   // fall back to the other language if missing
+      try {
+        const r = await fetch(this.file(l), {cache: 'no-cache'});
+        if (r.ok) { text = await r.text(); used = l; break; }
+      } catch (e) { /* try the other one */ }
     }
+    if (text === null) {
+      $('deep').innerHTML = `<p>The file ${esc(this.src)} could not be loaded. Open the site through a web server, not as a local file.</p>`;
+      return;
+    }
+    $('deep').innerHTML = tabs + this.render(text);
+    if (typeof Sims !== 'undefined') Sims.mount($('deep'));   // interactive figures (assets/sims.js)
+    $('deep').querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => { this.tab = b.dataset.tab; this.load(); }));
   }
 }
 new DeepPage().init();

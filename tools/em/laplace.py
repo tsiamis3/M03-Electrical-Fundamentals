@@ -217,9 +217,16 @@ class LaplacePlots:
                              "axes.labelcolor": "#22201b", "xtick.color": "#22201b", "ytick.color": "#22201b", "svg.fonttype": "path"})
 
     def save(self, fig, name):
+        """Greek figure to assets/img/em/<name>.svg, English copy to assets/img/em/en/<name>.svg."""
+        import sys
+        sys.path.insert(0, str(ROOT / "tools" / "plots"))
+        from i18n import translate_figure
         fig.savefig(OUT / f"{name}.svg", transparent=True, bbox_inches="tight", dpi=110)
+        left = translate_figure(fig)
+        (OUT / "en").mkdir(exist_ok=True)
+        fig.savefig(OUT / "en" / f"{name}.svg", transparent=True, bbox_inches="tight", dpi=110)
         self.plt.close(fig)
-        print("wrote", (OUT / f"{name}.svg").relative_to(ROOT))
+        print("wrote", (OUT / f"{name}.svg").relative_to(ROOT), "+ en", "| untranslated:" if left else "", *left)
 
     def capacitor(self, s, xc, yc, w, d):
         plt = self.plt
