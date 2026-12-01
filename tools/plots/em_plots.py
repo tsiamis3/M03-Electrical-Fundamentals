@@ -16,6 +16,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from i18n import translate_figure   # English copies of the figures
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / "assets" / "img" / "em"
 
@@ -41,9 +44,13 @@ class EMPlots:
         })
 
     def save(self, fig, name):
+        """Write the Greek figure to assets/img/em/<name>.svg and the English one to assets/img/em/en/<name>.svg."""
         fig.savefig(self.out / f"{name}.svg", transparent=True, bbox_inches="tight")
+        left = translate_figure(fig)
+        (self.out / "en").mkdir(exist_ok=True)
+        fig.savefig(self.out / "en" / f"{name}.svg", transparent=True, bbox_inches="tight")
         plt.close(fig)
-        print("wrote", (self.out / f"{name}.svg").relative_to(ROOT))
+        print("wrote", (self.out / f"{name}.svg").relative_to(ROOT), "+ en", "| untranslated:" if left else "", *left)
 
     # ---------------------------------------------------------------- 1. Poynting
     def poynting(self):

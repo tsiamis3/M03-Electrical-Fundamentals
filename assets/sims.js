@@ -4,6 +4,8 @@
 // Everything is drawn on a <canvas>; no libraries.
 
 const MU0 = 4e-7 * Math.PI;
+// Text in the site's language (EN, ΕΛ; EN+ΕΛ shows English). Lang comes from core.js.
+const L = (el, en) => (typeof Lang !== 'undefined' && Lang.get() === 'el') ? el : en;
 
 // A small 2-D plot: linear or log axes, grid, curves, markers. Redraws to the width of its box.
 class Plot {
@@ -63,7 +65,7 @@ class Plot {
 
 const logspace = (a, b, n) => Array.from({length: n}, (_, i) => 10 ** (Math.log10(a) + (Math.log10(b) - Math.log10(a)) * i / (n - 1)));
 const linspace = (a, b, n) => Array.from({length: n}, (_, i) => a + (b - a) * i / (n - 1));
-const num = (v, d = 3) => Number(v).toLocaleString('el-GR', {maximumSignificantDigits: d});
+const num = (v, d = 3) => Number(v).toLocaleString(L('el-GR', 'en-GB'), {maximumSignificantDigits: d});
 
 // Base class: builds the box (controls + canvas + readout) and redraws on input and on resize.
 class Sim {
@@ -84,23 +86,24 @@ class Sim {
 
 // Skin depth: choose the material and the frequency; see δ and the current profile.
 class SkinSim extends Sim {
-  static MATERIALS = {cu: ['Χαλκός', 1.68e-8, 1], al: ['Αλουμίνιο', 2.65e-8, 1], ss: ['Ανοξείδωτος χάλυβας', 7.2e-7, 1], fe: ['Μαλακός χάλυβας (μr≈100)', 1.6e-7, 100]};
+  static MATERIALS = {cu: [['Χαλκός', 'Copper'], 1.68e-8, 1], al: [['Αλουμίνιο', 'Aluminium'], 2.65e-8, 1], ss: [['Ανοξείδωτος χάλυβας', 'Stainless steel'], 7.2e-7, 1], fe: [['Μαλακός χάλυβας (μr≈100)', 'Mild steel (μr≈100)'], 1.6e-7, 100]};
   controls() {
-    return `<label>Υλικό <select name="mat">${Object.entries(SkinSim.MATERIALS).map(([k, m]) => `<option value="${k}"${k === 'al' ? ' selected' : ''}>${m[0]}</option>`).join('')}</select></label>` +
-      this.slider('logf', 'Συχνότητα', 1, 7, 0.001, Math.log10(400));
+    return `<label>${L('Υλικό', 'Material')} <select name="mat">${Object.entries(SkinSim.MATERIALS).map(([k, m]) => `<option value="${k}"${k === 'al' ? ' selected' : ''}>${L(...m[0])}</option>`).join('')}</select></label>` +
+      this.slider('logf', L('Συχνότητα', 'Frequency'), 1, 7, 0.001, Math.log10(400));
   }
   draw() {
     const [, rho, mur] = SkinSim.MATERIALS[this.val('mat')], f = 10 ** this.val('logf');
     const d = Math.sqrt(2 * rho / (2 * Math.PI * f * MU0 * mur)) * 1e3;           // mm
     this.show('logf', f >= 1e6 ? num(f / 1e6) + ' MHz' : f >= 1e3 ? num(f / 1e3) + ' kHz' : num(f) + ' Hz');
     const xmax = Math.min(Math.max(5 * d, 0.05), 20);
-    const p = new Plot(this.canvas, {x: [0, xmax], y: [0, 1.05], xlabel: 'βάθος από την επιφάνεια (mm)', ylabel: '|J| / |J επιφάνειας|'});
+    const p = new Plot(this.canvas, {x: [0, xmax], y: [0, 1.05], xlabel: L('βάθος από την επιφάνεια (mm)', 'depth below the surface (mm)'), ylabel: L('|J| / |J επιφάνειας|', '|J| / |J at surface|')});
     p.size(); p.axes();
     const xs = linspace(0, xmax, 200);
     p.curve(xs, xs.map(x => Math.exp(-x / d)), '#b8622b');
     p.dot(d, Math.exp(-1), '#b23a2a', `δ = ${num(d)} mm (37 %)`);
-    this.out.innerHTML = `Βάθος διείσδυσης <b>δ = ${num(d)} mm</b>. Στα 3δ = ${num(3 * d)} mm έχει μείνει μόνο το 5 % της επιφανειακής πυκνότητας ρεύματος.` +
-      (d < 1 ? ' Ένας έλεγχος δινορρευμάτων σε αυτή τη συχνότητα «βλέπει» μόνο την επιφάνεια.' : '');
+    this.out.innerHTML = L(`Βάθος διείσδυσης <b>δ = ${num(d)} mm</b>. Στα 3δ = ${num(3 * d)} mm έχει μείνει μόνο το 5 % της επιφανειακής πυκνότητας ρεύματος.`,
+      `Skin depth <b>δ = ${num(d)} mm</b>. At 3δ = ${num(3 * d)} mm only 5 % of the surface current density is left.`) +
+      (d < 1 ? L(' Ένας έλεγχος δινορρευμάτων σε αυτή τη συχνότητα «βλέπει» μόνο την επιφάνεια.', ' An eddy-current inspection at this frequency "sees" only the surface.') : '');
   }
 }
 
@@ -109,35 +112,36 @@ class PaschenSim extends Sim {
   static A = 15; static B = 365; static G = 0.01;
   static vb(pd) { const k = Math.log(Math.log(1 + 1 / PaschenSim.G)); return PaschenSim.B * pd / (Math.log(PaschenSim.A * pd) - k); }
   static isa(h) { return h <= 11000 ? 1013.25 * (1 - 2.25577e-5 * h) ** 5.25588 : 226.32 * Math.exp(-(h - 11000) / 6341.6); }
-  controls() { return this.slider('h', 'Ύψος', 0, 20000, 100, 12000) + this.slider('gap', 'Διάκενο', -1, 1, 0.01, 0); }
+  controls() { return this.slider('h', L('Ύψος', 'Altitude'), 0, 20000, 100, 12000) + this.slider('gap', L('Διάκενο', 'Gap'), -1, 1, 0.01, 0); }
   draw() {
     const h = this.val('h'), gap = 10 ** this.val('gap');                         // gap in mm
     this.show('h', num(h / 1000, 3) + ' km'); this.show('gap', num(gap, 2) + ' mm');
     const p_hpa = PaschenSim.isa(h), pd = p_hpa * 0.750062 * gap / 10, V = PaschenSim.vb(pd);
     const k = Math.log(Math.log(1 + 1 / PaschenSim.G)), pdmin = Math.exp(k) / PaschenSim.A * 1.05;
-    const plot = new Plot(this.canvas, {x: [0.3, 1000], y: [100, 1e5], xlog: true, ylog: true, xlabel: 'p · d (Torr · cm)', ylabel: 'τάση διάσπασης (V)'});
+    const plot = new Plot(this.canvas, {x: [0.3, 1000], y: [100, 1e5], xlog: true, ylog: true, xlabel: 'p · d (Torr · cm)', ylabel: L('τάση διάσπασης (V)', 'breakdown voltage (V)')});
     plot.size(); plot.axes();
     const xs = logspace(pdmin, 1000, 300); plot.curve(xs, xs.map(PaschenSim.vb), '#b8622b');
     const g = plot.ctx; g.strokeStyle = '#8a8577'; g.setLineDash([4, 4]); g.beginPath(); g.moveTo(plot.tx(0.3), plot.ty(540)); g.lineTo(plot.tx(1000), plot.ty(540)); g.stroke(); g.setLineDash([]);
     if (pd > pdmin) plot.dot(pd, V, '#1d5f86', num(V, 3) + ' V');
-    this.out.innerHTML = `Πίεση <b>${num(p_hpa, 3)} hPa</b>, p·d = ${num(pd, 3)} Torr·cm, τάση διάσπασης ≈ <b>${pd > pdmin ? num(V, 3) + ' V' : '—'}</b>.` +
-      (pd > pdmin && V < 540 ? ' <b>Κάτω από τα 540 V</b> ενός δικτύου ±270 V DC: κίνδυνος τόξου.' : '') +
-      ' Η διακεκομμένη γραμμή είναι τα 540 V.';
+    this.out.innerHTML = L(`Πίεση <b>${num(p_hpa, 3)} hPa</b>, p·d = ${num(pd, 3)} Torr·cm, τάση διάσπασης ≈ <b>${pd > pdmin ? num(V, 3) + ' V' : '—'}</b>.`,
+        `Pressure <b>${num(p_hpa, 3)} hPa</b>, p·d = ${num(pd, 3)} Torr·cm, breakdown voltage ≈ <b>${pd > pdmin ? num(V, 3) + ' V' : '—'}</b>.`) +
+      (pd > pdmin && V < 540 ? L(' <b>Κάτω από τα 540 V</b> ενός δικτύου ±270 V DC: κίνδυνος τόξου.', ' <b>Below the 540 V</b> of a ±270 V DC network: risk of arcing.') : '') +
+      L(' Η διακεκομμένη γραμμή είναι τα 540 V.', ' The dashed line is 540 V.');
   }
 }
 
 // Dipole antenna: choose the length in wavelengths and the frequency; see the power pattern.
 class AntennaSim extends Sim {
-  controls() { return this.slider('L', 'Μήκος L / λ', 0.05, 2, 0.01, 0.5) + this.slider('f', 'Συχνότητα', 30, 1100, 1, 125); }
+  controls() { return this.slider('L', L('Μήκος L / λ', 'Length L / λ'), 0.05, 2, 0.01, 0.5) + this.slider('f', L('Συχνότητα', 'Frequency'), 30, 1100, 1, 125); }
   pattern(th, L) { const kl2 = Math.PI * L, s = Math.sin(th); if (Math.abs(s) < 1e-6) return 0;
     return ((Math.cos(kl2 * Math.cos(th)) - Math.cos(kl2)) / s) ** 2; }
   draw() {
-    const L = this.val('L'), f = this.val('f') * 1e6, lam = 299792458 / f;
-    this.show('L', num(L, 2)); this.show('f', num(f / 1e6, 4) + ' MHz');
+    const Lw = this.val('L'), f = this.val('f') * 1e6, lam = 299792458 / f;
+    this.show('L', num(Lw, 2)); this.show('f', num(f / 1e6, 4) + ' MHz');
     const c = this.canvas, w = c.parentElement.clientWidth, h = Math.min(320, w * 0.75), r = window.devicePixelRatio || 1;
     c.width = w * r; c.height = h * r; c.style.width = w + 'px'; c.style.height = h + 'px';
     const g = c.getContext('2d'); g.setTransform(r, 0, 0, r, 0, 0); g.clearRect(0, 0, w, h);
-    const cx = w / 2, cy = h / 2, R = h * 0.44, ths = linspace(0, 2 * Math.PI, 721), vals = ths.map(t => this.pattern(t, L)), mx = Math.max(...vals);
+    const cx = w / 2, cy = h / 2, R = h * 0.44, ths = linspace(0, 2 * Math.PI, 721), vals = ths.map(t => this.pattern(t, Lw)), mx = Math.max(...vals);
     g.strokeStyle = 'rgba(34,32,27,.18)'; g.lineWidth = 1;
     for (const q of [0.5, 1]) { g.beginPath(); g.arc(cx, cy, R * q, 0, 2 * Math.PI); g.stroke(); }
     g.beginPath(); g.moveTo(cx - R, cy); g.lineTo(cx + R, cy); g.moveTo(cx, cy - R); g.lineTo(cx, cy + R); g.stroke();
@@ -146,10 +150,10 @@ class AntennaSim extends Sim {
     g.stroke();
     g.strokeStyle = '#22201b'; g.lineWidth = 4; g.beginPath(); g.moveTo(cx, cy - R * 0.25); g.lineTo(cx, cy + R * 0.25); g.stroke();
     g.fillStyle = '#22201b'; g.font = '12px system-ui, sans-serif'; g.textAlign = 'left';
-    g.fillText('κεραία (κατακόρυφη)', cx + 8, cy - R * 0.25);
-    this.out.innerHTML = `Στα ${num(f / 1e6, 4)} MHz: λ = <b>${num(lam, 3)} m</b>, η κεραία έχει μήκος <b>${num(L * lam, 3)} m</b>. ` +
-      `Μονόπολο λ/4 πάνω στην άτρακτο: <b>${num(lam / 4 * 100, 3)} cm</b>.` +
-      (L > 1.05 ? ' Πάνω από 1 λ το διάγραμμα σπάει σε λοβούς: η κεραία στέλνει σε «λάθος» γωνίες.' : '');
+    g.fillText(L('κεραία (κατακόρυφη)', 'antenna (vertical)'), cx + 8, cy - R * 0.25);
+    this.out.innerHTML = L(`Στα ${num(f / 1e6, 4)} MHz: λ = <b>${num(lam, 3)} m</b>, η κεραία έχει μήκος <b>${num(Lw * lam, 3)} m</b>. Μονόπολο λ/4 πάνω στην άτρακτο: <b>${num(lam / 4 * 100, 3)} cm</b>.`,
+        `At ${num(f / 1e6, 4)} MHz: λ = <b>${num(lam, 3)} m</b>, the antenna is <b>${num(Lw * lam, 3)} m</b> long. A λ/4 monopole on the fuselage: <b>${num(lam / 4 * 100, 3)} cm</b>.`) +
+      (Lw > 1.05 ? L(' Πάνω από 1 λ το διάγραμμα σπάει σε λοβούς: η κεραία στέλνει σε «λάθος» γωνίες.', ' Above 1 λ the pattern breaks into lobes: the antenna sends power at the "wrong" angles.') : '');
   }
 }
 
