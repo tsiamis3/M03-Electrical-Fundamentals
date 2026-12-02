@@ -718,5 +718,113 @@
    "el": "Και οι δύο δίνουν τα ίδια αποτελέσματα· το λάθος προκύπτει όταν τις ανακατεύεις στην ίδια ανάλυση."
   },
   "status": "new"
+ },
+ {
+  "id": "L03-balance-mass",
+  "lesson": "L03",
+  "topic": "3.03",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "Two identical objects each carry 10 μC. One is fixed on the floor and the other floats 0.3 m above it, held up only by the electric push (k = 9 × 10⁹ N·m²/C², g = 9.81 m/s²). The mass of the floating object is about:",
+   "el": "Δύο ίδια σώματα έχουν φορτίο 10 μC το καθένα. Το ένα είναι στερεωμένο στο πάτωμα και το άλλο αιωρείται 0,3 m από πάνω του μόνο με την ηλεκτρική άπωση (k = 9 × 10⁹ N·m²/C², g = 9,81 m/s²). Η μάζα του σώματος που αιωρείται είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.31 kg",
+    "el": "0,31 kg"
+   },
+   {
+    "en": "10 kg",
+    "el": "10 kg"
+   },
+   {
+    "en": "1.0 kg",
+    "el": "1,0 kg"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "forgot_square_d",
+   "mass_weight",
+   null
+  ],
+  "x": {
+   "en": "At balance the electric push equals the weight: k q² / d² = m g. F = 9 × 10⁹ × (10 × 10⁻⁶)² / 0.3² = 0.9 / 0.09 = 10 N, so m = 10 / 9.81 ≈ 1.0 kg.",
+   "el": "Στην ισορροπία η ηλεκτρική άπωση ισούται με το βάρος: k q² / d² = m g. F = 9 × 10⁹ × (10 × 10⁻⁶)² / 0,3² = 0,9 / 0,09 = 10 N, άρα m = 10 / 9,81 ≈ 1,0 kg."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L03-balance-charge",
+  "lesson": "L03",
+  "topic": "3.03",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "Two identical 1 kg objects carry the same charge q. One floats 1 m above the other, held up only by the electric push (k = 9 × 10⁹ N·m²/C², g = 9.81 m/s²). The charge q is about:",
+   "el": "Δύο ίδια σώματα του 1 kg έχουν το ίδιο φορτίο q. Το ένα αιωρείται 1 m πάνω από το άλλο μόνο με την ηλεκτρική άπωση (k = 9 × 10⁹ N·m²/C², g = 9,81 m/s²). Το φορτίο q είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "33 μC",
+    "el": "33 μC"
+   },
+   {
+    "en": "1.1 nC",
+    "el": "1,1 nC"
+   },
+   {
+    "en": "11 μC",
+    "el": "11 μC"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "no_sqrt",
+   "mass_weight"
+  ],
+  "x": {
+   "en": "k q² / d² = m g → q = d × √(m g / k) = 1 × √(9.81 / 9 × 10⁹) = √(1.09 × 10⁻⁹) ≈ 3.3 × 10⁻⁵ C = 33 μC.",
+   "el": "k q² / d² = m g → q = d × √(m g / k) = 1 × √(9,81 / 9 × 10⁹) = √(1,09 × 10⁻⁹) ≈ 3,3 × 10⁻⁵ C = 33 μC."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L03-neutral",
+  "lesson": "L03",
+  "topic": "3.03",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The electric force is enormously stronger than gravity, yet everyday objects are almost exactly neutral. Why?",
+   "el": "Η ηλεκτρική δύναμη είναι πολύ ισχυρότερη από τη βαρύτητα, όμως τα σώματα γύρω μας είναι σχεδόν ακριβώς ουδέτερα. Γιατί;"
+  },
+  "o": [
+   {
+    "en": "The electric force only acts over very short distances",
+    "el": "Η ηλεκτρική δύναμη δρα μόνο σε πολύ μικρές αποστάσεις"
+   },
+   {
+    "en": "Any extra charge quickly pulls in opposite charge until the object is neutral again",
+    "el": "Κάθε περίσσεια φορτίου τραβά γρήγορα αντίθετο φορτίο, μέχρι το σώμα να ξαναγίνει ουδέτερο"
+   },
+   {
+    "en": "Extra charge is destroyed when objects touch",
+    "el": "Το περίσσιο φορτίο καταστρέφεται όταν τα σώματα ακουμπούν"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "short_range",
+   null,
+   "conservation"
+  ],
+  "x": {
+   "en": "Because the force is so strong and has two signs, an imbalance attracts opposite charge at once. Even a 1 kg object floating on a balance needs only about 6 extra electrons in 10 trillion.",
+   "el": "Επειδή η δύναμη είναι τόσο ισχυρή και έχει δύο πρόσημα, κάθε ανισορροπία τραβά αμέσως αντίθετο φορτίο. Ακόμα και για να αιωρηθεί ένα σώμα 1 kg χρειάζονται μόνο περίπου 6 περίσσια ηλεκτρόνια στα 10 τρισεκατομμύρια."
+  },
+  "status": "new"
  }
 ]

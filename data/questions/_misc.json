@@ -514,5 +514,13 @@
  "electrolyte_mixup": {
   "en": "Each chemistry has its own electrolyte: lead-acid sulphuric acid, NiCad KOH, Li-ion a lithium salt in an organic solvent.",
   "el": "Κάθε χημεία έχει δικό της ηλεκτρολύτη: μολύβδου θειικό οξύ, NiCad KOH, Li-ion άλας λιθίου σε οργανικό διαλύτη."
+ },
+ "no_sqrt": {
+  "en": "You found q², not q: take the square root at the end.",
+  "el": "Βρήκες το q², όχι το q: στο τέλος πάρε τετραγωνική ρίζα."
+ },
+ "short_range": {
+  "en": "Coulomb's law falls as 1/r², like gravity: it reaches any distance. Charges are balanced, not short-ranged.",
+  "el": "Ο νόμος Coulomb πέφτει ως 1/r², όπως η βαρύτητα: φτάνει σε κάθε απόσταση. Τα φορτία ισορροπούν· η δύναμη δεν έχει μικρή εμβέλεια."
  }
 }
