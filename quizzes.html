@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quizzes · M03</title>
+<link rel="stylesheet" href="assets/lab.css?v=98c7c129">
+</head>
+<body>
+<main>
+  <section class="panel" id="list"><h2>Class quizzes</h2><div id="quizzes"></div></section>
+  <section class="panel" id="run" hidden>
+    <div class="row"><h2 style="margin:0" id="qtitle"></h2><span class="spacer"></span><a class="btn alt" href="quizzes.html">All quizzes</a></div>
+    <p class="mute" id="qabout"></p>
+    <div id="quiz"></div>
+  </section>
+</main>
+<script src="data/lessons.js?v=6412d678"></script>
+<script src="data/bank.js?v=e25f4f20"></script>
+<script src="data/quizzes.js?v=eb45d4d4"></script>
+<script src="assets/core.js?v=f6654b21"></script>
+<script>
+// Class quizzes: fixed sets of questions from the bank (data/quizzes.js), answered all at once, then checked.
+class QuizzesPage {
+  constructor() {
+    this.bank = new Bank(window.M3_BANK);
+    this.quizzes = window.M3_QUIZZES || [];
+    this.byId = {};
+    this.bank.pick().forEach(q => { this.byId[q.id] = q; });
+  }
+  questions(quiz) { return quiz.ids.map(id => this.byId[id]).filter(Boolean); }
+  list() {
+    const best = Store.get('best', {});
+    $('quizzes').innerHTML = this.quizzes.map(z => {
+      const b = best['quiz-' + z.id];
+      const score = b ? `<span class="small mute">Your best: ${b.ok}/${b.n}</span>` : '';
+      return `<div class="qcard"><div class="qmeta">${esc(Site.fmtDate(z.date))} / ${this.questions(z).length} questions / ${z.minutes} min</div>
+        <p class="qtext"><a href="quizzes.html?id=${esc(z.id)}">${Lang.t(z.title)}</a></p>
+        <p class="mute">${Lang.t(z.about)}</p>
+        <div class="row"><a class="btn" href="quizzes.html?id=${esc(z.id)}">Start</a><span class="spacer"></span>${score}</div></div>`;
+    }).join('') || '<p class="mute">No quizzes yet.</p>';
+  }
+  run(z) {
+    $('list').hidden = true; $('run').hidden = false;
+    const show = () => { $('qtitle').innerHTML = Lang.t(z.title); $('qabout').innerHTML = `${Lang.t(z.about)} Answer every question, then press <b>Check answers</b>.`; };
+    show(); document.addEventListener('langchange', show);
+    new Quiz($('quiz'), this.questions(z), {mode: 'test', key: 'quiz-' + z.id, bank: this.bank}).render();
+  }
+  init() {
+    Site.header('The quizzes we do in class. Take them again at home to revise.');
+    const z = this.quizzes.find(x => x.id === new URLSearchParams(location.search).get('id'));
+    if (z) this.run(z); else { this.list(); document.addEventListener('langchange', () => this.list()); }
+  }
+}
+new QuizzesPage().init();
+</script>
+</body>
+</html>
