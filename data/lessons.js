@@ -280,9 +280,9 @@ window.M3_LESSONS = {
     "el": "Κυκλώματα σε σειρά, KVL, διαιρέτες τάσης"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L07.md",
-   "deep": ""
+   "deep": "deep/L07.md"
   },
   {
    "id": "L08",
@@ -298,9 +298,9 @@ window.M3_LESSONS = {
     "el": "Παράλληλα κυκλώματα, KCL, εσωτερική αντίσταση"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L08.md",
-   "deep": ""
+   "deep": "deep/L08.md"
   },
   {
    "id": "L09",

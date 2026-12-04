@@ -522,5 +522,153 @@
  "short_range": {
   "en": "Coulomb's law falls as 1/r², like gravity: it reaches any distance. Charges are balanced, not short-ranged.",
   "el": "Ο νόμος Coulomb πέφτει ως 1/r², όπως η βαρύτητα: φτάνει σε κάθε απόσταση. Τα φορτία ισορροπούν· η δύναμη δεν έχει μικρή εμβέλεια."
+ },
+ "series_current_split": {
+  "en": "There is only one path, so no resistor can have more current than another.",
+  "el": "Υπάρχει μόνο ένας δρόμος, οπότε καμία αντίσταση δεν μπορεί να έχει περισσότερο ρεύμα από άλλη."
+ },
+ "current_used_up": {
+  "en": "Current is not used up: the same charge flows all the way round. Each resistor uses energy (voltage).",
+  "el": "Το ρεύμα δεν καταναλώνεται: το ίδιο φορτίο κάνει όλο τον γύρο. Κάθε αντίσταση καταναλώνει ενέργεια (τάση)."
+ },
+ "rt_product": {
+  "en": "Resistances in series add; they are not multiplied.",
+  "el": "Οι αντιστάσεις σε σειρά προστίθενται· δεν πολλαπλασιάζονται."
+ },
+ "drop_inverse": {
+  "en": "Same current in all, so E = I × R: the bigger R, the bigger the drop.",
+  "el": "Ίδιο ρεύμα σε όλες, άρα E = I × R: όσο μεγαλύτερη η R, τόσο μεγαλύτερη η πτώση."
+ },
+ "drop_equal": {
+  "en": "The drops are equal only if the resistances are equal. Each drop is I × R.",
+  "el": "Οι πτώσεις είναι ίσες μόνο αν είναι ίσες οι αντιστάσεις. Κάθε πτώση είναι I × R."
+ },
+ "kvl_largest": {
+  "en": "KVL adds all the drops; the source is not just the largest one.",
+  "el": "Ο KVL προσθέτει όλες τις πτώσεις· η πηγή δεν είναι μόνο η μεγαλύτερη."
+ },
+ "kvl_average": {
+  "en": "Add the drops, don't average them: the source equals their sum.",
+  "el": "Πρόσθεσε τις πτώσεις, μην βγάζεις μέσο όρο: η πηγή ισούται με το άθροισμά τους."
+ },
+ "kvl_double": {
+  "en": "Going round the whole loop you come back to where you started: the voltages cancel to zero.",
+  "el": "Κάνοντας όλο τον γύρο του βρόχου επιστρέφεις στο ίδιο σημείο: οι τάσεις αλληλοαναιρούνται, το άθροισμα είναι μηδέν."
+ },
+ "kvl_sum_only": {
+  "en": "That is the sum of the known drops. Subtract it from the source to find the missing one.",
+  "el": "Αυτό είναι το άθροισμα των γνωστών πτώσεων. Αφαίρεσέ το από την πηγή για να βρεις αυτή που λείπει."
+ },
+ "kvl_add_source": {
+  "en": "The drops add up to the source, so the missing drop is the source minus the others, not plus.",
+  "el": "Οι πτώσεις αθροίζονται στην πηγή, άρα η πτώση που λείπει είναι η πηγή μείον τις άλλες, όχι συν."
+ },
+ "reversed_once": {
+  "en": "A reversed cell does not just drop out: it subtracts its voltage.",
+  "el": "Ένα ανάποδο στοιχείο δεν απλώς βγαίνει εκτός: αφαιρεί την τάση του."
+ },
+ "polarity_ignored": {
+  "en": "Sources in series add algebraically: polarity counts.",
+  "el": "Οι πηγές σε σειρά προστίθενται αλγεβρικά: η πολικότητα μετράει."
+ },
+ "bleeder_mixup": {
+  "en": "The bleeder current is the small current that always flows through the whole divider, separate from the loads.",
+  "el": "Το ρεύμα bleeder είναι το μικρό ρεύμα που ρέει πάντα από όλο τον διαιρέτη, ξεχωριστά από τα φορτία."
+ },
+ "bleeder_noload": {
+  "en": "The bleeder current flows all the time, with or without loads.",
+  "el": "Το ρεύμα bleeder ρέει συνεχώς, με ή χωρίς φορτία."
+ },
+ "divider_section": {
+  "en": "The currents add up section by section: the part next to the common point carries the bleeder plus all the load currents.",
+  "el": "Τα ρεύματα αθροίζονται τμήμα προς τμήμα: το κομμάτι δίπλα στο κοινό σημείο διαρρέεται από το bleeder συν όλα τα ρεύματα των φορτίων."
+ },
+ "ground_sign": {
+  "en": "With ground at the + end, every other point of the circuit is below ground: negative.",
+  "el": "Με τη γείωση στο + άκρο, κάθε άλλο σημείο του κυκλώματος είναι κάτω από τη γείωση: αρνητικό."
+ },
+ "ground_drop": {
+  "en": "The tap voltage is measured from ground, across all the resistors in between, not across one resistor.",
+  "el": "Η τάση της λήψης μετριέται ως προς τη γείωση, πάνω σε όλες τις αντιστάσεις που μεσολαβούν, όχι σε μία."
+ },
+ "ground_changes_drops": {
+  "en": "Moving the ground changes only the reference. The drops and the current stay the same.",
+  "el": "Η μετακίνηση της γείωσης αλλάζει μόνο την αναφορά. Οι πτώσεις και το ρεύμα μένουν ίδια."
+ },
+ "divider_current": {
+  "en": "E_S / R_T gives the current, not the voltage. Multiply by R_x to get the drop.",
+  "el": "Το E_S / R_T δίνει το ρεύμα, όχι την τάση. Πολλαπλασίασε με R_x για να βρεις την πτώση."
+ },
+ "divider_deck": {
+  "en": "The ratio R_x/R_T is multiplied by the source voltage. Slide 26 says 'divided', which is a mistake.",
+  "el": "Ο λόγος R_x/R_T πολλαπλασιάζεται με την τάση της πηγής. Το slide 26 λέει «διαιρείται», που είναι λάθος."
+ },
+ "par_same_r": {
+  "en": "The resistances can all be different. What every branch shares is the source voltage.",
+  "el": "Οι αντιστάσεις μπορεί να είναι όλες διαφορετικές. Αυτό που μοιράζονται όλοι οι κλάδοι είναι η τάση της πηγής."
+ },
+ "par_between": {
+  "en": "Each extra branch is an extra path, so the total is less than even the smallest branch.",
+  "el": "Κάθε επιπλέον κλάδος είναι επιπλέον δρόμος, άρα το σύνολο είναι μικρότερο ακόμα και από τον μικρότερο κλάδο."
+ },
+ "par_average": {
+  "en": "Parallel resistance is not an average: product over sum, always less than the smaller resistor.",
+  "el": "Η παράλληλη αντίσταση δεν είναι μέσος όρος: γινόμενο διά άθροισμα, πάντα μικρότερη από τη μικρότερη αντίσταση."
+ },
+ "par_forgot_invert": {
+  "en": "That is 1/R_T. Take the reciprocal to get R_T.",
+  "el": "Αυτό είναι το 1/R_T. Πάρε το αντίστροφο για να βρεις την R_T."
+ },
+ "par_add_branch": {
+  "en": "A new branch draws its own current at the same voltage, so the total current goes up.",
+  "el": "Ένας νέος κλάδος τραβά δικό του ρεύμα με την ίδια τάση, άρα το ολικό ρεύμα ανεβαίνει."
+ },
+ "kcl_add_all": {
+  "en": "The known branch currents are part of the total: subtract them from it, don't add them to it.",
+  "el": "Τα γνωστά ρεύματα κλάδων είναι μέρος του ολικού: αφαίρεσέ τα από αυτό, μην τα προσθέτεις."
+ },
+ "kcl_partial": {
+  "en": "Subtract all the known branch currents, not just one of them.",
+  "el": "Αφαίρεσε όλα τα γνωστά ρεύματα κλάδων, όχι μόνο ένα."
+ },
+ "kcl_equal_branches": {
+  "en": "KCL is about the totals in and out. The branch currents themselves can differ.",
+  "el": "Ο KCL αφορά τα σύνολα που μπαίνουν και βγαίνουν. Τα ρεύματα των κλάδων μπορεί να διαφέρουν."
+ },
+ "cdiv_direct": {
+  "en": "Branch currents are inversely proportional to resistance: more resistance, less current.",
+  "el": "Τα ρεύματα των κλάδων είναι αντιστρόφως ανάλογα της αντίστασης: περισσότερη αντίσταση, λιγότερο ρεύμα."
+ },
+ "cdiv_same": {
+  "en": "Equal currents need equal resistances. Here I = E/R with the same E but different R.",
+  "el": "Ίσα ρεύματα θέλουν ίσες αντιστάσεις. Εδώ I = E/R με ίδιο E αλλά διαφορετική R."
+ },
+ "cdiv_formula": {
+  "en": "R_x/R_T is the voltage divider (series). For the current divider the branch resistance goes underneath: R_T/R_x.",
+  "el": "Το R_x/R_T είναι ο διαιρέτης τάσης (σειρά). Στον διαιρέτη ρεύματος η αντίσταση του κλάδου πάει στον παρονομαστή: R_T/R_x."
+ },
+ "sp_forgot_series": {
+  "en": "Don't forget the series resistor: R_T is the parallel equivalent plus the series resistance.",
+  "el": "Μην ξεχνάς την αντίσταση σε σειρά: R_T είναι το παράλληλο ισοδύναμο συν την αντίσταση σε σειρά."
+ },
+ "rint_ignored": {
+  "en": "The full EMF appears only with no current. With current, I × r is lost inside the battery.",
+  "el": "Όλη η ΗΕΔ εμφανίζεται μόνο χωρίς ρεύμα. Με ρεύμα, χάνεται I × r μέσα στη μπαταρία."
+ },
+ "rint_drop_only": {
+  "en": "That is the drop inside the battery. The terminal voltage is the EMF minus that drop.",
+  "el": "Αυτή είναι η πτώση μέσα στη μπαταρία. Η τάση στους ακροδέκτες είναι η ΗΕΔ μείον αυτή την πτώση."
+ },
+ "rint_direction": {
+  "en": "More current means more I × r lost inside the battery, so the terminal voltage falls.",
+  "el": "Περισσότερο ρεύμα σημαίνει μεγαλύτερη απώλεια I × r μέσα στη μπαταρία, άρα η τάση στους ακροδέκτες πέφτει."
+ },
+ "rint_load": {
+  "en": "The load changes the current and so the drop I × r, not r itself. r depends on charge, temperature and age.",
+  "el": "Το φορτίο αλλάζει το ρεύμα και άρα την πτώση I × r, όχι την ίδια την r. Η r εξαρτάται από φόρτιση, θερμοκρασία και ηλικία."
+ },
+ "source_type_mix": {
+  "en": "A current source keeps the current constant; a voltage source keeps the voltage constant.",
+  "el": "Η πηγή ρεύματος κρατά σταθερό το ρεύμα· η πηγή τάσης κρατά σταθερή την τάση."
  }
 }
