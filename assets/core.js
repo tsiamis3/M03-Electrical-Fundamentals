@@ -9,6 +9,7 @@ const SITE = {
     {label: 'Home', href: 'index.html'},
     {label: 'Lessons', href: 'lessons.html'},
     {label: 'Practice', href: 'practice.html'},
+    {label: 'Quizzes', href: 'quizzes.html'},
     {label: 'Formulas', href: 'formulas.html'},
     {label: 'Units', href: 'units.html'},
     {label: 'Simulations', href: 'sims.html'}
