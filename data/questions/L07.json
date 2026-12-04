@@ -1,0 +1,650 @@
+[
+ {
+  "id": "L07-series-current",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a series circuit with three different resistors, the current:",
+   "el": "Σε κύκλωμα σειράς με τρεις διαφορετικές αντιστάσεις, το ρεύμα:"
+  },
+  "o": [
+   {
+    "en": "is largest through the largest resistor",
+    "el": "είναι μεγαλύτερο στη μεγαλύτερη αντίσταση"
+   },
+   {
+    "en": "is used up a little in each resistor",
+    "el": "«καταναλώνεται» λίγο σε κάθε αντίσταση"
+   },
+   {
+    "en": "is the same through every resistor",
+    "el": "είναι ίδιο σε κάθε αντίσταση"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "series_current_split",
+   "current_used_up",
+   null
+  ],
+  "x": {
+   "en": "A series circuit has only one path, so the same current flows through every component. What each resistor 'uses' is voltage (energy), not current.",
+   "el": "Το κύκλωμα σειράς έχει μόνο έναν δρόμο, οπότε το ίδιο ρεύμα περνά από κάθε στοιχείο. Αυτό που «καταναλώνει» κάθε αντίσταση είναι τάση (ενέργεια), όχι ρεύμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-rt",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "Resistors of 10 Ω and 30 Ω are connected in series. The total resistance is:",
+   "el": "Αντιστάσεις 10 Ω και 30 Ω συνδέονται σε σειρά. Η ολική αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "7.5 Ω",
+    "el": "7,5 Ω"
+   },
+   {
+    "en": "300 Ω",
+    "el": "300 Ω"
+   },
+   {
+    "en": "40 Ω",
+    "el": "40 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "series_parallel",
+   "rt_product",
+   null
+  ],
+  "x": {
+   "en": "Series: R_T = R₁ + R₂ = 10 + 30 = 40 Ω. 7.5 Ω would be the parallel value.",
+   "el": "Σειρά: R_T = R₁ + R₂ = 10 + 30 = 40 Ω. Τα 7,5 Ω θα ήταν η τιμή σε παράλληλη σύνδεση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-current",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 12 V source feeds 10 Ω and 30 Ω in series. The current is:",
+   "el": "Πηγή 12 V τροφοδοτεί 10 Ω και 30 Ω σε σειρά. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "3.33 A",
+    "el": "3,33 A"
+   },
+   {
+    "en": "480 A",
+    "el": "480 A"
+   },
+   {
+    "en": "0.3 A",
+    "el": "0,3 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "inverted",
+   "multiplied",
+   null
+  ],
+  "x": {
+   "en": "I = E / R_T = 12 / 40 = 0.3 A.",
+   "el": "I = E / R_T = 12 / 40 = 0,3 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-double-r",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The voltage stays the same and the total resistance of a series circuit is doubled. The current:",
+   "el": "Η τάση μένει ίδια και η ολική αντίσταση ενός κυκλώματος σειράς διπλασιάζεται. Το ρεύμα:"
+  },
+  "o": [
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   },
+   {
+    "en": "halves",
+    "el": "υποδιπλασιάζεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδιο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ohm_inverse",
+   null,
+   "ohm_unchanged"
+  ],
+  "x": {
+   "en": "I = E / R: twice the resistance at the same voltage gives half the current (slide 6).",
+   "el": "I = E / R: διπλάσια αντίσταση με την ίδια τάση δίνει το μισό ρεύμα (slide 6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-largest-drop",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a series circuit, the largest voltage drop is across:",
+   "el": "Σε κύκλωμα σειράς, η μεγαλύτερη πτώση τάσης είναι στην:"
+  },
+  "o": [
+   {
+    "en": "the smallest resistance",
+    "el": "μικρότερη αντίσταση"
+   },
+   {
+    "en": "every resistor equally",
+    "el": "ίδια σε όλες τις αντιστάσεις"
+   },
+   {
+    "en": "the largest resistance",
+    "el": "μεγαλύτερη αντίσταση"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "drop_inverse",
+   "drop_equal",
+   null
+  ],
+  "x": {
+   "en": "The same current flows through all of them, so E = I × R is largest where R is largest.",
+   "el": "Από όλες περνά το ίδιο ρεύμα, άρα το E = I × R είναι μεγαλύτερο εκεί που το R είναι μεγαλύτερο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-drop-calc",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A current of 2 mA flows through a 2.2 kΩ resistor. The voltage drop across it is:",
+   "el": "Ρεύμα 2 mA περνά από αντίσταση 2,2 kΩ. Η πτώση τάσης πάνω της είναι:"
+  },
+  "o": [
+   {
+    "en": "4.4 V",
+    "el": "4,4 V"
+   },
+   {
+    "en": "4 400 V",
+    "el": "4 400 V"
+   },
+   {
+    "en": "1.1 V",
+    "el": "1,1 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "prefix_step",
+   "inverted"
+  ],
+  "x": {
+   "en": "E = I × R = 0.002 A × 2 200 Ω = 4.4 V. Milli and kilo cancel: mA × kΩ = V.",
+   "el": "E = I × R = 0,002 A × 2 200 Ω = 4,4 V. Το milli και το kilo αλληλοαναιρούνται: mA × kΩ = V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-source-from-drops",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A series circuit has voltage drops of 6 V, 9 V and 13 V. The source voltage is:",
+   "el": "Κύκλωμα σειράς έχει πτώσεις τάσης 6 V, 9 V και 13 V. Η τάση της πηγής είναι:"
+  },
+  "o": [
+   {
+    "en": "13 V",
+    "el": "13 V"
+   },
+   {
+    "en": "9.3 V",
+    "el": "9,3 V"
+   },
+   {
+    "en": "28 V",
+    "el": "28 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "kvl_largest",
+   "kvl_average",
+   null
+  ],
+  "x": {
+   "en": "KVL: the source equals the sum of the drops, 6 + 9 + 13 = 28 V.",
+   "el": "KVL: η πηγή ισούται με το άθροισμα των πτώσεων, 6 + 9 + 13 = 28 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-reversed-cell",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "Four 1.5 V cells are connected in series, but one is fitted the wrong way round. The total voltage is:",
+   "el": "Τέσσερα στοιχεία 1,5 V συνδέονται σε σειρά, αλλά ένα έχει μπει ανάποδα. Η ολική τάση είναι:"
+  },
+  "o": [
+   {
+    "en": "4.5 V",
+    "el": "4,5 V"
+   },
+   {
+    "en": "6.0 V",
+    "el": "6,0 V"
+   },
+   {
+    "en": "3.0 V",
+    "el": "3,0 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "reversed_once",
+   "polarity_ignored",
+   null
+  ],
+  "x": {
+   "en": "Sources in series add algebraically: 1.5 + 1.5 + 1.5 − 1.5 = 3.0 V. The reversed cell subtracts, so it costs twice its own voltage.",
+   "el": "Οι πηγές σε σειρά προστίθενται αλγεβρικά: 1,5 + 1,5 + 1,5 − 1,5 = 3,0 V. Το ανάποδο στοιχείο αφαιρείται, οπότε κοστίζει διπλάσια από την τάση του."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-kvl",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Kirchhoff's voltage law states that the algebraic sum of all voltages around a closed loop is:",
+   "el": "Ο νόμος τάσεων του Kirchhoff λέει ότι το αλγεβρικό άθροισμα όλων των τάσεων σε έναν κλειστό βρόχο είναι:"
+  },
+  "o": [
+   {
+    "en": "twice the source voltage",
+    "el": "διπλάσιο της τάσης της πηγής"
+   },
+   {
+    "en": "zero",
+    "el": "μηδέν"
+   },
+   {
+    "en": "equal to the largest voltage drop",
+    "el": "ίσο με τη μεγαλύτερη πτώση τάσης"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "kvl_double",
+   null,
+   "kvl_largest"
+  ],
+  "x": {
+   "en": "The drops have the opposite sign to the source, so source − drops = 0. Equivalently, the drops add up to the source voltage.",
+   "el": "Οι πτώσεις έχουν αντίθετο πρόσημο από την πηγή, άρα πηγή − πτώσεις = 0. Ισοδύναμα, οι πτώσεις αθροίζονται στην τάση της πηγής."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-unknown-drop",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 50 V source feeds four resistors in series. Three of the drops are 10 V, 15 V and 20 V. The fourth drop is:",
+   "el": "Πηγή 50 V τροφοδοτεί τέσσερις αντιστάσεις σε σειρά. Οι τρεις πτώσεις είναι 10 V, 15 V και 20 V. Η τέταρτη πτώση είναι:"
+  },
+  "o": [
+   {
+    "en": "45 V",
+    "el": "45 V"
+   },
+   {
+    "en": "5 V",
+    "el": "5 V"
+   },
+   {
+    "en": "95 V",
+    "el": "95 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "kvl_sum_only",
+   null,
+   "kvl_add_source"
+  ],
+  "x": {
+   "en": "KVL: E₄ = 50 − (10 + 15 + 20) = 5 V. 45 V is only the sum of the known drops.",
+   "el": "KVL: E₄ = 50 − (10 + 15 + 20) = 5 V. Τα 45 V είναι μόνο το άθροισμα των γνωστών πτώσεων."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-unknown-r",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In the same circuit the current is 200 mA and the fourth drop is 5 V. The fourth resistor is:",
+   "el": "Στο ίδιο κύκλωμα το ρεύμα είναι 200 mA και η τέταρτη πτώση 5 V. Η τέταρτη αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "1 Ω",
+    "el": "1 Ω"
+   },
+   {
+    "en": "25 Ω",
+    "el": "25 Ω"
+   },
+   {
+    "en": "0.025 Ω",
+    "el": "0,025 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divided",
+   null,
+   "prefix_step"
+  ],
+  "x": {
+   "en": "R₄ = E₄ / I = 5 V / 0.2 A = 25 Ω. Convert 200 mA to 0.2 A first.",
+   "el": "R₄ = E₄ / I = 5 V / 0,2 A = 25 Ω. Μετάτρεψε πρώτα τα 200 mA σε 0,2 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-emf-drop",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The potential difference across a resistor in a series circuit is called:",
+   "el": "Η διαφορά δυναμικού στα άκρα μιας αντίστασης σε κύκλωμα σειράς λέγεται:"
+  },
+  "o": [
+   {
+    "en": "the EMF of the resistor",
+    "el": "ΗΕΔ της αντίστασης"
+   },
+   {
+    "en": "a voltage drop",
+    "el": "πτώση τάσης"
+   },
+   {
+    "en": "the bleeder voltage",
+    "el": "τάση διαρροής (bleeder)"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "emf_pd",
+   null,
+   "bleeder_mixup"
+  ],
+  "x": {
+   "en": "A resistor takes energy from the charge: that is a voltage drop (a PD). EMF is what a source supplies. Slide 7 mixes the two words.",
+   "el": "Η αντίσταση παίρνει ενέργεια από το φορτίο: αυτό είναι πτώση τάσης (διαφορά δυναμικού). ΗΕΔ είναι αυτό που δίνει μια πηγή. Το slide 7 μπερδεύει τις δύο λέξεις."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-bleeder",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a voltage divider, the bleeder current:",
+   "el": "Σε έναν διαιρέτη τάσης, το ρεύμα διαρροής (bleeder):"
+  },
+  "o": [
+   {
+    "en": "flows through every section of the divider",
+    "el": "περνά από κάθε τμήμα του διαιρέτη"
+   },
+   {
+    "en": "is the sum of all the load currents",
+    "el": "είναι το άθροισμα όλων των ρευμάτων των φορτίων"
+   },
+   {
+    "en": "flows only when no load is connected",
+    "el": "ρέει μόνο όταν δεν είναι συνδεδεμένο φορτίο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "bleeder_mixup",
+   "bleeder_noload"
+  ],
+  "x": {
+   "en": "The bleeder current flows through the whole divider, loads or no loads. The load currents add to it section by section (slide 18).",
+   "el": "Το ρεύμα bleeder περνά από όλο τον διαιρέτη, με ή χωρίς φορτία. Τα ρεύματα των φορτίων προστίθενται σε αυτό, τμήμα προς τμήμα (slide 18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-divider-section",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A divider has bleeder current I_B and loads drawing I₁ and I₂. The section next to the point where the total current splits carries:",
+   "el": "Διαιρέτης έχει ρεύμα bleeder I_B και φορτία που τραβούν I₁ και I₂. Το τμήμα δίπλα στο σημείο όπου χωρίζεται το ολικό ρεύμα διαρρέεται από:"
+  },
+  "o": [
+   {
+    "en": "I_B only",
+    "el": "I_B only"
+   },
+   {
+    "en": "I_B + I₁ + I₂",
+    "el": "I_B + I₁ + I₂"
+   },
+   {
+    "en": "I₁ + I₂ only",
+    "el": "I₁ + I₂ only"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divider_section",
+   null,
+   "divider_section"
+  ],
+  "x": {
+   "en": "Slide 18: R₁ carries I_B, R₂ carries I_B + I₁, and R₃, next to the common point, carries I_B + I₁ + I₂.",
+   "el": "Slide 18: η R₁ διαρρέεται από I_B, η R₂ από I_B + I₁, και η R₃, δίπλα στο κοινό σημείο, από I_B + I₁ + I₂."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-ground-neg",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 100 V battery feeds R₁, R₂, R₃ in series (drops 20 V, 30 V, 50 V). Tap A is at the battery's − terminal. Ground is moved to the + terminal. The voltage at tap A is now:",
+   "el": "Μπαταρία 100 V τροφοδοτεί R₁, R₂, R₃ σε σειρά (πτώσεις 20 V, 30 V, 50 V). Η λήψη A είναι στον − πόλο. Η γείωση μεταφέρεται στον + πόλο. Η τάση στη λήψη A είναι τώρα:"
+  },
+  "o": [
+   {
+    "en": "−100 V",
+    "el": "−100 V"
+   },
+   {
+    "en": "+100 V",
+    "el": "+100 V"
+   },
+   {
+    "en": "−20 V",
+    "el": "−20 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ground_sign",
+   "ground_drop"
+  ],
+  "x": {
+   "en": "With ground at the + end, tap A is the whole battery voltage below ground: −100 V (slide 24). −20 V is only the drop across R₁.",
+   "el": "Με τη γείωση στο + άκρο, η λήψη A είναι όλη την τάση της μπαταρίας κάτω από τη γείωση: −100 V (slide 24). Τα −20 V είναι μόνο η πτώση στην R₁."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-ground-move",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Moving the reference point (ground) of a voltage divider changes:",
+   "el": "Η μετακίνηση του σημείου αναφοράς (γείωσης) σε έναν διαιρέτη τάσης αλλάζει:"
+  },
+  "o": [
+   {
+    "en": "the voltage drops across the resistors",
+    "el": "τις πτώσεις τάσης στις αντιστάσεις"
+   },
+   {
+    "en": "the tap voltages measured from ground",
+    "el": "τις τάσεις των λήψεων ως προς τη γείωση"
+   },
+   {
+    "en": "the current in the divider",
+    "el": "το ρεύμα του διαιρέτη"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ground_changes_drops",
+   null,
+   "ground_changes_drops"
+  ],
+  "x": {
+   "en": "The drops and the current stay the same. Only the reference changes, so the tap voltages change, and some become negative (slides 20–24).",
+   "el": "Οι πτώσεις και το ρεύμα μένουν ίδια. Αλλάζει μόνο η αναφορά, άρα αλλάζουν οι τάσεις των λήψεων, και κάποιες γίνονται αρνητικές (slides 20–24)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-divider-calc",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "24 V is applied across 2 kΩ, 4 kΩ and 6 kΩ in series. The voltage across the 4 kΩ is:",
+   "el": "Τάση 24 V εφαρμόζεται σε 2 kΩ, 4 kΩ και 6 kΩ σε σειρά. Η τάση στα 4 kΩ είναι:"
+  },
+  "o": [
+   {
+    "en": "2 V",
+    "el": "2 V"
+   },
+   {
+    "en": "72 V",
+    "el": "72 V"
+   },
+   {
+    "en": "8 V",
+    "el": "8 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "divider_current",
+   "inverted",
+   null
+  ],
+  "x": {
+   "en": "E_x = E_S × R_x / R_T = 24 × 4 / 12 = 8 V. 2 is the current in mA (24 V / 12 kΩ), not a voltage.",
+   "el": "E_x = E_S × R_x / R_T = 24 × 4 / 12 = 8 V. Το 2 είναι το ρεύμα σε mA (24 V / 12 kΩ), όχι τάση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-divider-formula",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "The voltage divider formula for the drop E_x across R_x in a series circuit is:",
+   "el": "Ο τύπος του διαιρέτη τάσης για την πτώση E_x στην R_x ενός κυκλώματος σειράς είναι:"
+  },
+  "o": [
+   {
+    "en": "E_x = (R_x / R_T) / E_S",
+    "el": "E_x = (R_x / R_T) / E_S"
+   },
+   {
+    "en": "E_x = E_S × R_x / R_T",
+    "el": "E_x = E_S × R_x / R_T"
+   },
+   {
+    "en": "E_x = E_S × R_T / R_x",
+    "el": "E_x = E_S × R_T / R_x"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divider_deck",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "Substitute I = E_S / R_T into E_x = I × R_x. The ratio R_x/R_T is multiplied by the source voltage; slide 26's 'divided by' is a mistake.",
+   "el": "Βάζουμε I = E_S / R_T στο E_x = I × R_x. Ο λόγος R_x/R_T πολλαπλασιάζεται με την τάση της πηγής· το «διαιρείται» του slide 26 είναι λάθος."
+  },
+  "status": "new"
+ }
+]

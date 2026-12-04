@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L08-same-v",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a parallel circuit, the quantity that is the same for every branch is:",
+   "el": "Σε παράλληλο κύκλωμα, το μέγεθος που είναι ίδιο σε κάθε κλάδο είναι:"
+  },
+  "o": [
+   {
+    "en": "the current",
+    "el": "το ρεύμα"
+   },
+   {
+    "en": "the voltage",
+    "el": "η τάση"
+   },
+   {
+    "en": "the resistance",
+    "el": "η αντίσταση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "series_parallel",
+   null,
+   "par_same_r"
+  ],
+  "x": {
+   "en": "Every branch is connected directly across the source, so every branch has the source voltage (slide 28).",
+   "el": "Κάθε κλάδος συνδέεται κατευθείαν στα άκρα της πηγής, οπότε σε κάθε κλάδο εφαρμόζεται η τάση της πηγής (slide 28)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-rt-less",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The total resistance of resistors in parallel is:",
+   "el": "Η ολική αντίσταση αντιστάσεων σε παράλληλη σύνδεση είναι:"
+  },
+  "o": [
+   {
+    "en": "between the smallest and the largest resistance",
+    "el": "ανάμεσα στη μικρότερη και τη μεγαλύτερη αντίσταση"
+   },
+   {
+    "en": "the sum of the resistances",
+    "el": "το άθροισμα των αντιστάσεων"
+   },
+   {
+    "en": "less than the smallest resistance",
+    "el": "μικρότερη από τη μικρότερη αντίσταση"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "par_between",
+   "series_parallel",
+   null
+  ],
+  "x": {
+   "en": "Each branch is an extra path for the current, so the total current is larger than in any branch and the total resistance is smaller than any branch (slides 29–30).",
+   "el": "Κάθε κλάδος είναι ένας ακόμα δρόμος για το ρεύμα, οπότε το ολικό ρεύμα είναι μεγαλύτερο από κάθε κλάδου και η ολική αντίσταση μικρότερη από κάθε κλάδου (slides 29–30)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-two-r",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "300 Ω and 600 Ω are connected in parallel. The total resistance is:",
+   "el": "300 Ω και 600 Ω συνδέονται παράλληλα. Η ολική αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "900 Ω",
+    "el": "900 Ω"
+   },
+   {
+    "en": "450 Ω",
+    "el": "450 Ω"
+   },
+   {
+    "en": "200 Ω",
+    "el": "200 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "series_parallel",
+   "par_average",
+   null
+  ],
+  "x": {
+   "en": "Product over sum: 300 × 600 / (300 + 600) = 180 000 / 900 = 200 Ω.",
+   "el": "Γινόμενο διά άθροισμα: 300 × 600 / (300 + 600) = 180 000 / 900 = 200 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-100-5",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "100 Ω is connected in parallel with 5 Ω. The total resistance is about:",
+   "el": "100 Ω συνδέονται παράλληλα με 5 Ω. Η ολική αντίσταση είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "105 Ω",
+    "el": "105 Ω"
+   },
+   {
+    "en": "52.5 Ω",
+    "el": "52,5 Ω"
+   },
+   {
+    "en": "4.76 Ω",
+    "el": "4,76 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "series_parallel",
+   "par_average",
+   null
+  ],
+  "x": {
+   "en": "100 × 5 / 105 = 4.76 Ω: less than the smallest resistor, as slide 30 says.",
+   "el": "100 × 5 / 105 = 4,76 Ω: λιγότερο από τη μικρότερη αντίσταση, όπως λέει το slide 30."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-three-r",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "12 Ω, 6 Ω and 4 Ω are connected in parallel. The total resistance is:",
+   "el": "12 Ω, 6 Ω και 4 Ω συνδέονται παράλληλα. Η ολική αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "2 Ω",
+    "el": "2 Ω"
+   },
+   {
+    "en": "22 Ω",
+    "el": "22 Ω"
+   },
+   {
+    "en": "0.5 Ω",
+    "el": "0,5 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "series_parallel",
+   "par_forgot_invert"
+  ],
+  "x": {
+   "en": "1/R_T = 1/12 + 1/6 + 1/4 = 1/12 + 2/12 + 3/12 = 6/12 = 0.5, so R_T = 1/0.5 = 2 Ω.",
+   "el": "1/R_T = 1/12 + 1/6 + 1/4 = 1/12 + 2/12 + 3/12 = 6/12 = 0,5, άρα R_T = 1/0,5 = 2 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-add-branch",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Another branch is added in parallel across the same source. The total current from the source:",
+   "el": "Προστίθεται ακόμα ένας κλάδος παράλληλα στην ίδια πηγή. Το ολικό ρεύμα της πηγής:"
+  },
+  "o": [
+   {
+    "en": "decreases",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδιο"
+   },
+   {
+    "en": "increases",
+    "el": "αυξάνεται"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "par_add_branch",
+   "par_add_branch",
+   null
+  ],
+  "x": {
+   "en": "A new branch is a new path: it draws its own current at the same voltage, so the total current rises and the total resistance falls.",
+   "el": "Ένας νέος κλάδος είναι νέος δρόμος: τραβά το δικό του ρεύμα με την ίδια τάση, οπότε το ολικό ρεύμα αυξάνεται και η ολική αντίσταση μειώνεται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-kcl",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Kirchhoff's current law states that at a junction:",
+   "el": "Ο νόμος ρευμάτων του Kirchhoff λέει ότι σε έναν κόμβο:"
+  },
+  "o": [
+   {
+    "en": "every branch leaving it carries the same current",
+    "el": "κάθε κλάδος που ξεκινά από αυτόν έχει το ίδιο ρεύμα"
+   },
+   {
+    "en": "some current is lost at each junction",
+    "el": "χάνεται λίγο ρεύμα σε κάθε κόμβο"
+   },
+   {
+    "en": "the currents in equal the currents out",
+    "el": "τα ρεύματα που μπαίνουν ισούνται με τα ρεύματα που βγαίνουν"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "kcl_equal_branches",
+   "current_used_up",
+   null
+  ],
+  "x": {
+   "en": "Charge cannot pile up at a junction, so what flows in must flow out (slide 33). The branch currents themselves can be different.",
+   "el": "Το φορτίο δεν μπορεί να μαζευτεί σε κόμβο, άρα όσο μπαίνει τόσο βγαίνει (slide 33). Τα ρεύματα των κλάδων μπορεί να είναι διαφορετικά."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-kcl-calc",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "75 mA enters a junction with three branches. Two branches carry 30 mA and 20 mA. The third carries:",
+   "el": "Σε κόμβο με τρεις κλάδους μπαίνουν 75 mA. Οι δύο κλάδοι έχουν 30 mA και 20 mA. Ο τρίτος έχει:"
+  },
+  "o": [
+   {
+    "en": "25 mA",
+    "el": "25 mA"
+   },
+   {
+    "en": "125 mA",
+    "el": "125 mA"
+   },
+   {
+    "en": "45 mA",
+    "el": "45 mA"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "kcl_add_all",
+   "kcl_partial"
+  ],
+  "x": {
+   "en": "KCL: I₂ = 75 − 30 − 20 = 25 mA (slide 36).",
+   "el": "KCL: I₂ = 75 − 30 − 20 = 25 mA (slide 36)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-cdiv-inverse",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Two branches are in parallel and R₂ is twice R₁. The current in R₂ is:",
+   "el": "Δύο κλάδοι είναι παράλληλοι και η R₂ είναι διπλάσια της R₁. Το ρεύμα στην R₂ είναι:"
+  },
+  "o": [
+   {
+    "en": "twice the current in R₁",
+    "el": "το διπλάσιο του ρεύματος στην R₁"
+   },
+   {
+    "en": "half the current in R₁",
+    "el": "το μισό του ρεύματος στην R₁"
+   },
+   {
+    "en": "the same as the current in R₁",
+    "el": "ίσο με το ρεύμα στην R₁"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cdiv_direct",
+   null,
+   "cdiv_same"
+  ],
+  "x": {
+   "en": "Same voltage on both branches, I = E/R: twice the resistance takes half the current (slide 37).",
+   "el": "Ίδια τάση και στους δύο κλάδους, I = E/R: διπλάσια αντίσταση παίρνει το μισό ρεύμα (slide 37)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-cdiv-calc",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "80 mA flows into 300 Ω in parallel with 600 Ω (total 200 Ω). The current in the 600 Ω branch is:",
+   "el": "Ρεύμα 80 mA μπαίνει σε 300 Ω παράλληλα με 600 Ω (ολική 200 Ω). Το ρεύμα στον κλάδο των 600 Ω είναι:"
+  },
+  "o": [
+   {
+    "en": "53.3 mA",
+    "el": "53,3 mA"
+   },
+   {
+    "en": "26.7 mA",
+    "el": "26,7 mA"
+   },
+   {
+    "en": "240 mA",
+    "el": "240 mA"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cdiv_direct",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "I_x = (R_T / R_x) × I_T = (200 / 600) × 80 = 26.7 mA. The larger resistor takes the smaller share.",
+   "el": "I_x = (R_T / R_x) × I_T = (200 / 600) × 80 = 26,7 mA. Η μεγαλύτερη αντίσταση παίρνει το μικρότερο μερίδιο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-cdiv-formula",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "The current divider formula for the current I_x in branch R_x of a parallel circuit is:",
+   "el": "Ο τύπος του διαιρέτη ρεύματος για το ρεύμα I_x στον κλάδο R_x ενός παράλληλου κυκλώματος είναι:"
+  },
+  "o": [
+   {
+    "en": "I_x = (R_x / R_T) × I_T",
+    "el": "I_x = (R_x / R_T) × I_T"
+   },
+   {
+    "en": "I_x = E_S × R_x",
+    "el": "I_x = E_S × R_x"
+   },
+   {
+    "en": "I_x = (R_T / R_x) × I_T",
+    "el": "I_x = (R_T / R_x) × I_T"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "cdiv_formula",
+   "multiplied",
+   null
+  ],
+  "x": {
+   "en": "Same voltage on all branches: I_x = E_S / R_x and E_S = I_T × R_T, so I_x = (R_T / R_x) × I_T. R_x/R_T is the voltage divider, for series circuits.",
+   "el": "Ίδια τάση σε όλους τους κλάδους: I_x = E_S / R_x και E_S = I_T × R_T, άρα I_x = (R_T / R_x) × I_T. Το R_x/R_T είναι ο διαιρέτης τάσης, για κυκλώματα σειράς."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-sp-total",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "24 V feeds 100 Ω in series with a parallel pair of 300 Ω and 600 Ω. The current from the source is:",
+   "el": "Τάση 24 V τροφοδοτεί 100 Ω σε σειρά με ένα παράλληλο ζεύγος 300 Ω και 600 Ω. Το ρεύμα της πηγής είναι:"
+  },
+  "o": [
+   {
+    "en": "80 mA",
+    "el": "80 mA"
+   },
+   {
+    "en": "24 mA",
+    "el": "24 mA"
+   },
+   {
+    "en": "120 mA",
+    "el": "120 mA"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "series_parallel",
+   "sp_forgot_series"
+  ],
+  "x": {
+   "en": "300 ∥ 600 = 200 Ω; R_T = 100 + 200 = 300 Ω; I_T = 24 / 300 = 0.08 A = 80 mA. 24 mA treats all three as series (1 000 Ω).",
+   "el": "300 ∥ 600 = 200 Ω· R_T = 100 + 200 = 300 Ω· I_T = 24 / 300 = 0,08 A = 80 mA. Τα 24 mA βγαίνουν αν πάρεις και τις τρεις σε σειρά (1 000 Ω)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-sp-kcl",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In a series-parallel circuit, 10.9 mA enters a pair of parallel branches. One branch carries 6.54 mA. The other carries:",
+   "el": "Σε μικτό κύκλωμα, 10,9 mA μπαίνουν σε ζεύγος παράλληλων κλάδων. Ο ένας κλάδος έχει 6,54 mA. Ο άλλος έχει:"
+  },
+  "o": [
+   {
+    "en": "17.44 mA",
+    "el": "17,44 mA"
+   },
+   {
+    "en": "4.36 mA",
+    "el": "4,36 mA"
+   },
+   {
+    "en": "6.54 mA",
+    "el": "6,54 mA"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "kcl_add_all",
+   null,
+   "kcl_equal_branches"
+  ],
+  "x": {
+   "en": "KCL: I₃ = I_T − I₂ = 10.9 − 6.54 = 4.36 mA (slide 43).",
+   "el": "KCL: I₃ = I_T − I₂ = 10,9 − 6,54 = 4,36 mA (slide 43)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-open-branch",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Three lamps are in parallel across a bus. One lamp fails open. The other two:",
+   "el": "Τρεις λάμπες είναι παράλληλα σε έναν ζυγό (bus). Η μία καίγεται (ανοιχτό κύκλωμα). Οι άλλες δύο:"
+  },
+  "o": [
+   {
+    "en": "go out",
+    "el": "σβήνουν"
+   },
+   {
+    "en": "get brighter",
+    "el": "γίνονται πιο φωτεινές"
+   },
+   {
+    "en": "stay on with the same brightness",
+    "el": "μένουν αναμμένες με την ίδια φωτεινότητα"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "parallel_break",
+   "parallel_bright",
+   null
+  ],
+  "x": {
+   "en": "Each branch has its own path and still gets the full bus voltage. Only the failed branch stops.",
+   "el": "Κάθε κλάδος έχει δικό του δρόμο και παίρνει ακόμα όλη την τάση του ζυγού. Σταματά μόνο ο κλάδος που χάλασε."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-terminal",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A battery has an EMF of 24 V and an internal resistance of 0.1 Ω. It supplies 10 A. The terminal voltage is:",
+   "el": "Μπαταρία έχει ΗΕΔ 24 V και εσωτερική αντίσταση 0,1 Ω. Δίνει 10 A. Η τάση στους ακροδέκτες είναι:"
+  },
+  "o": [
+   {
+    "en": "24 V",
+    "el": "24 V"
+   },
+   {
+    "en": "23 V",
+    "el": "23 V"
+   },
+   {
+    "en": "1 V",
+    "el": "1 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "rint_ignored",
+   null,
+   "rint_drop_only"
+  ],
+  "x": {
+   "en": "Terminal voltage = EMF − I × r = 24 − 10 × 0.1 = 23 V. 1 V is only the drop inside the battery.",
+   "el": "Τάση ακροδεκτών = ΗΕΔ − I × r = 24 − 10 × 0,1 = 23 V. Το 1 V είναι μόνο η πτώση μέσα στη μπαταρία."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-terminal-load",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The load on a battery draws more and more current. Its terminal voltage:",
+   "el": "Το φορτίο μιας μπαταρίας τραβά όλο και περισσότερο ρεύμα. Η τάση στους ακροδέκτες της:"
+  },
+  "o": [
+   {
+    "en": "falls",
+    "el": "πέφτει"
+   },
+   {
+    "en": "rises",
+    "el": "ανεβαίνει"
+   },
+   {
+    "en": "stays equal to the EMF",
+    "el": "μένει ίση με την ΗΕΔ"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "rint_direction",
+   "rint_ignored"
+  ],
+  "x": {
+   "en": "More current means a larger drop I × r inside the battery, so less voltage is left at the terminals (slide 44).",
+   "el": "Περισσότερο ρεύμα σημαίνει μεγαλύτερη πτώση I × r μέσα στη μπαταρία, οπότε μένει λιγότερη τάση στους ακροδέκτες (slide 44)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-cold",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "On a very cold morning, the internal resistance of a lead-acid battery is:",
+   "el": "Ένα πολύ κρύο πρωί, η εσωτερική αντίσταση μιας μπαταρίας μολύβδου είναι:"
+  },
+  "o": [
+   {
+    "en": "higher than usual",
+    "el": "μεγαλύτερη από το συνηθισμένο"
+   },
+   {
+    "en": "lower than usual",
+    "el": "μικρότερη από το συνηθισμένο"
+   },
+   {
+    "en": "unaffected by temperature",
+    "el": "ανεπηρέαστη από τη θερμοκρασία"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "rint_temp",
+   "rint_temp"
+  ],
+  "x": {
+   "en": "Cold raises the internal resistance and heat lowers it (slide 45). That is why engine starts are weak in the cold.",
+   "el": "Το κρύο αυξάνει την εσωτερική αντίσταση και η ζέστη τη μειώνει (slide 45). Γι' αυτό οι εκκινήσεις είναι αδύναμες στο κρύο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-rint-depends",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "The internal resistance of a battery depends on:",
+   "el": "Η εσωτερική αντίσταση μιας μπαταρίας εξαρτάται από:"
+  },
+  "o": [
+   {
+    "en": "the resistance of the load connected to it",
+    "el": "την αντίσταση του φορτίου που της συνδέουμε"
+   },
+   {
+    "en": "the length of the external wiring",
+    "el": "το μήκος της εξωτερικής καλωδίωσης"
+   },
+   {
+    "en": "its state of charge, temperature and age",
+    "el": "την κατάσταση φόρτισης, τη θερμοκρασία και την ηλικία της"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "rint_load",
+   "rint_load",
+   null
+  ],
+  "x": {
+   "en": "The internal resistance belongs to the battery. The load changes the current, and so the drop I × r, but not r itself. Slide 45 is wrong on this point.",
+   "el": "Η εσωτερική αντίσταση ανήκει στη μπαταρία. Το φορτίο αλλάζει το ρεύμα, άρα και την πτώση I × r, αλλά όχι την ίδια την r. Το slide 45 κάνει λάθος σε αυτό."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-current-source",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A current source is an energy source that:",
+   "el": "Πηγή ρεύματος είναι μια πηγή ενέργειας που:"
+  },
+  "o": [
+   {
+    "en": "gives a constant current even when the load resistance changes",
+    "el": "δίνει σταθερό ρεύμα ακόμα κι όταν αλλάζει η αντίσταση του φορτίου"
+   },
+   {
+    "en": "gives a constant voltage whatever the load",
+    "el": "δίνει σταθερή τάση όποιο κι αν είναι το φορτίο"
+   },
+   {
+    "en": "can only be connected in series with others",
+    "el": "μπορεί να συνδεθεί μόνο σε σειρά με άλλες"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "source_type_mix",
+   "source_type_mix"
+  ],
+  "x": {
+   "en": "A current source keeps the current constant; a voltage source keeps the voltage constant. Current sources in parallel add algebraically (slide 33).",
+   "el": "Η πηγή ρεύματος κρατά σταθερό το ρεύμα· η πηγή τάσης κρατά σταθερή την τάση. Πηγές ρεύματος σε παράλληλη σύνδεση προστίθενται αλγεβρικά (slide 33)."
+  },
+  "status": "new"
+ }
+]
