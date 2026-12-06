@@ -221,3 +221,27 @@ footer { max-width: 980px; margin: 0 auto 30px; padding: 0 16px; color: var(--mu
 .notebook .lang-tabs button { font: 600 14px var(--mono); padding: 6px 14px; min-height: 36px; border: 1px solid rgba(34, 32, 27, .4);
   background: transparent; color: var(--paper-ink); border-radius: 2px; cursor: pointer; }
 .notebook .lang-tabs button[aria-selected="true"] { background: #b8622b; border-color: #b8622b; color: #fff; }
+
+/* ---------- acronyms: links in the notes + pop-up (Glossary in core.js) ---------- */
+a.abbr { color: inherit; text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px;
+  -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; cursor: help; }
+.notebook a.abbr { color: inherit; text-decoration-color: #1d5f86; }
+a.abbr:hover { color: #1d5f86; }
+.abbr-tip { position: absolute; z-index: 50; max-width: min(300px, calc(100vw - 16px)); padding: 8px 12px;
+  background: var(--bench); color: var(--text); border: 1px solid var(--copper); border-top: 2px solid var(--arc);
+  border-radius: 3px; box-shadow: 0 8px 22px rgba(0, 0, 0, .55); font: 15px/1.4 var(--body); }
+.abbr-tip b { font-family: var(--mono); color: var(--copper-hi); margin-right: 4px; }
+.abbr-tip .el { display: block; color: var(--mute); font-size: 14px; }
+.abbr-tip a { display: inline-block; margin-top: 6px; font-size: 14px; }
+
+/* ---------- glossary page ---------- */
+.gloss-list { display: grid; gap: 10px; }
+.gloss-item { padding: 10px 14px; border: 1px solid var(--line); border-left: 4px solid var(--copper); border-radius: 2px;
+  background: rgba(255, 255, 255, .02); scroll-margin-top: 16px; }
+.gloss-item:target { border-color: var(--arc); border-left-color: var(--arc); background: rgba(143, 227, 255, .07); }
+.gloss-item h3 { margin: 0; font-size: 20px; }
+.gloss-item h3 code { color: var(--copper-hi); font-size: 1em; margin-right: 8px; }
+.gloss-item .el { color: var(--mute); margin: 2px 0 6px; }
+.gloss-item p { margin: 0 0 6px; }
+.gloss-item .seen { font-size: 14px; color: var(--mute); }
+.gloss-item .seen a { margin-right: 8px; }
