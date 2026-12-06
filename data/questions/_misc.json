@@ -670,5 +670,29 @@
  "source_type_mix": {
   "en": "A current source keeps the current constant; a voltage source keeps the voltage constant.",
   "el": "Η πηγή ρεύματος κρατά σταθερό το ρεύμα· η πηγή τάσης κρατά σταθερή την τάση."
+ },
+ "redox_swap": {
+  "en": "On discharge the − electrode is oxidized (anode) and the + is reduced (cathode); on charge the names swap, the polarity does not.",
+  "el": "Στην εκφόρτιση το − οξειδώνεται (άνοδος) και το + ανάγεται (κάθοδος)· στη φόρτιση αλλάζουν τα ονόματα, όχι η πολικότητα."
+ },
+ "electrode_inert": {
+  "en": "The electrode materials are the reactants; the electrolyte only carries ions (except in lead-acid, where the acid also reacts).",
+  "el": "Τα υλικά των ηλεκτροδίων είναι τα αντιδρώντα· ο ηλεκτρολύτης μεταφέρει ιόντα (στον μόλυβδο συμμετέχει και το οξύ)."
+ },
+ "electrolyte_electrons": {
+  "en": "If the electrolyte carried electrons, they would cross inside and the cell would short itself. It carries ions.",
+  "el": "Αν ο ηλεκτρολύτης μετέφερε ηλεκτρόνια, θα περνούσαν από μέσα και το στοιχείο θα βραχυκυκλωνόταν. Μεταφέρει ιόντα."
+ },
+ "no_internal_current": {
+  "en": "The current is the same all round the loop, inside the cell too; there it is carried by ions.",
+  "el": "Το ρεύμα είναι ίδιο σε όλο τον βρόχο, και μέσα στο στοιχείο· εκεί το μεταφέρουν ιόντα."
+ },
+ "polarity_flip": {
+  "en": "Charging never reverses the terminals: the charger is connected + to + and − to −.",
+  "el": "Η φόρτιση δεν αντιστρέφει τους πόλους: ο φορτιστής συνδέεται + με + και − με −."
+ },
+ "electrolyte_paste": {
+  "en": "The paste is a conducting electrolyte; the cell works on discharge. The problem is that its reaction cannot be reversed.",
+  "el": "Η πάστα είναι αγώγιμος ηλεκτρολύτης· το στοιχείο λειτουργεί κανονικά. Το πρόβλημα είναι ότι η αντίδραση δεν αντιστρέφεται."
  }
 }

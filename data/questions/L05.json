@@ -3,35 +3,143 @@
   "id": "L05-primary",
   "lesson": "L05",
   "topic": "3.05",
-  "d": 1,
+  "d": 2,
   "units": "—",
   "q": {
-   "en": "A primary cell:",
-   "el": "Ένα πρωτογενές στοιχείο:"
+   "en": "A carbon-zinc cell cannot be recharged because:",
+   "el": "Ένα στοιχείο άνθρακα-ψευδαργύρου δεν επαναφορτίζεται γιατί:"
   },
   "o": [
    {
-    "en": "can be recharged many times",
-    "el": "μπορεί να επαναφορτιστεί πολλές φορές"
+    "en": "its voltage is too low to charge",
+    "el": "η τάση του είναι πολύ χαμηλή για φόρτιση"
    },
    {
-    "en": "cannot be recharged, because an electrode is used up",
-    "el": "δεν επαναφορτίζεται, γιατί ένα ηλεκτρόδιο καταναλώνεται"
+    "en": "the zinc dissolves and the products move away, so a charging current mostly makes gas",
+    "el": "ο ψευδάργυρος διαλύεται και τα προϊόντα απομακρύνονται, οπότε το ρεύμα φόρτισης κυρίως βγάζει αέριο"
    },
    {
-    "en": "only works at high temperature",
-    "el": "λειτουργεί μόνο σε υψηλή θερμοκρασία"
+    "en": "its electrolyte is a paste, and pastes do not conduct",
+    "el": "ο ηλεκτρολύτης του είναι πάστα, και η πάστα δεν άγει"
    }
   ],
   "a": 1,
   "tags": [
    "primary_secondary",
    null,
-   "primary_secondary"
+   "electrolyte_paste"
   ],
   "x": {
-   "en": "The reaction consumes one metal and cannot be reversed. Recharging can make it explode.",
-   "el": "Η αντίδραση καταναλώνει το ένα μέταλλο και δεν αντιστρέφεται. Η επαναφόρτιση μπορεί να προκαλέσει έκρηξη."
+   "en": "Recharging needs the products to stay on the electrodes. In a dry cell Zn goes into solution as Zn²⁺ and the can is eaten; charging makes hydrogen, the pressure rises and the cell can burst.",
+   "el": "Για επαναφόρτιση τα προϊόντα πρέπει να μένουν πάνω στα ηλεκτρόδια. Στο ξηρό στοιχείο ο Zn διαλύεται ως Zn²⁺ και το κέλυφος τρώγεται· η φόρτιση βγάζει υδρογόνο, η πίεση ανεβαίνει και το στοιχείο μπορεί να σκάσει."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L05-anode",
+  "lesson": "L05",
+  "topic": "3.05",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "While a cell is discharging, the negative (−) electrode:",
+   "el": "Όταν ένα στοιχείο εκφορτίζεται, το αρνητικό (−) ηλεκτρόδιο:"
+  },
+  "o": [
+   {
+    "en": "is oxidized: it gives electrons to the external circuit",
+    "el": "οξειδώνεται: δίνει ηλεκτρόνια στο εξωτερικό κύκλωμα"
+   },
+   {
+    "en": "is reduced: it takes electrons from the external circuit",
+    "el": "ανάγεται: παίρνει ηλεκτρόνια από το εξωτερικό κύκλωμα"
+   },
+   {
+    "en": "takes no part in the reaction; only the electrolyte reacts",
+    "el": "δεν παίρνει μέρος στην αντίδραση· αντιδρά μόνο ο ηλεκτρολύτης"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "redox_swap",
+   "electrode_inert"
+  ],
+  "x": {
+   "en": "The − material (e.g. Zn → Zn²⁺ + 2e⁻) loses electrons: oxidation. That electrode is the anode on discharge.",
+   "el": "Το υλικό του − (π.χ. Zn → Zn²⁺ + 2e⁻) χάνει ηλεκτρόνια: οξείδωση. Στην εκφόρτιση είναι η άνοδος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L05-electrolyte",
+  "lesson": "L05",
+  "topic": "3.05",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Inside a cell, the current through the electrolyte is carried by:",
+   "el": "Μέσα σε ένα στοιχείο, το ρεύμα στον ηλεκτρολύτη το μεταφέρουν:"
+  },
+  "o": [
+   {
+    "en": "free electrons, as in the external wire",
+    "el": "ελεύθερα ηλεκτρόνια, όπως στο εξωτερικό σύρμα"
+   },
+   {
+    "en": "ions moving towards the two electrodes",
+    "el": "ιόντα που κινούνται προς τα δύο ηλεκτρόδια"
+   },
+   {
+    "en": "nothing: no current flows inside the cell",
+    "el": "τίποτα: μέσα στο στοιχείο δεν περνά ρεύμα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "electrolyte_electrons",
+   null,
+   "no_internal_current"
+  ],
+  "x": {
+   "en": "The electrolyte conducts ions, not electrons. That forces the electrons through the external circuit, and the ions close the loop inside.",
+   "el": "Ο ηλεκτρολύτης άγει ιόντα, όχι ηλεκτρόνια. Έτσι τα ηλεκτρόνια αναγκάζονται να περάσουν από το εξωτερικό κύκλωμα, και τα ιόντα κλείνουν τον βρόχο μέσα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L05-charge-names",
+  "lesson": "L05",
+  "topic": "3.05",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "While a secondary cell is being charged, its negative (−) terminal:",
+   "el": "Όταν ένα δευτερογενές στοιχείο φορτίζεται, ο αρνητικός (−) πόλος του:"
+  },
+  "o": [
+   {
+    "en": "becomes positive",
+    "el": "γίνεται θετικός"
+   },
+   {
+    "en": "is still the anode, as on discharge",
+    "el": "παραμένει άνοδος, όπως στην εκφόρτιση"
+   },
+   {
+    "en": "stays negative, but is now the cathode (reduction)",
+    "el": "μένει αρνητικός, αλλά τώρα είναι η κάθοδος (αναγωγή)"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "polarity_flip",
+   "redox_swap",
+   null
+  ],
+  "x": {
+   "en": "The charger pushes electrons into the − electrode, so the reaction there is a reduction: it is the cathode. Polarity does not change; the anode/cathode names do.",
+   "el": "Ο φορτιστής σπρώχνει ηλεκτρόνια στο − ηλεκτρόδιο, άρα εκεί γίνεται αναγωγή: είναι η κάθοδος. Η πολικότητα δεν αλλάζει· αλλάζουν τα ονόματα άνοδος/κάθοδος."
   },
   "status": "new"
  },
@@ -141,7 +249,7 @@
    "en": "Each positive plate sits between two negatives.",
    "el": "Κάθε θετική πλάκα βρίσκεται ανάμεσα σε δύο αρνητικές."
   },
-  "status": "new"
+  "status": "retired"
  },
  {
   "id": "L05-vent",
@@ -177,7 +285,7 @@
    "en": "In level flight gas escapes through a small hole; inverted, the weight covers it so acid does not spill.",
    "el": "Σε οριζόντια πτήση τα αέρια βγαίνουν από μια μικρή οπή· σε ανάποδη, το βαρίδιο την κλείνει για να μη χυθεί οξύ."
   },
-  "status": "new"
+  "status": "retired"
  },
  {
   "id": "L05-sump",
@@ -321,7 +429,7 @@
    "en": "Ah = A × h = 8 × 5 = 40 Ah.",
    "el": "Ah = A × h = 8 × 5 = 40 Ah."
   },
-  "status": "new"
+  "status": "retired"
  },
  {
   "id": "L05-ah-time",
