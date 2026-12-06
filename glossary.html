@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossary · M03</title>
+<link rel="stylesheet" href="assets/lab.css?v=83c547ae">
+</head>
+<body>
+<main>
+  <section class="panel">
+    <div class="row">
+      <div style="flex:1 1 260px"><label for="q">Search</label><input id="q" type="search" placeholder="e.g. KVL, battery, radio" style="width:100%"></div>
+    </div>
+    <p class="mute small" id="count"></p>
+    <p class="chips" id="cats" role="group" aria-label="Group"></p>
+  </section>
+  <div id="list"></div>
+</main>
+<script src="data/lessons.js?v=6412d678"></script>
+<script src="data/glossary.js?v=7978edd7"></script>
+<script src="assets/core.js?v=f279e7c0"></script>
+<script>
+// All acronyms of the course (data/glossary.json → data/glossary.js), grouped, searchable.
+// Each entry has id = its key, so lessons link here as glossary.html#KVL.
+class GlossaryPage {
+  constructor() {
+    this.data = window.M3_GLOSSARY || {cats: [], terms: []};
+    this.cat = null;
+  }
+  // Where the acronym appears: lesson pages and going-deeper pages.
+  seen(t) {
+    const s = t.seen || {lessons: [], deep: []};
+    const name = id => { const l = Site.lesson(id); return l ? `Lesson ${l.n}` : id; };
+    const extra = id => { const x = ((window.M3_LESSONS || {}).extras || []).find(e => e.id === id); return x ? x.title.en : `${name(id)} (deeper)`; };
+    const ok = id => { const l = Site.lesson(id); return !l || l.status === 'published'; };
+    const ls = s.lessons.filter(ok).map(id => `<a href="lesson.html?id=${id}">${esc(name(id))}</a>`);
+    const ds = s.deep.filter(ok).map(id => `<a href="deep.html?id=${id}">${esc(extra(id))}</a>`);
+    const all = ls.concat(ds);
+    return all.length ? `<p class="seen">Appears in: ${all.join('')}</p>` : '';
+  }
+  item(t) {
+    return `<article class="gloss-item" id="${esc(t.key)}">
+      <h3><code>${esc(t.key)}</code>${esc(t.full)}</h3>
+      <p class="el">${esc(t.el)}</p>
+      <p>${esc(t.info)}</p>${this.seen(t)}</article>`;
+  }
+  match(t, q) {
+    if (!q) return true;
+    return [t.key, ...(t.alias || []), t.full, t.el, t.info].join(' ').toLowerCase().includes(q);
+  }
+  render() {
+    const q = $('q').value.trim().toLowerCase();
+    let n = 0;
+    $('list').innerHTML = this.data.cats.filter(c => !this.cat || c === this.cat).map(c => {
+      const ts = this.data.terms.filter(t => t.cat === c && this.match(t, q)).sort((a, b) => a.key.localeCompare(b.key));
+      n += ts.length;
+      return ts.length ? `<section class="panel"><h2>${esc(c)}</h2><div class="gloss-list">${ts.map(t => this.item(t)).join('')}</div></section>` : '';
+    }).join('') || '<section class="panel"><p>Nothing found.</p></section>';
+    $('count').textContent = `${n} of ${this.data.terms.length} acronyms`;
+  }
+  init() {
+    Site.header('Every acronym in the notes: what it stands for, in English and Greek, and where we meet it.');
+    $('cats').innerHTML = [null, ...this.data.cats].map(c =>
+      `<button class="chip" data-cat="${esc(c || '')}" aria-pressed="${c === this.cat}">${esc(c || 'All')}</button>`).join(' ');
+    $('cats').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      this.cat = b.dataset.cat || null;
+      $('cats').querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+      this.render();
+    }));
+    $('q').addEventListener('input', () => this.render());
+    this.render();
+    // Opened from a lesson (glossary.html#KVL): jump to the entry once it exists.
+    if (location.hash) { const el = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) el.scrollIntoView(); }
+  }
+}
+new GlossaryPage().init();
+</script>
+</body>
+</html>

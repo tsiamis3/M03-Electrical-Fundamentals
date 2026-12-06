@@ -12,6 +12,7 @@ const SITE = {
     {label: 'Quizzes', href: 'quizzes.html'},
     {label: 'Formulas', href: 'formulas.html'},
     {label: 'Units', href: 'units.html'},
+    {label: 'Glossary', href: 'glossary.html'},
     {label: 'Simulations', href: 'sims.html'}
   ],
   STUDENT_STATUSES: ['new', 'approved'],  // statuses students see; 'fix' and 'retired' stay hidden
@@ -203,5 +204,136 @@ class Quiz {
     }
     this.render();
     if (this.onDone) this.onDone(ok, this.qs.length);
+  }
+}
+
+// ---- Acronyms (data/glossary.js) ----
+// Glossary.link(el) turns every acronym inside el into a link to glossary.html#KEY.
+// Hover (mouse), keyboard focus or a long press (touch) opens a small pop-up with what it stands for
+// and a link to the glossary entry. A short tap or a click goes straight to the glossary.
+class Glossary {
+  static SKIP = 'a, code, pre, h1, .formula, .katex, .katex-display, script, style, button, svg, .sim-box';
+  static LONG_PRESS_MS = 450;
+
+  static terms() { return (window.M3_GLOSSARY && window.M3_GLOSSARY.terms) || []; }
+  // word as written in the notes -> glossary entry (keys and aliases)
+  static index() {
+    if (!this._index) {
+      this._index = new Map();
+      for (const t of this.terms()) [t.key, ...(t.alias || [])].forEach(w => this._index.set(w, t));
+    }
+    return this._index;
+  }
+  static regex() {
+    const words = [...this.index().keys()].sort((a, b) => b.length - a.length)
+      .map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    // group 1: what comes before (start or a non-letter), group 2: the acronym. Must not touch letters or digits after.
+    return new RegExp(`(^|[^A-Za-z0-9])(${words.join('|')})(?![A-Za-z0-9])`, 'g');
+  }
+  static href(t) { return `glossary.html#${encodeURIComponent(t.key)}`; }
+
+  static link(root) {
+    if (!root || !this.terms().length) return;
+    const rx = this.regex(), nodes = [];
+    const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.parentElement.closest(this.SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    });
+    while (walk.nextNode()) nodes.push(walk.currentNode);
+    for (const node of nodes) {
+      const s = node.nodeValue;
+      rx.lastIndex = 0;
+      if (!rx.test(s)) continue;
+      rx.lastIndex = 0;
+      const frag = document.createDocumentFragment();
+      let last = 0, m;
+      while ((m = rx.exec(s))) {
+        const start = m.index + m[1].length, t = this.index().get(m[2]);
+        frag.append(s.slice(last, start));
+        const a = document.createElement('a');
+        a.className = 'abbr';
+        a.href = this.href(t);
+        a.dataset.key = t.key;
+        a.textContent = m[2];
+        a.setAttribute('aria-label', `${m[2]}: ${t.full}`);
+        frag.append(a);
+        last = start + m[2].length;
+      }
+      frag.append(s.slice(last));
+      node.replaceWith(frag);
+    }
+    this.listen(root);
+  }
+
+  // One pop-up for the whole page.
+  static tip() {
+    if (!this._tip) {
+      const d = document.createElement('div');
+      d.className = 'abbr-tip';
+      d.setAttribute('role', 'tooltip');
+      d.id = 'abbr-tip';
+      d.hidden = true;
+      d.addEventListener('mouseenter', () => clearTimeout(this._hideTimer));
+      d.addEventListener('mouseleave', () => this.hideSoon());
+      document.body.append(d);
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') this.hide(); });
+      document.addEventListener('pointerdown', e => {
+        if (!e.target.closest('.abbr, .abbr-tip')) this.hide();
+      });
+      window.addEventListener('scroll', () => { if (this._touch) this.hide(); }, {passive: true});
+      this._tip = d;
+    }
+    return this._tip;
+  }
+  static show(a) {
+    const t = this.index().get(a.textContent) || this.terms().find(x => x.key === a.dataset.key);
+    if (!t) return;
+    clearTimeout(this._hideTimer);
+    const d = this.tip();
+    d.innerHTML = `<b>${esc(t.key)}</b> ${esc(t.full)}<span class="el">${esc(t.el)}</span>` +
+      `<a href="${this.href(t)}">More in the glossary →</a>`;
+    d.hidden = false;
+    a.setAttribute('aria-describedby', 'abbr-tip');
+    // Above the word if there is room, else below; kept inside the screen.
+    const r = a.getBoundingClientRect(), w = d.offsetWidth, h = d.offsetHeight, pad = 8;
+    let left = Math.min(Math.max(pad, r.left + r.width / 2 - w / 2), innerWidth - w - pad);
+    let top = r.top - h - 8 >= pad ? r.top - h - 8 : r.bottom + 8;
+    d.style.left = `${left + scrollX}px`;
+    d.style.top = `${top + scrollY}px`;
+  }
+  static hide() { clearTimeout(this._hideTimer); if (this._tip) this._tip.hidden = true; }
+  static hideSoon() { clearTimeout(this._hideTimer); this._hideTimer = setTimeout(() => this.hide(), 250); }
+
+  static listen(root) {
+    if (root._abbrListening) return;
+    root._abbrListening = true;
+    const target = e => e.target.closest && e.target.closest('.abbr');
+    let timer = null, start = null, pressed = null;
+    // Mouse: hover.
+    root.addEventListener('pointerover', e => { const a = target(e); if (a && e.pointerType === 'mouse') { this._touch = false; this.show(a); } });
+    root.addEventListener('pointerout', e => { if (target(e) && e.pointerType === 'mouse') this.hideSoon(); });
+    // Keyboard: focus.
+    root.addEventListener('focusin', e => { const a = target(e); if (a) this.show(a); });
+    root.addEventListener('focusout', e => { if (target(e)) this.hideSoon(); });
+    // Touch: long press opens the pop-up; a short tap follows the link.
+    root.addEventListener('pointerdown', e => {
+      const a = target(e);
+      this._touch = e.pointerType !== 'mouse';
+      if (!a || !this._touch) return;
+      start = {x: e.clientX, y: e.clientY};
+      pressed = null;
+      clearTimeout(timer);
+      timer = setTimeout(() => { pressed = a; this.show(a); }, this.LONG_PRESS_MS);
+    });
+    const cancel = () => clearTimeout(timer);
+    root.addEventListener('pointerup', cancel);
+    root.addEventListener('pointercancel', cancel);
+    root.addEventListener('pointermove', e => {
+      if (start && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 10) cancel();
+    });
+    root.addEventListener('click', e => {
+      const a = target(e);
+      if (a && pressed === a) { e.preventDefault(); pressed = null; }   // the long press already opened the pop-up
+    });
+    root.addEventListener('contextmenu', e => { if (target(e)) e.preventDefault(); });
   }
 }

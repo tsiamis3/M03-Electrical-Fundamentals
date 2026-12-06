@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Going deeper · M03</title>
-<link rel="stylesheet" href="assets/lab.css?v=98c7c129">
+<link rel="stylesheet" href="assets/lab.css?v=83c547ae">
 <link rel="stylesheet" href="assets/vendor/katex/katex.min.css?v=d0d6077d">
 <script src="assets/vendor/katex/katex.min.js?v=f4e1ebdc"></script>
 <script src="assets/vendor/marked.min.js?v=b7319d77"></script>
@@ -15,8 +15,9 @@
   <nav class="row" id="back"></nav>
 </main>
 <script src="data/lessons.js?v=6412d678"></script>
+<script src="data/glossary.js?v=7978edd7"></script>
 <script src="assets/sims.js?v=fc2e37b8"></script>
-<script src="assets/core.js?v=f6654b21"></script>
+<script src="assets/core.js?v=f279e7c0"></script>
 <script>
 // "Going deeper" page: deep/Lxx.md, the physics behind a lesson, for the curious. Maths in $…$ / $$…$$ is drawn with KaTeX.
 class DeepPage {
@@ -78,6 +79,7 @@ class DeepPage {
       return;
     }
     $('deep').innerHTML = tabs + this.render(text);
+    Glossary.link($('deep'));   // acronyms -> glossary links with pop-ups
     if (typeof Sims !== 'undefined') Sims.mount($('deep'));   // interactive figures (assets/sims.js)
     $('deep').querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => { this.tab = b.dataset.tab; this.load(); }));
   }

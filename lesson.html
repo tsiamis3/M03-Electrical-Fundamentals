@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lesson · M03</title>
-<link rel="stylesheet" href="assets/lab.css?v=98c7c129">
+<link rel="stylesheet" href="assets/lab.css?v=83c547ae">
 <script src="assets/vendor/marked.min.js?v=b7319d77"></script>
 </head>
 <body>
@@ -22,8 +22,9 @@
   <nav class="row" id="pager"></nav>
 </main>
 <script src="data/lessons.js?v=6412d678"></script>
+<script src="data/glossary.js?v=7978edd7"></script>
 <script src="data/bank.js?v=3297a7cd"></script>
-<script src="assets/core.js?v=f6654b21"></script>
+<script src="assets/core.js?v=f279e7c0"></script>
 <script>
 // One lesson: the notebook page (lessons/Lxx.md) and the exercises of that lesson.
 class LessonPage {
@@ -40,6 +41,7 @@ class LessonPage {
       const r = await fetch(l.notes, {cache: 'no-cache'});
       if (!r.ok) throw new Error(r.status);
       $('notes').innerHTML = Site.md(await r.text());
+      Glossary.link($('notes'));   // acronyms -> glossary links with pop-ups
     } catch (e) {
       $('notes').innerHTML = `<h1>${esc(l.title.en)}</h1><p>The notes file ${esc(l.notes)} could not be loaded. Open the site through a web server (GitHub Pages or <code>python -m http.server</code>), not as a local file.</p>`;
     }

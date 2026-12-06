@@ -122,4 +122,7 @@ if __name__ == "__main__":
     if args.review:
         b.apply_review(args.review)
     b.build()
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_glossary import GlossaryBuilder   # acronyms: data/glossary.json -> data/glossary.js
+    GlossaryBuilder().build()
     stamp_pages()
