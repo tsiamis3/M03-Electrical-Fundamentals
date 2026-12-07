@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#22201b">
+<defs><marker id="ai" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#b23a2a"/></marker></defs>
+<rect width="640" height="300" fill="#fffdf6"/>
+<path d="M90,60 H540 V250 H90" fill="none" stroke="#22201b" stroke-width="2.5"/>
+<rect x="70" y="128" width="40" height="40" fill="#fffdf6"/>
+<path d="M70,140 H110" fill="none" stroke="#22201b" stroke-width="2.5"/>
+<path d="M80,152 H100" stroke="#22201b" stroke-width="4"/>
+<text x="62" y="138" text-anchor="end" font-size="13">+</text>
+<text x="62" y="156" text-anchor="end" font-weight="700">28 V</text>
+<text x="62" y="174" text-anchor="end" font-size="13" fill="#5e5a4e">bus</text>
+<path d="M90,60 V140" fill="none" stroke="#22201b" stroke-width="2.5"/>
+<path d="M90,152 V250" fill="none" stroke="#22201b" stroke-width="2.5"/>
+
+<rect x="292.0" y="50" width="56" height="20" fill="#fffdf6" stroke="#b23a2a" stroke-width="2.5"/><text x="320.0" y="44" text-anchor="middle" font-weight="700">R wire</text><text x="320.0" y="90" text-anchor="middle" font-size="13" fill="#5e5a4e">20 ft out</text>
+
+<rect x="292.0" y="240" width="56" height="20" fill="#fffdf6" stroke="#b23a2a" stroke-width="2.5"/><text x="320.0" y="234" text-anchor="middle" font-weight="700">R wire</text><text x="320.0" y="280" text-anchor="middle" font-size="13" fill="#5e5a4e">20 ft back</text>
+<rect x="530" y="127.0" width="20" height="56" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="558" y="153.0" text-anchor="start" font-weight="700">Load</text><text x="558" y="170.0" text-anchor="start" font-size="13" fill="#5e5a4e">10 A</text>
+<line x1="150" y1="40" x2="220" y2="40" stroke="#b23a2a" stroke-width="2.5" marker-end="url(#ai)"/><text x="185" y="26" text-anchor="middle" fill="#b23a2a">I = 10 A</text>
+<text x="320" y="160" text-anchor="middle" font-size="14">V(load) = 28 V − I × (R out + R back)</text>
+</svg>

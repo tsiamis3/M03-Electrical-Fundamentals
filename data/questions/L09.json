@@ -1,0 +1,722 @@
+[
+ {
+  "id": "L09-ohm-double",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The voltage across a fixed resistor is doubled. The current:",
+   "el": "Η τάση σε μια σταθερή αντίσταση διπλασιάζεται. Το ρεύμα:"
+  },
+  "o": [
+   {
+    "en": "halves",
+    "el": "υποδιπλασιάζεται"
+   },
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδιο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ohm_inverse",
+   null,
+   "ohm_unchanged"
+  ],
+  "x": {
+   "en": "Ohm's law is linear: I = E/R, so with R fixed, twice E gives twice I.",
+   "el": "Ο νόμος του Ohm είναι γραμμικός: I = E/R, άρα με σταθερή R διπλάσια E δίνει διπλάσιο I."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-ohm-I",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 14 Ω heater element is connected to a 28 V bus. The current is:",
+   "el": "Θερμαντικό στοιχείο 14 Ω συνδέεται σε bus 28 V. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "2 A",
+    "el": "2 A"
+   },
+   {
+    "en": "392 A",
+    "el": "392 A"
+   },
+   {
+    "en": "0.5 A",
+    "el": "0,5 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ohm_multiplied",
+   "inverted"
+  ],
+  "x": {
+   "en": "I = E/R = 28/14 = 2 A.",
+   "el": "I = E/R = 28/14 = 2 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-ohm-R",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A lamp draws 0.6 A from a 12 V supply. Its resistance is:",
+   "el": "Λάμπα τραβάει 0,6 A από τροφοδοσία 12 V. Η αντίστασή της είναι:"
+  },
+  "o": [
+   {
+    "en": "7.2 Ω",
+    "el": "7,2 Ω"
+   },
+   {
+    "en": "20 Ω",
+    "el": "20 Ω"
+   },
+   {
+    "en": "0.05 Ω",
+    "el": "0,05 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ohm_multiplied",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "R = E/I = 12/0.6 = 20 Ω (cover R in the triangle: E over I).",
+   "el": "R = E/I = 12/0,6 = 20 Ω (κρύψε το R στο τρίγωνο: E πάνω από I)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-al-cu",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Aluminium is used instead of copper in some aircraft wiring mainly because it:",
+   "el": "Το αλουμίνιο χρησιμοποιείται αντί για χαλκό σε κάποια καλώδια αεροσκαφών κυρίως επειδή:"
+  },
+  "o": [
+   {
+    "en": "has lower resistance for the same size",
+    "el": "έχει μικρότερη αντίσταση για το ίδιο μέγεθος"
+   },
+   {
+    "en": "is much lighter and cheaper",
+    "el": "είναι πολύ ελαφρύτερο και φθηνότερο"
+   },
+   {
+    "en": "does not change resistance with temperature",
+    "el": "δεν αλλάζει αντίσταση με τη θερμοκρασία"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "al_better",
+   null,
+   "alloy_confusion"
+  ],
+  "x": {
+   "en": "Copper conducts better for the same diameter; aluminium wins on weight and cost (slide 11).",
+   "el": "Ο χαλκός άγει καλύτερα για την ίδια διάμετρο· το αλουμίνιο κερδίζει σε βάρος και κόστος (διαφ. 11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-length",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A wire is replaced by one of the same material and size but twice as long. Its resistance:",
+   "el": "Ένα καλώδιο αντικαθίσταται από άλλο ίδιου υλικού και διατομής αλλά διπλάσιου μήκους. Η αντίστασή του:"
+  },
+  "o": [
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   },
+   {
+    "en": "halves",
+    "el": "υποδιπλασιάζεται"
+   },
+   {
+    "en": "is four times larger",
+    "el": "τετραπλασιάζεται"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "length_inverse",
+   "length_square"
+  ],
+  "x": {
+   "en": "R = ρL/A: R is proportional to the length.",
+   "el": "R = ρL/A: η R είναι ανάλογη του μήκους."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-area",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Doubling the cross-sectional area of a conductor (same length and material):",
+   "el": "Αν διπλασιάσουμε τη διατομή ενός αγωγού (ίδιο μήκος και υλικό):"
+  },
+  "o": [
+   {
+    "en": "doubles its resistance",
+    "el": "διπλασιάζει την αντίστασή του"
+   },
+   {
+    "en": "halves its resistance",
+    "el": "υποδιπλασιάζει την αντίστασή του"
+   },
+   {
+    "en": "does not change its resistance",
+    "el": "δεν αλλάζει την αντίστασή του"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "area_direct",
+   null,
+   "area_ignored"
+  ],
+  "x": {
+   "en": "R = ρL/A: R is inversely proportional to the area. Twice the area, half the resistance.",
+   "el": "R = ρL/A: η R είναι αντιστρόφως ανάλογη της διατομής. Διπλάσια διατομή, μισή αντίσταση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-diameter",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A round wire is replaced by one of the same material and length but twice the diameter. The new resistance is:",
+   "el": "Στρογγυλό σύρμα αντικαθίσταται από άλλο ίδιου υλικού και μήκους αλλά με διπλάσια διάμετρο. Η νέα αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "half the old value",
+    "el": "το μισό της παλιάς"
+   },
+   {
+    "en": "a quarter of the old value",
+    "el": "το ένα τέταρτο της παλιάς"
+   },
+   {
+    "en": "twice the old value",
+    "el": "το διπλάσιο της παλιάς"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "diameter_area",
+   null,
+   "area_direct"
+  ],
+  "x": {
+   "en": "Area goes with the diameter squared: twice d gives 4 × A, so R falls to 1/4. (In circular mils, A = d².)",
+   "el": "Η διατομή πάει με το τετράγωνο της διαμέτρου: διπλάσια d δίνει 4 × A, άρα η R πέφτει στο 1/4. (Σε circular mils, A = d².)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-temp-sign",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "When their temperature rises, the resistance of copper and of carbon:",
+   "el": "Όταν ανεβαίνει η θερμοκρασία τους, η αντίσταση του χαλκού και του άνθρακα:"
+  },
+  "o": [
+   {
+    "en": "both rise",
+    "el": "ανεβαίνει και στα δύο"
+   },
+   {
+    "en": "copper rises, carbon falls",
+    "el": "του χαλκού ανεβαίνει, του άνθρακα πέφτει"
+   },
+   {
+    "en": "copper falls, carbon rises",
+    "el": "του χαλκού πέφτει, του άνθρακα ανεβαίνει"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "carbon_like_metal",
+   null,
+   "temp_swapped"
+  ],
+  "x": {
+   "en": "Metals have a positive temperature coefficient; carbon (like semiconductors) a negative one (slide 13).",
+   "el": "Τα μέταλλα έχουν θετικό θερμικό συντελεστή· ο άνθρακας (όπως οι ημιαγωγοί) αρνητικό (διαφ. 13)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-temp-calc",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A copper wire has 50 Ω at 0 °C (α = 0.004 27 per °C). Its resistance at 30 °C is:",
+   "el": "Χάλκινο σύρμα έχει 50 Ω στους 0 °C (α = 0,004 27 ανά °C). Η αντίστασή του στους 30 °C είναι:"
+  },
+  "o": [
+   {
+    "en": "50.13 Ω",
+    "el": "50,13 Ω"
+   },
+   {
+    "en": "56.41 Ω",
+    "el": "56,41 Ω"
+   },
+   {
+    "en": "6.41 Ω",
+    "el": "6,41 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "alpha_no_R0",
+   null,
+   "alpha_increase_only"
+  ],
+  "x": {
+   "en": "Increase = R₀ × α × ΔT = 50 × 0.004 27 × 30 = 6.41 Ω. New R = 50 + 6.41 = 56.41 Ω.",
+   "el": "Αύξηση = R₀ × α × ΔT = 50 × 0,004 27 × 30 = 6,41 Ω. Νέα R = 50 + 6,41 = 56,41 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-rho-def",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The resistivity (specific resistance) of a material is:",
+   "el": "Η ειδική αντίσταση ενός υλικού είναι:"
+  },
+  "o": [
+   {
+    "en": "the resistance between opposite faces of a 1 m cube, at 20 °C, in Ω·m",
+    "el": "η αντίσταση ανάμεσα στις απέναντι έδρες κύβου 1 m, στους 20 °C, σε Ω·m"
+   },
+   {
+    "en": "the resistance of 1 m of any wire, at 0 °C, in Ω/m",
+    "el": "η αντίσταση 1 m οποιουδήποτε σύρματος, στους 0 °C, σε Ω/m"
+   },
+   {
+    "en": "the resistance of 1 m of the material in mm², at 0 °C",
+    "el": "η αντίσταση 1 m του υλικού σε mm², στους 0 °C"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "rho_per_metre",
+   "rho_deck_0C"
+  ],
+  "x": {
+   "en": "ρ is a property of the material, not of a particular wire: R between faces of a 1 m cube, Ω·m, quoted at 20 °C (slide 21's 0 °C is an error).",
+   "el": "Η ρ είναι ιδιότητα του υλικού, όχι ενός συγκεκριμένου σύρματος: R ανάμεσα στις έδρες κύβου 1 m, Ω·m, στους 20 °C (το 0 °C της διαφ. 21 είναι λάθος)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-rho-calc",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A copper cable (ρ = 0.017 Ω·mm²/m) is 25 m long with A = 1.5 mm². Its resistance is:",
+   "el": "Χάλκινο καλώδιο (ρ = 0,017 Ω·mm²/m) έχει μήκος 25 m και A = 1,5 mm². Η αντίστασή του είναι:"
+  },
+  "o": [
+   {
+    "en": "0.283 Ω",
+    "el": "0,283 Ω"
+   },
+   {
+    "en": "0.638 Ω",
+    "el": "0,638 Ω"
+   },
+   {
+    "en": "0.001 02 Ω",
+    "el": "0,001 02 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "area_direct",
+   "inverted"
+  ],
+  "x": {
+   "en": "R = ρL/A = 0.017 × 25 / 1.5 = 0.283 Ω.",
+   "el": "R = ρL/A = 0,017 × 25 / 1,5 = 0,283 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-ratio",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "1 m of wire with A = 1 mm² has R = 0.017 Ω. What is the resistance of 20 m of the same material with A = 2 mm²?",
+   "el": "1 m σύρματος με A = 1 mm² έχει R = 0,017 Ω. Ποια είναι η αντίσταση 20 m από το ίδιο υλικό με A = 2 mm²;"
+  },
+  "o": [
+   {
+    "en": "0.68 Ω",
+    "el": "0,68 Ω"
+   },
+   {
+    "en": "0.17 Ω",
+    "el": "0,17 Ω"
+   },
+   {
+    "en": "0.34 Ω",
+    "el": "0,34 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "area_direct",
+   null,
+   "area_ignored"
+  ],
+  "x": {
+   "en": "R₂ = R₁ × (L₂/L₁) × (A₁/A₂) = 0.017 × 20 × ½ = 0.17 Ω.",
+   "el": "R₂ = R₁ × (L₂/L₁) × (A₁/A₂) = 0,017 × 20 × ½ = 0,17 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-cmil",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "imperial",
+  "q": {
+   "en": "A round wire is 40 mils in diameter. Its cross-sectional area is:",
+   "el": "Στρογγυλό σύρμα έχει διάμετρο 40 mils. Η διατομή του είναι:"
+  },
+  "o": [
+   {
+    "en": "1 600 circular mils",
+    "el": "1 600 circular mils"
+   },
+   {
+    "en": "40 circular mils",
+    "el": "40 circular mils"
+   },
+   {
+    "en": "1 257 circular mils",
+    "el": "1 257 circular mils"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "cmil_not_squared",
+   "cmil_pi"
+  ],
+  "x": {
+   "en": "For round wire, area in circular mils = d² (d in mils) = 40² = 1 600. No π: that is the point of the circular mil.",
+   "el": "Για στρογγυλό σύρμα, διατομή σε circular mils = d² (d σε mils) = 40² = 1 600. Χωρίς π: γι' αυτό υπάρχει το circular mil."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-imperial-R",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 3,
+  "units": "imperial",
+  "q": {
+   "en": "A copper wire (ρ = 10.4 Ω·cmil/ft) of area 4 110 cmil (AWG 14) runs 500 ft. Its resistance is:",
+   "el": "Χάλκινο σύρμα (ρ = 10,4 Ω·cmil/ft) διατομής 4 110 cmil (AWG 14) έχει μήκος 500 ft. Η αντίστασή του είναι:"
+  },
+  "o": [
+   {
+    "en": "1.27 Ω",
+    "el": "1,27 Ω"
+   },
+   {
+    "en": "0.39 Ω",
+    "el": "0,39 Ω"
+   },
+   {
+    "en": "85.5 Ω",
+    "el": "85,5 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "unit_mix",
+   "inverted"
+  ],
+  "x": {
+   "en": "R = ρL/A = 10.4 × 500 / 4 110 = 1.27 Ω. Feet and circular mils go straight in: no conversion to metres.",
+   "el": "R = ρL/A = 10,4 × 500 / 4 110 = 1,27 Ω. Τα πόδια και τα circular mils μπαίνουν κατευθείαν: καμία μετατροπή σε μέτρα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-awg-6",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A run in AWG 20 copper wire is rebuilt in AWG 14, same length. The resistance becomes about:",
+   "el": "Μια γραμμή με χάλκινο AWG 20 ξαναγίνεται με AWG 14, ίδιο μήκος. Η αντίσταση γίνεται περίπου:"
+  },
+  "o": [
+   {
+    "en": "4 times larger",
+    "el": "4 φορές μεγαλύτερη"
+   },
+   {
+    "en": "half",
+    "el": "η μισή"
+   },
+   {
+    "en": "a quarter",
+    "el": "το ένα τέταρτο"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "awg_direction",
+   "awg_once",
+   null
+  ],
+  "x": {
+   "en": "Six gauge numbers smaller = two steps of 3; each step of 3 doubles the area and halves R: ½ × ½ = ¼.",
+   "el": "Έξι νούμερα μικρότερο = δύο βήματα των 3· κάθε βήμα των 3 διπλασιάζει τη διατομή και υποδιπλασιάζει την R: ½ × ½ = ¼."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-awg-number",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In the AWG system, a wire with a smaller gauge number is:",
+   "el": "Στο σύστημα AWG, ένα σύρμα με μικρότερο νούμερο είναι:"
+  },
+  "o": [
+   {
+    "en": "thinner, with more resistance per foot",
+    "el": "λεπτότερο, με περισσότερη αντίσταση ανά πόδι"
+   },
+   {
+    "en": "thicker, with less resistance per foot",
+    "el": "χοντρότερο, με λιγότερη αντίσταση ανά πόδι"
+   },
+   {
+    "en": "the same size but a better material",
+    "el": "ίδιου μεγέθους αλλά καλύτερου υλικού"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "awg_direction",
+   null,
+   "awg_material"
+  ],
+  "x": {
+   "en": "AWG runs backwards: AWG 10 is much thicker than AWG 22. Thicker wire, less resistance.",
+   "el": "Το AWG πάει ανάποδα: το AWG 10 είναι πολύ χοντρότερο από το AWG 22. Πιο χοντρό σύρμα, λιγότερη αντίσταση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-busbar",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "imperial",
+  "q": {
+   "en": "A rectangular bus bar is 1/4 inch thick and 2 inches wide. Its area is:",
+   "el": "Ορθογώνια μπάρα (bus bar) έχει πάχος 1/4 inch και πλάτος 2 inches. Η διατομή της είναι:"
+  },
+  "o": [
+   {
+    "en": "500 000 square mils",
+    "el": "500 000 square mils"
+   },
+   {
+    "en": "500 square mils",
+    "el": "500 square mils"
+   },
+   {
+    "en": "0.5 square mils",
+    "el": "0,5 square mils"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "mil_factor",
+   "inch_not_converted"
+  ],
+  "x": {
+   "en": "1/4 in = 0.25 in = 250 mils; 2 in = 2 000 mils. A = 250 × 2 000 = 500 000 square mils.",
+   "el": "1/4 in = 0,25 in = 250 mils· 2 in = 2 000 mils. A = 250 × 2 000 = 500 000 square mils."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-conductance",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A conductor has a resistance of 0.2 Ω. Its conductance is:",
+   "el": "Αγωγός έχει αντίσταση 0,2 Ω. Η αγωγιμότητά του είναι:"
+  },
+  "o": [
+   {
+    "en": "5 S",
+    "el": "5 S"
+   },
+   {
+    "en": "0.2 S",
+    "el": "0,2 S"
+   },
+   {
+    "en": "−0.2 S",
+    "el": "−0,2 S"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "g_same_as_r",
+   "g_opposite"
+  ],
+  "x": {
+   "en": "G = 1/R = 1/0.2 = 5 S: the reciprocal, not the negative.",
+   "el": "G = 1/R = 1/0,2 = 5 S: το αντίστροφο, όχι το αντίθετο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-sp",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "R1 = 3 Ω is in series with a parallel pair: R2 = 6 Ω in one branch, R3 = 2 Ω and R4 = 4 Ω in series in the other. The total resistance is:",
+   "el": "Η R1 = 3 Ω είναι σε σειρά με ένα παράλληλο ζεύγος: στον ένα κλάδο R2 = 6 Ω, στον άλλο R3 = 2 Ω και R4 = 4 Ω σε σειρά. Η ολική αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "15 Ω",
+    "el": "15 Ω"
+   },
+   {
+    "en": "6 Ω",
+    "el": "6 Ω"
+   },
+   {
+    "en": "3 Ω",
+    "el": "3 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "all_series",
+   null,
+   "sp_forgot_series"
+  ],
+  "x": {
+   "en": "R3 + R4 = 6 Ω; 6 ∥ 6 = 3 Ω; plus R1: 3 + 3 = 6 Ω.",
+   "el": "R3 + R4 = 6 Ω· 6 ∥ 6 = 3 Ω· συν R1: 3 + 3 = 6 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-wire-drop",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A 28 V bus feeds a load that takes 15 A. The wire out and back has 0.2 Ω in total. The voltage at the load is:",
+   "el": "Bus 28 V τροφοδοτεί φορτίο που τραβάει 15 A. Το καλώδιο πήγαινε-έλα έχει συνολικά 0,2 Ω. Η τάση στο φορτίο είναι:"
+  },
+  "o": [
+   {
+    "en": "31 V",
+    "el": "31 V"
+   },
+   {
+    "en": "25 V",
+    "el": "25 V"
+   },
+   {
+    "en": "26.5 V",
+    "el": "26,5 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "drop_added",
+   null,
+   "wire_one_way"
+  ],
+  "x": {
+   "en": "Drop in the wire = I × R = 15 × 0.2 = 3 V. Load gets 28 − 3 = 25 V.",
+   "el": "Πτώση στο καλώδιο = I × R = 15 × 0,2 = 3 V. Το φορτίο παίρνει 28 − 3 = 25 V."
+  },
+  "status": "new"
+ }
+]

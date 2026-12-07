@@ -111,7 +111,8 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L01",
-     "L03"
+     "L03",
+     "L09"
     ],
     "deep": [
      "L03"
@@ -158,7 +159,8 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [],
     "deep": [
-     "L02"
+     "L02",
+     "L09"
     ]
    }
   },
@@ -891,7 +893,8 @@ window.M3_GLOSSARY = {
      "L05",
      "L06",
      "L07",
-     "L08"
+     "L08",
+     "L09"
     ],
     "deep": []
    }

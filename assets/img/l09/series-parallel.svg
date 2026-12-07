@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#22201b">
+<rect width="640" height="320" fill="#fffdf6"/>
+<path d="M40,70 H610 V270 H40" fill="none" stroke="#22201b" stroke-width="2.5"/>
+<path d="M270,70 V270" fill="none" stroke="#22201b" stroke-width="2.5"/>
+<path d="M450,70 V270" fill="none" stroke="#22201b" stroke-width="2.5"/>
+
+<rect x="72.0" y="60" width="56" height="20" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="100.0" y="54" text-anchor="middle" font-weight="700">R1</text><text x="100.0" y="100" text-anchor="middle" font-size="13" fill="#5e5a4e">4 Ω</text>
+
+<rect x="307.0" y="60" width="56" height="20" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="335.0" y="54" text-anchor="middle" font-weight="700">R4</text><text x="335.0" y="100" text-anchor="middle" font-size="13" fill="#5e5a4e">10 Ω</text>
+
+<rect x="487.0" y="60" width="56" height="20" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="515.0" y="54" text-anchor="middle" font-weight="700">R6</text><text x="515.0" y="100" text-anchor="middle" font-size="13" fill="#5e5a4e">2 Ω</text>
+<rect x="260" y="97.0" width="20" height="56" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="252" y="123.0" text-anchor="end" font-weight="700">R2</text><text x="252" y="140.0" text-anchor="end" font-size="13" fill="#5e5a4e">4 Ω</text>
+<rect x="260" y="187.0" width="20" height="56" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="252" y="213.0" text-anchor="end" font-weight="700">R3</text><text x="252" y="230.0" text-anchor="end" font-size="13" fill="#5e5a4e">8 Ω</text>
+<rect x="440" y="142.0" width="20" height="56" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="432" y="168.0" text-anchor="end" font-weight="700">R5</text><text x="432" y="185.0" text-anchor="end" font-size="13" fill="#5e5a4e">4 Ω</text>
+<rect x="600" y="142.0" width="20" height="56" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="592" y="168.0" text-anchor="end" font-weight="700">R7</text><text x="592" y="185.0" text-anchor="end" font-size="13" fill="#5e5a4e">2 Ω</text>
+<circle cx="270" cy="70" r="4" fill="#22201b"/>
+<circle cx="450" cy="70" r="4" fill="#22201b"/>
+<circle cx="270" cy="270" r="4" fill="#22201b"/>
+<circle cx="450" cy="270" r="4" fill="#22201b"/>
+<circle cx="40" cy="70" r="6" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="30" y="58" text-anchor="middle" font-weight="700">A</text>
+<circle cx="40" cy="270" r="6" fill="#fffdf6" stroke="#22201b" stroke-width="2.5"/><text x="30" y="296" text-anchor="middle" font-weight="700">B</text>
+<text x="320" y="310" text-anchor="middle" font-size="13" fill="#5e5a4e">Find R between A and B: work from the far end back towards A.</text>
+</svg>

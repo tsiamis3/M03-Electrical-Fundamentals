@@ -694,5 +694,113 @@
  "electrolyte_paste": {
   "en": "The paste is a conducting electrolyte; the cell works on discharge. The problem is that its reaction cannot be reversed.",
   "el": "Η πάστα είναι αγώγιμος ηλεκτρολύτης· το στοιχείο λειτουργεί κανονικά. Το πρόβλημα είναι ότι η αντίδραση δεν αντιστρέφεται."
+ },
+ "ohm_multiplied": {
+  "en": "You multiplied. Cover the unknown in the triangle: here it is a division.",
+  "el": "Πολλαπλασίασες. Κρύψε τον άγνωστο στο τρίγωνο: εδώ είναι διαίρεση."
+ },
+ "al_better": {
+  "en": "Copper conducts better than aluminium for the same size. Aluminium is chosen for weight and cost.",
+  "el": "Ο χαλκός άγει καλύτερα από το αλουμίνιο για το ίδιο μέγεθος. Το αλουμίνιο επιλέγεται για βάρος και κόστος."
+ },
+ "alloy_confusion": {
+  "en": "Resistance that hardly changes with temperature belongs to alloys such as constantan and manganin, not aluminium.",
+  "el": "Αντίσταση που σχεδόν δεν αλλάζει με τη θερμοκρασία έχουν κράματα όπως το constantan και το manganin, όχι το αλουμίνιο."
+ },
+ "length_inverse": {
+  "en": "Longer wire, more resistance: R is proportional to L, not inversely.",
+  "el": "Μακρύτερο σύρμα, περισσότερη αντίσταση: η R είναι ανάλογη του L, όχι αντιστρόφως."
+ },
+ "length_square": {
+  "en": "R grows in proportion to the length, not its square.",
+  "el": "Η R μεγαλώνει ανάλογα με το μήκος, όχι με το τετράγωνό του."
+ },
+ "area_direct": {
+  "en": "More area means less resistance: A is in the denominator of R = ρL/A.",
+  "el": "Μεγαλύτερη διατομή σημαίνει λιγότερη αντίσταση: το A είναι στον παρονομαστή του R = ρL/A."
+ },
+ "area_ignored": {
+  "en": "The area matters: R = ρL/A.",
+  "el": "Η διατομή μετράει: R = ρL/A."
+ },
+ "diameter_area": {
+  "en": "Doubling the diameter quadruples the area (A ∝ d²), so R falls to a quarter, not a half.",
+  "el": "Διπλάσια διάμετρος δίνει τετραπλάσια διατομή (A ∝ d²), άρα η R πέφτει στο ένα τέταρτο, όχι στο μισό."
+ },
+ "carbon_like_metal": {
+  "en": "Carbon behaves like a semiconductor: its resistance falls as it gets hotter.",
+  "el": "Ο άνθρακας συμπεριφέρεται σαν ημιαγωγός: η αντίστασή του πέφτει όταν ζεσταίνεται."
+ },
+ "temp_swapped": {
+  "en": "Swapped: metals rise with temperature, carbon falls.",
+  "el": "Ανάποδα: στα μέταλλα ανεβαίνει με τη θερμοκρασία, στον άνθρακα πέφτει."
+ },
+ "alpha_no_R0": {
+  "en": "α is per ohm: multiply by R₀ as well. Increase = R₀ × α × ΔT.",
+  "el": "Ο α είναι ανά ohm: πολλαπλασίασε και με R₀. Αύξηση = R₀ × α × ΔT."
+ },
+ "alpha_increase_only": {
+  "en": "That is only the increase. Add it to R₀ to get the new resistance.",
+  "el": "Αυτή είναι μόνο η αύξηση. Πρόσθεσέ την στην R₀ για τη νέα αντίσταση."
+ },
+ "rho_per_metre": {
+  "en": "Resistivity belongs to the material, not to a particular wire, and is in Ω·m at 20 °C.",
+  "el": "Η ειδική αντίσταση ανήκει στο υλικό, όχι σε ένα συγκεκριμένο σύρμα, και είναι σε Ω·m στους 20 °C."
+ },
+ "rho_deck_0C": {
+  "en": "Slide 21 says 0 °C, but resistivity tables are at 20 °C, and the unit is Ω·m.",
+  "el": "Η διαφ. 21 λέει 0 °C, αλλά οι πίνακες ειδικής αντίστασης είναι στους 20 °C, και η μονάδα είναι Ω·m."
+ },
+ "cmil_not_squared": {
+  "en": "Square the diameter: circular mils = d².",
+  "el": "Ύψωσε τη διάμετρο στο τετράγωνο: circular mils = d²."
+ },
+ "cmil_pi": {
+  "en": "No π in circular mils: d² directly. π/4 × d² would be square mils.",
+  "el": "Χωρίς π στα circular mils: κατευθείαν d². Το π/4 × d² θα ήταν square mils."
+ },
+ "unit_mix": {
+  "en": "ρ in Ω·cmil/ft takes feet and circular mils directly. Do not convert to metres.",
+  "el": "Η ρ σε Ω·cmil/ft θέλει κατευθείαν πόδια και circular mils. Μη μετατρέπεις σε μέτρα."
+ },
+ "awg_direction": {
+  "en": "AWG runs backwards: a smaller number is a thicker wire, with less resistance.",
+  "el": "Το AWG πάει ανάποδα: μικρότερο νούμερο σημαίνει χοντρότερο σύρμα, με λιγότερη αντίσταση."
+ },
+ "awg_once": {
+  "en": "Six numbers is two steps of three: half, then half again.",
+  "el": "Έξι νούμερα είναι δύο βήματα των τριών: μισό, και ξανά μισό."
+ },
+ "awg_material": {
+  "en": "The gauge number gives the size, not the material.",
+  "el": "Το νούμερο AWG δίνει το μέγεθος, όχι το υλικό."
+ },
+ "mil_factor": {
+  "en": "1 inch = 1 000 mils: convert both sides before multiplying.",
+  "el": "1 inch = 1 000 mils: μετάτρεψε και τις δύο πλευρές πριν πολλαπλασιάσεις."
+ },
+ "inch_not_converted": {
+  "en": "0.5 is the area in square inches. Convert to mils first: 1 inch = 1 000 mils.",
+  "el": "Το 0,5 είναι η διατομή σε τετραγωνικές ίντσες. Μετάτρεψε πρώτα σε mils: 1 inch = 1 000 mils."
+ },
+ "g_same_as_r": {
+  "en": "Conductance is the reciprocal of resistance: G = 1/R.",
+  "el": "Η αγωγιμότητα είναι το αντίστροφο της αντίστασης: G = 1/R."
+ },
+ "g_opposite": {
+  "en": "Reciprocal, not negative: G = 1/R is always positive.",
+  "el": "Αντίστροφο, όχι αντίθετο: η G = 1/R είναι πάντα θετική."
+ },
+ "all_series": {
+  "en": "Not everything is in series: combine the two branches in parallel first.",
+  "el": "Δεν είναι όλα σε σειρά: συνδύασε πρώτα τους δύο κλάδους παράλληλα."
+ },
+ "drop_added": {
+  "en": "The wire takes voltage away from the load: subtract the drop.",
+  "el": "Το καλώδιο αφαιρεί τάση από το φορτίο: αφαίρεσε την πτώση."
+ },
+ "wire_one_way": {
+  "en": "The 0.2 Ω is already out and back: use it all.",
+  "el": "Τα 0,2 Ω είναι ήδη πήγαινε-έλα: χρησιμοποίησέ τα όλα."
  }
 }

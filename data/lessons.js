@@ -316,9 +316,9 @@ window.M3_LESSONS = {
     "el": "Αντίσταση, ειδική αντίσταση, διατομές καλωδίων"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L09.md",
-   "deep": ""
+   "deep": "deep/L09.md"
   },
   {
    "id": "L10",
