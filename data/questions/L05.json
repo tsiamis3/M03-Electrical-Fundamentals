@@ -826,5 +826,113 @@
    "el": "Υδρογόνο και οξυγόνο πρέπει να φεύγουν, αλλά οι τάπες μένουν για να μη πετάγεται οξύ. Χωρίς φλόγες και σπινθήρες."
   },
   "status": "new"
+ },
+ {
+  "id": "L05-ir-start",
+  "lesson": "L05",
+  "topic": "3.05",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A battery has emf 26.4 V and internal resistance 0.02 Ω. During an engine start it delivers 300 A. The terminal voltage is:",
+   "el": "Μπαταρία έχει ΗΕΔ 26,4 V και εσωτερική αντίσταση 0,02 Ω. Στην εκκίνηση κινητήρα δίνει 300 A. Η τάση στους ακροδέκτες είναι:"
+  },
+  "o": [
+   {
+    "en": "26.4 V",
+    "el": "26,4 V"
+   },
+   {
+    "en": "20.4 V",
+    "el": "20,4 V"
+   },
+   {
+    "en": "32.4 V",
+    "el": "32,4 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   null,
+   null,
+   null
+  ],
+  "x": {
+   "en": "V = E − I·r = 26.4 − 300 × 0.02 = 20.4 V. On discharge the drop in r is lost; 32.4 V would be the charging case sign.",
+   "el": "V = E − I·r = 26,4 − 300 × 0,02 = 20,4 V. Στην εκφόρτιση η πτώση στην r χάνεται· το 32,4 V θα ήταν το πρόσημο της φόρτισης."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L05-ir-measure",
+  "lesson": "L05",
+  "topic": "3.05",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A battery reads 25.0 V with no load and 24.2 V while supplying 40 A. Its internal resistance is:",
+   "el": "Μπαταρία δείχνει 25,0 V χωρίς φορτίο και 24,2 V όταν δίνει 40 A. Η εσωτερική της αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "0.02 Ω",
+    "el": "0,02 Ω"
+   },
+   {
+    "en": "0.6 Ω",
+    "el": "0,6 Ω"
+   },
+   {
+    "en": "50 Ω",
+    "el": "50 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   null,
+   null
+  ],
+  "x": {
+   "en": "r = (no-load V − load V) / I = 0.8 / 40 = 0.02 Ω. 0.6 Ω is 24.2/40 (the load, not the battery).",
+   "el": "r = (V χωρίς φορτίο − V με φορτίο) / I = 0,8 / 40 = 0,02 Ω. Το 0,6 Ω είναι 24,2/40 (το φορτίο, όχι η μπαταρία)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L05-ir-charge",
+  "lesson": "L05",
+  "topic": "3.05",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "Why must the charging voltage of a battery be higher than its open-circuit voltage?",
+   "el": "Γιατί η τάση φόρτισης μιας μπαταρίας πρέπει να είναι μεγαλύτερη από την τάση ανοιχτού κυκλώματος;"
+  },
+  "o": [
+   {
+    "en": "to overcome the emf and the I·r drop in the internal resistance",
+    "el": "για να ξεπεράσει την ΗΕΔ και την πτώση I·r στην εσωτερική αντίσταση"
+   },
+   {
+    "en": "to boil off excess water from the electrolyte",
+    "el": "για να εξατμίσει το περιττό νερό του ηλεκτρολύτη"
+   },
+   {
+    "en": "because the plates reverse polarity on charge",
+    "el": "επειδή οι πλάκες αλλάζουν πολικότητα στη φόρτιση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   null,
+   null
+  ],
+  "x": {
+   "en": "V = E + I·r: current flows into the + terminal only if the charger beats E, and the extra I·r sets the current. The + and − terminals never change.",
+   "el": "V = E + I·r: ρεύμα μπαίνει στον + ακροδέκτη μόνο αν ο φορτιστής ξεπεράσει την E, και το επιπλέον I·r ορίζει το ρεύμα. Οι ακροδέκτες + και − δεν αλλάζουν ποτέ."
+  },
+  "status": "new"
  }
 ]
