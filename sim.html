@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulation · M03</title>
+<link rel="stylesheet" href="assets/lab.css?v=83c547ae">
+</head>
+<body>
+<main>
+  <article class="notebook" id="sim"><p>Loading…</p></article>
+  <nav class="row"><a class="btn alt" href="sims.html">All simulations</a></nav>
+</main>
+<script src="data/lessons.js?v=6412d678"></script>
+<script src="assets/sims.js?v=19c3f20d"></script>
+<script src="assets/core.js?v=f279e7c0"></script>
+<script>
+// One of our own simulations on its own page: sim.html?id=<kind>, with <kind> a key of Sims.kinds (assets/sims.js).
+class SimPage {
+  static PAGES = {
+    leadacid: {lesson: 'L05', title: ['Στοιχείο μολύβδου βήμα βήμα', 'Lead-acid cell step by step'],
+      intro: ['Μία «μονάδα» αντίδρασης: ένα άτομο Pb στο −, ένα PbO₂ στο + και δύο μόρια H₂SO₄. Διάλεξε εκφόρτιση ή φόρτιση και πάτα «Επόμενο»: τα μόρια σπάνε σε ιόντα, τα ηλεκτρόνια κάνουν τον γύρο από το σύρμα, τα ιόντα ξαναενώνονται.',
+              'One "unit" of reaction: one Pb atom on the −, one PbO₂ on the + and two H₂SO₄ molecules. Choose discharge or charge and press "Next": the molecules split into ions, the electrons go round the wire, the ions join up again.']}
+  };
+  constructor() { this.id = new URLSearchParams(location.search).get('id') || 'leadacid'; this.p = SimPage.PAGES[this.id]; }
+  init() {
+    Site.header('Our own simulations for the course.');
+    this.draw();
+    document.addEventListener('langchange', () => this.draw());
+  }
+  draw() {
+    const T = ([el, en]) => esc(L(el, en));
+    if (!this.p) { $('sim').innerHTML = '<h1>Simulation not found</h1><p>Go back to the <a href="sims.html">simulations</a>.</p>'; return; }
+    const l = Site.lesson(this.p.lesson);
+    $('sim').innerHTML = `<h1>${T(this.p.title)}</h1>
+      <p class="ref">${l ? `<a href="lesson.html?id=${l.id}">Lesson ${l.n}</a> · <a href="deep.html?id=${l.id}">Going deeper</a>` : ''}</p>
+      <p>${T(this.p.intro)}</p><div class="sim" data-sim="${esc(this.id)}"></div>`;
+    Sims.mount($('sim'));
+  }
+}
+new SimPage().init();
+</script>
+</body>
+</html>
