@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L09-ohm-graph",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A constant resistance of 20 Ω has 10 V across it. The current is:",
+   "el": "Σε σταθερή αντίσταση 20 Ω εφαρμόζονται 10 V. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "200 A",
+    "el": "200 A"
+   },
+   {
+    "en": "0.5 A",
+    "el": "0,5 A"
+   },
+   {
+    "en": "2 A",
+    "el": "2 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "multiplied",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "I = E / R = 10 / 20 = 0.5 A (slides 4–6).",
+   "el": "I = E / R = 10 / 20 = 0,5 A (slides 4–6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-triangle-r",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A load draws 4 A from a 28 V bus. Its resistance is:",
+   "el": "Ένα φορτίο τραβά 4 A από ζυγό 28 V. Η αντίστασή του είναι:"
+  },
+  "o": [
+   {
+    "en": "7 Ω",
+    "el": "7 Ω"
+   },
+   {
+    "en": "112 Ω",
+    "el": "112 Ω"
+   },
+   {
+    "en": "0.14 Ω",
+    "el": "0,14 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "multiplied",
+   "inverted"
+  ],
+  "x": {
+   "en": "Cover R in the triangle: R = E / I = 28 / 4 = 7 Ω (slides 7–8).",
+   "el": "Κάλυψε το R στο τρίγωνο: R = E / I = 28 / 4 = 7 Ω (slides 7–8)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-linear",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The voltage across a fixed resistor is doubled. The current:",
+   "el": "Η τάση σε μια σταθερή αντίσταση διπλασιάζεται. Το ρεύμα:"
+  },
+  "o": [
+   {
+    "en": "halves",
+    "el": "υποδιπλασιάζεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδιο"
+   },
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ohm_inverse",
+   "ohm_unchanged",
+   null
+  ],
+  "x": {
+   "en": "With R constant, current is directly proportional to voltage: twice the voltage, twice the current (slide 3).",
+   "el": "Με σταθερό R, το ρεύμα είναι ανάλογο της τάσης: διπλάσια τάση, διπλάσιο ρεύμα (slide 3)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-best-conductor",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which of these metals is the best electrical conductor?",
+   "el": "Ποιο από αυτά τα μέταλλα είναι ο καλύτερος ηλεκτρικός αγωγός;"
+  },
+  "o": [
+   {
+    "en": "Copper",
+    "el": "Χαλκός"
+   },
+   {
+    "en": "Silver",
+    "el": "Άργυρος"
+   },
+   {
+    "en": "Aluminium",
+    "el": "Αλουμίνιο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "copper_best",
+   null,
+   "al_weight_mixup"
+  ],
+  "x": {
+   "en": "Silver has the lowest resistivity of all metals (slide 9). Copper is the best practical conductor because of its cost; slide 11 is misleading on this.",
+   "el": "Ο άργυρος έχει τη μικρότερη ειδική αντίσταση από όλα τα μέταλλα (slide 9). Ο χαλκός είναι ο καλύτερος πρακτικά λόγω κόστους· το slide 11 είναι παραπλανητικό σε αυτό."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-aluminium",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Aluminium wire is used on aircraft instead of copper mainly because it:",
+   "el": "Καλώδιο αλουμινίου χρησιμοποιείται στα αεροσκάφη αντί για χαλκό κυρίως επειδή:"
+  },
+  "o": [
+   {
+    "en": "is much lighter",
+    "el": "είναι πολύ ελαφρύτερο"
+   },
+   {
+    "en": "has a lower resistance for the same diameter",
+    "el": "έχει μικρότερη αντίσταση για την ίδια διάμετρο"
+   },
+   {
+    "en": "does not change resistance with temperature",
+    "el": "δεν αλλάζει αντίσταση με τη θερμοκρασία"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "al_weight_mixup",
+   "alloy_stable"
+  ],
+  "x": {
+   "en": "For the same diameter copper has the lower resistance; aluminium wins on weight (and cost) (slide 11).",
+   "el": "Για την ίδια διάμετρο μικρότερη αντίσταση έχει ο χαλκός· το αλουμίνιο κερδίζει στο βάρος (και στο κόστος) (slide 11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-length",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The length of a wire is doubled; material and cross-section stay the same. Its resistance:",
+   "el": "Το μήκος ενός σύρματος διπλασιάζεται· υλικό και διατομή μένουν ίδια. Η αντίστασή του:"
+  },
+  "o": [
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   },
+   {
+    "en": "halves",
+    "el": "υποδιπλασιάζεται"
+   },
+   {
+    "en": "becomes four times larger",
+    "el": "τετραπλασιάζεται"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "length_inverse",
+   "area_squared"
+  ],
+  "x": {
+   "en": "R is directly proportional to length: twice the length, twice the resistance, half the current (slide 12).",
+   "el": "Η R είναι ανάλογη του μήκους: διπλάσιο μήκος, διπλάσια αντίσταση, μισό ρεύμα (slide 12)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-diameter",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A round wire is replaced by one of the same material and length but twice the diameter. The resistance becomes:",
+   "el": "Ένα κυκλικό σύρμα αντικαθίσταται από άλλο ίδιου υλικού και μήκους, αλλά με διπλάσια διάμετρο. Η αντίσταση γίνεται:"
+  },
+  "o": [
+   {
+    "en": "one half",
+    "el": "το μισό"
+   },
+   {
+    "en": "one quarter",
+    "el": "το ένα τέταρτο"
+   },
+   {
+    "en": "twice as large",
+    "el": "διπλάσια"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "diameter_area",
+   null,
+   "area_direct"
+  ],
+  "x": {
+   "en": "Area goes with diameter squared: twice the diameter gives 4 times the area, and R is inversely proportional to area, so R ÷ 4 (slide 13).",
+   "el": "Η διατομή πάει με το τετράγωνο της διαμέτρου: διπλάσια διάμετρος δίνει 4πλάσια διατομή, και η R είναι αντιστρόφως ανάλογη της διατομής, άρα R ÷ 4 (slide 13)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-alpha-calc",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A copper wire has 50 Ω at 0 °C (α = 0.004 27 per °C). Its resistance at 40 °C is about:",
+   "el": "Ένα χάλκινο σύρμα έχει 50 Ω στους 0 °C (α = 0,004 27 ανά °C). Η αντίστασή του στους 40 °C είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "50.2 Ω",
+    "el": "50,2 Ω"
+   },
+   {
+    "en": "41.5 Ω",
+    "el": "41,5 Ω"
+   },
+   {
+    "en": "58.5 Ω",
+    "el": "58,5 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "alpha_once",
+   "alpha_sign",
+   null
+  ],
+  "x": {
+   "en": "Increase = 50 × 0.004 27 × 40 = 8.54 Ω, so R = 58.54 Ω. 0.214 Ω is the rise for one degree only (slides 13–14).",
+   "el": "Αύξηση = 50 × 0,004 27 × 40 = 8,54 Ω, άρα R = 58,54 Ω. Τα 0,214 Ω είναι η αύξηση για έναν μόνο βαθμό (slides 13–14)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-ntc",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which material's resistance decreases as its temperature rises?",
+   "el": "Ποιου υλικού η αντίσταση μειώνεται όταν αυξάνεται η θερμοκρασία;"
+  },
+  "o": [
+   {
+    "en": "Copper",
+    "el": "Χαλκός"
+   },
+   {
+    "en": "Carbon",
+    "el": "Άνθρακας"
+   },
+   {
+    "en": "Manganin",
+    "el": "Manganin"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "metal_ntc",
+   null,
+   "alloy_stable"
+  ],
+  "x": {
+   "en": "Carbon (like other semiconductors) has a negative coefficient. Copper's resistance rises; Manganin and Constantan barely change (slide 13).",
+   "el": "Ο άνθρακας (όπως και οι άλλοι ημιαγωγοί) έχει αρνητικό συντελεστή. Του χαλκού η αντίσταση αυξάνεται· τα Manganin και Constantan σχεδόν δεν αλλάζουν (slide 13)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-rho-temp",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Resistivity (specific resistance) values in tables are quoted at a standard temperature of:",
+   "el": "Οι τιμές ειδικής αντίστασης στους πίνακες δίνονται σε πρότυπη θερμοκρασία:"
+  },
+  "o": [
+   {
+    "en": "20 °C",
+    "el": "20 °C"
+   },
+   {
+    "en": "0 °C",
+    "el": "0 °C"
+   },
+   {
+    "en": "100 °C",
+    "el": "100 °C"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "rho_zero_c",
+   "rho_boiling"
+  ],
+  "x": {
+   "en": "Resistivity is quoted at 20 °C (slides 14–15). Slide 21 says 0 °C: that is a mistake; 0 °C is the reference of the temperature coefficient α, not of ρ.",
+   "el": "Η ειδική αντίσταση δίνεται στους 20 °C (slides 14–15). Το slide 21 γράφει 0 °C: είναι λάθος· οι 0 °C είναι η αναφορά του συντελεστή α, όχι του ρ."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-scale",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "1 m of wire with 1 mm² cross-section has 0.017 Ω. 50 m of the same material with 0.25 mm² has:",
+   "el": "1 m σύρματος με διατομή 1 mm² έχει 0,017 Ω. 50 m από το ίδιο υλικό με διατομή 0,25 mm² έχουν:"
+  },
+  "o": [
+   {
+    "en": "0.21 Ω",
+    "el": "0,21 Ω"
+   },
+   {
+    "en": "3.4 Ω",
+    "el": "3,4 Ω"
+   },
+   {
+    "en": "13.6 Ω",
+    "el": "13,6 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "area_direct",
+   null,
+   "area_squared"
+  ],
+  "x": {
+   "en": "R₂ = 0.017 × (50/1) × (1/0.25) = 0.017 × 50 × 4 = 3.4 Ω. The area is already given, so it is not squared (slide 17).",
+   "el": "R₂ = 0,017 × (50/1) × (1/0,25) = 0,017 × 50 × 4 = 3,4 Ω. Η διατομή δίνεται ήδη, άρα δεν υψώνεται στο τετράγωνο (slide 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-rho-si",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "Copper has ρ = 1.7 × 10⁻⁸ Ω·m. The resistance of 10 m of copper wire with a cross-section of 1 mm² is:",
+   "el": "Ο χαλκός έχει ρ = 1,7 × 10⁻⁸ Ω·m. Η αντίσταση 10 m χάλκινου σύρματος με διατομή 1 mm² είναι:"
+  },
+  "o": [
+   {
+    "en": "0.17 Ω",
+    "el": "0,17 Ω"
+   },
+   {
+    "en": "1.7 × 10⁻⁷ Ω",
+    "el": "1,7 × 10⁻⁷ Ω"
+   },
+   {
+    "en": "170 Ω",
+    "el": "170 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "mm2_conversion",
+   "mm2_conversion"
+  ],
+  "x": {
+   "en": "1 mm² = 10⁻⁶ m². R = ρL/A = 1.7 × 10⁻⁸ × 10 / 10⁻⁶ = 0.17 Ω (slide 15).",
+   "el": "1 mm² = 10⁻⁶ m². R = ρL/A = 1,7 × 10⁻⁸ × 10 / 10⁻⁶ = 0,17 Ω (slide 15)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-rho-imperial",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "imperial",
+  "q": {
+   "en": "A copper conductor (ρ = 10.4 Ω·cmil/ft) is 500 ft long with an area of 2 080 cmil. Its resistance is:",
+   "el": "Χάλκινος αγωγός (ρ = 10,4 Ω·cmil/ft) έχει μήκος 500 ft και διατομή 2 080 cmil. Η αντίστασή του είναι:"
+  },
+  "o": [
+   {
+    "en": "0.4 Ω",
+    "el": "0,4 Ω"
+   },
+   {
+    "en": "2.5 Ω",
+    "el": "2,5 Ω"
+   },
+   {
+    "en": "10.8 MΩ",
+    "el": "10,8 MΩ"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "inverted",
+   null,
+   "multiplied"
+  ],
+  "x": {
+   "en": "R = ρL/A = 10.4 × 500 / 2 080 = 2.5 Ω, with L in feet and A in circular mils (slide 15).",
+   "el": "R = ρL/A = 10,4 × 500 / 2 080 = 2,5 Ω, με L σε πόδια και A σε circular mils (slide 15)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-feet",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "imperial",
+  "q": {
+   "en": "A wire run is 50 m long. To use an AWG table you need its length in feet (1 ft = 0.304 8 m):",
+   "el": "Μια διαδρομή καλωδίου έχει μήκος 50 m. Για τον πίνακα AWG χρειάζεσαι το μήκος σε πόδια (1 ft = 0,304 8 m):"
+  },
+  "o": [
+   {
+    "en": "15.2 ft",
+    "el": "15,2 ft"
+   },
+   {
+    "en": "164 ft",
+    "el": "164 ft"
+   },
+   {
+    "en": "50 ft",
+    "el": "50 ft"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divided",
+   null,
+   "unit_ignored"
+  ],
+  "x": {
+   "en": "A foot is shorter than a metre, so there are more feet: 50 / 0.304 8 = 164 ft (slide 18).",
+   "el": "Το πόδι είναι μικρότερο από το μέτρο, άρα τα πόδια είναι περισσότερα: 50 / 0,304 8 = 164 ft (slide 18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-awg-3",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "imperial",
+  "q": {
+   "en": "A length of AWG 20 wire has 1.0 Ω. The same length of AWG 17 wire has about:",
+   "el": "Ένα κομμάτι καλωδίου AWG 20 έχει 1,0 Ω. Το ίδιο μήκος καλωδίου AWG 17 έχει περίπου:"
+  },
+  "o": [
+   {
+    "en": "2.0 Ω",
+    "el": "2,0 Ω"
+   },
+   {
+    "en": "0.5 Ω",
+    "el": "0,5 Ω"
+   },
+   {
+    "en": "0.25 Ω",
+    "el": "0,25 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "gauge_direction",
+   null,
+   "gauge_rule"
+  ],
+  "x": {
+   "en": "A smaller gauge number is a thicker wire. 3 gauges smaller ≈ twice the area ≈ half the resistance (slide 19).",
+   "el": "Μικρότερος αριθμός gauge σημαίνει παχύτερο σύρμα. 3 gauge μικρότερο ≈ διπλάσια διατομή ≈ μισή αντίσταση (slide 19)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-awg-10",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Going from AWG 22 to AWG 12, the cross-sectional area becomes about:",
+   "el": "Από AWG 22 σε AWG 12, η διατομή γίνεται περίπου:"
+  },
+  "o": [
+   {
+    "en": "10 times larger",
+    "el": "10 φορές μεγαλύτερη"
+   },
+   {
+    "en": "twice as large",
+    "el": "διπλάσια"
+   },
+   {
+    "en": "10 times smaller",
+    "el": "10 φορές μικρότερη"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "gauge_rule",
+   "gauge_direction"
+  ],
+  "x": {
+   "en": "A change of 10 gauge numbers is about a 10:1 change in area; the smaller number is the thicker wire (slide 19).",
+   "el": "Αλλαγή 10 αριθμών gauge σημαίνει περίπου 10:1 στη διατομή· ο μικρότερος αριθμός είναι το παχύτερο σύρμα (slide 19)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-busbar",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 2,
+  "units": "imperial",
+  "q": {
+   "en": "A bus bar is 1/4 in thick and 2 in wide. Its cross-sectional area is:",
+   "el": "Μια μπάρα (bus bar) έχει πάχος 1/4 in και πλάτος 2 in. Η διατομή της είναι:"
+  },
+  "o": [
+   {
+    "en": "500 000 square mils",
+    "el": "500 000 square mils"
+   },
+   {
+    "en": "0.5 square mils",
+    "el": "0,5 square mils"
+   },
+   {
+    "en": "4 500 square mils",
+    "el": "4 500 square mils"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "mil_conversion",
+   "perimeter"
+  ],
+  "x": {
+   "en": "Convert both sides to mils (1 in = 1 000 mils): 250 × 2 000 = 500 000 square mils (slide 20).",
+   "el": "Μετάτρεψε και τις δύο πλευρές σε mils (1 in = 1 000 mils): 250 × 2 000 = 500 000 square mils (slide 20)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-conductance",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A resistor of 25 Ω has a conductance of:",
+   "el": "Αντίσταση 25 Ω έχει αγωγιμότητα:"
+  },
+  "o": [
+   {
+    "en": "25 S",
+    "el": "25 S"
+   },
+   {
+    "en": "0.04 S",
+    "el": "0,04 S"
+   },
+   {
+    "en": "−25 S",
+    "el": "−25 S"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "G_R_mixup",
+   null,
+   "G_opposite"
+  ],
+  "x": {
+   "en": "Conductance is the reciprocal of resistance: G = 1/R = 1/25 = 0.04 S. Slide 21 calls it the \"opposite\"; it means the reciprocal.",
+   "el": "Η αγωγιμότητα είναι το αντίστροφο της αντίστασης: G = 1/R = 1/25 = 0,04 S. Το slide 21 τη λέει «αντίθετο»· εννοεί αντίστροφο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L09-series-parallel",
+  "lesson": "L09",
+  "topic": "3.07",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "R₁ = 5 Ω is in series with a parallel block. One branch of the block is R₂ = 12 Ω. The other branch is R₃ = 2 Ω in series with (R₄ = 6 Ω ∥ R₅ = 12 Ω). The total resistance is:",
+   "el": "Η R₁ = 5 Ω είναι σε σειρά με ένα παράλληλο τμήμα. Ο ένας κλάδος του είναι η R₂ = 12 Ω. Ο άλλος κλάδος είναι η R₃ = 2 Ω σε σειρά με (R₄ = 6 Ω ∥ R₅ = 12 Ω). Η ολική αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "9 Ω",
+    "el": "9 Ω"
+   },
+   {
+    "en": "4 Ω",
+    "el": "4 Ω"
+   },
+   {
+    "en": "37 Ω",
+    "el": "37 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "sp_forgot_series",
+   "sp_all_series"
+  ],
+  "x": {
+   "en": "Work from the far end: 6 ∥ 12 = 72/18 = 4 Ω; + 2 = 6 Ω; 6 ∥ 12 = 4 Ω; + R₁ = 4 + 5 = 9 Ω (slide 24).",
+   "el": "Ξεκίνα από το τέλος: 6 ∥ 12 = 72/18 = 4 Ω· + 2 = 6 Ω· 6 ∥ 12 = 4 Ω· + R₁ = 4 + 5 = 9 Ω (slide 24)."
+  },
+  "status": "new"
+ }
+]

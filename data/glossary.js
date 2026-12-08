@@ -49,6 +49,7 @@ window.M3_GLOSSARY = {
     ],
     "deep": [
      "L07",
+     "L09",
      "em-paschen",
      "em-skin",
      "em-tdr",
@@ -111,7 +112,8 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L01",
-     "L03"
+     "L03",
+     "L09"
     ],
     "deep": [
      "L03"
@@ -145,7 +147,8 @@ window.M3_GLOSSARY = {
      "L08"
     ],
     "deep": [
-     "L08"
+     "L08",
+     "L09"
     ]
    }
   },
@@ -172,6 +175,21 @@ window.M3_GLOSSARY = {
     "lessons": [],
     "deep": [
      "em-skin"
+    ]
+   }
+  },
+  {
+   "key": "AWG",
+   "cat": "Electrical basics",
+   "full": "American Wire Gauge",
+   "el": "Αμερικανικό σύστημα διατομών καλωδίων",
+   "info": "Wire size number: the smaller the number, the thicker the wire. 3 gauges smaller ≈ twice the area (lesson 9).",
+   "seen": {
+    "lessons": [
+     "L09"
+    ],
+    "deep": [
+     "L09"
     ]
    }
   },
@@ -796,6 +814,19 @@ window.M3_GLOSSARY = {
    }
   },
   {
+   "key": "ASTM",
+   "cat": "Standards and organisations",
+   "full": "ASTM International (American Society for Testing and Materials)",
+   "el": "Οργανισμός προτύπων ASTM",
+   "info": "Publishes material and test standards; ASTM B258 defines the AWG diameters.",
+   "seen": {
+    "lessons": [],
+    "deep": [
+     "L09"
+    ]
+   }
+  },
+  {
    "key": "ASNT",
    "cat": "Standards and organisations",
    "full": "American Society for Nondestructive Testing",
@@ -877,6 +908,19 @@ window.M3_GLOSSARY = {
    }
   },
   {
+   "key": "SPICE",
+   "cat": "Physics and computing",
+   "full": "Simulation Program with Integrated Circuit Emphasis",
+   "el": "Πρόγραμμα προσομοίωσης κυκλωμάτων",
+   "info": "The classic circuit simulator: it solves Kirchhoff's laws at every node of a network.",
+   "seen": {
+    "lessons": [],
+    "deep": [
+     "L09"
+    ]
+   }
+  },
+  {
    "key": "PhET",
    "cat": "Physics and computing",
    "full": "Physics Education Technology (University of Colorado Boulder)",
@@ -891,7 +935,8 @@ window.M3_GLOSSARY = {
      "L05",
      "L06",
      "L07",
-     "L08"
+     "L08",
+     "L09"
     ],
     "deep": []
    }
