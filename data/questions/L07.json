@@ -646,5 +646,185 @@
    "el": "Βάζουμε I = E_S / R_T στο E_x = I × R_x. Ο λόγος R_x/R_T πολλαπλασιάζεται με την τάση της πηγής· το «διαιρείται» του slide 26 είναι λάθος."
   },
   "status": "new"
+ },
+ {
+  "id": "L07-ex-drops",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "24 V feeds R₁ = 2.2 kΩ, R₂ = 3.3 kΩ and R₃ = 6.5 kΩ in series. The voltage drop across R₃ is:",
+   "el": "Πηγή 24 V τροφοδοτεί σε σειρά R₁ = 2,2 kΩ, R₂ = 3,3 kΩ και R₃ = 6,5 kΩ. Η πτώση τάσης στην R₃ είναι:"
+  },
+  "o": [
+   {
+    "en": "8 V",
+    "el": "8 V"
+   },
+   {
+    "en": "13 V",
+    "el": "13 V"
+   },
+   {
+    "en": "0.013 V",
+    "el": "0,013 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "drop_equal",
+   null,
+   "milli_kilo"
+  ],
+  "x": {
+   "en": "R_T = 2.2 + 3.3 + 6.5 = 12 kΩ, I = 24 / 12 000 = 2 mA, E₃ = 2 mA × 6.5 kΩ = 13 V. Check: 4.4 + 6.6 + 13 = 24 V.",
+   "el": "R_T = 2,2 + 3,3 + 6,5 = 12 kΩ, I = 24 / 12 000 = 2 mA, E₃ = 2 mA × 6,5 kΩ = 13 V. Έλεγχος: 4,4 + 6,6 + 13 = 24 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-ex-sources",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "Batteries of 12 V and 6 V aiding and 3 V opposing are in series with 5 Ω and 10 Ω. The current is:",
+   "el": "Μπαταρίες 12 V και 6 V με την ίδια φορά και 3 V ανάποδα είναι σε σειρά με 5 Ω και 10 Ω. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "1.4 A",
+    "el": "1,4 A"
+   },
+   {
+    "en": "0.6 A",
+    "el": "0,6 A"
+   },
+   {
+    "en": "1 A",
+    "el": "1 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "reversed_once",
+   "polarity_ignored",
+   null
+  ],
+  "x": {
+   "en": "E = 12 + 6 − 3 = 15 V, R_T = 15 Ω, I = 1 A. The drops are 5 V and 10 V.",
+   "el": "E = 12 + 6 − 3 = 15 V, R_T = 15 Ω, I = 1 A. Οι πτώσεις είναι 5 V και 10 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-ex-unknown-r",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 28 V bus feeds R₁ = 120 Ω and an unknown R_x in series. The ammeter reads 100 mA. R_x is:",
+   "el": "Ζυγός 28 V τροφοδοτεί σε σειρά R₁ = 120 Ω και άγνωστη R_x. Το αμπερόμετρο δείχνει 100 mA. Η R_x είναι:"
+  },
+  "o": [
+   {
+    "en": "160 Ω",
+    "el": "160 Ω"
+   },
+   {
+    "en": "280 Ω",
+    "el": "280 Ω"
+   },
+   {
+    "en": "400 Ω",
+    "el": "400 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "rt_not_rx",
+   "rx_added"
+  ],
+  "x": {
+   "en": "R_T = 28 / 0.1 = 280 Ω, so R_x = 280 − 120 = 160 Ω. Or by KVL: E_x = 28 − 12 = 16 V, R_x = 16 / 0.1 = 160 Ω.",
+   "el": "R_T = 28 / 0,1 = 280 Ω, άρα R_x = 280 − 120 = 160 Ω. Ή με KVL: E_x = 28 − 12 = 16 V, R_x = 16 / 0,1 = 160 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-ex-ground",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "30 V feeds A–R₁ (1 kΩ)–B–R₂ (2 kΩ)–C–R₃ (3 kΩ)–D in series, A at the + terminal. Ground is at B. The potential of D is:",
+   "el": "Πηγή 30 V τροφοδοτεί σε σειρά A–R₁ (1 kΩ)–B–R₂ (2 kΩ)–C–R₃ (3 kΩ)–D, με το A στον θετικό πόλο. Η γείωση είναι στο B. Το δυναμικό του D είναι:"
+  },
+  "o": [
+   {
+    "en": "−25 V",
+    "el": "−25 V"
+   },
+   {
+    "en": "+25 V",
+    "el": "+25 V"
+   },
+   {
+    "en": "−30 V",
+    "el": "−30 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ground_sign",
+   "ground_drop"
+  ],
+  "x": {
+   "en": "I = 30 / 6 kΩ = 5 mA; drops 5, 10, 15 V. Going down from B: C = −10 V, D = −10 − 15 = −25 V (and A = +5 V).",
+   "el": "I = 30 / 6 kΩ = 5 mA· πτώσεις 5, 10, 15 V. Από το B προς τα κάτω: C = −10 V, D = −10 − 15 = −25 V (και A = +5 V)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-ex-two-readings",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "An unknown source E is in series with an unknown R_x and a test resistor R. With R = 10 Ω the current is 2 A; with R = 30 Ω it is 1.2 A. E is:",
+   "el": "Άγνωστη πηγή E είναι σε σειρά με άγνωστη R_x και αντίσταση δοκιμής R. Με R = 10 Ω το ρεύμα είναι 2 A· με R = 30 Ω είναι 1,2 A. Η E είναι:"
+  },
+  "o": [
+   {
+    "en": "20 V",
+    "el": "20 V"
+   },
+   {
+    "en": "36 V",
+    "el": "36 V"
+   },
+   {
+    "en": "60 V",
+    "el": "60 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "rx_forgot",
+   "rx_forgot",
+   null
+  ],
+  "x": {
+   "en": "E is the same both times: 2(R_x + 10) = 1.2(R_x + 30) → 0.8 R_x = 16 → R_x = 20 Ω, E = 2 × 30 = 60 V. 20 V and 36 V are only the drops across R.",
+   "el": "Η E είναι ίδια και στις δύο: 2(R_x + 10) = 1,2(R_x + 30) → 0,8 R_x = 16 → R_x = 20 Ω, E = 2 × 30 = 60 V. Τα 20 V και 36 V είναι μόνο οι πτώσεις στην R."
+  },
+  "status": "new"
  }
 ]
