@@ -774,5 +774,37 @@
  "sp_all_series": {
   "en": "Not everything is in series: reduce the parallel groups first.",
   "el": "Δεν είναι όλα σε σειρά: απλοποίησε πρώτα τα παράλληλα τμήματα."
+ },
+ "milli_kilo": {
+  "en": "mA × kΩ gives volts: the milli and the kilo cancel.",
+  "el": "mA × kΩ δίνει volt: το milli και το kilo αλληλοαναιρούνται."
+ },
+ "rt_not_rx": {
+  "en": "E / I is the total resistance. Subtract the known resistor to find R_x.",
+  "el": "Το E / I είναι η ολική αντίσταση. Αφαίρεσε τη γνωστή αντίσταση για να βρεις την R_x."
+ },
+ "rx_added": {
+  "en": "R_T already includes R₁: subtract it, don't add it.",
+  "el": "Η R_T περιέχει ήδη την R₁: αφαίρεσέ την, μην την προσθέτεις."
+ },
+ "rx_forgot": {
+  "en": "I × R gives only the drop across the test resistor. The unknown R_x drops voltage too.",
+  "el": "Το I × R δίνει μόνο την πτώση στην αντίσταση δοκιμής. Τάση πέφτει και στην άγνωστη R_x."
+ },
+ "par_as_series": {
+  "en": "These are in parallel: each branch has the full source voltage. Don't add the resistances.",
+  "el": "Είναι παράλληλα: κάθε κλάδος έχει όλη την τάση της πηγής. Μην προσθέτεις τις αντιστάσεις."
+ },
+ "rx_from_total": {
+  "en": "E / I_T is the total resistance. Use the fourth branch's own current, found by KCL.",
+  "el": "Το E / I_T είναι η ολική αντίσταση. Χρησιμοποίησε το ρεύμα του τέταρτου κλάδου, από τον KCL."
+ },
+ "par_subtract": {
+  "en": "Parallel resistances do not subtract. Subtract the reciprocals: 1/R_x = 1/R_T − 1/R₁.",
+  "el": "Οι παράλληλες αντιστάσεις δεν αφαιρούνται. Αφαιρούνται τα αντίστροφα: 1/R_x = 1/R_T − 1/R₁."
+ },
+ "par_add_series": {
+  "en": "Adding resistances is for series. In parallel R_T is smaller than each branch.",
+  "el": "Η πρόσθεση αντιστάσεων είναι για σειρά. Στα παράλληλα η R_T είναι μικρότερη από κάθε κλάδο."
  }
 }

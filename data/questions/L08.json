@@ -682,5 +682,185 @@
    "el": "Η πηγή ρεύματος κρατά σταθερό το ρεύμα· η πηγή τάσης κρατά σταθερή την τάση. Πηγές ρεύματος σε παράλληλη σύνδεση προστίθενται αλγεβρικά (slide 33)."
   },
   "status": "new"
+ },
+ {
+  "id": "L08-ex-total-i",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "12 Ω, 8 Ω and 24 Ω are connected in parallel across 24 V. The total current from the source is:",
+   "el": "12 Ω, 8 Ω και 24 Ω συνδέονται παράλληλα σε 24 V. Το ολικό ρεύμα της πηγής είναι:"
+  },
+  "o": [
+   {
+    "en": "6 A",
+    "el": "6 A"
+   },
+   {
+    "en": "0.55 A",
+    "el": "0,55 A"
+   },
+   {
+    "en": "3 A",
+    "el": "3 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "par_as_series",
+   "kcl_partial"
+  ],
+  "x": {
+   "en": "Each branch has the full 24 V: 24/12 = 2 A, 24/8 = 3 A, 24/24 = 1 A. KCL: I_T = 6 A (so R_T = 24 / 6 = 4 Ω).",
+   "el": "Κάθε κλάδος έχει όλα τα 24 V: 24/12 = 2 A, 24/8 = 3 A, 24/24 = 1 A. KCL: I_T = 6 A (άρα R_T = 24 / 6 = 4 Ω)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-ex-fourth-load",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 28 V bus supplies 15 A to four loads in parallel. Three loads draw 2.5 A, 4 A and 6 A. The resistance of the fourth load is:",
+   "el": "Ζυγός 28 V δίνει 15 A σε τέσσερα φορτία παράλληλα. Τα τρία τραβούν 2,5 A, 4 A και 6 A. Η αντίσταση του τέταρτου φορτίου είναι:"
+  },
+  "o": [
+   {
+    "en": "1.87 Ω",
+    "el": "1,87 Ω"
+   },
+   {
+    "en": "11.2 Ω",
+    "el": "11,2 Ω"
+   },
+   {
+    "en": "70 Ω",
+    "el": "70 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "rx_from_total",
+   null,
+   "multiplied"
+  ],
+  "x": {
+   "en": "KCL: I₄ = 15 − 2.5 − 4 − 6 = 2.5 A. The fourth load has the full 28 V: R₄ = 28 / 2.5 = 11.2 Ω.",
+   "el": "KCL: I₄ = 15 − 2,5 − 4 − 6 = 2,5 A. Το τέταρτο φορτίο έχει όλα τα 28 V: R₄ = 28 / 2,5 = 11,2 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-ex-unknown-par",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 30 Ω resistor in parallel with an unknown R_x gives a total of 12 Ω. R_x is:",
+   "el": "Αντίσταση 30 Ω παράλληλα με άγνωστη R_x δίνει ολική αντίσταση 12 Ω. Η R_x είναι:"
+  },
+  "o": [
+   {
+    "en": "18 Ω",
+    "el": "18 Ω"
+   },
+   {
+    "en": "42 Ω",
+    "el": "42 Ω"
+   },
+   {
+    "en": "20 Ω",
+    "el": "20 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "par_subtract",
+   "par_add_series",
+   null
+  ],
+  "x": {
+   "en": "1/R_x = 1/12 − 1/30 = 0.0833 − 0.0333 = 0.05, so R_x = 20 Ω. Check: 30 × 20 / 50 = 12 Ω.",
+   "el": "1/R_x = 1/12 − 1/30 = 0,0833 − 0,0333 = 0,05, άρα R_x = 20 Ω. Έλεγχος: 30 × 20 / 50 = 12 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-ex-cdiv",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "90 mA enters 30 Ω in parallel with 60 Ω. The current in the 60 Ω branch is:",
+   "el": "90 mA μπαίνουν σε 30 Ω παράλληλα με 60 Ω. Το ρεύμα στον κλάδο των 60 Ω είναι:"
+  },
+  "o": [
+   {
+    "en": "30 mA",
+    "el": "30 mA"
+   },
+   {
+    "en": "60 mA",
+    "el": "60 mA"
+   },
+   {
+    "en": "45 mA",
+    "el": "45 mA"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "cdiv_direct",
+   "cdiv_same"
+  ],
+  "x": {
+   "en": "R_T = 30 × 60 / 90 = 20 Ω, E = 90 mA × 20 Ω = 1.8 V, I₆₀ = 1.8 / 60 = 30 mA (and 60 mA in the 30 Ω branch).",
+   "el": "R_T = 30 × 60 / 90 = 20 Ω, E = 90 mA × 20 Ω = 1,8 V, I₆₀ = 1,8 / 60 = 30 mA (και 60 mA στον κλάδο των 30 Ω)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L08-ex-two-readings",
+  "lesson": "L08",
+  "topic": "3.06",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A battery's terminal voltage is 24 V when it supplies 10 A and 23 V when it supplies 20 A. Its EMF is:",
+   "el": "Η τάση στους ακροδέκτες μιας μπαταρίας είναι 24 V όταν δίνει 10 A και 23 V όταν δίνει 20 A. Η ΗΕΔ της είναι:"
+  },
+  "o": [
+   {
+    "en": "24 V",
+    "el": "24 V"
+   },
+   {
+    "en": "25 V",
+    "el": "25 V"
+   },
+   {
+    "en": "23 V",
+    "el": "23 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "rint_ignored",
+   null,
+   "rint_direction"
+  ],
+  "x": {
+   "en": "V = EMF − I r at both loads: 24 = EMF − 10 r and 23 = EMF − 20 r. Subtract: r = 1 / 10 = 0.1 Ω, EMF = 24 + 10 × 0.1 = 25 V.",
+   "el": "V = ΗΕΔ − I r και στα δύο φορτία: 24 = ΗΕΔ − 10 r και 23 = ΗΕΔ − 20 r. Αφαιρώντας: r = 1 / 10 = 0,1 Ω, ΗΕΔ = 24 + 10 × 0,1 = 25 V."
+  },
+  "status": "new"
  }
 ]
