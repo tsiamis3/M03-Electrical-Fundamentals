@@ -694,5 +694,85 @@
  "electrolyte_paste": {
   "en": "The paste is a conducting electrolyte; the cell works on discharge. The problem is that its reaction cannot be reversed.",
   "el": "Η πάστα είναι αγώγιμος ηλεκτρολύτης· το στοιχείο λειτουργεί κανονικά. Το πρόβλημα είναι ότι η αντίδραση δεν αντιστρέφεται."
+ },
+ "copper_best": {
+  "en": "Copper is the best practical conductor (cost), but silver conducts slightly better.",
+  "el": "Ο χαλκός είναι ο καλύτερος πρακτικά (κόστος), αλλά ο άργυρος άγει λίγο καλύτερα."
+ },
+ "al_weight_mixup": {
+  "en": "Aluminium's advantage is weight and cost; for the same diameter it has more resistance than copper.",
+  "el": "Το πλεονέκτημα του αλουμινίου είναι το βάρος και το κόστος· για ίδια διάμετρο έχει μεγαλύτερη αντίσταση από τον χαλκό."
+ },
+ "alloy_stable": {
+  "en": "Resistance that hardly changes with temperature is a property of alloys such as Constantan and Manganin.",
+  "el": "Αντίσταση που σχεδόν δεν αλλάζει με τη θερμοκρασία έχουν κράματα όπως τα Constantan και Manganin."
+ },
+ "length_inverse": {
+  "en": "Resistance is directly proportional to length: a longer wire has more resistance.",
+  "el": "Η αντίσταση είναι ανάλογη του μήκους: μακρύτερο σύρμα, μεγαλύτερη αντίσταση."
+ },
+ "area_squared": {
+  "en": "Only the diameter gets squared. Length and a given area act directly: × 2 in L gives × 2 in R.",
+  "el": "Στο τετράγωνο υψώνεται μόνο η διάμετρος. Το μήκος και μια δοσμένη διατομή δρουν απευθείας: × 2 στο L δίνει × 2 στην R."
+ },
+ "diameter_area": {
+  "en": "Area goes with the diameter squared: twice the diameter is four times the area.",
+  "el": "Η διατομή πάει με το τετράγωνο της διαμέτρου: διπλάσια διάμετρος, τετραπλάσια διατομή."
+ },
+ "area_direct": {
+  "en": "R is inversely proportional to area: a smaller area gives a larger resistance.",
+  "el": "Η R είναι αντιστρόφως ανάλογη της διατομής: μικρότερη διατομή, μεγαλύτερη αντίσταση."
+ },
+ "alpha_once": {
+  "en": "R₀ × α is the rise for one degree; multiply by the whole temperature rise.",
+  "el": "Το R₀ × α είναι η αύξηση για έναν βαθμό· πολλαπλασίασε με όλη τη μεταβολή θερμοκρασίας."
+ },
+ "alpha_sign": {
+  "en": "Copper has a positive coefficient: its resistance goes up when it gets hotter.",
+  "el": "Ο χαλκός έχει θετικό συντελεστή: η αντίστασή του αυξάνεται όταν ζεσταίνεται."
+ },
+ "metal_ntc": {
+  "en": "Pure metals have positive coefficients: their resistance rises with temperature.",
+  "el": "Τα καθαρά μέταλλα έχουν θετικό συντελεστή: η αντίστασή τους αυξάνεται με τη θερμοκρασία."
+ },
+ "rho_zero_c": {
+  "en": "0 °C is the reference for the temperature coefficient α; resistivity tables use 20 °C.",
+  "el": "Οι 0 °C είναι η αναφορά του συντελεστή α· οι πίνακες ειδικής αντίστασης χρησιμοποιούν 20 °C."
+ },
+ "rho_boiling": {
+  "en": "Resistivity is quoted at room temperature, 20 °C.",
+  "el": "Η ειδική αντίσταση δίνεται σε θερμοκρασία δωματίου, 20 °C."
+ },
+ "mm2_conversion": {
+  "en": "Convert the area to m² first: 1 mm² = 10⁻⁶ m².",
+  "el": "Μετάτρεψε πρώτα τη διατομή σε m²: 1 mm² = 10⁻⁶ m²."
+ },
+ "unit_ignored": {
+  "en": "Metres and feet are different units: convert before you use the table.",
+  "el": "Τα μέτρα και τα πόδια είναι διαφορετικές μονάδες: μετάτρεψε πριν χρησιμοποιήσεις τον πίνακα."
+ },
+ "gauge_direction": {
+  "en": "In AWG a smaller number is a thicker wire, with more area and less resistance.",
+  "el": "Στο AWG μικρότερος αριθμός σημαίνει παχύτερο σύρμα, με μεγαλύτερη διατομή και μικρότερη αντίσταση."
+ },
+ "gauge_rule": {
+  "en": "Rules of thumb: 3 gauges ≈ × 2 in area, 10 gauges ≈ × 10 in area.",
+  "el": "Πρακτικοί κανόνες: 3 gauge ≈ × 2 στη διατομή, 10 gauge ≈ × 10 στη διατομή."
+ },
+ "mil_conversion": {
+  "en": "Convert inches to mils first: 1 in = 1 000 mils.",
+  "el": "Μετάτρεψε πρώτα τις ίντσες σε mils: 1 in = 1 000 mils."
+ },
+ "perimeter": {
+  "en": "Area is one side times the other, not the sum of the sides.",
+  "el": "Η διατομή είναι η μία πλευρά επί την άλλη, όχι το άθροισμα των πλευρών."
+ },
+ "G_opposite": {
+  "en": "Conductance is the reciprocal, 1/R, not the negative of R.",
+  "el": "Η αγωγιμότητα είναι το αντίστροφο, 1/R, όχι η αρνητική τιμή της R."
+ },
+ "sp_all_series": {
+  "en": "Not everything is in series: reduce the parallel groups first.",
+  "el": "Δεν είναι όλα σε σειρά: απλοποίησε πρώτα τα παράλληλα τμήματα."
  }
 }
