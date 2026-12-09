@@ -806,5 +806,13 @@
  "par_add_series": {
   "en": "Adding resistances is for series. In parallel R_T is smaller than each branch.",
   "el": "Η πρόσθεση αντιστάσεων είναι για σειρά. Στα παράλληλα η R_T είναι μικρότερη από κάθε κλάδο."
+ },
+ "bleeder_leak": {
+  "en": "The bleeder current is not leakage: it is a current drawn through the divider on purpose, to keep the tap voltages steady.",
+  "el": "Το ρεύμα bleeder δεν είναι διαρροή: είναι ρεύμα που τραβάμε σκόπιμα μέσα από τον διαιρέτη, για να μένουν σταθερές οι τάσεις των λήψεων."
+ },
+ "bleeder_forgot": {
+  "en": "The source supplies the bleeder current too: add I_B to the load currents.",
+  "el": "Η πηγή δίνει και το ρεύμα bleeder: πρόσθεσε το I_B στα ρεύματα των φορτίων."
  }
 }

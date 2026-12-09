@@ -432,6 +432,78 @@
   "status": "new"
  },
  {
+  "id": "L07-bleeder-def",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The bleeder current of a voltage divider is the current that:",
+   "el": "Το ρεύμα bleeder ενός διαιρέτη τάσης είναι το ρεύμα που:"
+  },
+  "o": [
+   {
+    "en": "leaks through the insulation of the wiring",
+    "el": "διαρρέει μέσα από τη μόνωση των καλωδίων"
+   },
+   {
+    "en": "flows through the divider resistors without passing through any load",
+    "el": "περνά από τις αντιστάσεις του διαιρέτη χωρίς να περάσει από κανένα φορτίο"
+   },
+   {
+    "en": "flows through the largest load",
+    "el": "περνά από το μεγαλύτερο φορτίο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "bleeder_leak",
+   null,
+   "bleeder_mixup"
+  ],
+  "x": {
+   "en": "It is the current through the end resistor that has no load across it (R₁ in the lesson figure). It flows all the time and keeps the tap voltages steady (slide 18).",
+   "el": "Είναι το ρεύμα στην ακραία αντίσταση που δεν έχει φορτίο (η R₁ στο σχήμα του μαθήματος). Ρέει συνέχεια και κρατά σταθερές τις τάσεις των λήψεων (slide 18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L07-bleeder-total",
+  "lesson": "L07",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A divider has I_B = 2 mA and three loads drawing 5 mA, 10 mA and 20 mA. The current supplied by the source is:",
+   "el": "Ένας διαιρέτης έχει I_B = 2 mA και τρία φορτία που τραβούν 5 mA, 10 mA και 20 mA. Το ρεύμα που δίνει η πηγή είναι:"
+  },
+  "o": [
+   {
+    "en": "35 mA",
+    "el": "35 mA"
+   },
+   {
+    "en": "17 mA",
+    "el": "17 mA"
+   },
+   {
+    "en": "37 mA",
+    "el": "37 mA"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "bleeder_forgot",
+   "divider_section",
+   null
+  ],
+  "x": {
+   "en": "I_T = I_B + I₁ + I₂ + I₃ = 2 + 5 + 10 + 20 = 37 mA. The divider sections carry 2, 7 and 17 mA.",
+   "el": "I_T = I_B + I₁ + I₂ + I₃ = 2 + 5 + 10 + 20 = 37 mA. Τα τμήματα του διαιρέτη διαρρέονται από 2, 7 και 17 mA."
+  },
+  "status": "new"
+ },
+ {
   "id": "L07-bleeder",
   "lesson": "L07",
   "topic": "3.06",
@@ -439,7 +511,7 @@
   "units": "—",
   "q": {
    "en": "In a voltage divider, the bleeder current:",
-   "el": "Σε έναν διαιρέτη τάσης, το ρεύμα διαρροής (bleeder):"
+   "el": "Σε έναν διαιρέτη τάσης, το ρεύμα bleeder:"
   },
   "o": [
    {
