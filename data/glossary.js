@@ -20,10 +20,12 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L01",
      "L03",
-     "L14"
+     "L14",
+     "L15"
     ],
     "deep": [
      "L03",
+     "L15",
      "em-antennas",
      "em-skin",
      "em-tdr",
@@ -50,7 +52,8 @@ window.M3_GLOSSARY = {
      "L10",
      "L11",
      "L12",
-     "L14"
+     "L14",
+     "L15"
     ],
     "deep": [
      "L07",
@@ -142,7 +145,8 @@ window.M3_GLOSSARY = {
      "L07",
      "L08",
      "L12",
-     "L13"
+     "L13",
+     "L15"
     ],
     "deep": [
      "L07"
@@ -159,7 +163,8 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L08",
      "L12",
-     "L13"
+     "L13",
+     "L15"
     ],
     "deep": [
      "L08",
@@ -1040,7 +1045,8 @@ window.M3_GLOSSARY = {
      "L09",
      "L10",
      "L11",
-     "L14"
+     "L14",
+     "L15"
     ],
     "deep": []
    }

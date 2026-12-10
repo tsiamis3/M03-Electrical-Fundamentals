@@ -434,9 +434,9 @@ window.M3_LESSONS = {
     "el": "Πυκνωτές σε κυκλώματα, RC, χωρητική αντίσταση"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L15.md",
-   "deep": ""
+   "deep": "deep/L15.md"
   },
   {
    "id": "L16",
