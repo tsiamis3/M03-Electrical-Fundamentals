@@ -508,7 +508,7 @@ window.M3_LESSONS = {
     "el": "Επανάληψη Γ + τεστ 2"
    },
    "kind": "test",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L19.md",
    "deep": ""
   },
