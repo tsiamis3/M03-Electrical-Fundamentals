@@ -1,0 +1,650 @@
+[
+ {
+  "id": "L16-ferrous",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which of these is a non-ferrous metal that is still magnetic?",
+   "el": "Ποιο από αυτά είναι μη σιδηρούχο μέταλλο που είναι όμως μαγνητικό;"
+  },
+  "o": [
+   {
+    "en": "copper",
+    "el": "χαλκός"
+   },
+   {
+    "en": "nickel",
+    "el": "νικέλιο"
+   },
+   {
+    "en": "aluminium",
+    "el": "αλουμίνιο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dia_para_mixup",
+   null,
+   "dia_para_mixup"
+  ],
+  "x": {
+   "en": "Nickel, cobalt and gadolinium are magnetic although they contain no iron (slide 3).",
+   "el": "Νικέλιο, κοβάλτιο και γαδολίνιο είναι μαγνητικά, αν και δεν περιέχουν σίδηρο (slide 3)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-n-seeking",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The 'N' end of a freely suspended magnet is so called because it:",
+   "el": "Το άκρο «N» ενός ελεύθερα αναρτημένου μαγνήτη λέγεται έτσι επειδή:"
+  },
+  "o": [
+   {
+    "en": "is a north pole like the Earth's Arctic pole",
+    "el": "είναι βόρειος πόλος όπως ο αρκτικός πόλος της Γης"
+   },
+   {
+    "en": "points towards the Earth's magnetic north",
+    "el": "δείχνει προς τον μαγνητικό βορρά της Γης"
+   },
+   {
+    "en": "points to geographic north exactly",
+    "el": "δείχνει ακριβώς τον γεωγραφικό βορρά"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "earth_pole_name",
+   null,
+   "magnetic_true"
+  ],
+  "x": {
+   "en": "It is the north-seeking end (slide 4). It points to magnetic north, which is not at geographic north; that magnetic pole is magnetically a south pole.",
+   "el": "Είναι το άκρο που «ψάχνει» τον βορρά (slide 4). Δείχνει τον μαγνητικό βορρά, που δεν είναι στον γεωγραφικό· αυτός ο μαγνητικός πόλος είναι μαγνητικά νότιος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-domains",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In an unmagnetized iron bar, the tiny internal magnets (domains) are:",
+   "el": "Σε μια μη μαγνητισμένη σιδερένια ράβδο, οι μικροσκοπικοί εσωτερικοί μαγνήτες (περιοχές) είναι:"
+  },
+  "o": [
+   {
+    "en": "arranged at random, so their fields cancel",
+    "el": "τοποθετημένοι τυχαία, άρα τα πεδία τους αλληλοαναιρούνται"
+   },
+   {
+    "en": "all lined up N to S",
+    "el": "όλοι ευθυγραμμισμένοι N προς S"
+   },
+   {
+    "en": "absent until a current flows",
+    "el": "ανύπαρκτοι μέχρι να περάσει ρεύμα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "domains_aligned",
+   "domains_absent"
+  ],
+  "x": {
+   "en": "Magnetizing lines them up; unmagnetized, they point at random (slide 6).",
+   "el": "Η μαγνήτιση τους ευθυγραμμίζει· χωρίς μαγνήτιση δείχνουν τυχαία (slide 6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-lines-dir",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Outside a magnet, lines of force are taken to run:",
+   "el": "Έξω από έναν μαγνήτη, οι δυναμικές γραμμές θεωρούνται ότι πηγαίνουν:"
+  },
+  "o": [
+   {
+    "en": "from S to N",
+    "el": "από S προς N"
+   },
+   {
+    "en": "from N to S",
+    "el": "από N προς S"
+   },
+   {
+    "en": "in no particular direction",
+    "el": "χωρίς συγκεκριμένη φορά"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "field_dir",
+   null,
+   "field_dir"
+  ],
+  "x": {
+   "en": "By convention they leave the N pole and enter the S pole; inside the magnet they return from S to N, closing the loop (slide 12).",
+   "el": "Κατά σύμβαση φεύγουν από τον N και μπαίνουν στον S· μέσα στον μαγνήτη επιστρέφουν από S σε N, κλείνοντας τον βρόχο (slide 12)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-cut",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A bar magnet is cut in half. Each half:",
+   "el": "Ένας ραβδόμορφος μαγνήτης κόβεται στη μέση. Κάθε κομμάτι:"
+  },
+  "o": [
+   {
+    "en": "has only one pole",
+    "el": "έχει μόνο έναν πόλο"
+   },
+   {
+    "en": "becomes a complete magnet with N and S poles",
+    "el": "γίνεται πλήρης μαγνήτης με πόλους N και S"
+   },
+   {
+    "en": "loses its magnetism",
+    "el": "χάνει τον μαγνητισμό του"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "monopole",
+   null,
+   "cut_demag"
+  ],
+  "x": {
+   "en": "Each piece is a complete magnet; there is no single pole (slide 12).",
+   "el": "Κάθε κομμάτι είναι πλήρης μαγνήτης· μεμονωμένος πόλος δεν υπάρχει (slide 12)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-saturation",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A magnetic material is saturated when:",
+   "el": "Ένα μαγνητικό υλικό είναι κορεσμένο όταν:"
+  },
+  "o": [
+   {
+    "en": "more magnetizing force produces almost no more flux",
+    "el": "περισσότερη μαγνητίζουσα δύναμη δεν δίνει σχεδόν καθόλου περισσότερη ροή"
+   },
+   {
+    "en": "it has lost all its magnetism",
+    "el": "έχει χάσει όλο τον μαγνητισμό του"
+   },
+   {
+    "en": "it is heated above the Curie point",
+    "el": "θερμαίνεται πάνω από το σημείο Curie"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "saturation_mixup",
+   "curie_mixup"
+  ],
+  "x": {
+   "en": "No more lines of force can be crowded in (slide 8).",
+   "el": "Δεν χωρούν άλλες δυναμικές γραμμές (slide 8)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-reluctance",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In the magnetic circuit, reluctance corresponds to the electric circuit's:",
+   "el": "Στο μαγνητικό κύκλωμα, η μαγνητική αντίσταση (reluctance) αντιστοιχεί στο ηλεκτρικό κύκλωμα στην:"
+  },
+  "o": [
+   {
+    "en": "voltage",
+    "el": "τάση"
+   },
+   {
+    "en": "current",
+    "el": "ένταση ρεύματος"
+   },
+   {
+    "en": "resistance",
+    "el": "αντίσταση"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "mmf_analogy",
+   "mmf_analogy",
+   null
+  ],
+  "x": {
+   "en": "mmf ↔ emf, flux ↔ current, reluctance ↔ resistance (slide 13).",
+   "el": "mmf ↔ ΗΕΔ, ροή ↔ ρεύμα, reluctance ↔ αντίσταση (slide 13)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-soft-iron-path",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A piece of soft iron is placed near a magnet. The lines of force:",
+   "el": "Ένα κομμάτι μαλακού σιδήρου τοποθετείται κοντά σε μαγνήτη. Οι δυναμικές γραμμές:"
+  },
+  "o": [
+   {
+    "en": "avoid the iron",
+    "el": "αποφεύγουν τον σίδηρο"
+   },
+   {
+    "en": "crowd through the iron, the path of lowest reluctance",
+    "el": "περνούν μαζικά μέσα από τον σίδηρο, τον δρόμο μικρότερης μαγνητικής αντίστασης"
+   },
+   {
+    "en": "are not affected",
+    "el": "δεν επηρεάζονται"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "reluctance_inverse",
+   null,
+   "reluctance_ignored"
+  ],
+  "x": {
+   "en": "Soft iron has a much lower reluctance than air, so flux takes it (slide 13).",
+   "el": "Ο μαλακός σίδηρος έχει πολύ μικρότερη μαγνητική αντίσταση από τον αέρα, άρα η ροή περνά από αυτόν (slide 13)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-gauss-calc",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 2,
+  "units": "CGS",
+  "q": {
+   "en": "A flux of 5 000 maxwells passes through an area of 2 cm². The flux density is:",
+   "el": "Ροή 5 000 maxwell περνά από επιφάνεια 2 cm². Η μαγνητική επαγωγή είναι:"
+  },
+  "o": [
+   {
+    "en": "10 000 G",
+    "el": "10 000 G"
+   },
+   {
+    "en": "2 500 G",
+    "el": "2 500 G"
+   },
+   {
+    "en": "0.000 4 G",
+    "el": "0,000 4 G"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "multiplied",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "1 G = 1 Mx/cm²: 5 000 / 2 = 2 500 G (= 0.25 T) (slide 14).",
+   "el": "1 G = 1 Mx/cm²: 5 000 / 2 = 2 500 G (= 0,25 T) (slide 14)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-gauss-tesla",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "CGS",
+  "q": {
+   "en": "A flux density of 0.5 T is the same as:",
+   "el": "Μαγνητική επαγωγή 0,5 T είναι ίση με:"
+  },
+  "o": [
+   {
+    "en": "5 000 G",
+    "el": "5 000 G"
+   },
+   {
+    "en": "50 G",
+    "el": "50 G"
+   },
+   {
+    "en": "0.000 05 G",
+    "el": "0,000 05 G"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "gauss_step",
+   "inverted"
+  ],
+  "x": {
+   "en": "1 T = 10 000 G, so 0.5 T = 5 000 G (slide 38).",
+   "el": "1 T = 10 000 G, άρα 0,5 T = 5 000 G (slide 38)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-hammer",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A steel rod is hammered while lying east–west. The effect is to:",
+   "el": "Μια ατσάλινη ράβδος σφυρηλατείται ενώ είναι τοποθετημένη ανατολή–δύση. Το αποτέλεσμα είναι να:"
+  },
+  "o": [
+   {
+    "en": "magnetize it strongly",
+    "el": "μαγνητιστεί έντονα"
+   },
+   {
+    "en": "demagnetize it",
+    "el": "απομαγνητιστεί"
+   },
+   {
+    "en": "create consequent poles",
+    "el": "δημιουργηθούν διαδοχικοί πόλοι"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "hammer_dir",
+   null,
+   "consequent_mixup"
+  ],
+  "x": {
+   "en": "Across the Earth's field (east–west) hammering demagnetizes; along it (north–south) it magnetizes slightly (slide 17).",
+   "el": "Κάθετα στο πεδίο της Γης (ανατολή–δύση) η σφυρηλάτηση απομαγνητίζει· κατά μήκος του (βορράς–νότος) μαγνητίζει λίγο (slide 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-demag-ac",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The usual way to demagnetize a tool with electricity is:",
+   "el": "Ο συνηθισμένος τρόπος να απομαγνητίσεις ένα εργαλείο με ηλεκτρισμό είναι:"
+  },
+  "o": [
+   {
+    "en": "a steady DC current in a coil around it",
+    "el": "σταθερό συνεχές ρεύμα σε πηνίο γύρω του"
+   },
+   {
+    "en": "AC in a coil with decreasing amplitude",
+    "el": "AC σε πηνίο με μειούμενο πλάτος"
+   },
+   {
+    "en": "a single short pulse of high DC current",
+    "el": "ένας μόνο σύντομος παλμός υψηλού συνεχούς ρεύματος"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "demag_dc",
+   null,
+   "demag_dc"
+  ],
+  "x": {
+   "en": "Decreasing AC takes it through smaller and smaller hysteresis cycles (slide 20). DC, especially a short high pulse, magnetizes.",
+   "el": "Το AC με μειούμενο πλάτος το περνά από όλο και μικρότερους κύκλους υστέρησης (slide 20). Το DC, ειδικά ένας σύντομος υψηλός παλμός, μαγνητίζει."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-coil-pole",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "Looking at one end of a coil, the conventional current flows clockwise. That end of the coil is:",
+   "el": "Κοιτώντας το ένα άκρο ενός πηνίου, το συμβατικό ρεύμα κυκλοφορεί δεξιόστροφα. Αυτό το άκρο είναι:"
+  },
+  "o": [
+   {
+    "en": "a north pole",
+    "el": "βόρειος πόλος"
+   },
+   {
+    "en": "a south pole",
+    "el": "νότιος πόλος"
+   },
+   {
+    "en": "not a pole: the field is only inside",
+    "el": "κανένας πόλος: το πεδίο είναι μόνο μέσα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "coil_pole_rule",
+   null,
+   "field_inside_only"
+  ],
+  "x": {
+   "en": "Clockwise conventional current seen from an end makes that end south; anticlockwise makes it north (slide 20).",
+   "el": "Δεξιόστροφο συμβατικό ρεύμα, όπως το βλέπεις από ένα άκρο, κάνει το άκρο νότιο· αριστερόστροφο το κάνει βόρειο (slide 20)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-shield",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An instrument is protected from external magnetic fields by surrounding it with:",
+   "el": "Ένα όργανο προστατεύεται από εξωτερικά μαγνητικά πεδία αν περιβληθεί με:"
+  },
+  "o": [
+   {
+    "en": "soft iron",
+    "el": "μαλακό σίδηρο"
+   },
+   {
+    "en": "copper",
+    "el": "χαλκό"
+   },
+   {
+    "en": "a plastic insulator",
+    "el": "πλαστικό μονωτικό"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "shield_conductor",
+   "shield_insulator"
+  ],
+  "x": {
+   "en": "There is no magnetic insulator; soft iron offers an easier path, so the flux goes around the instrument (slide 21).",
+   "el": "Δεν υπάρχει μαγνητικός μονωτής· ο μαλακός σίδηρος δίνει ευκολότερο δρόμο, άρα η ροή περνά γύρω από το όργανο (slide 21)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-diamagnetic",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A material with a relative permeability slightly less than 1 is:",
+   "el": "Ένα υλικό με σχετική μαγνητική διαπερατότητα λίγο κάτω από 1 είναι:"
+  },
+  "o": [
+   {
+    "en": "diamagnetic",
+    "el": "διαμαγνητικό"
+   },
+   {
+    "en": "paramagnetic",
+    "el": "παραμαγνητικό"
+   },
+   {
+    "en": "ferromagnetic",
+    "el": "σιδηρομαγνητικό"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dia_para_mixup",
+   "dia_para_mixup"
+  ],
+  "x": {
+   "en": "Below 1: diamagnetic (bismuth). Slightly above 1: paramagnetic. Far above 1: ferromagnetic (slide 21).",
+   "el": "Κάτω από 1: διαμαγνητικό (βισμούθιο). Λίγο πάνω από 1: παραμαγνητικό. Πολύ πάνω από 1: σιδηρομαγνητικό (slide 21)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-nickel-ferro",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Nickel and cobalt are:",
+   "el": "Το νικέλιο και το κοβάλτιο είναι:"
+  },
+  "o": [
+   {
+    "en": "paramagnetic",
+    "el": "παραμαγνητικά"
+   },
+   {
+    "en": "ferromagnetic",
+    "el": "σιδηρομαγνητικά"
+   },
+   {
+    "en": "diamagnetic",
+    "el": "διαμαγνητικά"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "deck_para_nickel",
+   null,
+   "dia_para_mixup"
+  ],
+  "x": {
+   "en": "Nickel and cobalt are ferromagnetic, with permeabilities in the hundreds. Slide 21 wrongly calls them paramagnetic.",
+   "el": "Το νικέλιο και το κοβάλτιο είναι σιδηρομαγνητικά, με διαπερατότητα της τάξης των εκατοντάδων. Το slide 21 τα λέει λάθος παραμαγνητικά."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-soft-iron-temp",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Soft iron is used for the cores of electromagnets and relays because it:",
+   "el": "Ο μαλακός σίδηρος χρησιμοποιείται στους πυρήνες ηλεκτρομαγνητών και ρελέ επειδή:"
+  },
+  "o": [
+   {
+    "en": "keeps its magnetism for a long time",
+    "el": "κρατά τον μαγνητισμό του για πολύ καιρό"
+   },
+   {
+    "en": "magnetizes easily and loses most of its magnetism when the current stops",
+    "el": "μαγνητίζεται εύκολα και χάνει το μεγαλύτερο μέρος του μαγνητισμού όταν σταματήσει το ρεύμα"
+   },
+   {
+    "en": "cannot be magnetized at all",
+    "el": "δεν μαγνητίζεται καθόλου"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "retentivity_mixup",
+   null,
+   "soft_iron_nonmag"
+  ],
+  "x": {
+   "en": "Low retentivity makes a good temporary magnet (slide 23); the relay releases when the current stops.",
+   "el": "Η μικρή κατακράτηση κάνει καλό προσωρινό μαγνήτη (slide 23)· το ρελέ ελευθερώνεται όταν σταματήσει το ρεύμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L16-residual",
+  "lesson": "L16",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The small magnetism left in soft iron after the magnetizing force is removed is called:",
+   "el": "Ο μικρός μαγνητισμός που μένει στον μαλακό σίδηρο αφού αφαιρεθεί η μαγνητίζουσα δύναμη λέγεται:"
+  },
+  "o": [
+   {
+    "en": "residual magnetism",
+    "el": "παραμένων μαγνητισμός"
+   },
+   {
+    "en": "saturation",
+    "el": "κορεσμός"
+   },
+   {
+    "en": "reluctance",
+    "el": "μαγνητική αντίσταση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "saturation_mixup",
+   "mmf_analogy"
+  ],
+  "x": {
+   "en": "Residual magnetism (slide 23); a generator needs it to start producing voltage.",
+   "el": "Παραμένων μαγνητισμός (slide 23)· μια γεννήτρια τον χρειάζεται για να αρχίσει να παράγει τάση."
+  },
+  "status": "new"
+ }
+]

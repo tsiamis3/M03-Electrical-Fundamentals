@@ -1170,5 +1170,101 @@
  "test_in_circuit": {
   "en": "Test capacitors out of the circuit, after switching off and discharging them.",
   "el": "Οι πυκνωτές ελέγχονται εκτός κυκλώματος, αφού διακοπεί η τροφοδοσία και εκφορτιστούν."
+ },
+ "dia_para_mixup": {
+  "en": "Diamagnetic: μr slightly below 1. Paramagnetic: slightly above 1. Ferromagnetic (iron, nickel, cobalt): far above 1.",
+  "el": "Διαμαγνητικό: μr λίγο κάτω από 1. Παραμαγνητικό: λίγο πάνω από 1. Σιδηρομαγνητικό (σίδηρος, νικέλιο, κοβάλτιο): πολύ πάνω από 1."
+ },
+ "earth_pole_name": {
+  "en": "The Earth's Arctic magnetic pole attracts the compass N end, so it is magnetically a south pole.",
+  "el": "Ο αρκτικός μαγνητικός πόλος της Γης έλκει το N της πυξίδας, άρα μαγνητικά είναι νότιος."
+ },
+ "magnetic_true": {
+  "en": "Magnetic north is not geographic (true) north; the difference is the variation.",
+  "el": "Ο μαγνητικός βορράς δεν είναι ο γεωγραφικός (αληθής)· η διαφορά είναι η απόκλιση (variation)."
+ },
+ "domains_aligned": {
+  "en": "Aligned domains is the magnetized state; unmagnetized means random.",
+  "el": "Ευθυγραμμισμένες περιοχές είναι η μαγνητισμένη κατάσταση· χωρίς μαγνήτιση είναι τυχαίες."
+ },
+ "domains_absent": {
+  "en": "The domains are always there; magnetizing only lines them up.",
+  "el": "Οι περιοχές υπάρχουν πάντα· η μαγνήτιση απλώς τις ευθυγραμμίζει."
+ },
+ "field_dir": {
+  "en": "By convention, outside the magnet lines run N → S; inside, S → N.",
+  "el": "Κατά σύμβαση, έξω από τον μαγνήτη οι γραμμές πάνε N → S· μέσα, S → N."
+ },
+ "monopole": {
+  "en": "There is no single magnetic pole: every piece has both N and S.",
+  "el": "Μεμονωμένος μαγνητικός πόλος δεν υπάρχει: κάθε κομμάτι έχει και N και S."
+ },
+ "cut_demag": {
+  "en": "Cutting does not demagnetize; each piece is still a magnet.",
+  "el": "Το κόψιμο δεν απομαγνητίζει· κάθε κομμάτι παραμένει μαγνήτης."
+ },
+ "saturation_mixup": {
+  "en": "Saturation is the maximum flux a material can carry, not the loss of magnetism.",
+  "el": "Κορεσμός είναι η μέγιστη ροή που αντέχει ένα υλικό, όχι η απώλεια μαγνητισμού."
+ },
+ "curie_mixup": {
+  "en": "Above the Curie point a ferromagnet stops being ferromagnetic; that is not saturation.",
+  "el": "Πάνω από το σημείο Curie ένα σιδηρομαγνητικό παύει να είναι σιδηρομαγνητικό· αυτό δεν είναι κορεσμός."
+ },
+ "mmf_analogy": {
+  "en": "Magnetic circuit: mmf ↔ emf, flux ↔ current, reluctance ↔ resistance.",
+  "el": "Μαγνητικό κύκλωμα: mmf ↔ ΗΕΔ, ροή ↔ ρεύμα, reluctance ↔ αντίσταση."
+ },
+ "reluctance_inverse": {
+  "en": "Flux follows the path of lowest reluctance: soft iron, not air.",
+  "el": "Η ροή ακολουθεί τον δρόμο μικρότερης μαγνητικής αντίστασης: τον μαλακό σίδηρο, όχι τον αέρα."
+ },
+ "reluctance_ignored": {
+  "en": "A low-reluctance material near a magnet pulls the lines of force through itself.",
+  "el": "Ένα υλικό μικρής μαγνητικής αντίστασης κοντά σε μαγνήτη τραβά τις δυναμικές γραμμές μέσα του."
+ },
+ "gauss_step": {
+  "en": "1 T = 10 000 G: multiply teslas by 10 000.",
+  "el": "1 T = 10 000 G: πολλαπλασίασε τα tesla επί 10 000."
+ },
+ "hammer_dir": {
+  "en": "Hammering magnetizes only along the Earth's field (north–south); across it, it demagnetizes.",
+  "el": "Η σφυρηλάτηση μαγνητίζει μόνο κατά μήκος του πεδίου της Γης (βορράς–νότος)· κάθετα σε αυτό απομαγνητίζει."
+ },
+ "consequent_mixup": {
+  "en": "Consequent poles come from divided-touch stroking with like poles, not from hammering.",
+  "el": "Οι διαδοχικοί πόλοι προκύπτουν από τρίψιμο διπλής επαφής με όμοιους πόλους, όχι από σφυρηλάτηση."
+ },
+ "demag_dc": {
+  "en": "DC magnetizes. Demagnetizing needs AC with decreasing amplitude.",
+  "el": "Το DC μαγνητίζει. Η απομαγνήτιση θέλει AC με μειούμενο πλάτος."
+ },
+ "coil_pole_rule": {
+  "en": "Seen from an end: conventional current clockwise → south pole; anticlockwise → north.",
+  "el": "Από ένα άκρο: συμβατικό ρεύμα δεξιόστροφα → νότιος πόλος· αριστερόστροφα → βόρειος."
+ },
+ "field_inside_only": {
+  "en": "A coil's field comes out of its ends: each end is a pole, like a bar magnet.",
+  "el": "Το πεδίο ενός πηνίου βγαίνει από τα άκρα του: κάθε άκρο είναι πόλος, όπως σε ραβδόμορφο μαγνήτη."
+ },
+ "shield_conductor": {
+  "en": "Copper is not magnetic (μr ≈ 1): it does not guide steady magnetic flux.",
+  "el": "Ο χαλκός δεν είναι μαγνητικός (μr ≈ 1): δεν οδηγεί τη σταθερή μαγνητική ροή."
+ },
+ "shield_insulator": {
+  "en": "There is no magnetic insulator; flux passes through plastic as through air.",
+  "el": "Μαγνητικός μονωτής δεν υπάρχει· η ροή περνά από το πλαστικό όπως από τον αέρα."
+ },
+ "deck_para_nickel": {
+  "en": "Nickel and cobalt are ferromagnetic; slide 21 is wrong on this.",
+  "el": "Το νικέλιο και το κοβάλτιο είναι σιδηρομαγνητικά· το slide 21 κάνει λάθος εδώ."
+ },
+ "retentivity_mixup": {
+  "en": "Soft iron has low retentivity: it loses most of its magnetism quickly.",
+  "el": "Ο μαλακός σίδηρος έχει μικρή κατακράτηση: χάνει γρήγορα το μεγαλύτερο μέρος του μαγνητισμού."
+ },
+ "soft_iron_nonmag": {
+  "en": "Soft iron is very easily magnetized; it just does not keep it.",
+  "el": "Ο μαλακός σίδηρος μαγνητίζεται πολύ εύκολα· απλώς δεν τον κρατά."
  }
 }
