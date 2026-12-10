@@ -452,9 +452,9 @@ window.M3_LESSONS = {
     "el": "Μαγνητισμός και μαγνητικά υλικά"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L16.md",
-   "deep": ""
+   "deep": "deep/L16.md"
   },
   {
    "id": "L17",
