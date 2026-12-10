@@ -291,7 +291,7 @@ window.M3_LESSONS = {
    "topics": [
     "3.06"
    ],
-   "slides": "27–45",
+   "slides": "109–127",
    "unit": "B",
    "title": {
     "en": "Parallel circuits, KCL, internal resistance",
