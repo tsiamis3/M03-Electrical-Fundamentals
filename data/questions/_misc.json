@@ -814,5 +814,201 @@
  "bleeder_forgot": {
   "en": "The source supplies the bleeder current too: add I_B to the load currents.",
   "el": "Η πηγή δίνει και το ρεύμα bleeder: πρόσθεσε το I_B στα ρεύματα των φορτίων."
+ },
+ "pot_rheo_mixup": {
+  "en": "Rheostat: series, 2 terminals, varies the current. Potentiometer: across the source, 3 terminals, varies the voltage.",
+  "el": "Ροοστάτης: σε σειρά, 2 ακροδέκτες, μεταβάλλει το ρεύμα. Ποτενσιόμετρο: στα άκρα της πηγής, 3 ακροδέκτες, μεταβάλλει την τάση."
+ },
+ "bridge_mixup": {
+  "en": "Measuring an unknown resistance (or a sensor's change) is the Wheatstone bridge's job.",
+  "el": "Τη μέτρηση άγνωστης αντίστασης (ή μεταβολής αισθητήρα) την κάνει η γέφυρα Wheatstone."
+ },
+ "wiper_ignored": {
+  "en": "The wiper (terminal 2) is what makes the potentiometer adjustable; the output is taken from it.",
+  "el": "Ο δρομέας (ακροδέκτης 2) κάνει το ποτενσιόμετρο ρυθμιζόμενο· η έξοδος λαμβάνεται από αυτόν."
+ },
+ "divider_wrong_part": {
+  "en": "Use the resistance between the two points where you measure, not the rest of the track.",
+  "el": "Χρησιμοποίησε την αντίσταση ανάμεσα στα δύο σημεία όπου μετράς, όχι το υπόλοιπο της διαδρομής."
+ },
+ "taper_linear": {
+  "en": "Only a linear potentiometer gives half the resistance at half travel.",
+  "el": "Μόνο το γραμμικό ποτενσιόμετρο δίνει μισή αντίσταση στη μισή διαδρομή."
+ },
+ "bridge_equal_r": {
+  "en": "Balance needs equal ratios (R₂/R₁ = Rₓ/R₃), not equal resistances.",
+  "el": "Η ισορροπία θέλει ίσους λόγους (R₂/R₁ = Rₓ/R₃), όχι ίσες αντιστάσεις."
+ },
+ "bridge_full": {
+  "en": "At balance the two midpoints are at the same potential: the meter reads zero.",
+  "el": "Στην ισορροπία τα δύο μεσαία σημεία έχουν το ίδιο δυναμικό: το όργανο δείχνει μηδέν."
+ },
+ "bridge_added": {
+  "en": "The bridge formula is a ratio times a resistance, not a sum.",
+  "el": "Ο τύπος της γέφυρας είναι λόγος επί αντίσταση, όχι άθροισμα."
+ },
+ "ntc_ptc_mixup": {
+  "en": "Negative coefficient (NTC): resistance falls as temperature rises. PTC is the opposite.",
+  "el": "Αρνητικός συντελεστής (NTC): η αντίσταση πέφτει όσο ανεβαίνει η θερμοκρασία. Το PTC είναι το αντίθετο."
+ },
+ "ldr_temperature": {
+  "en": "A photoconductive cell responds to light, not to temperature.",
+  "el": "Το φωτοαγώγιμο στοιχείο αντιδρά στο φως, όχι στη θερμοκρασία."
+ },
+ "vdr_mixup": {
+  "en": "The VDR responds to voltage; the photoconductive cell to light; the thermistor to temperature.",
+  "el": "Η VDR αντιδρά στην τάση· το φωτοαγώγιμο στοιχείο στο φως· το θερμίστορ στη θερμοκρασία."
+ },
+ "vdr_linear": {
+  "en": "A VDR is non-ohmic: its resistance changes with voltage, so its I–V curve is not a straight line.",
+  "el": "Η VDR δεν είναι ωμική: η αντίστασή της αλλάζει με την τάση, άρα η καμπύλη I–V δεν είναι ευθεία."
+ },
+ "zeros_count": {
+  "en": "The third band is the number of zeros (the multiplier), not a digit.",
+  "el": "Η τρίτη ζώνη είναι το πλήθος των μηδενικών (ο πολλαπλασιαστής), όχι ψηφίο."
+ },
+ "third_digit": {
+  "en": "With three or four bands only the first two are digits; and no fourth band means ± 20 %.",
+  "el": "Με τρεις ή τέσσερις ζώνες μόνο οι δύο πρώτες είναι ψηφία· και χωρίς τέταρτη ζώνη η ανοχή είναι ± 20 %."
+ },
+ "gold_silver_mixup": {
+  "en": "Tolerance band: gold ± 5 %, silver ± 10 %.",
+  "el": "Ζώνη ανοχής: χρυσό ± 5 %, ασημί ± 10 %."
+ },
+ "tol_20_default": {
+  "en": "± 20 % applies only when there is no fourth band.",
+  "el": "Το ± 20 % ισχύει μόνο όταν δεν υπάρχει τέταρτη ζώνη."
+ },
+ "tol_as_ohms": {
+  "en": "Tolerance is a percentage of the nominal value, not a number of ohms.",
+  "el": "Η ανοχή είναι ποσοστό της ονομαστικής τιμής, όχι αριθμός ohm."
+ },
+ "gold_mult_ignored": {
+  "en": "A gold third band is a multiplier of 0.1 (silver: 0.01).",
+  "el": "Χρυσή τρίτη ζώνη είναι πολλαπλασιαστής 0,1 (ασημί: 0,01)."
+ },
+ "deck_tera": {
+  "en": "Tera is 10¹². The slide's chart is wrong: 10⁹ is giga.",
+  "el": "Το tera είναι 10¹². Ο πίνακας του slide είναι λάθος: το 10⁹ είναι giga."
+ },
+ "composition_power": {
+  "en": "Carbon composition resistors are small-power parts; large currents need wire-wound.",
+  "el": "Οι αντιστάσεις σύνθεσης άνθρακα είναι μικρής ισχύος· τα μεγάλα ρεύματα θέλουν συρμάτινες."
+ },
+ "film_power": {
+  "en": "Film resistors are for small power with good tolerance; high power needs wire-wound.",
+  "el": "Οι αντιστάσεις υμενίου είναι για μικρή ισχύ με καλή ανοχή· η μεγάλη ισχύς θέλει συρμάτινες."
+ },
+ "stability_mixup": {
+  "en": "Metal and wire-wound designs are the most stable types.",
+  "el": "Οι μεταλλικές και οι συρμάτινες κατασκευές είναι οι πιο σταθερές."
+ },
+ "fail_short": {
+  "en": "An overheated resistor burns out: the circuit opens, it does not short.",
+  "el": "Μια υπερθερμασμένη αντίσταση καίγεται: το κύκλωμα ανοίγει, δεν βραχυκυκλώνει."
+ },
+ "fail_lower": {
+  "en": "Overheating and corrosion make resistance rise, ending in an open circuit.",
+  "el": "Η υπερθέρμανση και η διάβρωση αυξάνουν την αντίσταση, μέχρι να ανοίξει το κύκλωμα."
+ },
+ "watt_volt": {
+  "en": "A joule per coulomb is the volt (energy per charge), not the watt.",
+  "el": "Joule ανά coulomb είναι το volt (ενέργεια ανά φορτίο), όχι το watt."
+ },
+ "watt_amp": {
+  "en": "A coulomb per second is the ampere (charge per time), not the watt.",
+  "el": "Coulomb ανά δευτερόλεπτο είναι το ampere (φορτίο ανά χρόνο), όχι το watt."
+ },
+ "hp_ftlb": {
+  "en": "33 000 ft·lb/min is 1 hp; 1 hp = 746 W.",
+  "el": "33 000 ft·lb/min είναι 1 hp· 1 hp = 746 W."
+ },
+ "time_units": {
+  "en": "Time must be in seconds for joules: multiply minutes by 60.",
+  "el": "Για joule ο χρόνος πρέπει να είναι σε δευτερόλεπτα: πολλαπλασίασε τα λεπτά επί 60."
+ },
+ "energy_divided": {
+  "en": "Energy is power multiplied by time, not divided.",
+  "el": "Η ενέργεια είναι ισχύς επί χρόνο, όχι διά χρόνο."
+ },
+ "p_is_i": {
+  "en": "E / R gives the current. Power is E² / R (or E × I).",
+  "el": "Το E / R δίνει το ρεύμα. Η ισχύς είναι E² / R (ή E × I)."
+ },
+ "power_linear": {
+  "en": "Power goes with the square of current or voltage: × 2 gives × 4, ÷ 2 gives ÷ 4.",
+  "el": "Η ισχύς πάει με το τετράγωνο του ρεύματος ή της τάσης: × 2 δίνει × 4, ÷ 2 δίνει ÷ 4."
+ },
+ "rating_fixed": {
+  "en": "The rated power applies only at the rated voltage.",
+  "el": "Η ονομαστική ισχύς ισχύει μόνο στην ονομαστική τάση."
+ },
+ "full_voltage_series": {
+  "en": "In series each resistor gets only its share of the voltage; use I²R with the series current.",
+  "el": "Σε σειρά κάθε αντίσταση παίρνει μόνο το μερίδιό της από την τάση· χρησιμοποίησε I²R με το ρεύμα της σειράς."
+ },
+ "wrong_resistor": {
+  "en": "Check which resistor the question asks about.",
+  "el": "Έλεγξε για ποια αντίσταση ρωτά η ερώτηση."
+ },
+ "series_parallel_power": {
+  "en": "In series (same I) the larger R takes more power; in parallel (same E) the smaller R does.",
+  "el": "Σε σειρά (ίδιο I) περισσότερη ισχύ παίρνει η μεγαλύτερη R· στα παράλληλα (ίδιο E) η μικρότερη."
+ },
+ "energy_power_mixup": {
+  "en": "Power is a rate (W); stored energy is in joules.",
+  "el": "Η ισχύς είναι ρυθμός (W)· η αποθηκευμένη ενέργεια είναι σε joule."
+ },
+ "size_resistance": {
+  "en": "Physical size relates to the power rating, not to the resistance value.",
+  "el": "Το φυσικό μέγεθος σχετίζεται με την ονομαστική ισχύ, όχι με την τιμή της αντίστασης."
+ },
+ "size_power_inverse": {
+  "en": "More surface area dissipates heat better: bigger means a higher rating.",
+  "el": "Μεγαλύτερη επιφάνεια αποβάλλει καλύτερα τη θερμότητα: μεγαλύτερο σημαίνει μεγαλύτερη ονομαστική ισχύ."
+ },
+ "energy_destroyed": {
+  "en": "Heat is still energy: it is converted, not destroyed.",
+  "el": "Η θερμότητα είναι κι αυτή ενέργεια: μετατρέπεται, δεν καταστρέφεται."
+ },
+ "energy_created": {
+  "en": "Energy is never created; the source converts it from another form.",
+  "el": "Η ενέργεια δεν δημιουργείται ποτέ· η πηγή τη μετατρέπει από άλλη μορφή."
+ },
+ "ke_half": {
+  "en": "Kinetic energy has a factor ½: KE = ½ m v².",
+  "el": "Η κινητική ενέργεια έχει συντελεστή ½: KE = ½ m v²."
+ },
+ "series_parallel_batt": {
+  "en": "Series: voltages add, Ah stays. Parallel: Ah add, voltage stays.",
+  "el": "Σειρά: οι τάσεις προστίθενται, τα Ah μένουν. Παράλληλα: τα Ah προστίθενται, η τάση μένει."
+ },
+ "kvl_partial": {
+  "en": "Subtract all the known drops from the source voltage.",
+  "el": "Αφαίρεσε όλες τις γνωστές πτώσεις από την τάση της πηγής."
+ },
+ "kvl_added": {
+  "en": "The drops add up to the source (KVL): subtract the known ones, don't add them to it.",
+  "el": "Οι πτώσεις αθροίζονται στην τάση της πηγής (KVL): αφαίρεσε τις γνωστές, μην τις προσθέτεις σε αυτή."
+ },
+ "hp_half": {
+  "en": "Check the horsepower: ½ hp is 373 W, not 746 W.",
+  "el": "Έλεγξε τους ίππους: ½ hp είναι 373 W, όχι 746 W."
+ },
+ "ion_element": {
+  "en": "The element is set by the number of protons, not electrons.",
+  "el": "Το στοιχείο καθορίζεται από τον αριθμό των πρωτονίων, όχι των ηλεκτρονίων."
+ },
+ "coul_direct": {
+  "en": "Force falls as distance grows: F ∝ 1/d².",
+  "el": "Η δύναμη μειώνεται όσο μεγαλώνει η απόσταση: F ∝ 1/d²."
+ },
+ "piezo_mixup": {
+  "en": "Pressure → piezoelectric. Heat → thermocouple.",
+  "el": "Πίεση → πιεζοηλεκτρικό. Θερμότητα → θερμοζεύγος."
+ },
+ "pv_mixup": {
+  "en": "Light → photovoltaic cell. Heat → thermocouple.",
+  "el": "Φως → φωτοβολταϊκό στοιχείο. Θερμότητα → θερμοζεύγος."
  }
 }

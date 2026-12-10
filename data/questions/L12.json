@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L12-cells",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "Four 1.5 V cells are connected in series, all the same way round. The total voltage is:",
+   "el": "Τέσσερα στοιχεία 1,5 V συνδέονται σε σειρά, όλα με την ίδια φορά. Η ολική τάση είναι:"
+  },
+  "o": [
+   {
+    "en": "1.5 V",
+    "el": "1,5 V"
+   },
+   {
+    "en": "6 V",
+    "el": "6 V"
+   },
+   {
+    "en": "0.375 V",
+    "el": "0,375 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "series_parallel_batt",
+   null,
+   "divided"
+  ],
+  "x": {
+   "en": "In series the voltages add: 4 × 1.5 = 6 V. (In parallel it would stay 1.5 V.)",
+   "el": "Σε σειρά οι τάσεις προστίθενται: 4 × 1,5 = 6 V. (Παράλληλα θα έμενε 1,5 V.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-ah",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 40 Ah battery feeds a steady 8 A load. Ideally it lasts:",
+   "el": "Μπαταρία 40 Ah τροφοδοτεί σταθερό φορτίο 8 A. Ιδανικά διαρκεί:"
+  },
+  "o": [
+   {
+    "en": "320 h",
+    "el": "320 h"
+   },
+   {
+    "en": "0.2 h",
+    "el": "0,2 h"
+   },
+   {
+    "en": "5 h",
+    "el": "5 h"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "multiplied",
+   "inverted",
+   null
+  ],
+  "x": {
+   "en": "Time = capacity / current = 40 / 8 = 5 h.",
+   "el": "Χρόνος = χωρητικότητα / ρεύμα = 40 / 8 = 5 h."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-terminal",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A battery has EMF 24 V and internal resistance 0.05 Ω. It supplies 40 A. The terminal voltage is:",
+   "el": "Μπαταρία έχει ΗΕΔ 24 V και εσωτερική αντίσταση 0,05 Ω. Δίνει 40 A. Η τάση στους ακροδέκτες είναι:"
+  },
+  "o": [
+   {
+    "en": "22 V",
+    "el": "22 V"
+   },
+   {
+    "en": "26 V",
+    "el": "26 V"
+   },
+   {
+    "en": "24 V",
+    "el": "24 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "rint_direction",
+   "rint_ignored"
+  ],
+  "x": {
+   "en": "V = EMF − I r = 24 − 40 × 0.05 = 22 V.",
+   "el": "V = ΗΕΔ − I r = 24 − 40 × 0,05 = 22 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-kvl",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 28 V series circuit has three resistors. Two of them drop 6 V and 9 V. The third drops:",
+   "el": "Κύκλωμα σειράς 28 V έχει τρεις αντιστάσεις. Στις δύο πέφτουν 6 V και 9 V. Στην τρίτη πέφτουν:"
+  },
+  "o": [
+   {
+    "en": "13 V",
+    "el": "13 V"
+   },
+   {
+    "en": "15 V",
+    "el": "15 V"
+   },
+   {
+    "en": "43 V",
+    "el": "43 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "kvl_partial",
+   "kvl_added"
+  ],
+  "x": {
+   "en": "KVL: 28 − 6 − 9 = 13 V.",
+   "el": "KVL: 28 − 6 − 9 = 13 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-divider",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "3 kΩ and 4 kΩ are in series across 28 V. The voltage across the 4 kΩ is:",
+   "el": "3 kΩ και 4 kΩ είναι σε σειρά σε 28 V. Η τάση στα 4 kΩ είναι:"
+  },
+  "o": [
+   {
+    "en": "12 V",
+    "el": "12 V"
+   },
+   {
+    "en": "16 V",
+    "el": "16 V"
+   },
+   {
+    "en": "28 V",
+    "el": "28 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divider_wrong_part",
+   null,
+   "full_voltage_series"
+  ],
+  "x": {
+   "en": "E_x = 28 × 4 / 7 = 16 V (the 3 kΩ takes the other 12 V).",
+   "el": "E_x = 28 × 4 / 7 = 16 V (τα άλλα 12 V πέφτουν στα 3 kΩ)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-par3",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "6 Ω, 12 Ω and 12 Ω are connected in parallel. The total resistance is:",
+   "el": "6 Ω, 12 Ω και 12 Ω συνδέονται παράλληλα. Η ολική αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "30 Ω",
+    "el": "30 Ω"
+   },
+   {
+    "en": "3 Ω",
+    "el": "3 Ω"
+   },
+   {
+    "en": "10 Ω",
+    "el": "10 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "par_add_series",
+   null,
+   "par_average"
+  ],
+  "x": {
+   "en": "1/R_T = 1/6 + 1/12 + 1/12 = 4/12, R_T = 3 Ω: smaller than the smallest branch.",
+   "el": "1/R_T = 1/6 + 1/12 + 1/12 = 4/12, R_T = 3 Ω: μικρότερη από τον μικρότερο κλάδο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-cdiv",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "3 A enters 10 Ω in parallel with 15 Ω. The current in the 10 Ω branch is:",
+   "el": "3 A μπαίνουν σε 10 Ω παράλληλα με 15 Ω. Το ρεύμα στον κλάδο των 10 Ω είναι:"
+  },
+  "o": [
+   {
+    "en": "1.2 A",
+    "el": "1,2 A"
+   },
+   {
+    "en": "1.5 A",
+    "el": "1,5 A"
+   },
+   {
+    "en": "1.8 A",
+    "el": "1,8 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "cdiv_direct",
+   "cdiv_same",
+   null
+  ],
+  "x": {
+   "en": "R_T = 150 / 25 = 6 Ω; I₁₀ = (6 / 10) × 3 = 1.8 A. The smaller resistor takes the larger current.",
+   "el": "R_T = 150 / 25 = 6 Ω· I₁₀ = (6 / 10) × 3 = 1,8 A. Η μικρότερη αντίσταση παίρνει το μεγαλύτερο ρεύμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-combined-i",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A battery (EMF 28 V, r = 0.4 Ω) feeds R₁ = 1.6 Ω in series with 6 Ω ∥ 3 Ω. The battery current is:",
+   "el": "Μπαταρία (ΗΕΔ 28 V, r = 0,4 Ω) τροφοδοτεί R₁ = 1,6 Ω σε σειρά με 6 Ω ∥ 3 Ω. Το ρεύμα της μπαταρίας είναι:"
+  },
+  "o": [
+   {
+    "en": "7 A",
+    "el": "7 A"
+   },
+   {
+    "en": "2.5 A",
+    "el": "2,5 A"
+   },
+   {
+    "en": "8.75 A",
+    "el": "8,75 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "par_as_series",
+   "rint_ignored"
+  ],
+  "x": {
+   "en": "6 ∥ 3 = 2 Ω; R_T = 0.4 + 1.6 + 2 = 4 Ω; I = 28 / 4 = 7 A.",
+   "el": "6 ∥ 3 = 2 Ω· R_T = 0,4 + 1,6 + 2 = 4 Ω· I = 28 / 4 = 7 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-combined-p",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "In the same circuit (7 A from the battery, 6 Ω ∥ 3 Ω = 2 Ω), the power in the 3 Ω resistor is:",
+   "el": "Στο ίδιο κύκλωμα (7 A από τη μπαταρία, 6 Ω ∥ 3 Ω = 2 Ω), η ισχύς στην αντίσταση των 3 Ω είναι:"
+  },
+  "o": [
+   {
+    "en": "147 W",
+    "el": "147 W"
+   },
+   {
+    "en": "65.3 W",
+    "el": "65,3 W"
+   },
+   {
+    "en": "261 W",
+    "el": "261 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "kcl_partial",
+   null,
+   "full_voltage_series"
+  ],
+  "x": {
+   "en": "Voltage across the pair = 7 × 2 = 14 V; P = 14² / 3 = 65.3 W. Not all 7 A flows in the 3 Ω.",
+   "el": "Τάση στο ζεύγος = 7 × 2 = 14 V· P = 14² / 3 = 65,3 W. Δεν περνούν και τα 7 A από τα 3 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-wire-scale",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "100 m of a wire has 0.5 Ω. 250 m of the same material with twice the cross-section has:",
+   "el": "100 m ενός σύρματος έχουν 0,5 Ω. 250 m από το ίδιο υλικό με διπλάσια διατομή έχουν:"
+  },
+  "o": [
+   {
+    "en": "2.5 Ω",
+    "el": "2,5 Ω"
+   },
+   {
+    "en": "0.625 Ω",
+    "el": "0,625 Ω"
+   },
+   {
+    "en": "0.3125 Ω",
+    "el": "0,3125 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "area_direct",
+   null,
+   "area_squared"
+  ],
+  "x": {
+   "en": "R₂ = 0.5 × (250 / 100) × (1 / 2) = 0.625 Ω.",
+   "el": "R₂ = 0,5 × (250 / 100) × (1 / 2) = 0,625 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-temp",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A copper coil has 10 Ω at 0 °C (α = 0.004 27 /°C). At 50 °C it has:",
+   "el": "Χάλκινο πηνίο έχει 10 Ω στους 0 °C (α = 0,004 27 /°C). Στους 50 °C έχει:"
+  },
+  "o": [
+   {
+    "en": "12.1 Ω",
+    "el": "12,1 Ω"
+   },
+   {
+    "en": "10.04 Ω",
+    "el": "10,04 Ω"
+   },
+   {
+    "en": "7.9 Ω",
+    "el": "7,9 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "alpha_once",
+   "alpha_sign"
+  ],
+  "x": {
+   "en": "Increase = 10 × 0.004 27 × 50 = 2.135 Ω → 12.135 Ω.",
+   "el": "Αύξηση = 10 × 0,004 27 × 50 = 2,135 Ω → 12,135 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-imperial",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "imperial",
+  "q": {
+   "en": "A copper conductor (ρ = 10.4 Ω·cmil/ft) is 200 ft long with 1 040 cmil cross-section. Its resistance is:",
+   "el": "Χάλκινος αγωγός (ρ = 10,4 Ω·cmil/ft) έχει μήκος 200 ft και διατομή 1 040 cmil. Η αντίστασή του είναι:"
+  },
+  "o": [
+   {
+    "en": "2.0 Ω",
+    "el": "2,0 Ω"
+   },
+   {
+    "en": "0.5 Ω",
+    "el": "0,5 Ω"
+   },
+   {
+    "en": "20 Ω",
+    "el": "20 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "unit_step"
+  ],
+  "x": {
+   "en": "R = ρL / A = 10.4 × 200 / 1 040 = 2.0 Ω.",
+   "el": "R = ρL / A = 10,4 × 200 / 1 040 = 2,0 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-colour-i",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A yellow, violet, red, gold resistor is across 9.4 V. The current is:",
+   "el": "Αντίσταση κίτρινη, μωβ, κόκκινη, χρυσή είναι σε 9,4 V. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "2 mA",
+    "el": "2 mA"
+   },
+   {
+    "en": "20 mA",
+    "el": "20 mA"
+   },
+   {
+    "en": "0.2 A",
+    "el": "0,2 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "zeros_count",
+   "zeros_count"
+  ],
+  "x": {
+   "en": "Yellow 4, violet 7, red = 2 zeros: 4 700 Ω. I = 9.4 / 4 700 = 0.002 A = 2 mA.",
+   "el": "Κίτρινο 4, μωβ 7, κόκκινο = 2 μηδενικά: 4 700 Ω. I = 9,4 / 4 700 = 0,002 A = 2 mA."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-bridge",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A Wheatstone bridge balances with R₁ = 250 Ω, R₂ = 500 Ω and R₃ = 1 000 Ω. Rₓ = (R₂/R₁) × R₃ is:",
+   "el": "Γέφυρα Wheatstone ισορροπεί με R₁ = 250 Ω, R₂ = 500 Ω και R₃ = 1 000 Ω. Η Rₓ = (R₂/R₁) × R₃ είναι:"
+  },
+  "o": [
+   {
+    "en": "500 Ω",
+    "el": "500 Ω"
+   },
+   {
+    "en": "2 000 Ω",
+    "el": "2 000 Ω"
+   },
+   {
+    "en": "1 750 Ω",
+    "el": "1 750 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "inverted",
+   null,
+   "bridge_added"
+  ],
+  "x": {
+   "en": "Rₓ = (500 / 250) × 1 000 = 2 000 Ω.",
+   "el": "Rₓ = (500 / 250) × 1 000 = 2 000 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-lamp-energy",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 28 V lamp draws 0.5 A for 2 hours. The energy it uses is:",
+   "el": "Λάμπα 28 V τραβά 0,5 A για 2 ώρες. Η ενέργεια που καταναλώνει είναι:"
+  },
+  "o": [
+   {
+    "en": "28 J",
+    "el": "28 J"
+   },
+   {
+    "en": "100 800 J",
+    "el": "100 800 J"
+   },
+   {
+    "en": "14 W",
+    "el": "14 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "time_units",
+   null,
+   "energy_power_mixup"
+  ],
+  "x": {
+   "en": "P = 28 × 0.5 = 14 W; W = 14 × 7 200 s = 100 800 J. 14 W is the power, not the energy.",
+   "el": "P = 28 × 0,5 = 14 W· W = 14 × 7 200 s = 100 800 J. Τα 14 W είναι η ισχύς, όχι η ενέργεια."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-rating-i",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A 100 Ω resistor is rated at 0.25 W. The largest current it can carry safely is:",
+   "el": "Αντίσταση 100 Ω έχει ονομαστική ισχύ 0,25 W. Το μεγαλύτερο ρεύμα που αντέχει με ασφάλεια είναι:"
+  },
+  "o": [
+   {
+    "en": "2.5 mA",
+    "el": "2,5 mA"
+   },
+   {
+    "en": "50 mA",
+    "el": "50 mA"
+   },
+   {
+    "en": "25 A",
+    "el": "25 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "no_sqrt",
+   null,
+   "multiplied"
+  ],
+  "x": {
+   "en": "P = I²R → I = √(P / R) = √(0.0025) = 0.05 A = 50 mA.",
+   "el": "P = I²R → I = √(P / R) = √(0,0025) = 0,05 A = 50 mA."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-series-p",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "2 Ω and 4 Ω are in series across 12 V. The power in the 4 Ω is:",
+   "el": "2 Ω και 4 Ω είναι σε σειρά σε 12 V. Η ισχύς στα 4 Ω είναι:"
+  },
+  "o": [
+   {
+    "en": "16 W",
+    "el": "16 W"
+   },
+   {
+    "en": "36 W",
+    "el": "36 W"
+   },
+   {
+    "en": "8 W",
+    "el": "8 W"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "full_voltage_series",
+   "wrong_resistor"
+  ],
+  "x": {
+   "en": "I = 12 / 6 = 2 A; P = 2² × 4 = 16 W.",
+   "el": "I = 12 / 6 = 2 A· P = 2² × 4 = 16 W."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-heater-i",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 112 W heater runs on 28 V. Its current is:",
+   "el": "Θερμαντήρας 112 W λειτουργεί στα 28 V. Το ρεύμα του είναι:"
+  },
+  "o": [
+   {
+    "en": "4 A",
+    "el": "4 A"
+   },
+   {
+    "en": "0.25 A",
+    "el": "0,25 A"
+   },
+   {
+    "en": "3 136 A",
+    "el": "3 136 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "multiplied"
+  ],
+  "x": {
+   "en": "I = P / E = 112 / 28 = 4 A.",
+   "el": "I = P / E = 112 / 28 = 4 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-hp-i",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 3,
+  "units": "imperial",
+  "q": {
+   "en": "A ½ hp motor runs on 28 V. Assuming no losses, the current it draws is about:",
+   "el": "Κινητήρας ½ hp λειτουργεί στα 28 V. Χωρίς απώλειες, το ρεύμα που τραβά είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "26.6 A",
+    "el": "26,6 A"
+   },
+   {
+    "en": "13.3 A",
+    "el": "13,3 A"
+   },
+   {
+    "en": "0.018 A",
+    "el": "0,018 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "hp_half",
+   null,
+   "hp_ftlb"
+  ],
+  "x": {
+   "en": "½ hp = 373 W; I = 373 / 28 ≈ 13.3 A.",
+   "el": "½ hp = 373 W· I = 373 / 28 ≈ 13,3 A."
+  },
+  "status": "new"
+ }
+]

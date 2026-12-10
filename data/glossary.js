@@ -45,7 +45,10 @@ window.M3_GLOSSARY = {
      "L05",
      "L06",
      "L07",
-     "L08"
+     "L08",
+     "L10",
+     "L11",
+     "L12"
     ],
     "deep": [
      "L07",
@@ -76,7 +79,10 @@ window.M3_GLOSSARY = {
      "L05",
      "L06",
      "L07",
-     "L08"
+     "L08",
+     "L10",
+     "L12",
+     "L13"
     ],
     "deep": [
      "L03",
@@ -85,6 +91,7 @@ window.M3_GLOSSARY = {
      "L06",
      "L07",
      "L08",
+     "L11",
      "em-vectors",
      "maxwell"
     ]
@@ -98,7 +105,8 @@ window.M3_GLOSSARY = {
    "info": "The work per coulomb to move charge between two points, in volts: the voltage drop across a component (lesson 3).",
    "seen": {
     "lessons": [
-     "L03"
+     "L03",
+     "L13"
     ],
     "deep": []
    }
@@ -113,7 +121,8 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L01",
      "L03",
-     "L09"
+     "L09",
+     "L13"
     ],
     "deep": [
      "L03"
@@ -129,7 +138,9 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L07",
-     "L08"
+     "L08",
+     "L12",
+     "L13"
     ],
     "deep": [
      "L07"
@@ -144,7 +155,9 @@ window.M3_GLOSSARY = {
    "info": "The current flowing into a junction equals the current flowing out (lesson 8).",
    "seen": {
     "lessons": [
-     "L08"
+     "L08",
+     "L12",
+     "L13"
     ],
     "deep": [
      "L08",
@@ -159,9 +172,57 @@ window.M3_GLOSSARY = {
    "el": "Αρνητικός θερμοκρασιακός συντελεστής",
    "info": "Resistance falls as temperature rises. NTC thermistors are used as temperature sensors.",
    "seen": {
-    "lessons": [],
+    "lessons": [
+     "L10",
+     "L13"
+    ],
     "deep": [
-     "L02"
+     "L02",
+     "L10"
+    ]
+   }
+  },
+  {
+   "key": "PTC",
+   "cat": "Electrical basics",
+   "full": "Positive temperature coefficient",
+   "el": "Θετικός θερμοκρασιακός συντελεστής",
+   "info": "Resistance rises as temperature rises, as in pure metals and lamp filaments (lessons 9–10).",
+   "seen": {
+    "lessons": [
+     "L10",
+     "L13"
+    ],
+    "deep": [
+     "L11"
+    ]
+   }
+  },
+  {
+   "key": "LDR",
+   "cat": "Electrical basics",
+   "full": "Light-dependent resistor (photoconductive cell)",
+   "el": "Φωτοαντίσταση (φωτοαγώγιμο στοιχείο)",
+   "info": "Its resistance falls as the light on it gets stronger (lesson 10).",
+   "seen": {
+    "lessons": [
+     "L10"
+    ],
+    "deep": []
+   }
+  },
+  {
+   "key": "VDR",
+   "cat": "Electrical basics",
+   "full": "Voltage-dependent resistor (varistor)",
+   "el": "Αντίσταση εξαρτώμενη από την τάση (βαρίστορ)",
+   "info": "Non-ohmic: its resistance falls sharply above a threshold voltage; used against voltage spikes (lesson 10).",
+   "seen": {
+    "lessons": [
+     "L10"
+    ],
+    "deep": [
+     "L10"
     ]
    }
   },
@@ -186,11 +247,28 @@ window.M3_GLOSSARY = {
    "info": "Wire size number: the smaller the number, the thicker the wire. 3 gauges smaller ≈ twice the area (lesson 9).",
    "seen": {
     "lessons": [
-     "L09"
+     "L09",
+     "L13"
     ],
     "deep": [
-     "L09"
+     "L09",
+     "L11"
     ]
+   }
+  },
+  {
+   "key": "hp",
+   "cat": "Electrical basics",
+   "full": "Horsepower",
+   "el": "Ίππος (ιπποδύναμη)",
+   "info": "Imperial unit of power: 1 hp = 33 000 ft·lb/min = 746 W (lesson 11).",
+   "seen": {
+    "lessons": [
+     "L11",
+     "L12",
+     "L13"
+    ],
+    "deep": []
    }
   },
   {
@@ -243,7 +321,8 @@ window.M3_GLOSSARY = {
    "info": "A lead-acid battery with the electrolyte held in a gel or glass mat and a pressure valve: no topping up, no spills (lesson 6).",
    "seen": {
     "lessons": [
-     "L06"
+     "L06",
+     "L13"
     ],
     "deep": [
      "L06"
@@ -260,7 +339,8 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L04",
      "L05",
-     "L06"
+     "L06",
+     "L13"
     ],
     "deep": [
      "L05",
@@ -277,7 +357,8 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L05",
-     "L06"
+     "L06",
+     "L13"
     ],
     "deep": [
      "L06"
@@ -294,7 +375,8 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L04",
      "L05",
-     "L06"
+     "L06",
+     "L13"
     ],
     "deep": [
      "L05",
@@ -678,7 +760,11 @@ window.M3_GLOSSARY = {
    "el": "Οργανισμός Ασφάλειας της Αεροπορίας της ΕΕ",
    "info": "The EU aviation authority. Part-66 (this course) sets the licence of maintenance engineers.",
    "seen": {
-    "lessons": [],
+    "lessons": [
+     "L10",
+     "L11",
+     "L13"
+    ],
     "deep": []
    }
   },
@@ -827,6 +913,19 @@ window.M3_GLOSSARY = {
    }
   },
   {
+   "key": "IEC",
+   "cat": "Standards and organisations",
+   "full": "International Electrotechnical Commission",
+   "el": "Διεθνής Ηλεκτροτεχνική Επιτροπή",
+   "info": "Publishes electrical standards, e.g. IEC 60063 for the E12/E24 preferred resistor values.",
+   "seen": {
+    "lessons": [],
+    "deep": [
+     "L10"
+    ]
+   }
+  },
+  {
    "key": "ASNT",
    "cat": "Standards and organisations",
    "full": "American Society for Nondestructive Testing",
@@ -936,7 +1035,9 @@ window.M3_GLOSSARY = {
      "L06",
      "L07",
      "L08",
-     "L09"
+     "L09",
+     "L10",
+     "L11"
     ],
     "deep": []
    }
