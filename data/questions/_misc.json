@@ -1010,5 +1010,89 @@
  "pv_mixup": {
   "en": "Light → photovoltaic cell. Heat → thermocouple.",
   "el": "Φως → φωτοβολταϊκό στοιχείο. Θερμότητα → θερμοζεύγος."
+ },
+ "cap_full_current": {
+  "en": "When fully charged the current is zero: the capacitor voltage equals the source.",
+  "el": "Όταν φορτιστεί πλήρως το ρεύμα είναι μηδέν: η τάση του πυκνωτή ισούται με της πηγής."
+ },
+ "tau_peak": {
+  "en": "The current is largest at the very start, not after one time constant.",
+  "el": "Το ρεύμα είναι μέγιστο στην αρχή, όχι μετά από μία σταθερά χρόνου."
+ },
+ "cap_passes_dc": {
+  "en": "A capacitor passes current only while charging; steady DC is blocked.",
+  "el": "Ο πυκνωτής περνά ρεύμα μόνο όσο φορτίζεται· το σταθερό DC μπλοκάρεται."
+ },
+ "cap_short": {
+  "en": "A good capacitor is an open circuit to steady DC; a short means a broken-down dielectric.",
+  "el": "Ένας καλός πυκνωτής είναι ανοιχτό κύκλωμα για σταθερό DC· βραχυκύκλωμα σημαίνει διασπασμένο διηλεκτρικό."
+ },
+ "micro_kilo": {
+  "en": "Convert first: 1 kΩ = 10³ Ω, 1 μF = 10⁻⁶ F.",
+  "el": "Μετάτρεψε πρώτα: 1 kΩ = 10³ Ω, 1 μF = 10⁻⁶ F."
+ },
+ "tau_half": {
+  "en": "One time constant gives 63 %, not 50 %.",
+  "el": "Μία σταθερά χρόνου δίνει 63 %, όχι 50 %."
+ },
+ "tau_five": {
+  "en": "Full charge (≈ 99 %) takes about 5 τ; 1 τ gives only 63 %.",
+  "el": "Η πλήρης φόρτιση (≈ 99 %) θέλει περίπου 5 τ· το 1 τ δίνει μόνο 63 %."
+ },
+ "tau_divided": {
+  "en": "Full charge is 5 × τ, not τ / 5.",
+  "el": "Η πλήρης φόρτιση είναι 5 × τ, όχι τ / 5."
+ },
+ "coulomb_electrons": {
+  "en": "6.24 × 10¹⁸ is the number of electrons in 1 C; 1 F is 1 C per volt.",
+  "el": "Το 6,24 × 10¹⁸ είναι ο αριθμός ηλεκτρονίων σε 1 C· το 1 F είναι 1 C ανά volt."
+ },
+ "cap_inverse_area": {
+  "en": "Capacitance grows with plate area: more area, more charge.",
+  "el": "Η χωρητικότητα μεγαλώνει με την επιφάνεια: περισσότερη επιφάνεια, περισσότερο φορτίο."
+ },
+ "cap_distance": {
+  "en": "Capacitance falls as the plates (or the 'plates' of a varactor) get further apart.",
+  "el": "Η χωρητικότητα μειώνεται όσο απομακρύνονται οι οπλισμοί (ή οι «οπλισμοί» ενός varactor)."
+ },
+ "permittivity_inverse": {
+  "en": "A higher relative permittivity gives more capacitance, not less.",
+  "el": "Μεγαλύτερη σχετική διηλεκτρική σταθερά δίνει περισσότερη χωρητικότητα, όχι λιγότερη."
+ },
+ "permittivity_ignored": {
+  "en": "The dielectric material matters: C is proportional to its relative permittivity.",
+  "el": "Το υλικό του διηλεκτρικού μετράει: η C είναι ανάλογη της σχετικής διηλεκτρικής σταθεράς."
+ },
+ "rms_is_peak": {
+  "en": "On AC the capacitor sees the peak: 1.414 × RMS.",
+  "el": "Στο AC ο πυκνωτής βλέπει την κορυφή: 1,414 × RMS."
+ },
+ "peak_divided": {
+  "en": "Peak is larger than RMS: multiply by 1.414, don't divide.",
+  "el": "Η κορυφή είναι μεγαλύτερη από την RMS: πολλαπλασίασε επί 1,414, μη διαιρείς."
+ },
+ "fail_open_cap": {
+  "en": "A broken-down dielectric conducts: the capacitor becomes a short, not an open circuit.",
+  "el": "Ένα διασπασμένο διηλεκτρικό άγει: ο πυκνωτής γίνεται βραχυκύκλωμα, όχι ανοιχτό κύκλωμα."
+ },
+ "cap_breakdown_c": {
+  "en": "Breakdown destroys the dielectric; it does not raise the capacitance.",
+  "el": "Η διάσπαση καταστρέφει το διηλεκτρικό· δεν αυξάνει τη χωρητικότητα."
+ },
+ "polarized_mixup": {
+  "en": "Mica and ceramic capacitors are not polarized; electrolytic and tantalum ones are.",
+  "el": "Οι πυκνωτές μίκας και οι κεραμικοί δεν είναι πολωμένοι· οι ηλεκτρολυτικοί και οι τανταλίου είναι."
+ },
+ "electrolyte_role": {
+  "en": "The electrolyte is the negative electrode (a conductor); the thin oxide is the dielectric.",
+  "el": "Ο ηλεκτρολύτης είναι το αρνητικό ηλεκτρόδιο (αγωγός)· το λεπτό οξείδιο είναι το διηλεκτρικό."
+ },
+ "cap_no_dielectric": {
+  "en": "Every capacitor has a dielectric; in an electrolytic it is the oxide film.",
+  "el": "Κάθε πυκνωτής έχει διηλεκτρικό· στον ηλεκτρολυτικό είναι το φιλμ οξειδίου."
+ },
+ "marking_decimal": {
+  "en": "The letter replaces the decimal point: 4n7 = 4.7 nF, 47n = 47 nF.",
+  "el": "Το γράμμα παίρνει τη θέση της υποδιαστολής: 4n7 = 4,7 nF, 47n = 47 nF."
  }
 }
