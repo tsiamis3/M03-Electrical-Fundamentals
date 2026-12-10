@@ -1266,5 +1266,117 @@
  "soft_iron_nonmag": {
   "en": "Soft iron is very easily magnetized; it just does not keep it.",
   "el": "Ο μαλακός σίδηρος μαγνητίζεται πολύ εύκολα· απλώς δεν τον κρατά."
+ },
+ "faraday_oersted": {
+  "en": "A moving magnet making a current is induction (Faraday, 1831); Oersted found the opposite.",
+  "el": "Ο κινούμενος μαγνήτης που δίνει ρεύμα είναι η επαγωγή (Faraday, 1831)· ο Oersted βρήκε το αντίστροφο."
+ },
+ "copper_magnetic": {
+  "en": "Copper is not magnetic; the field comes from the moving charges.",
+  "el": "Ο χαλκός δεν είναι μαγνητικός· το πεδίο έρχεται από τα κινούμενα φορτία."
+ },
+ "field_parallel": {
+  "en": "The field circles the wire; it does not run along it.",
+  "el": "Το πεδίο κάνει κύκλους γύρω από τον αγωγό· δεν τρέχει κατά μήκος του."
+ },
+ "field_radial": {
+  "en": "Radial lines describe the electric field of a charge; the magnetic field of a wire is circular.",
+  "el": "Ακτινικές γραμμές έχει το ηλεκτρικό πεδίο ενός φορτίου· το μαγνητικό πεδίο ενός αγωγού είναι κυκλικό."
+ },
+ "field_vanish": {
+  "en": "The field disappears only when the current stops; reversing it reverses the field.",
+  "el": "Το πεδίο χάνεται μόνο αν σταματήσει το ρεύμα· η αντιστροφή αντιστρέφει το πεδίο."
+ },
+ "field_same": {
+  "en": "The direction of the field follows the direction of the current.",
+  "el": "Η φορά του πεδίου ακολουθεί τη φορά του ρεύματος."
+ },
+ "hand_rule_mix": {
+  "en": "Left hand goes with electron flow; right hand with conventional current.",
+  "el": "Το αριστερό χέρι πάει με τη ροή ηλεκτρονίων· το δεξί με το συμβατικό ρεύμα."
+ },
+ "thumb_field": {
+  "en": "For a straight wire the thumb is the current; the curled fingers are the field.",
+  "el": "Για ευθύγραμμο αγωγό ο αντίχειρας είναι το ρεύμα· τα λυγισμένα δάχτυλα είναι το πεδίο."
+ },
+ "dot_cross": {
+  "en": "Dot: arrow point coming towards you. Cross: arrow tail going away.",
+  "el": "Τελεία: μύτη βέλους προς εσένα. ×: ουρά βέλους που απομακρύνεται."
+ },
+ "field_outside": {
+  "en": "Outside a coil the lines spread out; they are densest inside.",
+  "el": "Έξω από το πηνίο οι γραμμές απλώνονται· είναι πυκνότερες μέσα."
+ },
+ "field_between": {
+  "en": "Lines that leak between the turns are lost flux; most goes through the centre.",
+  "el": "Οι γραμμές που ξεφεύγουν ανάμεσα στις σπείρες είναι χαμένη ροή· η περισσότερη περνά από το κέντρο."
+ },
+ "turns_inverse": {
+  "en": "More turns (and more current) give a stronger field, not fewer.",
+  "el": "Περισσότερες σπείρες (και περισσότερο ρεύμα) δίνουν ισχυρότερο πεδίο, όχι λιγότερες."
+ },
+ "core_air": {
+  "en": "Soft iron has a far higher permeability than air: it strengthens the electromagnet.",
+  "el": "Ο μαλακός σίδηρος έχει πολύ μεγαλύτερη διαπερατότητα από τον αέρα: ενισχύει τον ηλεκτρομαγνήτη."
+ },
+ "solenoid_push": {
+  "en": "Soft iron is always attracted towards the strongest field: into the coil.",
+  "el": "Ο μαλακός σίδηρος έλκεται πάντα προς το ισχυρότερο πεδίο: μέσα στο πηνίο."
+ },
+ "solenoid_still": {
+  "en": "The plunger moves: that is how a solenoid closes contacts or opens valves.",
+  "el": "Το έμβολο κινείται: έτσι το solenoid κλείνει επαφές ή ανοίγει βαλβίδες."
+ },
+ "added": {
+  "en": "Ampere-turns are current × turns, not current + turns.",
+  "el": "Τα αμπερελίγματα είναι ρεύμα × σπείρες, όχι ρεύμα + σπείρες."
+ },
+ "gilbert_dir": {
+  "en": "At → gilberts: × 1.26. Gilberts → At: × 0.796.",
+  "el": "At → gilbert: × 1,26. Gilbert → At: × 0,796."
+ },
+ "deck_tesla": {
+  "en": "The tesla is N/(A·m); 'N·m/A' on slide 37 is a mistake.",
+  "el": "Το tesla είναι N/(A·m)· το «N·m/A» του slide 37 είναι λάθος."
+ },
+ "h_b_mixup": {
+  "en": "A/m is the unit of field strength H; flux density B is in tesla.",
+  "el": "Το A/m είναι μονάδα της έντασης πεδίου H· η μαγνητική επαγωγή B είναι σε tesla."
+ },
+ "eps_mu_mixup": {
+  "en": "8.85 × 10⁻¹² F/m is ε₀ (electric). μ₀ ≈ 1.257 × 10⁻⁶ H/m (magnetic).",
+  "el": "Το 8,85 × 10⁻¹² F/m είναι η ε₀ (ηλεκτρική). μ₀ ≈ 1,257 × 10⁻⁶ H/m (μαγνητική)."
+ },
+ "mu_relative": {
+  "en": "1 is the relative permeability of a vacuum; the absolute value is μ₀ ≈ 1.257 × 10⁻⁶ H/m.",
+  "el": "Το 1 είναι η σχετική διαπερατότητα του κενού· η απόλυτη τιμή είναι μ₀ ≈ 1,257 × 10⁻⁶ H/m."
+ },
+ "coercive_retentive": {
+  "en": "Retentivity: flux left at H = 0. Coercive force: reverse H needed to make B = 0.",
+  "el": "Κατακράτηση: ροή που μένει για H = 0. Συνεκτική δύναμη: αντίστροφο H για να γίνει B = 0."
+ },
+ "hard_soft_mixup": {
+  "en": "A wide (hard) loop suits permanent magnets; AC cores need a narrow (soft) loop.",
+  "el": "Φαρδύς (σκληρός) βρόχος ταιριάζει σε μόνιμους μαγνήτες· οι πυρήνες AC θέλουν στενό (μαλακό) βρόχο."
+ },
+ "hysteresis_ac": {
+  "en": "On AC the loop is traced every cycle, so its area (loss) matters most.",
+  "el": "Στο AC ο βρόχος διαγράφεται σε κάθε κύκλο, άρα το εμβαδόν του (απώλεια) μετράει πολύ."
+ },
+ "lamination_flux": {
+  "en": "Laminations do not raise B; they cut eddy-current paths.",
+  "el": "Τα ελάσματα δεν αυξάνουν το B· κόβουν τους δρόμους των δινορρευμάτων."
+ },
+ "lamination_weight": {
+  "en": "The laminated core weighs about the same; the point is the insulation between sheets.",
+  "el": "Ο πυρήνας από ελάσματα ζυγίζει περίπου το ίδιο· το ζητούμενο είναι η μόνωση ανάμεσα στα φύλλα."
+ },
+ "storage_like": {
+  "en": "Like poles together push the magnets towards demagnetizing each other.",
+  "el": "Όμοιοι πόλοι μαζί σπρώχνουν τους μαγνήτες να απομαγνητίσουν ο ένας τον άλλον."
+ },
+ "storage_hot": {
+  "en": "Heat weakens permanent magnets; store them at room temperature.",
+  "el": "Η θερμότητα αποδυναμώνει τους μόνιμους μαγνήτες· φύλαξέ τους σε θερμοκρασία δωματίου."
  }
 }
