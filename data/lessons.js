@@ -470,9 +470,9 @@ window.M3_LESSONS = {
     "el": "Ηλεκτρομαγνήτες, κανόνες χεριού, υστέρηση"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L17.md",
-   "deep": ""
+   "deep": "deep/L17.md"
   },
   {
    "id": "L18",

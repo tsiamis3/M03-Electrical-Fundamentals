@@ -1,0 +1,650 @@
+[
+ {
+  "id": "L17-oersted",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Oersted showed in 1820 that:",
+   "el": "Ο Oersted έδειξε το 1820 ότι:"
+  },
+  "o": [
+   {
+    "en": "a current produces a magnetic field",
+    "el": "ένα ρεύμα δημιουργεί μαγνητικό πεδίο"
+   },
+   {
+    "en": "a moving magnet produces a current",
+    "el": "ένας κινούμενος μαγνήτης δημιουργεί ρεύμα"
+   },
+   {
+    "en": "copper is magnetic",
+    "el": "ο χαλκός είναι μαγνητικός"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "faraday_oersted",
+   "copper_magnetic"
+  ],
+  "x": {
+   "en": "A compass needle near a current-carrying wire deflects (slide 24). The reverse effect (induction) is Faraday's, 1831.",
+   "el": "Μια βελόνα πυξίδας κοντά σε αγωγό με ρεύμα εκτρέπεται (slide 24). Το αντίστροφο (επαγωγή) είναι του Faraday, 1831."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-field-shape",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The magnetic field around a long straight wire carrying current is:",
+   "el": "Το μαγνητικό πεδίο γύρω από ευθύγραμμο αγωγό με ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "concentric circles around the wire",
+    "el": "ομόκεντροι κύκλοι γύρω από τον αγωγό"
+   },
+   {
+    "en": "straight lines parallel to the wire",
+    "el": "ευθείες παράλληλες στον αγωγό"
+   },
+   {
+    "en": "radial lines leaving the wire",
+    "el": "ακτινικές γραμμές που φεύγουν από τον αγωγό"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "field_parallel",
+   "field_radial"
+  ],
+  "x": {
+   "en": "Circles centred on the wire, in planes at right angles to it (slide 25).",
+   "el": "Κύκλοι με κέντρο τον αγωγό, σε επίπεδα κάθετα σε αυτόν (slide 25)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-reverse",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The current in a wire is reversed. The magnetic field around it:",
+   "el": "Το ρεύμα σε έναν αγωγό αντιστρέφεται. Το μαγνητικό πεδίο γύρω του:"
+  },
+  "o": [
+   {
+    "en": "disappears",
+    "el": "εξαφανίζεται"
+   },
+   {
+    "en": "reverses its direction",
+    "el": "αντιστρέφει τη φορά του"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδιο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "field_vanish",
+   null,
+   "field_same"
+  ],
+  "x": {
+   "en": "The compass needle points the opposite way (slide 29).",
+   "el": "Η βελόνα της πυξίδας δείχνει αντίθετα (slide 29)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-left-hand",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In the left-hand rule of the notes, the thumb points along the:",
+   "el": "Στον κανόνα του αριστερού χεριού των σημειώσεων, ο αντίχειρας δείχνει κατά μήκος:"
+  },
+  "o": [
+   {
+    "en": "conventional current",
+    "el": "του συμβατικού ρεύματος"
+   },
+   {
+    "en": "electron flow",
+    "el": "της ροής ηλεκτρονίων"
+   },
+   {
+    "en": "magnetic field",
+    "el": "του μαγνητικού πεδίου"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "hand_rule_mix",
+   null,
+   "thumb_field"
+  ],
+  "x": {
+   "en": "Left hand with electron flow, fingers give the field (slide 30). The right hand is used with conventional current.",
+   "el": "Αριστερό χέρι με τη ροή ηλεκτρονίων, τα δάχτυλα δίνουν το πεδίο (slide 30). Το δεξί χέρι χρησιμοποιείται με το συμβατικό ρεύμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-cross-symbol",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a drawing of a conductor seen end-on, a cross (×) means the current is:",
+   "el": "Σε σχέδιο αγωγού που φαίνεται από την άκρη, ένα × σημαίνει ότι το ρεύμα:"
+  },
+  "o": [
+   {
+    "en": "coming towards you",
+    "el": "έρχεται προς εσένα"
+   },
+   {
+    "en": "going away from you",
+    "el": "απομακρύνεται από εσένα"
+   },
+   {
+    "en": "zero",
+    "el": "είναι μηδέν"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dot_cross",
+   null,
+   "dot_cross"
+  ],
+  "x": {
+   "en": "Cross = tail of an arrow going away; dot = point of an arrow coming towards you.",
+   "el": "× = η ουρά ενός βέλους που απομακρύνεται· τελεία = η μύτη ενός βέλους που έρχεται προς εσένα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-coil-flux",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a coil, the magnetic flux is most concentrated:",
+   "el": "Σε ένα πηνίο, η μαγνητική ροή είναι πιο πυκνή:"
+  },
+  "o": [
+   {
+    "en": "through the centre of the coil",
+    "el": "μέσα από το κέντρο του πηνίου"
+   },
+   {
+    "en": "far outside the coil",
+    "el": "μακριά έξω από το πηνίο"
+   },
+   {
+    "en": "only between the turns",
+    "el": "μόνο ανάμεσα στις σπείρες"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "field_outside",
+   "field_between"
+  ],
+  "x": {
+   "en": "The lines of all the turns add up through the centre (slide 33).",
+   "el": "Οι γραμμές όλων των σπειρών αθροίζονται στο κέντρο (slide 33)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-strength",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which change makes an electromagnet stronger?",
+   "el": "Ποια αλλαγή κάνει έναν ηλεκτρομαγνήτη ισχυρότερο;"
+  },
+  "o": [
+   {
+    "en": "fewer turns",
+    "el": "λιγότερες σπείρες"
+   },
+   {
+    "en": "an air core instead of soft iron",
+    "el": "πυρήνας αέρα αντί για μαλακό σίδηρο"
+   },
+   {
+    "en": "more current",
+    "el": "περισσότερο ρεύμα"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "turns_inverse",
+   "core_air",
+   null
+  ],
+  "x": {
+   "en": "Field strength rises with current, number of turns and a high-permeability core (slide 27).",
+   "el": "Η ένταση αυξάνεται με το ρεύμα, τις σπείρες και έναν πυρήνα υψηλής διαπερατότητας (slide 27)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-solenoid",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "When a solenoid coil is energized, its soft-iron plunger:",
+   "el": "Όταν τροφοδοτείται το πηνίο μιας ηλεκτρομαγνητικής βαλβίδας (solenoid), το έμβολο μαλακού σιδήρου:"
+  },
+  "o": [
+   {
+    "en": "is pushed out of the coil",
+    "el": "σπρώχνεται έξω από το πηνίο"
+   },
+   {
+    "en": "is pulled towards the centre of the coil",
+    "el": "τραβιέται προς το κέντρο του πηνίου"
+   },
+   {
+    "en": "stays still and only heats up",
+    "el": "μένει ακίνητο και απλώς ζεσταίνεται"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "solenoid_push",
+   null,
+   "solenoid_still"
+  ],
+  "x": {
+   "en": "The iron is magnetized by induction and drawn to where the field is strongest, the centre (slide 27).",
+   "el": "Ο σίδηρος μαγνητίζεται εξ επαγωγής και τραβιέται εκεί που το πεδίο είναι ισχυρότερο, στο κέντρο (slide 27)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-mmf-calc",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A coil of 500 turns carries 2 A. Its magnetomotive force is:",
+   "el": "Πηνίο 500 σπειρών διαρρέεται από 2 A. Η μαγνητεγερτική του δύναμη είναι:"
+  },
+  "o": [
+   {
+    "en": "1 000 ampere-turns",
+    "el": "1 000 αμπερελίγματα"
+   },
+   {
+    "en": "250 ampere-turns",
+    "el": "250 αμπερελίγματα"
+   },
+   {
+    "en": "502 ampere-turns",
+    "el": "502 αμπερελίγματα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "divided",
+   "added"
+  ],
+  "x": {
+   "en": "mmf = I × N = 2 × 500 = 1 000 At (slide 36).",
+   "el": "mmf = I × N = 2 × 500 = 1 000 At (slide 36)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-gilbert",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 2,
+  "units": "CGS",
+  "q": {
+   "en": "A magnetomotive force of 1 000 ampere-turns is about:",
+   "el": "Μαγνητεγερτική δύναμη 1 000 αμπερελιγμάτων είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "796 gilberts",
+    "el": "796 gilbert"
+   },
+   {
+    "en": "1 260 gilberts",
+    "el": "1 260 gilbert"
+   },
+   {
+    "en": "10 000 gilberts",
+    "el": "10 000 gilbert"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "gilbert_dir",
+   null,
+   "gauss_step"
+  ],
+  "x": {
+   "en": "At → gilberts: multiply by 1.26 (slide 36). The gilbert is the smaller unit, so there are more of them.",
+   "el": "At → gilbert: πολλαπλασίασε επί 1,26 (slide 36). Το gilbert είναι μικρότερη μονάδα, άρα βγαίνουν περισσότερα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-b-calc",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A flux of 0.8 mWb passes through a core of cross-section 4 cm². The flux density is:",
+   "el": "Ροή 0,8 mWb περνά από πυρήνα διατομής 4 cm². Η μαγνητική επαγωγή είναι:"
+  },
+  "o": [
+   {
+    "en": "2 T",
+    "el": "2 T"
+   },
+   {
+    "en": "0.000 2 T",
+    "el": "0,000 2 T"
+   },
+   {
+    "en": "0.5 T",
+    "el": "0,5 T"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "mm2_conversion",
+   "inverted"
+  ],
+  "x": {
+   "en": "B = Φ / A = 0.000 8 Wb / 0.000 4 m² = 2 T. Convert cm² to m² (× 10⁻⁴).",
+   "el": "B = Φ / A = 0,000 8 Wb / 0,000 4 m² = 2 T. Μετάτρεψε τα cm² σε m² (× 10⁻⁴)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-tesla-unit",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The tesla, the unit of magnetic flux density, is equal to:",
+   "el": "Το tesla, η μονάδα μαγνητικής επαγωγής, ισούται με:"
+  },
+  "o": [
+   {
+    "en": "one newton-metre per ampere",
+    "el": "ένα newton-μέτρο ανά ampere"
+   },
+   {
+    "en": "one newton per ampere-metre",
+    "el": "ένα newton ανά ampere-μέτρο"
+   },
+   {
+    "en": "one ampere per metre",
+    "el": "ένα ampere ανά μέτρο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "deck_tesla",
+   null,
+   "h_b_mixup"
+  ],
+  "x": {
+   "en": "1 T = 1 N/(A·m) = 1 kg/(s²·A) (slide 38). Slide 37's 'newton-metres per ampere' is wrong; A/m is the unit of H.",
+   "el": "1 T = 1 N/(A·m) = 1 kg/(s²·A) (slide 38). Το «newton-μέτρα ανά ampere» του slide 37 είναι λάθος· το A/m είναι μονάδα του H."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-mu0",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The permeability of a vacuum is about:",
+   "el": "Η μαγνητική διαπερατότητα του κενού είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "1.257 × 10⁻⁶ H/m",
+    "el": "1,257 × 10⁻⁶ H/m"
+   },
+   {
+    "en": "8.85 × 10⁻¹² F/m",
+    "el": "8,85 × 10⁻¹² F/m"
+   },
+   {
+    "en": "1 H/m",
+    "el": "1 H/m"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "eps_mu_mixup",
+   "mu_relative"
+  ],
+  "x": {
+   "en": "μ₀ ≈ 1.257 × 10⁻⁶ H/m (slide 39). 8.85 × 10⁻¹² F/m is the permittivity ε₀; 1 is the relative permeability of a vacuum.",
+   "el": "μ₀ ≈ 1,257 × 10⁻⁶ H/m (slide 39). Το 8,85 × 10⁻¹² F/m είναι η ε₀· το 1 είναι η σχετική διαπερατότητα του κενού."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-retentivity",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "On a hysteresis loop, the flux density left when the magnetizing force is reduced to zero shows the material's:",
+   "el": "Σε έναν βρόχο υστέρησης, η μαγνητική επαγωγή που μένει όταν η μαγνητίζουσα δύναμη γίνει μηδέν δείχνει:"
+  },
+  "o": [
+   {
+    "en": "retentivity",
+    "el": "την κατακράτηση (retentivity)"
+   },
+   {
+    "en": "coercive force",
+    "el": "τη συνεκτική δύναμη (coercive force)"
+   },
+   {
+    "en": "saturation",
+    "el": "τον κορεσμό"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "coercive_retentive",
+   "saturation_mixup"
+  ],
+  "x": {
+   "en": "Point B: flux remaining at H = 0 is the retentivity (slide 42).",
+   "el": "Σημείο B: η ροή που μένει για H = 0 είναι η κατακράτηση (slide 42)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-coercive",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The reverse magnetizing force needed to bring the flux density to zero is the:",
+   "el": "Η αντίστροφη μαγνητίζουσα δύναμη που χρειάζεται για να μηδενιστεί η μαγνητική επαγωγή είναι:"
+  },
+  "o": [
+   {
+    "en": "retentivity",
+    "el": "η κατακράτηση"
+   },
+   {
+    "en": "reluctance",
+    "el": "η μαγνητική αντίσταση"
+   },
+   {
+    "en": "coercive force",
+    "el": "η συνεκτική δύναμη"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "coercive_retentive",
+   "mmf_analogy",
+   null
+  ],
+  "x": {
+   "en": "Point C on the loop: the coercive force (slides 42–44).",
+   "el": "Σημείο C του βρόχου: η συνεκτική δύναμη (slides 42–44)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-soft-hard",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A transformer core should be made from a material whose hysteresis loop is:",
+   "el": "Ο πυρήνας ενός μετασχηματιστή πρέπει να είναι από υλικό με βρόχο υστέρησης:"
+  },
+  "o": [
+   {
+    "en": "narrow, with a low coercive force",
+    "el": "στενό, με μικρή συνεκτική δύναμη"
+   },
+   {
+    "en": "wide, with a high coercive force",
+    "el": "φαρδύ, με μεγάλη συνεκτική δύναμη"
+   },
+   {
+    "en": "any shape: hysteresis does not matter on AC",
+    "el": "οποιουδήποτε σχήματος: η υστέρηση δεν μετράει στο AC"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "hard_soft_mixup",
+   "hysteresis_ac"
+  ],
+  "x": {
+   "en": "The loop area is energy lost every cycle; on AC it is repeated many times a second, so a narrow ('soft') loop is needed.",
+   "el": "Το εμβαδόν του βρόχου είναι ενέργεια που χάνεται σε κάθε κύκλο· στο AC επαναλαμβάνεται πολλές φορές το δευτερόλεπτο, άρα χρειάζεται στενός («μαλακός») βρόχος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-eddy",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Iron cores of AC devices are built from thin insulated laminations to:",
+   "el": "Οι σιδερένιοι πυρήνες συσκευών AC κατασκευάζονται από λεπτά μονωμένα ελάσματα για να:"
+  },
+  "o": [
+   {
+    "en": "increase the flux density",
+    "el": "αυξηθεί η μαγνητική επαγωγή"
+   },
+   {
+    "en": "reduce eddy currents and their heating",
+    "el": "μειωθούν τα δινορρεύματα και η θέρμανσή τους"
+   },
+   {
+    "en": "make the core lighter",
+    "el": "γίνει ο πυρήνας ελαφρύτερος"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "lamination_flux",
+   null,
+   "lamination_weight"
+  ],
+  "x": {
+   "en": "The insulation breaks up the paths of the eddy currents (slide 46).",
+   "el": "Η μόνωση σπάει τους δρόμους των δινορρευμάτων (slide 46)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L17-storage",
+  "lesson": "L17",
+  "topic": "3.10",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Two permanent magnets stored together should be placed:",
+   "el": "Δύο μόνιμοι μαγνήτες που αποθηκεύονται μαζί πρέπει να τοποθετούνται:"
+  },
+  "o": [
+   {
+    "en": "with like poles together",
+    "el": "με όμοιους πόλους μαζί"
+   },
+   {
+    "en": "with opposite poles next to each other, ideally with keepers",
+    "el": "με αντίθετους πόλους δίπλα-δίπλα, ιδανικά με οπλισμούς (keepers)"
+   },
+   {
+    "en": "in a hot place to keep them strong",
+    "el": "σε ζεστό μέρος για να μένουν ισχυροί"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "storage_like",
+   null,
+   "storage_hot"
+  ],
+  "x": {
+   "en": "Opposite poles together and a keeper close the magnetic circuit; heat and shock weaken magnets (slide 47).",
+   "el": "Αντίθετοι πόλοι μαζί και ένας keeper κλείνουν το μαγνητικό κύκλωμα· η θερμότητα και τα χτυπήματα αποδυναμώνουν τους μαγνήτες (slide 47)."
+  },
+  "status": "new"
+ }
+]
