@@ -1,0 +1,614 @@
+[
+ {
+  "id": "L19-rc-5tau",
+  "lesson": "L19",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 10 μF capacitor charges through 220 kΩ. It is practically fully charged after about:",
+   "el": "Πυκνωτής 10 μF φορτίζεται μέσω 220 kΩ. Πρακτικά έχει φορτιστεί πλήρως μετά από περίπου:"
+  },
+  "o": [
+   {
+    "en": "2.2 s",
+    "el": "2,2 s"
+   },
+   {
+    "en": "11 s",
+    "el": "11 s"
+   },
+   {
+    "en": "0.44 s",
+    "el": "0,44 s"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "tau_five",
+   null,
+   "tau_divided"
+  ],
+  "x": {
+   "en": "τ = RC = 220 000 × 10 × 10⁻⁶ = 2.2 s; full charge ≈ 5 τ = 11 s.",
+   "el": "τ = RC = 220 000 × 10 × 10⁻⁶ = 2,2 s· πλήρης φόρτιση ≈ 5 τ = 11 s."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-c-series3",
+  "lesson": "L19",
+  "topic": "3.09",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "Three 6 μF capacitors are connected in series. The total capacitance is:",
+   "el": "Τρεις πυκνωτές 6 μF συνδέονται σε σειρά. Η ολική χωρητικότητα είναι:"
+  },
+  "o": [
+   {
+    "en": "18 μF",
+    "el": "18 μF"
+   },
+   {
+    "en": "2 μF",
+    "el": "2 μF"
+   },
+   {
+    "en": "6 μF",
+    "el": "6 μF"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cap_like_resistor",
+   null,
+   "cap_largest"
+  ],
+  "x": {
+   "en": "Equal capacitors in series: C / n = 6 / 3 = 2 μF.",
+   "el": "Ίσοι πυκνωτές σε σειρά: C / n = 6 / 3 = 2 μF."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-c-par3",
+  "lesson": "L19",
+  "topic": "3.09",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "2.2 μF, 4.7 μF and 10 μF are connected in parallel. The total capacitance is:",
+   "el": "2,2 μF, 4,7 μF και 10 μF συνδέονται παράλληλα. Η ολική χωρητικότητα είναι:"
+  },
+  "o": [
+   {
+    "en": "16.9 μF",
+    "el": "16,9 μF"
+   },
+   {
+    "en": "1.2 μF",
+    "el": "1,2 μF"
+   },
+   {
+    "en": "10 μF",
+    "el": "10 μF"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "cap_like_resistor",
+   "cap_largest"
+  ],
+  "x": {
+   "en": "In parallel capacitances add: 2.2 + 4.7 + 10 = 16.9 μF.",
+   "el": "Παράλληλα οι χωρητικότητες προστίθενται: 2,2 + 4,7 + 10 = 16,9 μF."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-q-470",
+  "lesson": "L19",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 470 μF capacitor is charged to 28 V. The stored charge is about:",
+   "el": "Πυκνωτής 470 μF φορτίζεται στα 28 V. Το αποθηκευμένο φορτίο είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "13.2 mC",
+    "el": "13,2 mC"
+   },
+   {
+    "en": "16.8 μC",
+    "el": "16,8 μC"
+   },
+   {
+    "en": "13 160 C",
+    "el": "13 160 C"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "micro_kilo"
+  ],
+  "x": {
+   "en": "Q = CE = 470 × 10⁻⁶ × 28 ≈ 0.013 2 C = 13.2 mC.",
+   "el": "Q = CE = 470 × 10⁻⁶ × 28 ≈ 0,013 2 C = 13,2 mC."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-xc-400",
+  "lesson": "L19",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The capacitive reactance of 10 μF at 400 Hz is about:",
+   "el": "Η χωρητική αντίσταση 10 μF στα 400 Hz είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "39.8 kΩ",
+    "el": "39,8 kΩ"
+   },
+   {
+    "en": "39.8 Ω",
+    "el": "39,8 Ω"
+   },
+   {
+    "en": "0.025 Ω",
+    "el": "0,025 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "micro_kilo",
+   null,
+   "xc_inverted"
+  ],
+  "x": {
+   "en": "X_C = 1 / (6.28 × 400 × 10⁻⁵) ≈ 39.8 Ω.",
+   "el": "X_C = 1 / (6,28 × 400 × 10⁻⁵) ≈ 39,8 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-peak-230",
+  "lesson": "L19",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A capacitor is connected to 230 V RMS AC. The peak voltage it must withstand is about:",
+   "el": "Πυκνωτής συνδέεται σε 230 V RMS AC. Η τάση κορυφής που πρέπει να αντέξει είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "230 V",
+    "el": "230 V"
+   },
+   {
+    "en": "163 V",
+    "el": "163 V"
+   },
+   {
+    "en": "325 V",
+    "el": "325 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "rms_is_peak",
+   "peak_divided",
+   null
+  ],
+  "x": {
+   "en": "Peak = 1.414 × 230 ≈ 325 V; with a 50 % margin, choose about 490 V or more.",
+   "el": "Κορυφή = 1,414 × 230 ≈ 325 V· με περιθώριο 50 % επιλέγεις περίπου 490 V ή περισσότερο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-c-divider",
+  "lesson": "L19",
+  "topic": "3.09",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "2 μF and 6 μF are in series across 24 V. The voltage across the 2 μF capacitor is:",
+   "el": "2 μF και 6 μF σε σειρά σε 24 V. Η τάση στον πυκνωτή των 2 μF είναι:"
+  },
+  "o": [
+   {
+    "en": "6 V",
+    "el": "6 V"
+   },
+   {
+    "en": "12 V",
+    "el": "12 V"
+   },
+   {
+    "en": "18 V",
+    "el": "18 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "cap_divider_resistor",
+   "drop_equal",
+   null
+  ],
+  "x": {
+   "en": "C_T = 1.5 μF, Q = 36 μC; E = Q / C = 36 / 2 = 18 V. The smaller capacitor takes more voltage.",
+   "el": "C_T = 1,5 μF, Q = 36 μC· E = Q / C = 36 / 2 = 18 V. Ο μικρότερος πυκνωτής παίρνει περισσότερη τάση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-b-core",
+  "lesson": "L19",
+  "topic": "3.10",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A flux of 1.2 mWb passes through a core of 8 cm². The flux density is:",
+   "el": "Ροή 1,2 mWb περνά από πυρήνα 8 cm². Η μαγνητική επαγωγή είναι:"
+  },
+  "o": [
+   {
+    "en": "1.5 T",
+    "el": "1,5 T"
+   },
+   {
+    "en": "0.15 mT",
+    "el": "0,15 mT"
+   },
+   {
+    "en": "0.67 T",
+    "el": "0,67 T"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "mm2_conversion",
+   "inverted"
+  ],
+  "x": {
+   "en": "B = Φ / A = 0.001 2 / 0.000 8 = 1.5 T.",
+   "el": "B = Φ / A = 0,001 2 / 0,000 8 = 1,5 T."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-mmf",
+  "lesson": "L19",
+  "topic": "3.10",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A relay coil has 1 200 turns and carries 0.25 A. Its magnetomotive force is:",
+   "el": "Πηνίο ρελέ έχει 1 200 σπείρες και διαρρέεται από 0,25 A. Η μαγνητεγερτική του δύναμη είναι:"
+  },
+  "o": [
+   {
+    "en": "4 800 At",
+    "el": "4 800 At"
+   },
+   {
+    "en": "300 At",
+    "el": "300 At"
+   },
+   {
+    "en": "1 200.25 At",
+    "el": "1 200,25 At"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divided",
+   null,
+   "added"
+  ],
+  "x": {
+   "en": "mmf = I × N = 0.25 × 1 200 = 300 At (≈ 378 gilberts).",
+   "el": "mmf = I × N = 0,25 × 1 200 = 300 At (≈ 378 gilbert)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-gauss",
+  "lesson": "L19",
+  "topic": "3.10",
+  "d": 1,
+  "units": "CGS",
+  "q": {
+   "en": "A flux density of 0.03 T is:",
+   "el": "Μαγνητική επαγωγή 0,03 T είναι:"
+  },
+  "o": [
+   {
+    "en": "300 G",
+    "el": "300 G"
+   },
+   {
+    "en": "3 G",
+    "el": "3 G"
+   },
+   {
+    "en": "0.000 003 G",
+    "el": "0,000 003 G"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "gauss_step",
+   "inverted"
+  ],
+  "x": {
+   "en": "1 T = 10 000 G: 0.03 × 10 000 = 300 G.",
+   "el": "1 T = 10 000 G: 0,03 × 10 000 = 300 G."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-hard-magnet",
+  "lesson": "L19",
+  "topic": "3.10",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A permanent magnet should be made from a material with:",
+   "el": "Ένας μόνιμος μαγνήτης πρέπει να είναι από υλικό με:"
+  },
+  "o": [
+   {
+    "en": "high retentivity and high coercive force",
+    "el": "μεγάλη κατακράτηση και μεγάλη συνεκτική δύναμη"
+   },
+   {
+    "en": "low retentivity and low coercive force",
+    "el": "μικρή κατακράτηση και μικρή συνεκτική δύναμη"
+   },
+   {
+    "en": "a permeability below 1",
+    "el": "διαπερατότητα κάτω από 1"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "hard_soft_mixup",
+   "dia_para_mixup"
+  ],
+  "x": {
+   "en": "It must keep its magnetism (retentivity) and resist demagnetizing fields (coercive force): a wide loop.",
+   "el": "Πρέπει να κρατά τον μαγνητισμό (κατακράτηση) και να αντιστέκεται σε πεδία απομαγνήτισης (συνεκτική δύναμη): φαρδύς βρόχος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-faraday",
+  "lesson": "L19",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The flux through a 500-turn coil falls by 2 mWb in 0.05 s. The average induced EMF is:",
+   "el": "Η ροή μέσα από πηνίο 500 σπειρών μειώνεται κατά 2 mWb σε 0,05 s. Η μέση επαγόμενη ΗΕΔ είναι:"
+  },
+  "o": [
+   {
+    "en": "20 V",
+    "el": "20 V"
+   },
+   {
+    "en": "0.04 V",
+    "el": "0,04 V"
+   },
+   {
+    "en": "0.05 V",
+    "el": "0,05 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "turns_forgot",
+   "time_multiplied"
+  ],
+  "x": {
+   "en": "EMF = N ΔΦ / Δt = 500 × 0.002 / 0.05 = 20 V.",
+   "el": "ΗΕΔ = N ΔΦ / Δt = 500 × 0,002 / 0,05 = 20 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-l-turns",
+  "lesson": "L19",
+  "topic": "3.11",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A coil of 200 turns has 8 mH. An otherwise identical coil with 400 turns has:",
+   "el": "Πηνίο 200 σπειρών έχει 8 mH. Ένα κατά τα άλλα ίδιο πηνίο με 400 σπείρες έχει:"
+  },
+  "o": [
+   {
+    "en": "16 mH",
+    "el": "16 mH"
+   },
+   {
+    "en": "32 mH",
+    "el": "32 mH"
+   },
+   {
+    "en": "4 mH",
+    "el": "4 mH"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "forgot_square",
+   null,
+   "turns_inverse"
+  ],
+  "x": {
+   "en": "L ∝ N²: twice the turns → 4 × 8 = 32 mH.",
+   "el": "L ∝ N²: διπλάσιες σπείρες → 4 × 8 = 32 mH."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-rl-tau",
+  "lesson": "L19",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 0.3 H coil is in series with 60 Ω. The time constant is:",
+   "el": "Πηνίο 0,3 H σε σειρά με 60 Ω. Η σταθερά χρόνου είναι:"
+  },
+  "o": [
+   {
+    "en": "18 s",
+    "el": "18 s"
+   },
+   {
+    "en": "5 ms",
+    "el": "5 ms"
+   },
+   {
+    "en": "200 s",
+    "el": "200 s"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "tau_rl_rc",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "τ = L / R = 0.3 / 60 = 0.005 s = 5 ms.",
+   "el": "τ = L / R = 0,3 / 60 = 0,005 s = 5 ms."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-xl-400",
+  "lesson": "L19",
+  "topic": "3.11",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A 25 mH inductor is on a 115 V, 400 Hz bus. The current is about:",
+   "el": "Πηνίο 25 mH σε ζυγό 115 V, 400 Hz. Το ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "1.83 A",
+    "el": "1,83 A"
+   },
+   {
+    "en": "12.2 A",
+    "el": "12,2 A"
+   },
+   {
+    "en": "7 220 A",
+    "el": "7 220 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "xc_wrong_f",
+   "multiplied"
+  ],
+  "x": {
+   "en": "X_L = 6.28 × 400 × 0.025 ≈ 62.8 Ω; I = 115 / 62.8 ≈ 1.83 A. (At 60 Hz: 12.2 A.)",
+   "el": "X_L = 6,28 × 400 × 0,025 ≈ 62,8 Ω· I = 115 / 62,8 ≈ 1,83 A. (Στα 60 Hz: 12,2 A.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-self-emf",
+  "lesson": "L19",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The current in a 0.2 H coil falls by 3 A in 0.05 s. The self-induced EMF is:",
+   "el": "Το ρεύμα σε πηνίο 0,2 H πέφτει κατά 3 A σε 0,05 s. Η ΗΕΔ αυτεπαγωγής είναι:"
+  },
+  "o": [
+   {
+    "en": "0.03 V",
+    "el": "0,03 V"
+   },
+   {
+    "en": "12 V",
+    "el": "12 V"
+   },
+   {
+    "en": "0.6 V",
+    "el": "0,6 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "time_multiplied",
+   null,
+   "rate_ignored"
+  ],
+  "x": {
+   "en": "EMF = L ΔI / Δt = 0.2 × 3 / 0.05 = 12 V, acting to keep the current flowing (Lenz).",
+   "el": "ΗΕΔ = L ΔI / Δt = 0,2 × 3 / 0,05 = 12 V, με φορά που κρατά το ρεύμα (Lenz)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L19-lenz-magnet",
+  "lesson": "L19",
+  "topic": "3.11",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A magnet's N pole is pulled out of a coil. The current induced in the coil makes the near end of the coil:",
+   "el": "Ο πόλος N ενός μαγνήτη τραβιέται έξω από ένα πηνίο. Το επαγόμενο ρεύμα κάνει το κοντινό άκρο του πηνίου:"
+  },
+  "o": [
+   {
+    "en": "a south pole, attracting the magnet back",
+    "el": "νότιο πόλο, που έλκει πίσω τον μαγνήτη"
+   },
+   {
+    "en": "a north pole, pushing the magnet away",
+    "el": "βόρειο πόλο, που απωθεί τον μαγνήτη"
+   },
+   {
+    "en": "no pole at all",
+    "el": "κανέναν πόλο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "lenz_aid",
+   "induction_static"
+  ],
+  "x": {
+   "en": "Lenz: the induced field opposes the change; the flux is falling, so the coil attracts the magnet to keep it.",
+   "el": "Lenz: το επαγόμενο πεδίο αντιτίθεται στη μεταβολή· η ροή μειώνεται, άρα το πηνίο έλκει τον μαγνήτη για να την κρατήσει."
+  },
+  "status": "new"
+ }
+]
