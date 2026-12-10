@@ -334,9 +334,9 @@ window.M3_LESSONS = {
     "el": "Μεταβλητές αντιστάσεις, γέφυρα Wheatstone, χρωματικός κώδικας"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L10.md",
-   "deep": ""
+   "deep": "deep/L10.md"
   },
   {
    "id": "L11",
@@ -352,9 +352,9 @@ window.M3_LESSONS = {
     "el": "Έργο, ενέργεια και ισχύς"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L11.md",
-   "deep": ""
+   "deep": "deep/L11.md"
   },
   {
    "id": "L12",
@@ -373,7 +373,7 @@ window.M3_LESSONS = {
     "el": "Ασκήσεις DC"
    },
    "kind": "exercises",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L12.md",
    "deep": ""
   },
@@ -398,7 +398,7 @@ window.M3_LESSONS = {
     "el": "Τεστ 1: ενότητες Α και Β"
    },
    "kind": "test",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L13.md",
    "deep": ""
   },

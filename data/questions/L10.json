@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L10-rheostat-use",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A rheostat is used mainly to:",
+   "el": "Ο ροοστάτης χρησιμοποιείται κυρίως για να:"
+  },
+  "o": [
+   {
+    "en": "vary the current in a circuit",
+    "el": "μεταβάλλει το ρεύμα σε ένα κύκλωμα"
+   },
+   {
+    "en": "vary the voltage applied to a load from zero to full",
+    "el": "μεταβάλλει την τάση σε ένα φορτίο από μηδέν έως πλήρη"
+   },
+   {
+    "en": "measure an unknown resistance",
+    "el": "μετρά μια άγνωστη αντίσταση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "pot_rheo_mixup",
+   "bridge_mixup"
+  ],
+  "x": {
+   "en": "A rheostat is in series with the load and varies the current (slides 26–27). Varying the voltage is the potentiometer's job.",
+   "el": "Ο ροοστάτης είναι σε σειρά με το φορτίο και μεταβάλλει το ρεύμα (slides 26–27). Τη μεταβολή τάσης την κάνει το ποτενσιόμετρο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-rheostat-slider",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The slider of a rheostat in series with a lamp is moved to increase the rheostat's resistance. The lamp current:",
+   "el": "Ο δρομέας ενός ροοστάτη σε σειρά με λάμπα μετακινείται ώστε να αυξηθεί η αντίσταση του ροοστάτη. Το ρεύμα της λάμπας:"
+  },
+  "o": [
+   {
+    "en": "increases",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "decreases",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "stays the same, only the voltage changes",
+    "el": "μένει ίδιο, αλλάζει μόνο η τάση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ohm_inverse",
+   null,
+   "ohm_unchanged"
+  ],
+  "x": {
+   "en": "Series circuit: more rheostat resistance → larger R_T → less current (slide 26).",
+   "el": "Κύκλωμα σειράς: περισσότερη αντίσταση στον ροοστάτη → μεγαλύτερη R_T → λιγότερο ρεύμα (slide 26)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-pot-terminals",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A potentiometer used as a voltage divider uses:",
+   "el": "Ένα ποτενσιόμετρο που λειτουργεί ως διαιρέτης τάσης χρησιμοποιεί:"
+  },
+  "o": [
+   {
+    "en": "two terminals: one end and the wiper",
+    "el": "δύο ακροδέκτες: ένα άκρο και τον δρομέα"
+   },
+   {
+    "en": "all three terminals",
+    "el": "και τους τρεις ακροδέκτες"
+   },
+   {
+    "en": "only the two ends of the track",
+    "el": "μόνο τα δύο άκρα της διαδρομής"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "pot_rheo_mixup",
+   null,
+   "wiper_ignored"
+  ],
+  "x": {
+   "en": "The source goes across the whole track (1–3) and the load takes its voltage from the wiper (2): all three terminals (slides 27–28).",
+   "el": "Η πηγή μπαίνει σε όλη τη διαδρομή (1–3) και το φορτίο παίρνει την τάση από τον δρομέα (2): και οι τρεις ακροδέκτες (slides 27–28)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-pot-calc",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "24 V is across a 10 kΩ potentiometer. 7.5 kΩ of the track is between the wiper and terminal 3. With no load, the voltage between the wiper and terminal 3 is:",
+   "el": "24 V εφαρμόζονται σε ποτενσιόμετρο 10 kΩ. Ανάμεσα στον δρομέα και τον ακροδέκτη 3 υπάρχουν 7,5 kΩ της διαδρομής. Χωρίς φορτίο, η τάση ανάμεσα στον δρομέα και τον ακροδέκτη 3 είναι:"
+  },
+  "o": [
+   {
+    "en": "6 V",
+    "el": "6 V"
+   },
+   {
+    "en": "18 V",
+    "el": "18 V"
+   },
+   {
+    "en": "24 V",
+    "el": "24 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divider_wrong_part",
+   null,
+   "wiper_ignored"
+  ],
+  "x": {
+   "en": "Divider rule (Lesson 7): 24 × 7.5 / 10 = 18 V. 6 V is the voltage across the other 2.5 kΩ.",
+   "el": "Κανόνας διαιρέτη (μάθημα 7): 24 × 7,5 / 10 = 18 V. Τα 6 V είναι η τάση στα άλλα 2,5 kΩ."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-taper",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The wiper of a tapered potentiometer is moved to the middle of its travel. The resistance between the wiper and one end is:",
+   "el": "Ο δρομέας ενός μη γραμμικού (tapered) ποτενσιόμετρου πηγαίνει στη μέση της διαδρομής. Η αντίσταση ανάμεσα στον δρομέα και ένα άκρο είναι:"
+  },
+  "o": [
+   {
+    "en": "always exactly half the total",
+    "el": "πάντα ακριβώς η μισή της ολικής"
+   },
+   {
+    "en": "not necessarily half the total",
+    "el": "όχι απαραίτητα η μισή της ολικής"
+   },
+   {
+    "en": "always zero",
+    "el": "πάντα μηδέν"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "taper_linear",
+   null,
+   "wiper_ignored"
+  ],
+  "x": {
+   "en": "In a tapered potentiometer resistance changes non-linearly with travel; half travel is half resistance only in a linear one (slides 32–33).",
+   "el": "Στο tapered η αντίσταση αλλάζει μη γραμμικά με τη διαδρομή· μισή διαδρομή δίνει μισή αντίσταση μόνο στο γραμμικό (slides 32–33)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-bridge-balance",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A Wheatstone bridge is balanced when:",
+   "el": "Μια γέφυρα Wheatstone είναι ισορροπημένη όταν:"
+  },
+  "o": [
+   {
+    "en": "all four resistances are equal",
+    "el": "και οι τέσσερις αντιστάσεις είναι ίσες"
+   },
+   {
+    "en": "the meter between the midpoints reads zero",
+    "el": "το όργανο ανάμεσα στα μεσαία σημεία δείχνει μηδέν"
+   },
+   {
+    "en": "the meter shows the full supply voltage",
+    "el": "το όργανο δείχνει όλη την τάση της πηγής"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "bridge_equal_r",
+   null,
+   "bridge_full"
+  ],
+  "x": {
+   "en": "Balance means the two midpoints are at the same potential, so the meter reads 0. This needs equal ratios (R₂/R₁ = Rₓ/R₃), not equal resistances; slide 34 is misleading here.",
+   "el": "Ισορροπία σημαίνει ότι τα δύο μεσαία σημεία έχουν το ίδιο δυναμικό, άρα το όργανο δείχνει 0. Χρειάζονται ίσοι λόγοι (R₂/R₁ = Rₓ/R₃), όχι ίσες αντιστάσεις· το slide 34 είναι παραπλανητικό εδώ."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-bridge-calc",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A Wheatstone bridge balances with R₁ = 100 Ω, R₂ = 200 Ω and R₃ = 150 Ω. Using Rₓ = (R₂/R₁) × R₃, the unknown Rₓ is:",
+   "el": "Γέφυρα Wheatstone ισορροπεί με R₁ = 100 Ω, R₂ = 200 Ω και R₃ = 150 Ω. Με Rₓ = (R₂/R₁) × R₃, η άγνωστη Rₓ είναι:"
+  },
+  "o": [
+   {
+    "en": "75 Ω",
+    "el": "75 Ω"
+   },
+   {
+    "en": "450 Ω",
+    "el": "450 Ω"
+   },
+   {
+    "en": "300 Ω",
+    "el": "300 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "inverted",
+   "bridge_added",
+   null
+  ],
+  "x": {
+   "en": "Rₓ = (200 / 100) × 150 = 300 Ω (slide 35). 75 Ω comes from turning the ratio upside down.",
+   "el": "Rₓ = (200 / 100) × 150 = 300 Ω (slide 35). Τα 75 Ω βγαίνουν αν αναποδογυρίσεις τον λόγο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-bridge-use",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "On aircraft, Wheatstone bridge circuits are commonly used with:",
+   "el": "Στα αεροσκάφη, κυκλώματα γέφυρας Wheatstone χρησιμοποιούνται συχνά με:"
+  },
+  "o": [
+   {
+    "en": "strain and pressure sensors",
+    "el": "αισθητήρες παραμόρφωσης και πίεσης"
+   },
+   {
+    "en": "battery chargers",
+    "el": "φορτιστές μπαταριών"
+   },
+   {
+    "en": "lighting dimmers",
+    "el": "ρυθμιστές φωτισμού"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "bridge_mixup",
+   "pot_rheo_mixup"
+  ],
+  "x": {
+   "en": "The bridge turns the small resistance change of a strain or pressure sensor into a measurable voltage (slide 34).",
+   "el": "Η γέφυρα μετατρέπει τη μικρή μεταβολή αντίστασης ενός αισθητήρα παραμόρφωσης ή πίεσης σε μετρήσιμη τάση (slide 34)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-ntc",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The temperature of an NTC thermistor rises. Its resistance:",
+   "el": "Η θερμοκρασία ενός θερμίστορ NTC αυξάνεται. Η αντίστασή του:"
+  },
+  "o": [
+   {
+    "en": "falls",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "rises",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδια"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ntc_ptc_mixup",
+   "alloy_stable"
+  ],
+  "x": {
+   "en": "Negative temperature coefficient: hotter → lower resistance (slides 36, 54).",
+   "el": "Αρνητικός θερμοκρασιακός συντελεστής: πιο ζεστό → μικρότερη αντίσταση (slides 36, 54)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-ldr",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The resistance of a photoconductive cell is controlled by:",
+   "el": "Η αντίσταση ενός φωτοαγώγιμου στοιχείου ελέγχεται από:"
+  },
+  "o": [
+   {
+    "en": "temperature",
+    "el": "τη θερμοκρασία"
+   },
+   {
+    "en": "light intensity",
+    "el": "την ένταση του φωτός"
+   },
+   {
+    "en": "the applied voltage",
+    "el": "την εφαρμοζόμενη τάση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ldr_temperature",
+   null,
+   "vdr_mixup"
+  ],
+  "x": {
+   "en": "More light → lower resistance. Slide 55 says it has a 'negative temperature coefficient': that is a mistake; it responds to light.",
+   "el": "Περισσότερο φως → μικρότερη αντίσταση. Το slide 55 λέει ότι έχει «αρνητικό θερμοκρασιακό συντελεστή»: είναι λάθος· αντιδρά στο φως."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-vdr",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A voltage-dependent resistor (VDR) has a current–voltage characteristic that is:",
+   "el": "Μια αντίσταση εξαρτώμενη από την τάση (VDR) έχει χαρακτηριστική ρεύματος–τάσης που είναι:"
+  },
+  "o": [
+   {
+    "en": "a straight line, like any resistor",
+    "el": "ευθεία γραμμή, όπως κάθε αντίσταση"
+   },
+   {
+    "en": "non-linear and non-ohmic, similar to a diode",
+    "el": "μη γραμμική και μη ωμική, παρόμοια με δίοδο"
+   },
+   {
+    "en": "set by the light falling on it",
+    "el": "καθορισμένη από το φως που πέφτει πάνω της"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "vdr_linear",
+   null,
+   "vdr_mixup"
+  ],
+  "x": {
+   "en": "Its resistance changes with the applied voltage, so it does not obey Ohm's law (slide 56).",
+   "el": "Η αντίστασή της αλλάζει με την εφαρμοζόμενη τάση, άρα δεν υπακούει στον νόμο του Ohm (slide 56)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-colour-250k",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A resistor has three bands: red, green, yellow. Its value is:",
+   "el": "Μια αντίσταση έχει τρεις ζώνες: κόκκινη, πράσινη, κίτρινη. Η τιμή της είναι:"
+  },
+  "o": [
+   {
+    "en": "250 kΩ ± 20 %",
+    "el": "250 kΩ ± 20 %"
+   },
+   {
+    "en": "25 kΩ ± 20 %",
+    "el": "25 kΩ ± 20 %"
+   },
+   {
+    "en": "254 Ω ± 5 %",
+    "el": "254 Ω ± 5 %"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "zeros_count",
+   "third_digit"
+  ],
+  "x": {
+   "en": "Red 2, green 5, yellow = 4 zeros: 250 000 Ω. No fourth band → ± 20 % (slide 43).",
+   "el": "Κόκκινο 2, πράσινο 5, κίτρινο = 4 μηδενικά: 250 000 Ω. Χωρίς τέταρτη ζώνη → ± 20 % (slide 43)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-colour-86k",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A resistor is grey, blue, orange, silver. Its minimum possible resistance is:",
+   "el": "Μια αντίσταση είναι γκρι, μπλε, πορτοκαλί, ασημί. Η ελάχιστη δυνατή αντίστασή της είναι:"
+  },
+  "o": [
+   {
+    "en": "81 700 Ω",
+    "el": "81 700 Ω"
+   },
+   {
+    "en": "77 400 Ω",
+    "el": "77 400 Ω"
+   },
+   {
+    "en": "68 800 Ω",
+    "el": "68 800 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "gold_silver_mixup",
+   null,
+   "tol_20_default"
+  ],
+  "x": {
+   "en": "Grey 8, blue 6, orange ×1 000: 86 000 Ω. Silver = ± 10 %: 86 000 − 8 600 = 77 400 Ω (slide 44).",
+   "el": "Γκρι 8, μπλε 6, πορτοκαλί ×1 000: 86 000 Ω. Ασημί = ± 10 %: 86 000 − 8 600 = 77 400 Ω (slide 44)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-colour-960",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A resistor is white, blue, brown, gold. Its maximum possible resistance is:",
+   "el": "Μια αντίσταση είναι λευκή, μπλε, καφέ, χρυσή. Η μέγιστη δυνατή αντίστασή της είναι:"
+  },
+  "o": [
+   {
+    "en": "1 008 Ω",
+    "el": "1 008 Ω"
+   },
+   {
+    "en": "1 056 Ω",
+    "el": "1 056 Ω"
+   },
+   {
+    "en": "965 Ω",
+    "el": "965 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "gold_silver_mixup",
+   "tol_as_ohms"
+  ],
+  "x": {
+   "en": "White 9, blue 6, brown ×10: 960 Ω. Gold = ± 5 %: 960 + 48 = 1 008 Ω (slide 45).",
+   "el": "Λευκό 9, μπλε 6, καφέ ×10: 960 Ω. Χρυσό = ± 5 %: 960 + 48 = 1 008 Ω (slide 45)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-colour-gold-mult",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A resistor is yellow, violet, gold, gold. Its value is:",
+   "el": "Μια αντίσταση είναι κίτρινη, μωβ, χρυσή, χρυσή. Η τιμή της είναι:"
+  },
+  "o": [
+   {
+    "en": "47 Ω ± 5 %",
+    "el": "47 Ω ± 5 %"
+   },
+   {
+    "en": "4.7 Ω ± 5 %",
+    "el": "4,7 Ω ± 5 %"
+   },
+   {
+    "en": "470 Ω ± 5 %",
+    "el": "470 Ω ± 5 %"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "gold_mult_ignored",
+   null,
+   "zeros_count"
+  ],
+  "x": {
+   "en": "Yellow 4, violet 7; a gold third band multiplies by 0.1: 4.7 Ω. The fourth (gold) band is ± 5 % (slide 41).",
+   "el": "Κίτρινο 4, μωβ 7· χρυσή τρίτη ζώνη πολλαπλασιάζει επί 0,1: 4,7 Ω. Η τέταρτη (χρυσή) ζώνη είναι ± 5 % (slide 41)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-white-giga",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A white third band multiplies the first two digits by 10⁹. That prefix is:",
+   "el": "Λευκή τρίτη ζώνη πολλαπλασιάζει τα δύο πρώτα ψηφία επί 10⁹. Το πρόθεμα αυτό είναι:"
+  },
+  "o": [
+   {
+    "en": "tera (T)",
+    "el": "tera (T)"
+   },
+   {
+    "en": "giga (G)",
+    "el": "giga (G)"
+   },
+   {
+    "en": "mega (M)",
+    "el": "mega (M)"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "deck_tera",
+   null,
+   "prefix_step"
+  ],
+  "x": {
+   "en": "10⁹ is giga; tera is 10¹² and mega 10⁶ (Lesson 3). The colour chart on slide 42 wrongly says TERA.",
+   "el": "Το 10⁹ είναι giga· tera είναι το 10¹² και mega το 10⁶ (μάθημα 3). Ο πίνακας χρωμάτων στο slide 42 γράφει λάθος TERA."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-wire-wound",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which fixed resistor type is chosen for large currents and high power ratings?",
+   "el": "Ποιος τύπος σταθερής αντίστασης επιλέγεται για μεγάλα ρεύματα και μεγάλη ονομαστική ισχύ;"
+  },
+  "o": [
+   {
+    "en": "carbon composition",
+    "el": "σύνθεσης άνθρακα"
+   },
+   {
+    "en": "wire-wound",
+    "el": "συρμάτινη (wire-wound)"
+   },
+   {
+    "en": "carbon film",
+    "el": "με υμένιο άνθρακα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "composition_power",
+   null,
+   "film_power"
+  ],
+  "x": {
+   "en": "Wire-wound resistors control large currents and have high power ratings (slide 39). Precision versions use Manganin wire.",
+   "el": "Οι συρμάτινες αντιστάσεις ελέγχουν μεγάλα ρεύματα και έχουν μεγάλη ονομαστική ισχύ (slide 39). Οι εκδόσεις ακριβείας χρησιμοποιούν σύρμα Manganin."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-stability",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Which resistor construction is the least stable over time?",
+   "el": "Ποια κατασκευή αντίστασης είναι η λιγότερο σταθερή με τον χρόνο;"
+  },
+  "o": [
+   {
+    "en": "wire-wound",
+    "el": "συρμάτινη"
+   },
+   {
+    "en": "metal film",
+    "el": "με μεταλλικό υμένιο"
+   },
+   {
+    "en": "carbon composition",
+    "el": "σύνθεσης άνθρακα"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "stability_mixup",
+   "stability_mixup",
+   null
+  ],
+  "x": {
+   "en": "Metal and wire-wound designs are the most stable; composite (carbon composition) resistors the least (slide 50).",
+   "el": "Οι μεταλλικές και οι συρμάτινες είναι οι πιο σταθερές· οι σύνθετες (σύνθεσης άνθρακα) οι λιγότερο σταθερές (slide 50)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L10-failure",
+  "lesson": "L10",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A resistor is run above its power rating for a long time. The most likely result is:",
+   "el": "Μια αντίσταση λειτουργεί πάνω από την ονομαστική της ισχύ για πολύ χρόνο. Το πιθανότερο αποτέλεσμα είναι:"
+  },
+  "o": [
+   {
+    "en": "a short circuit",
+    "el": "βραχυκύκλωμα"
+   },
+   {
+    "en": "an open circuit",
+    "el": "ανοιχτό κύκλωμα"
+   },
+   {
+    "en": "a lower, stable resistance",
+    "el": "μικρότερη, σταθερή αντίσταση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "fail_short",
+   null,
+   "fail_lower"
+  ],
+  "x": {
+   "en": "It makes more heat than it can dissipate; the interior burns out and the circuit opens (slides 51–52).",
+   "el": "Παράγει περισσότερη θερμότητα από όση μπορεί να αποβάλει· το εσωτερικό καίγεται και το κύκλωμα ανοίγει (slides 51–52)."
+  },
+  "status": "new"
+ }
+]

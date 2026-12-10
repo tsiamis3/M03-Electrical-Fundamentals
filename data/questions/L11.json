@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L11-p-wt",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "300 J of energy is used in 10 s. The power is:",
+   "el": "Καταναλώνονται 300 J ενέργειας σε 10 s. Η ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "3 000 W",
+    "el": "3 000 W"
+   },
+   {
+    "en": "30 W",
+    "el": "30 W"
+   },
+   {
+    "en": "0.033 W",
+    "el": "0,033 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "multiplied",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "P = W / t = 300 / 10 = 30 W (slide 4).",
+   "el": "P = W / t = 300 / 10 = 30 W (slide 4)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-watt-def",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "One watt is:",
+   "el": "Ένα watt είναι:"
+  },
+  "o": [
+   {
+    "en": "one joule per second",
+    "el": "ένα joule ανά δευτερόλεπτο"
+   },
+   {
+    "en": "one joule per coulomb",
+    "el": "ένα joule ανά coulomb"
+   },
+   {
+    "en": "one coulomb per second",
+    "el": "ένα coulomb ανά δευτερόλεπτο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "watt_volt",
+   "watt_amp"
+  ],
+  "x": {
+   "en": "Power is the rate of energy use: 1 W = 1 J/s (slide 3). J/C is the volt and C/s the ampere.",
+   "el": "Ισχύς είναι ο ρυθμός κατανάλωσης ενέργειας: 1 W = 1 J/s (slide 3). Το J/C είναι το volt και το C/s το ampere."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-hp",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 1,
+  "units": "imperial",
+  "q": {
+   "en": "An electric motor is rated at 2 hp. Its power in watts is about:",
+   "el": "Ένας ηλεκτροκινητήρας έχει ονομαστική ισχύ 2 hp. Η ισχύς του σε watt είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "373 W",
+    "el": "373 W"
+   },
+   {
+    "en": "1 492 W",
+    "el": "1 492 W"
+   },
+   {
+    "en": "66 000 W",
+    "el": "66 000 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divided",
+   null,
+   "hp_ftlb"
+  ],
+  "x": {
+   "en": "1 hp = 746 W, so 2 hp = 1 492 W (slide 4). 33 000 is ft·lb per minute, not watts.",
+   "el": "1 hp = 746 W, άρα 2 hp = 1 492 W (slide 4). Το 33 000 είναι ft·lb ανά λεπτό, όχι watt."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-hp-ftlb",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 2,
+  "units": "imperial",
+  "q": {
+   "en": "A winch lifts 1 100 lb through 30 ft in 1 minute. Its output power is:",
+   "el": "Ένα βαρούλκο σηκώνει 1 100 lb κατά 30 ft σε 1 λεπτό. Η ισχύς εξόδου του είναι:"
+  },
+  "o": [
+   {
+    "en": "1 hp",
+    "el": "1 hp"
+   },
+   {
+    "en": "30 hp",
+    "el": "30 hp"
+   },
+   {
+    "en": "33 hp",
+    "el": "33 hp"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "hp_ftlb",
+   "hp_ftlb"
+  ],
+  "x": {
+   "en": "1 100 × 30 = 33 000 ft·lb in 1 minute, which is exactly 1 hp (746 W) by definition (slide 4).",
+   "el": "1 100 × 30 = 33 000 ft·lb σε 1 λεπτό, που είναι ακριβώς 1 hp (746 W) εξ ορισμού (slide 4)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-w-qe",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "5 C of charge moves through a potential difference of 12 V. The work done is:",
+   "el": "Φορτίο 5 C κινείται μέσα από διαφορά δυναμικού 12 V. Το έργο που παράγεται είναι:"
+  },
+  "o": [
+   {
+    "en": "60 J",
+    "el": "60 J"
+   },
+   {
+    "en": "2.4 J",
+    "el": "2,4 J"
+   },
+   {
+    "en": "0.42 J",
+    "el": "0,42 J"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "divided",
+   "inverted"
+  ],
+  "x": {
+   "en": "W = Q × E = 5 × 12 = 60 J (slide 5).",
+   "el": "W = Q × E = 5 × 12 = 60 J (slide 5)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-energy-eit",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 28 V load draws 5 A for 10 minutes. The energy it uses is:",
+   "el": "Ένα φορτίο 28 V τραβά 5 A για 10 λεπτά. Η ενέργεια που καταναλώνει είναι:"
+  },
+  "o": [
+   {
+    "en": "1 400 J",
+    "el": "1 400 J"
+   },
+   {
+    "en": "84 000 J",
+    "el": "84 000 J"
+   },
+   {
+    "en": "0.23 J",
+    "el": "0,23 J"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "time_units",
+   null,
+   "energy_divided"
+  ],
+  "x": {
+   "en": "W = E × I × t = 28 × 5 × 600 s = 84 000 J. Convert minutes to seconds (slide 6).",
+   "el": "W = E × I × t = 28 × 5 × 600 s = 84 000 J. Μετάτρεψε τα λεπτά σε δευτερόλεπτα (slide 6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-p-ie",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 24 V circuit draws 2 A. The power is:",
+   "el": "Ένα κύκλωμα 24 V τραβά 2 A. Η ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "12 W",
+    "el": "12 W"
+   },
+   {
+    "en": "48 W",
+    "el": "48 W"
+   },
+   {
+    "en": "96 W",
+    "el": "96 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divided",
+   null,
+   "forgot_square"
+  ],
+  "x": {
+   "en": "P = I × E = 2 × 24 = 48 W (slide 10).",
+   "el": "P = I × E = 2 × 24 = 48 W (slide 10)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-p-i2r",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A current of 2 A flows through 100 Ω. The power dissipated is:",
+   "el": "Ρεύμα 2 A διαρρέει αντίσταση 100 Ω. Η ισχύς που καταναλώνεται είναι:"
+  },
+  "o": [
+   {
+    "en": "200 W",
+    "el": "200 W"
+   },
+   {
+    "en": "50 W",
+    "el": "50 W"
+   },
+   {
+    "en": "400 W",
+    "el": "400 W"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "forgot_square",
+   "divided",
+   null
+  ],
+  "x": {
+   "en": "P = I² × R = 2² × 100 = 400 W (slide 11). The current is squared.",
+   "el": "P = I² × R = 2² × 100 = 400 W (slide 11). Το ρεύμα υψώνεται στο τετράγωνο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-p-e2r",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "24 V is applied across 20 Ω. The power is:",
+   "el": "Εφαρμόζονται 24 V σε 20 Ω. Η ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "28.8 W",
+    "el": "28,8 W"
+   },
+   {
+    "en": "480 W",
+    "el": "480 W"
+   },
+   {
+    "en": "1.2 W",
+    "el": "1,2 W"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "multiplied",
+   "p_is_i"
+  ],
+  "x": {
+   "en": "P = E² / R = 576 / 20 = 28.8 W (slide 12). 1.2 is the current in amperes, not the power.",
+   "el": "P = E² / R = 576 / 20 = 28,8 W (slide 12). Το 1,2 είναι το ρεύμα σε ampere, όχι η ισχύς."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-lamp-r",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A lamp is rated 6 V 12 W. Its resistance when working at its rating is:",
+   "el": "Μια λάμπα έχει ονομαστικά 6 V 12 W. Η αντίστασή της όταν λειτουργεί στα ονομαστικά είναι:"
+  },
+  "o": [
+   {
+    "en": "3 Ω",
+    "el": "3 Ω"
+   },
+   {
+    "en": "0.5 Ω",
+    "el": "0,5 Ω"
+   },
+   {
+    "en": "72 Ω",
+    "el": "72 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "multiplied"
+  ],
+  "x": {
+   "en": "R = E² / P = 36 / 12 = 3 Ω (or I = 12/6 = 2 A, R = 6/2 = 3 Ω).",
+   "el": "R = E² / P = 36 / 12 = 3 Ω (ή I = 12/6 = 2 A, R = 6/2 = 3 Ω)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-lamp-half-v",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "The 6 V 12 W lamp (3 Ω) is connected to 3 V. Assuming its resistance does not change, its power is:",
+   "el": "Η λάμπα 6 V 12 W (3 Ω) συνδέεται σε 3 V. Αν η αντίστασή της δεν αλλάζει, η ισχύς της είναι:"
+  },
+  "o": [
+   {
+    "en": "6 W",
+    "el": "6 W"
+   },
+   {
+    "en": "12 W",
+    "el": "12 W"
+   },
+   {
+    "en": "3 W",
+    "el": "3 W"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "power_linear",
+   "rating_fixed",
+   null
+  ],
+  "x": {
+   "en": "P = E² / R = 9 / 3 = 3 W: half the voltage gives a quarter of the power. The rating holds only at 6 V (slide 7).",
+   "el": "P = E² / R = 9 / 3 = 3 W: μισή τάση δίνει το ένα τέταρτο της ισχύος. Η ονομαστική ισχύς ισχύει μόνο στα 6 V (slide 7)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-double-i",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The current through a resistor is doubled. The power it dissipates becomes:",
+   "el": "Το ρεύμα σε μια αντίσταση διπλασιάζεται. Η ισχύς που καταναλώνει γίνεται:"
+  },
+  "o": [
+   {
+    "en": "twice as large",
+    "el": "διπλάσια"
+   },
+   {
+    "en": "four times as large",
+    "el": "τετραπλάσια"
+   },
+   {
+    "en": "half",
+    "el": "μισή"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "power_linear",
+   null,
+   "ohm_inverse"
+  ],
+  "x": {
+   "en": "P = I² R: 2² = 4 times the power.",
+   "el": "P = I² R: 2² = 4 φορές η ισχύς."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-series-p",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "4 Ω and 8 Ω are in series across 24 V. The power in the 8 Ω resistor is:",
+   "el": "4 Ω και 8 Ω είναι σε σειρά σε 24 V. Η ισχύς στην αντίσταση των 8 Ω είναι:"
+  },
+  "o": [
+   {
+    "en": "72 W",
+    "el": "72 W"
+   },
+   {
+    "en": "16 W",
+    "el": "16 W"
+   },
+   {
+    "en": "32 W",
+    "el": "32 W"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "full_voltage_series",
+   "wrong_resistor",
+   null
+  ],
+  "x": {
+   "en": "I = 24 / 12 = 2 A; P = 2² × 8 = 32 W. The 8 Ω does not have the full 24 V across it.",
+   "el": "I = 24 / 12 = 2 A· P = 2² × 8 = 32 W. Η αντίσταση των 8 Ω δεν έχει όλα τα 24 V στα άκρα της."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-parallel-pt",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "12 Ω and 6 Ω are in parallel across 24 V. The total power is:",
+   "el": "12 Ω και 6 Ω είναι παράλληλα σε 24 V. Η ολική ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "144 W",
+    "el": "144 W"
+   },
+   {
+    "en": "32 W",
+    "el": "32 W"
+   },
+   {
+    "en": "96 W",
+    "el": "96 W"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "par_as_series",
+   "kcl_partial"
+  ],
+  "x": {
+   "en": "Each has 24 V: 576/12 = 48 W and 576/6 = 96 W; P_T = 144 W = 24 V × 6 A (slide 13).",
+   "el": "Η καθεμία έχει 24 V: 576/12 = 48 W και 576/6 = 96 W· P_T = 144 W = 24 V × 6 A (slide 13)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-series-larger",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Two unequal resistors are in series. The one that dissipates more power is:",
+   "el": "Δύο άνισες αντιστάσεις είναι σε σειρά. Περισσότερη ισχύ καταναλώνει:"
+  },
+  "o": [
+   {
+    "en": "the larger resistance",
+    "el": "η μεγαλύτερη αντίσταση"
+   },
+   {
+    "en": "the smaller resistance",
+    "el": "η μικρότερη αντίσταση"
+   },
+   {
+    "en": "neither: they always share it equally",
+    "el": "καμία: τη μοιράζονται πάντα εξίσου"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "series_parallel_power",
+   "drop_equal"
+  ],
+  "x": {
+   "en": "Same current in series, so P = I²R is larger for the larger R. (In parallel it is the other way round.)",
+   "el": "Ίδιο ρεύμα σε σειρά, άρα το P = I²R είναι μεγαλύτερο για τη μεγαλύτερη R. (Στα παράλληλα ισχύει το αντίθετο.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-rating",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The power (wattage) rating of a component is:",
+   "el": "Η ονομαστική ισχύς (wattage rating) ενός εξαρτήματος είναι:"
+  },
+  "o": [
+   {
+    "en": "the power it always uses, whatever the voltage",
+    "el": "η ισχύς που καταναλώνει πάντα, όποια κι αν είναι η τάση"
+   },
+   {
+    "en": "the power it can safely use without damage",
+    "el": "η ισχύς που μπορεί να καταναλώνει με ασφάλεια χωρίς ζημιά"
+   },
+   {
+    "en": "the energy it stores",
+    "el": "η ενέργεια που αποθηκεύει"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "rating_fixed",
+   null,
+   "energy_power_mixup"
+  ],
+  "x": {
+   "en": "The rating is the safe limit (slide 7). The power actually used depends on the voltage applied.",
+   "el": "Η ονομαστική ισχύς είναι το ασφαλές όριο (slide 7). Η ισχύς που πραγματικά καταναλώνεται εξαρτάται από την εφαρμοζόμενη τάση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-size",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Generally, a physically larger resistor has:",
+   "el": "Γενικά, μια φυσικά μεγαλύτερη αντίσταση έχει:"
+  },
+  "o": [
+   {
+    "en": "a higher power rating",
+    "el": "μεγαλύτερη ονομαστική ισχύ"
+   },
+   {
+    "en": "a higher resistance",
+    "el": "μεγαλύτερη αντίσταση"
+   },
+   {
+    "en": "a lower power rating",
+    "el": "μικρότερη ονομαστική ισχύ"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "size_resistance",
+   "size_power_inverse"
+  ],
+  "x": {
+   "en": "More surface area gets rid of heat faster, so the power rating is higher (slide 7). Size says nothing about the ohms.",
+   "el": "Μεγαλύτερη επιφάνεια αποβάλλει πιο γρήγορα θερμότητα, άρα μεγαλύτερη ονομαστική ισχύς (slide 7). Το μέγεθος δεν λέει τίποτα για τα ohm."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-conservation",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A heater element converts electrical energy into heat. According to the law of conservation of energy:",
+   "el": "Ένα θερμαντικό στοιχείο μετατρέπει ηλεκτρική ενέργεια σε θερμότητα. Σύμφωνα με τον νόμο διατήρησης της ενέργειας:"
+  },
+  "o": [
+   {
+    "en": "some of the energy is destroyed as heat",
+    "el": "μέρος της ενέργειας καταστρέφεται ως θερμότητα"
+   },
+   {
+    "en": "the energy is changed into another form, none is destroyed",
+    "el": "η ενέργεια μετατρέπεται σε άλλη μορφή, τίποτα δεν χάνεται"
+   },
+   {
+    "en": "energy is created by the current",
+    "el": "ενέργεια δημιουργείται από το ρεύμα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "energy_destroyed",
+   null,
+   "energy_created"
+  ],
+  "x": {
+   "en": "Energy can be neither created nor destroyed, only converted (slide 6).",
+   "el": "Η ενέργεια ούτε δημιουργείται ούτε καταστρέφεται, μόνο μετατρέπεται (slide 6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L11-ke",
+  "lesson": "L11",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 1 000 kg aircraft tug moves at 4 m/s. Its kinetic energy is:",
+   "el": "Ένας ελκυστήρας αεροσκαφών 1 000 kg κινείται με 4 m/s. Η κινητική του ενέργεια είναι:"
+  },
+  "o": [
+   {
+    "en": "8 000 J",
+    "el": "8 000 J"
+   },
+   {
+    "en": "16 000 J",
+    "el": "16 000 J"
+   },
+   {
+    "en": "2 000 J",
+    "el": "2 000 J"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ke_half",
+   "forgot_square"
+  ],
+  "x": {
+   "en": "KE = ½ m v² = 0.5 × 1 000 × 16 = 8 000 J (Module 2; part of the 3.08 syllabus).",
+   "el": "KE = ½ m v² = 0,5 × 1 000 × 16 = 8 000 J (Module 2· μέρος της ύλης 3.08)."
+  },
+  "status": "new"
+ }
+]
