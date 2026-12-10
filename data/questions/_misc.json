@@ -1378,5 +1378,69 @@
  "storage_hot": {
   "en": "Heat weakens permanent magnets; store them at room temperature.",
   "el": "Η θερμότητα αποδυναμώνει τους μόνιμους μαγνήτες· φύλαξέ τους σε θερμοκρασία δωματίου."
+ },
+ "induction_static": {
+  "en": "Induction needs a change of flux; a steady field or current induces nothing.",
+  "el": "Η επαγωγή θέλει μεταβολή της ροής· σταθερό πεδίο ή ρεύμα δεν επάγει τίποτα."
+ },
+ "rate_inverse": {
+  "en": "A faster change gives a larger EMF, not smaller.",
+  "el": "Γρηγορότερη μεταβολή δίνει μεγαλύτερη ΗΕΔ, όχι μικρότερη."
+ },
+ "rate_ignored": {
+  "en": "The EMF depends on how fast the flux changes.",
+  "el": "Η ΗΕΔ εξαρτάται από το πόσο γρήγορα αλλάζει η ροή."
+ },
+ "turns_forgot": {
+  "en": "Multiply by the number of turns: every turn adds its EMF.",
+  "el": "Πολλαπλασίασε με τον αριθμό των σπειρών: κάθε σπείρα προσθέτει τη δική της ΗΕΔ."
+ },
+ "time_multiplied": {
+  "en": "Rate means divided by the time, not multiplied.",
+  "el": "Ρυθμός σημαίνει διά τον χρόνο, όχι επί."
+ },
+ "lenz_aid": {
+  "en": "The induced EMF always opposes the change (Lenz); if it aided it, energy would come from nothing.",
+  "el": "Η επαγόμενη ΗΕΔ αντιτίθεται πάντα στη μεταβολή (Lenz)· αν τη βοηθούσε, θα παίρναμε ενέργεια από το τίποτα."
+ },
+ "lenz_current": {
+  "en": "It opposes the change of current, not the current itself.",
+  "el": "Αντιτίθεται στη μεταβολή του ρεύματος, όχι στο ίδιο το ρεύμα."
+ },
+ "length_l_direct": {
+  "en": "For the same turns, a longer coil has a weaker field inside: L ∝ 1/l.",
+  "el": "Με τις ίδιες σπείρες, ένα μακρύτερο πηνίο έχει ασθενέστερο πεδίο μέσα: L ∝ 1/l."
+ },
+ "henry_ohm": {
+  "en": "1 V per 1 A is the ohm. The henry is 1 V per (1 A per second).",
+  "el": "1 V ανά 1 A είναι το ohm. Το henry είναι 1 V ανά (1 A ανά δευτερόλεπτο)."
+ },
+ "henry_nonsense": {
+  "en": "The henry links a voltage to a rate of change of current.",
+  "el": "Το henry συνδέει μια τάση με έναν ρυθμό μεταβολής ρεύματος."
+ },
+ "milli_forgot": {
+  "en": "Convert mH to H and ms to s first.",
+  "el": "Μετάτρεψε πρώτα τα mH σε H και τα ms σε s."
+ },
+ "tau_rl_rc": {
+  "en": "For RL circuits τ = L / R, not L × R (that is RC's form).",
+  "el": "Στα κυκλώματα RL τ = L / R, όχι L × R (αυτή είναι η μορφή του RC)."
+ },
+ "xl_as_xc": {
+  "en": "X_L = 2πfL rises with f and L; 1/(2πfC) is the capacitor's formula.",
+  "el": "Η X_L = 2πfL αυξάνεται με τα f και L· το 1/(2πfC) είναι ο τύπος του πυκνωτή."
+ },
+ "mutual_product": {
+  "en": "M = √(L_P × L_S), then E = M × dI/dt.",
+  "el": "M = √(L_P × L_S), και μετά E = M × dI/dt."
+ },
+ "mutual_sum": {
+  "en": "The inductances are multiplied under the root, not added.",
+  "el": "Οι αυτεπαγωγές πολλαπλασιάζονται κάτω από τη ρίζα, δεν προστίθενται."
+ },
+ "cap_part_mixup": {
+  "en": "Trimmers and varactors are capacitors; the AC-blocking inductor is a choke.",
+  "el": "Το trimmer και το varactor είναι πυκνωτές· το πηνίο που φράζει το AC είναι το choke."
  }
 }

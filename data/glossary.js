@@ -23,12 +23,14 @@ window.M3_GLOSSARY = {
      "L14",
      "L15",
      "L16",
-     "L17"
+     "L17",
+     "L18"
     ],
     "deep": [
      "L03",
      "L15",
      "L17",
+     "L18",
      "em-antennas",
      "em-skin",
      "em-tdr",
@@ -58,7 +60,8 @@ window.M3_GLOSSARY = {
      "L14",
      "L15",
      "L16",
-     "L17"
+     "L17",
+     "L18"
     ],
     "deep": [
      "L07",
@@ -94,7 +97,8 @@ window.M3_GLOSSARY = {
      "L10",
      "L12",
      "L13",
-     "L17"
+     "L17",
+     "L18"
     ],
     "deep": [
      "L03",
@@ -104,6 +108,7 @@ window.M3_GLOSSARY = {
      "L07",
      "L08",
      "L11",
+     "L18",
      "em-vectors",
      "maxwell"
     ]
@@ -1058,7 +1063,8 @@ window.M3_GLOSSARY = {
      "L14",
      "L15",
      "L16",
-     "L17"
+     "L17",
+     "L18"
     ],
     "deep": []
    }

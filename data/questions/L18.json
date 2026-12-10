@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L18-faraday",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A magnet is held still inside a coil connected to a voltmeter. The voltmeter reads:",
+   "el": "Ένας μαγνήτης κρατιέται ακίνητος μέσα σε πηνίο συνδεδεμένο με βολτόμετρο. Το βολτόμετρο δείχνει:"
+  },
+  "o": [
+   {
+    "en": "zero",
+    "el": "μηδέν"
+   },
+   {
+    "en": "a steady voltage",
+    "el": "σταθερή τάση"
+   },
+   {
+    "en": "an alternating voltage",
+    "el": "εναλλασσόμενη τάση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "induction_static",
+   "induction_static"
+  ],
+  "x": {
+   "en": "Only a change of flux (relative motion) induces a voltage (slide 6).",
+   "el": "Μόνο μια μεταβολή της ροής (σχετική κίνηση) επάγει τάση (slide 6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-rate",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A magnet is pushed into a coil twice as fast. The induced voltage:",
+   "el": "Ένας μαγνήτης σπρώχνεται σε πηνίο με διπλάσια ταχύτητα. Η επαγόμενη τάση:"
+  },
+  "o": [
+   {
+    "en": "halves",
+    "el": "υποδιπλασιάζεται"
+   },
+   {
+    "en": "is roughly doubled",
+    "el": "περίπου διπλασιάζεται"
+   },
+   {
+    "en": "is unchanged",
+    "el": "μένει ίδια"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "rate_inverse",
+   null,
+   "rate_ignored"
+  ],
+  "x": {
+   "en": "Faraday: the EMF is proportional to the rate of change of flux (slide 3).",
+   "el": "Faraday: η ΗΕΔ είναι ανάλογη του ρυθμού μεταβολής της ροής (slide 3)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-emf-calc",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The flux through a 200-turn coil changes by 4 mWb in 0.02 s. The average induced EMF is:",
+   "el": "Η ροή μέσα από πηνίο 200 σπειρών μεταβάλλεται κατά 4 mWb σε 0,02 s. Η μέση επαγόμενη ΗΕΔ είναι:"
+  },
+  "o": [
+   {
+    "en": "0.2 V",
+    "el": "0,2 V"
+   },
+   {
+    "en": "40 V",
+    "el": "40 V"
+   },
+   {
+    "en": "0.016 V",
+    "el": "0,016 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "turns_forgot",
+   null,
+   "time_multiplied"
+  ],
+  "x": {
+   "en": "EMF = N × ΔΦ / Δt = 200 × 0.004 / 0.02 = 40 V (slide 11).",
+   "el": "ΗΕΔ = N × ΔΦ / Δt = 200 × 0,004 / 0,02 = 40 V (slide 11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-lenz",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Lenz's law states that the induced EMF:",
+   "el": "Ο νόμος του Lenz λέει ότι η επαγόμενη ΗΕΔ:"
+  },
+  "o": [
+   {
+    "en": "always aids the change that caused it",
+    "el": "ενισχύει πάντα τη μεταβολή που την προκάλεσε"
+   },
+   {
+    "en": "opposes the change of flux that caused it",
+    "el": "αντιτίθεται στη μεταβολή της ροής που την προκάλεσε"
+   },
+   {
+    "en": "is always opposite to the current",
+    "el": "είναι πάντα αντίθετη στο ρεύμα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "lenz_aid",
+   null,
+   "lenz_current"
+  ],
+  "x": {
+   "en": "It opposes the change (slide 22). It is opposite to the current only while the current is rising.",
+   "el": "Αντιτίθεται στη μεταβολή (slide 22). Είναι αντίθετη στο ρεύμα μόνο όσο το ρεύμα αυξάνεται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-switch-off",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The current through a coil is switched off. The self-induced EMF:",
+   "el": "Το ρεύμα σε ένα πηνίο διακόπτεται. Η ΗΕΔ αυτεπαγωγής:"
+  },
+  "o": [
+   {
+    "en": "tries to keep the current flowing in the same direction",
+    "el": "προσπαθεί να κρατήσει το ρεύμα να ρέει στην ίδια φορά"
+   },
+   {
+    "en": "helps the current to stop",
+    "el": "βοηθά το ρεύμα να σταματήσει"
+   },
+   {
+    "en": "is zero, because there is no current",
+    "el": "είναι μηδέν, αφού δεν υπάρχει ρεύμα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "lenz_aid",
+   "induction_static"
+  ],
+  "x": {
+   "en": "The collapsing field opposes the fall of current, so it tries to keep it going; this can give a large voltage spike.",
+   "el": "Το πεδίο που καταρρέει αντιτίθεται στη μείωση του ρεύματος, άρα προσπαθεί να το κρατήσει· αυτό μπορεί να δώσει μεγάλη αιχμή τάσης."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-turns-L",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The number of turns of a coil is doubled; everything else is unchanged. Its inductance becomes:",
+   "el": "Οι σπείρες ενός πηνίου διπλασιάζονται· τα υπόλοιπα μένουν ίδια. Η αυτεπαγωγή του γίνεται:"
+  },
+  "o": [
+   {
+    "en": "2 times larger",
+    "el": "2 φορές μεγαλύτερη"
+   },
+   {
+    "en": "4 times larger",
+    "el": "4 φορές μεγαλύτερη"
+   },
+   {
+    "en": "half",
+    "el": "μισή"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "forgot_square",
+   null,
+   "turns_inverse"
+  ],
+  "x": {
+   "en": "L ∝ N²: 2² = 4 (slide 7).",
+   "el": "L ∝ N²: 2² = 4 (slide 7)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-length-L",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A coil is stretched to twice its length with the same number of turns. Its inductance:",
+   "el": "Ένα πηνίο τεντώνεται στο διπλάσιο μήκος με τις ίδιες σπείρες. Η αυτεπαγωγή του:"
+  },
+  "o": [
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   },
+   {
+    "en": "halves",
+    "el": "υποδιπλασιάζεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδια"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "length_l_direct",
+   null,
+   "length_l_direct"
+  ],
+  "x": {
+   "en": "L = μN²A/l: twice the length, half the inductance (slide 7).",
+   "el": "L = μN²A/l: διπλάσιο μήκος, μισή αυτεπαγωγή (slide 7)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-core",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An air-cored coil is given a soft-iron core. Its inductance:",
+   "el": "Ένα πηνίο με πυρήνα αέρα αποκτά πυρήνα μαλακού σιδήρου. Η αυτεπαγωγή του:"
+  },
+  "o": [
+   {
+    "en": "increases greatly",
+    "el": "αυξάνεται πολύ"
+   },
+   {
+    "en": "decreases",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "does not change",
+    "el": "δεν αλλάζει"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "core_air",
+   "core_air"
+  ],
+  "x": {
+   "en": "Iron's much higher permeability gives a stronger field and more inductance (slides 7, 21).",
+   "el": "Η πολύ μεγαλύτερη διαπερατότητα του σιδήρου δίνει ισχυρότερο πεδίο και περισσότερη αυτεπαγωγή (slides 7, 21)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-henry",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A circuit has an inductance of one henry when:",
+   "el": "Ένα κύκλωμα έχει αυτεπαγωγή ενός henry όταν:"
+  },
+  "o": [
+   {
+    "en": "1 A flows with 1 V applied",
+    "el": "περνά 1 A με 1 V"
+   },
+   {
+    "en": "a current changing at 1 A/s induces 1 V",
+    "el": "ρεύμα που αλλάζει με 1 A/s επάγει 1 V"
+   },
+   {
+    "en": "1 V is stored for 1 s",
+    "el": "αποθηκεύεται 1 V για 1 s"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "henry_ohm",
+   null,
+   "henry_nonsense"
+  ],
+  "x": {
+   "en": "Definition of the henry (slide 10). 1 V with 1 A is 1 Ω.",
+   "el": "Ορισμός του henry (slide 10). 1 V με 1 A είναι 1 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-emf-L",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The current in a 50 mH inductor changes by 2 A in 10 ms. The induced EMF is:",
+   "el": "Το ρεύμα σε πηνίο 50 mH μεταβάλλεται κατά 2 A σε 10 ms. Η επαγόμενη ΗΕΔ είναι:"
+  },
+  "o": [
+   {
+    "en": "10 V",
+    "el": "10 V"
+   },
+   {
+    "en": "1 mV",
+    "el": "1 mV"
+   },
+   {
+    "en": "0.1 V",
+    "el": "0,1 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "time_multiplied",
+   "rate_ignored"
+  ],
+  "x": {
+   "en": "EMF = L × ΔI / Δt = 0.05 × 2 / 0.01 = 10 V.",
+   "el": "ΗΕΔ = L × ΔI / Δt = 0,05 × 2 / 0,01 = 10 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-tau-rl",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 0.5 H coil has a resistance of 25 Ω. Its time constant and the time to reach full current are:",
+   "el": "Πηνίο 0,5 H έχει αντίσταση 25 Ω. Η σταθερά χρόνου και ο χρόνος για πλήρες ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "0.02 s and 0.1 s",
+    "el": "0,02 s και 0,1 s"
+   },
+   {
+    "en": "12.5 s and 62.5 s",
+    "el": "12,5 s και 62,5 s"
+   },
+   {
+    "en": "50 s and 250 s",
+    "el": "50 s και 250 s"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "tau_rl_rc",
+   "inverted"
+  ],
+  "x": {
+   "en": "τ = L / R = 0.5 / 25 = 0.02 s; full current after about 5 τ = 0.1 s (slides 8–9).",
+   "el": "τ = L / R = 0,5 / 25 = 0,02 s· πλήρες ρεύμα μετά από περίπου 5 τ = 0,1 s (slides 8–9)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-xl-sample",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 0.146 H inductor is on 110 V, 60 Hz. The current is about:",
+   "el": "Πηνίο 0,146 H σε 110 V, 60 Hz. Το ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "2 A",
+    "el": "2 A"
+   },
+   {
+    "en": "0.30 A",
+    "el": "0,30 A"
+   },
+   {
+    "en": "6 050 A",
+    "el": "6 050 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "xc_wrong_f",
+   "multiplied"
+  ],
+  "x": {
+   "en": "X_L = 6.28 × 60 × 0.146 ≈ 55 Ω; I = 110 / 55 = 2 A (slides 13–14).",
+   "el": "X_L = 6,28 × 60 × 0,146 ≈ 55 Ω· I = 110 / 55 = 2 A (slides 13–14)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-xl-f",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The frequency through an inductor is raised. Its inductive reactance:",
+   "el": "Η συχνότητα σε ένα πηνίο αυξάνεται. Η επαγωγική του αντίσταση:"
+  },
+  "o": [
+   {
+    "en": "rises",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "falls",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδια"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "xl_as_xc",
+   "xc_no_f"
+  ],
+  "x": {
+   "en": "X_L = 2πfL is proportional to frequency (slide 12): the opposite of a capacitor.",
+   "el": "Η X_L = 2πfL είναι ανάλογη της συχνότητας (slide 12): το αντίθετο του πυκνωτή."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-xl-400",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A 0.2 H choke is across a 115 V, 400 Hz bus. The current is about:",
+   "el": "Πηνίο φραγής 0,2 H στα άκρα ζυγού 115 V, 400 Hz. Το ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.23 A",
+    "el": "0,23 A"
+   },
+   {
+    "en": "1.53 A",
+    "el": "1,53 A"
+   },
+   {
+    "en": "57 800 A",
+    "el": "57 800 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "xc_wrong_f",
+   "multiplied"
+  ],
+  "x": {
+   "en": "X_L = 6.28 × 400 × 0.2 ≈ 503 Ω; I = 115 / 503 ≈ 0.23 A. (At 60 Hz it would be 1.53 A.)",
+   "el": "X_L = 6,28 × 400 × 0,2 ≈ 503 Ω· I = 115 / 503 ≈ 0,23 A. (Στα 60 Hz θα ήταν 1,53 A.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-xl-parallel",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "Inductive reactances of 30 Ω and 50 Ω are connected in parallel. The total reactance is:",
+   "el": "Επαγωγικές αντιστάσεις 30 Ω και 50 Ω συνδέονται παράλληλα. Η ολική είναι:"
+  },
+  "o": [
+   {
+    "en": "80 Ω",
+    "el": "80 Ω"
+   },
+   {
+    "en": "18.75 Ω",
+    "el": "18,75 Ω"
+   },
+   {
+    "en": "40 Ω",
+    "el": "40 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "par_add_series",
+   null,
+   "par_average"
+  ],
+  "x": {
+   "en": "Like resistors in parallel: 30 × 50 / 80 = 18.75 Ω (slide 15).",
+   "el": "Όπως οι αντιστάσεις παράλληλα: 30 × 50 / 80 = 18,75 Ω (slide 15)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-phase-l",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a purely inductive AC circuit:",
+   "el": "Σε καθαρά επαγωγικό κύκλωμα AC:"
+  },
+  "o": [
+   {
+    "en": "current lags voltage by 90°",
+    "el": "το ρεύμα καθυστερεί της τάσης κατά 90°"
+   },
+   {
+    "en": "current leads voltage by 90°",
+    "el": "το ρεύμα προηγείται της τάσης κατά 90°"
+   },
+   {
+    "en": "current and voltage are in phase",
+    "el": "ρεύμα και τάση είναι σε φάση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ice_eli",
+   "phase_resistive"
+  ],
+  "x": {
+   "en": "ELI: in an inductor E comes before I; the current lags by 90° (3.09 slide 35).",
+   "el": "ELI: στο πηνίο το E προηγείται του I· το ρεύμα καθυστερεί κατά 90° (3.09 slide 35)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-mutual-calc",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "Two coils with L_P = 0.4 H and L_S = 0.1 H are perfectly coupled. The primary current changes at 50 A/s. The voltage induced in the secondary is:",
+   "el": "Δύο πηνία με L_P = 0,4 H και L_S = 0,1 H έχουν τέλεια σύζευξη. Το ρεύμα του πρωτεύοντος μεταβάλλεται με 50 A/s. Η τάση που επάγεται στο δευτερεύον είναι:"
+  },
+  "o": [
+   {
+    "en": "10 V",
+    "el": "10 V"
+   },
+   {
+    "en": "2 V",
+    "el": "2 V"
+   },
+   {
+    "en": "25 V",
+    "el": "25 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "mutual_product",
+   "mutual_sum"
+  ],
+  "x": {
+   "en": "M = √(0.4 × 0.1) = 0.2 H; E_S = M × dI/dt = 0.2 × 50 = 10 V (slide 18).",
+   "el": "M = √(0,4 × 0,1) = 0,2 H· E_S = M × dI/dt = 0,2 × 50 = 10 V (slide 18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-mutual-steady",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A steady DC current flows in the primary of two coupled coils. The voltage induced in the secondary is:",
+   "el": "Σταθερό συνεχές ρεύμα περνά από το πρωτεύον δύο συζευγμένων πηνίων. Η τάση που επάγεται στο δευτερεύον είναι:"
+  },
+  "o": [
+   {
+    "en": "zero",
+    "el": "μηδέν"
+   },
+   {
+    "en": "steady and equal to the primary voltage",
+    "el": "σταθερή και ίση με την τάση του πρωτεύοντος"
+   },
+   {
+    "en": "alternating",
+    "el": "εναλλασσόμενη"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "induction_static",
+   "induction_static"
+  ],
+  "x": {
+   "en": "Mutual induction needs a changing primary current (slide 16). That is why transformers work only on AC.",
+   "el": "Η αμοιβαία επαγωγή θέλει μεταβαλλόμενο ρεύμα στο πρωτεύον (slide 16). Γι' αυτό οι μετασχηματιστές δουλεύουν μόνο σε AC."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L18-choke",
+  "lesson": "L18",
+  "topic": "3.11",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An inductor used to block AC while letting DC pass is called a:",
+   "el": "Πηνίο που χρησιμοποιείται για να εμποδίζει το AC αφήνοντας το DC να περνά λέγεται:"
+  },
+  "o": [
+   {
+    "en": "choke",
+    "el": "πηνίο φραγής (choke)"
+   },
+   {
+    "en": "trimmer",
+    "el": "trimmer"
+   },
+   {
+    "en": "varactor",
+    "el": "varactor"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "cap_part_mixup",
+   "cap_part_mixup"
+  ],
+  "x": {
+   "en": "Chokes oppose AC (X_L = 2πfL) but pass DC (slide 27). Trimmers and varactors are capacitors.",
+   "el": "Τα choke αντιτίθενται στο AC (X_L = 2πfL) αλλά περνούν το DC (slide 27). Trimmer και varactor είναι πυκνωτές."
+  },
+  "status": "new"
+ }
+]

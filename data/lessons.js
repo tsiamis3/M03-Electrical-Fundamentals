@@ -488,9 +488,9 @@ window.M3_LESSONS = {
     "el": "Επαγωγή, Lenz, πηνία"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L18.md",
-   "deep": ""
+   "deep": "deep/L18.md"
   },
   {
    "id": "L19",
