@@ -416,9 +416,9 @@ window.M3_LESSONS = {
     "el": "Πυκνωτές: λειτουργία, παράγοντες, τύποι"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L14.md",
-   "deep": ""
+   "deep": "deep/L14.md"
   },
   {
    "id": "L15",

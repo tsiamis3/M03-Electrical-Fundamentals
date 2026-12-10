@@ -1,0 +1,650 @@
+[
+ {
+  "id": "L14-dc-current",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A capacitor is connected to a DC source through a resistor. The charging current is greatest:",
+   "el": "Ένας πυκνωτής συνδέεται σε πηγή DC μέσω αντίστασης. Το ρεύμα φόρτισης είναι μέγιστο:"
+  },
+  "o": [
+   {
+    "en": "at the instant the switch closes",
+    "el": "τη στιγμή που κλείνει ο διακόπτης"
+   },
+   {
+    "en": "when the capacitor is fully charged",
+    "el": "όταν ο πυκνωτής έχει φορτιστεί πλήρως"
+   },
+   {
+    "en": "after exactly one time constant",
+    "el": "μετά από ακριβώς μία σταθερά χρόνου"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "cap_full_current",
+   "tau_peak"
+  ],
+  "x": {
+   "en": "The current starts at its maximum and falls to zero as the capacitor voltage rises to the source voltage (slide 4).",
+   "el": "Το ρεύμα ξεκινά μέγιστο και πέφτει στο μηδέν καθώς η τάση του πυκνωτή φτάνει την τάση της πηγής (slide 4)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-blocks-dc",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Once fully charged on a steady DC supply, a good capacitor:",
+   "el": "Μόλις φορτιστεί πλήρως σε σταθερή τάση DC, ένας καλός πυκνωτής:"
+  },
+  "o": [
+   {
+    "en": "passes a steady current",
+    "el": "αφήνει να περνά σταθερό ρεύμα"
+   },
+   {
+    "en": "blocks the DC",
+    "el": "μπλοκάρει το DC"
+   },
+   {
+    "en": "short-circuits the supply",
+    "el": "βραχυκυκλώνει την πηγή"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cap_passes_dc",
+   null,
+   "cap_short"
+  ],
+  "x": {
+   "en": "No steady DC flows through a capacitor; it passes only the effects of AC or pulsating DC (slide 6).",
+   "el": "Σταθερό DC δεν περνά από πυκνωτή· περνά μόνο τα αποτελέσματα του AC ή του παλμικού DC (slide 6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-tau-calc",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "R = 10 kΩ and C = 100 μF are in series. The time constant is:",
+   "el": "R = 10 kΩ και C = 100 μF σε σειρά. Η σταθερά χρόνου είναι:"
+  },
+  "o": [
+   {
+    "en": "1 s",
+    "el": "1 s"
+   },
+   {
+    "en": "1 000 s",
+    "el": "1 000 s"
+   },
+   {
+    "en": "0.1 ms",
+    "el": "0,1 ms"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "micro_kilo",
+   "micro_kilo"
+  ],
+  "x": {
+   "en": "τ = R C = 10 000 Ω × 0.000 1 F = 1 s (slide 5). Convert kΩ and μF to Ω and F first.",
+   "el": "τ = R C = 10 000 Ω × 0,000 1 F = 1 s (slide 5). Μετάτρεψε πρώτα τα kΩ και μF σε Ω και F."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-tau-63",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "After one time constant, a charging capacitor has reached about:",
+   "el": "Μετά από μία σταθερά χρόνου, ένας πυκνωτής που φορτίζεται έχει φτάσει περίπου στο:"
+  },
+  "o": [
+   {
+    "en": "50 % of the source voltage",
+    "el": "50 % της τάσης της πηγής"
+   },
+   {
+    "en": "63 % of the source voltage",
+    "el": "63 % της τάσης της πηγής"
+   },
+   {
+    "en": "99 % of the source voltage",
+    "el": "99 % της τάσης της πηγής"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "tau_half",
+   null,
+   "tau_five"
+  ],
+  "x": {
+   "en": "63 % after 1 τ; about 99 % (fully charged) after 5 τ (slide 6).",
+   "el": "63 % μετά από 1 τ· περίπου 99 % (πλήρης φόρτιση) μετά από 5 τ (slide 6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-five-tau",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "R = 47 kΩ and C = 22 μF. The capacitor can be taken as fully charged after about:",
+   "el": "R = 47 kΩ και C = 22 μF. Ο πυκνωτής θεωρείται πλήρως φορτισμένος μετά από περίπου:"
+  },
+  "o": [
+   {
+    "en": "1.03 s",
+    "el": "1,03 s"
+   },
+   {
+    "en": "5.2 s",
+    "el": "5,2 s"
+   },
+   {
+    "en": "0.21 s",
+    "el": "0,21 s"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "tau_five",
+   null,
+   "tau_divided"
+  ],
+  "x": {
+   "en": "τ = 47 000 × 22 × 10⁻⁶ ≈ 1.03 s; full charge ≈ 5 τ ≈ 5.2 s.",
+   "el": "τ = 47 000 × 22 × 10⁻⁶ ≈ 1,03 s· πλήρης φόρτιση ≈ 5 τ ≈ 5,2 s."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-farad-def",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A capacitance of one farad stores:",
+   "el": "Χωρητικότητα ενός farad αποθηκεύει:"
+  },
+  "o": [
+   {
+    "en": "1 coulomb with 1 volt across it",
+    "el": "1 coulomb με 1 volt στα άκρα του"
+   },
+   {
+    "en": "1 joule per second",
+    "el": "1 joule ανά δευτερόλεπτο"
+   },
+   {
+    "en": "6.24 × 10¹⁸ coulombs per volt",
+    "el": "6,24 × 10¹⁸ coulomb ανά volt"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "watt_volt",
+   "coulomb_electrons"
+  ],
+  "x": {
+   "en": "C = Q / E: 1 F = 1 C / 1 V (slide 7). 6.24 × 10¹⁸ is the number of electrons in one coulomb.",
+   "el": "C = Q / E: 1 F = 1 C / 1 V (slide 7). Το 6,24 × 10¹⁸ είναι ο αριθμός ηλεκτρονίων σε ένα coulomb."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-q-calc",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 100 μF capacitor is charged to 28 V. The charge stored is:",
+   "el": "Πυκνωτής 100 μF φορτίζεται στα 28 V. Το αποθηκευμένο φορτίο είναι:"
+  },
+  "o": [
+   {
+    "en": "2.8 mC",
+    "el": "2,8 mC"
+   },
+   {
+    "en": "3.57 μC",
+    "el": "3,57 μC"
+   },
+   {
+    "en": "2 800 C",
+    "el": "2 800 C"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "micro_kilo"
+  ],
+  "x": {
+   "en": "Q = C × E = 100 × 10⁻⁶ × 28 = 2.8 × 10⁻³ C = 2.8 mC.",
+   "el": "Q = C × E = 100 × 10⁻⁶ × 28 = 2,8 × 10⁻³ C = 2,8 mC."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-c-from-q",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A capacitor holds 0.6 mC when charged to 24 V. Its capacitance is:",
+   "el": "Ένας πυκνωτής κρατά 0,6 mC όταν φορτίζεται στα 24 V. Η χωρητικότητά του είναι:"
+  },
+  "o": [
+   {
+    "en": "14.4 mF",
+    "el": "14,4 mF"
+   },
+   {
+    "en": "25 μF",
+    "el": "25 μF"
+   },
+   {
+    "en": "40 kF",
+    "el": "40 kF"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "multiplied",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "C = Q / E = 0.000 6 / 24 = 25 × 10⁻⁶ F = 25 μF.",
+   "el": "C = Q / E = 0,000 6 / 24 = 25 × 10⁻⁶ F = 25 μF."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-area",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The plate area of a capacitor is doubled and nothing else changes. The capacitance:",
+   "el": "Η επιφάνεια των οπλισμών ενός πυκνωτή διπλασιάζεται και τίποτε άλλο δεν αλλάζει. Η χωρητικότητα:"
+  },
+  "o": [
+   {
+    "en": "halves",
+    "el": "υποδιπλασιάζεται"
+   },
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   },
+   {
+    "en": "quadruples",
+    "el": "τετραπλασιάζεται"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cap_inverse_area",
+   null,
+   "area_squared"
+  ],
+  "x": {
+   "en": "C is directly proportional to plate area (slide 8).",
+   "el": "Η C είναι ανάλογη της επιφάνειας των οπλισμών (slide 8)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-distance",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The plates of a capacitor are moved further apart. The capacitance:",
+   "el": "Οι οπλισμοί ενός πυκνωτή απομακρύνονται. Η χωρητικότητα:"
+  },
+  "o": [
+   {
+    "en": "decreases",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "increases",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "does not change",
+    "el": "δεν αλλάζει"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "cap_distance",
+   "cap_distance"
+  ],
+  "x": {
+   "en": "C is inversely proportional to the plate spacing (slide 8).",
+   "el": "Η C είναι αντιστρόφως ανάλογη της απόστασης των οπλισμών (slide 8)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-dielectric",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The air dielectric of a capacitor is replaced by glass (relative permittivity 7). The capacitance becomes:",
+   "el": "Ο αέρας ανάμεσα στους οπλισμούς ενός πυκνωτή αντικαθίσταται με γυαλί (σχετική διηλεκτρική σταθερά 7). Η χωρητικότητα γίνεται:"
+  },
+  "o": [
+   {
+    "en": "7 times larger",
+    "el": "7 φορές μεγαλύτερη"
+   },
+   {
+    "en": "7 times smaller",
+    "el": "7 φορές μικρότερη"
+   },
+   {
+    "en": "the same",
+    "el": "η ίδια"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "permittivity_inverse",
+   "permittivity_ignored"
+  ],
+  "x": {
+   "en": "Higher permittivity → more flux for the same voltage → more charge: C × 7 (slide 11).",
+   "el": "Μεγαλύτερη διηλεκτρική σταθερά → περισσότερη ροή για την ίδια τάση → περισσότερο φορτίο: C × 7 (slide 11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-ac-peak",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A capacitor is to be used on a 500 V RMS AC supply. The voltage it must withstand is at least the peak value:",
+   "el": "Ένας πυκνωτής θα συνδεθεί σε τάση AC 500 V RMS. Πρέπει να αντέχει τουλάχιστον την τιμή κορυφής:"
+  },
+  "o": [
+   {
+    "en": "500 V",
+    "el": "500 V"
+   },
+   {
+    "en": "354 V",
+    "el": "354 V"
+   },
+   {
+    "en": "707 V",
+    "el": "707 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "rms_is_peak",
+   "peak_divided",
+   null
+  ],
+  "x": {
+   "en": "Peak = 1.414 × RMS = 707 V (slide 13). Adding the 50 % margin gives about 1 060 V.",
+   "el": "Κορυφή = 1,414 × RMS = 707 V (slide 13). Με το περιθώριο 50 % βγαίνει περίπου 1 060 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-breakdown",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The voltage across a capacitor exceeds its dielectric strength. The most likely result is:",
+   "el": "Η τάση σε έναν πυκνωτή ξεπερνά τη διηλεκτρική αντοχή του. Το πιθανότερο αποτέλεσμα είναι:"
+  },
+  "o": [
+   {
+    "en": "the capacitor becomes an open circuit",
+    "el": "ο πυκνωτής γίνεται ανοιχτό κύκλωμα"
+   },
+   {
+    "en": "the dielectric breaks down and the capacitor short-circuits",
+    "el": "το διηλεκτρικό διασπάται και ο πυκνωτής βραχυκυκλώνεται"
+   },
+   {
+    "en": "the capacitance doubles",
+    "el": "η χωρητικότητα διπλασιάζεται"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "fail_open_cap",
+   null,
+   "cap_breakdown_c"
+  ],
+  "x": {
+   "en": "An arc jumps between the plates and the capacitor becomes a short circuit (slide 13).",
+   "el": "Ένα τόξο περνά ανάμεσα στους οπλισμούς και ο πυκνωτής βραχυκυκλώνεται (slide 13)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-thick",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A high-voltage capacitor has a thicker dielectric than a low-voltage one of the same capacitance. So it needs:",
+   "el": "Ένας πυκνωτής υψηλής τάσης έχει παχύτερο διηλεκτρικό από έναν χαμηλής τάσης ίδιας χωρητικότητας. Άρα χρειάζεται:"
+  },
+  "o": [
+   {
+    "en": "a smaller plate area",
+    "el": "μικρότερη επιφάνεια οπλισμών"
+   },
+   {
+    "en": "a larger plate area",
+    "el": "μεγαλύτερη επιφάνεια οπλισμών"
+   },
+   {
+    "en": "no change in plate area",
+    "el": "καμία αλλαγή στην επιφάνεια"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cap_distance",
+   null,
+   "cap_distance"
+  ],
+  "x": {
+   "en": "A thicker dielectric lowers C, so more plate area is needed to get it back (slide 13).",
+   "el": "Παχύτερο διηλεκτρικό μειώνει τη C, άρα χρειάζεται περισσότερη επιφάνεια για να την ξαναβρείς (slide 13)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-polarized",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which of these capacitors is polarized and must be used on DC only?",
+   "el": "Ποιος από αυτούς τους πυκνωτές είναι πολωμένος και πρέπει να χρησιμοποιείται μόνο σε DC;"
+  },
+  "o": [
+   {
+    "en": "mica",
+    "el": "μίκας"
+   },
+   {
+    "en": "ceramic",
+    "el": "κεραμικός"
+   },
+   {
+    "en": "electrolytic",
+    "el": "ηλεκτρολυτικός"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "polarized_mixup",
+   "polarized_mixup",
+   null
+  ],
+  "x": {
+   "en": "Electrolytic (and tantalum) capacitors are polarized: + and − are marked; DC or pulsating DC only (slide 17).",
+   "el": "Οι ηλεκτρολυτικοί (και οι τανταλίου) πυκνωτές είναι πολωμένοι: + και − σημειωμένα· μόνο DC ή παλμικό DC (slide 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-electrolytic-big",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Electrolytic capacitors give a large capacitance in a small size because:",
+   "el": "Οι ηλεκτρολυτικοί πυκνωτές δίνουν μεγάλη χωρητικότητα σε μικρό μέγεθος επειδή:"
+  },
+  "o": [
+   {
+    "en": "the dielectric is a very thin oxide film",
+    "el": "το διηλεκτρικό είναι ένα πολύ λεπτό φιλμ οξειδίου"
+   },
+   {
+    "en": "the electrolyte has a very high resistance",
+    "el": "ο ηλεκτρολύτης έχει πολύ μεγάλη αντίσταση"
+   },
+   {
+    "en": "they have no dielectric at all",
+    "el": "δεν έχουν καθόλου διηλεκτρικό"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "electrolyte_role",
+   "cap_no_dielectric"
+  ],
+  "x": {
+   "en": "The oxide formed on the aluminium is extremely thin, so the plates are very close (slides 17–18).",
+   "el": "Το οξείδιο που σχηματίζεται στο αλουμίνιο είναι εξαιρετικά λεπτό, άρα οι οπλισμοί είναι πολύ κοντά (slides 17–18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-varactor",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The reverse bias on a varactor diode is increased. Its capacitance:",
+   "el": "Η ανάστροφη πόλωση μιας διόδου varactor αυξάνεται. Η χωρητικότητά της:"
+  },
+  "o": [
+   {
+    "en": "increases",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "decreases",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδια"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cap_distance",
+   null,
+   "cap_distance"
+  ],
+  "x": {
+   "en": "More reverse bias widens the depletion region (the dielectric), so the 'plates' are further apart: less C (slide 21).",
+   "el": "Μεγαλύτερη ανάστροφη πόλωση φαρδαίνει την περιοχή απογύμνωσης (το διηλεκτρικό), άρα οι «οπλισμοί» απομακρύνονται: λιγότερη C (slide 21)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L14-marking",
+  "lesson": "L14",
+  "topic": "3.09",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A capacitor is marked 4n7. Its value is:",
+   "el": "Ένας πυκνωτής γράφει 4n7. Η τιμή του είναι:"
+  },
+  "o": [
+   {
+    "en": "4.7 nF",
+    "el": "4,7 nF"
+   },
+   {
+    "en": "47 nF",
+    "el": "47 nF"
+   },
+   {
+    "en": "4.7 pF",
+    "el": "4,7 pF"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "marking_decimal",
+   "prefix_step"
+  ],
+  "x": {
+   "en": "The letter n stands for the decimal point and the prefix: 4n7 = 4.7 nF (slide 22).",
+   "el": "Το γράμμα n παίρνει τη θέση της υποδιαστολής και δίνει το πρόθεμα: 4n7 = 4,7 nF (slide 22)."
+  },
+  "status": "new"
+ }
+]
