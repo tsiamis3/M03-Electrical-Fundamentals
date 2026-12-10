@@ -65,7 +65,7 @@ PLAN = [
  (["3.05"], "1–23", "Primary cells and lead-acid batteries", "Πρωτογενή στοιχεία και μπαταρίες μολύβδου", "lesson"),
  (["3.05"], "24–41", "NiCad, SLA, Li-ion, thermocouples, photocells", "NiCad, SLA, Li-ion, θερμοζεύγη, φωτοκύτταρα", "lesson"),
  (["3.06"], "1–26", "Series circuits, KVL, voltage dividers", "Κυκλώματα σε σειρά, KVL, διαιρέτες τάσης", "lesson"),
- (["3.06"], "27–45", "Parallel circuits, KCL, internal resistance", "Παράλληλα κυκλώματα, KCL, εσωτερική αντίσταση", "lesson"),
+ (["3.06"], "109–127", "Parallel circuits, KCL, internal resistance", "Παράλληλα κυκλώματα, KCL, εσωτερική αντίσταση", "lesson"),
  (["3.07"], "1–24", "Resistance, resistivity, wire sizes", "Αντίσταση, ειδική αντίσταση, διατομές καλωδίων", "lesson"),
  (["3.07"], "25–60", "Variable resistors, Wheatstone bridge, colour code", "Μεταβλητές αντιστάσεις, γέφυρα Wheatstone, χρωματικός κώδικας", "lesson"),
  (["3.08"], "1–13", "Work, energy and power", "Έργο, ενέργεια και ισχύς", "lesson"),

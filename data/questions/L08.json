@@ -30,8 +30,8 @@
    "par_same_r"
   ],
   "x": {
-   "en": "Every branch is connected directly across the source, so every branch has the source voltage (slide 28).",
-   "el": "Κάθε κλάδος συνδέεται κατευθείαν στα άκρα της πηγής, οπότε σε κάθε κλάδο εφαρμόζεται η τάση της πηγής (slide 28)."
+   "en": "Every branch is connected directly across the source, so every branch has the source voltage (slide 110).",
+   "el": "Κάθε κλάδος συνδέεται κατευθείαν στα άκρα της πηγής, οπότε σε κάθε κλάδο εφαρμόζεται η τάση της πηγής (slide 110)."
   },
   "status": "new"
  },
@@ -66,8 +66,8 @@
    null
   ],
   "x": {
-   "en": "Each branch is an extra path for the current, so the total current is larger than in any branch and the total resistance is smaller than any branch (slides 29–30).",
-   "el": "Κάθε κλάδος είναι ένας ακόμα δρόμος για το ρεύμα, οπότε το ολικό ρεύμα είναι μεγαλύτερο από κάθε κλάδου και η ολική αντίσταση μικρότερη από κάθε κλάδου (slides 29–30)."
+   "en": "Each branch is an extra path for the current, so the total current is larger than in any branch and the total resistance is smaller than any branch (slides 111–112).",
+   "el": "Κάθε κλάδος είναι ένας ακόμα δρόμος για το ρεύμα, οπότε το ολικό ρεύμα είναι μεγαλύτερο από κάθε κλάδου και η ολική αντίσταση μικρότερη από κάθε κλάδου (slides 111–112)."
   },
   "status": "new"
  },
@@ -138,8 +138,8 @@
    null
   ],
   "x": {
-   "en": "100 × 5 / 105 = 4.76 Ω: less than the smallest resistor, as slide 30 says.",
-   "el": "100 × 5 / 105 = 4,76 Ω: λιγότερο από τη μικρότερη αντίσταση, όπως λέει το slide 30."
+   "en": "100 × 5 / 105 = 4.76 Ω: less than the smallest resistor, as slide 112 says.",
+   "el": "100 × 5 / 105 = 4,76 Ω: λιγότερο από τη μικρότερη αντίσταση, όπως λέει το slide 112."
   },
   "status": "new"
  },
@@ -246,8 +246,8 @@
    null
   ],
   "x": {
-   "en": "Charge cannot pile up at a junction, so what flows in must flow out (slide 33). The branch currents themselves can be different.",
-   "el": "Το φορτίο δεν μπορεί να μαζευτεί σε κόμβο, άρα όσο μπαίνει τόσο βγαίνει (slide 33). Τα ρεύματα των κλάδων μπορεί να είναι διαφορετικά."
+   "en": "Charge cannot pile up at a junction, so what flows in must flow out (slide 115). The branch currents themselves can be different.",
+   "el": "Το φορτίο δεν μπορεί να μαζευτεί σε κόμβο, άρα όσο μπαίνει τόσο βγαίνει (slide 115). Τα ρεύματα των κλάδων μπορεί να είναι διαφορετικά."
   },
   "status": "new"
  },
@@ -282,8 +282,8 @@
    "kcl_partial"
   ],
   "x": {
-   "en": "KCL: I₂ = 75 − 30 − 20 = 25 mA (slide 36).",
-   "el": "KCL: I₂ = 75 − 30 − 20 = 25 mA (slide 36)."
+   "en": "KCL: I₂ = 75 − 30 − 20 = 25 mA (slide 118).",
+   "el": "KCL: I₂ = 75 − 30 − 20 = 25 mA (slide 118)."
   },
   "status": "new"
  },
@@ -318,8 +318,8 @@
    "cdiv_same"
   ],
   "x": {
-   "en": "Same voltage on both branches, I = E/R: twice the resistance takes half the current (slide 37).",
-   "el": "Ίδια τάση και στους δύο κλάδους, I = E/R: διπλάσια αντίσταση παίρνει το μισό ρεύμα (slide 37)."
+   "en": "Same voltage on both branches, I = E/R: twice the resistance takes half the current (slide 119).",
+   "el": "Ίδια τάση και στους δύο κλάδους, I = E/R: διπλάσια αντίσταση παίρνει το μισό ρεύμα (slide 119)."
   },
   "status": "new"
  },
@@ -462,8 +462,8 @@
    "kcl_equal_branches"
   ],
   "x": {
-   "en": "KCL: I₃ = I_T − I₂ = 10.9 − 6.54 = 4.36 mA (slide 43).",
-   "el": "KCL: I₃ = I_T − I₂ = 10,9 − 6,54 = 4,36 mA (slide 43)."
+   "en": "KCL: I₃ = I_T − I₂ = 10.9 − 6.54 = 4.36 mA (slide 125).",
+   "el": "KCL: I₃ = I_T − I₂ = 10,9 − 6,54 = 4,36 mA (slide 125)."
   },
   "status": "new"
  },
@@ -570,8 +570,8 @@
    "rint_ignored"
   ],
   "x": {
-   "en": "More current means a larger drop I × r inside the battery, so less voltage is left at the terminals (slide 44).",
-   "el": "Περισσότερο ρεύμα σημαίνει μεγαλύτερη πτώση I × r μέσα στη μπαταρία, οπότε μένει λιγότερη τάση στους ακροδέκτες (slide 44)."
+   "en": "More current means a larger drop I × r inside the battery, so less voltage is left at the terminals (slide 126).",
+   "el": "Περισσότερο ρεύμα σημαίνει μεγαλύτερη πτώση I × r μέσα στη μπαταρία, οπότε μένει λιγότερη τάση στους ακροδέκτες (slide 126)."
   },
   "status": "new"
  },
@@ -606,8 +606,8 @@
    "rint_temp"
   ],
   "x": {
-   "en": "Cold raises the internal resistance and heat lowers it (slide 45). That is why engine starts are weak in the cold.",
-   "el": "Το κρύο αυξάνει την εσωτερική αντίσταση και η ζέστη τη μειώνει (slide 45). Γι' αυτό οι εκκινήσεις είναι αδύναμες στο κρύο."
+   "en": "Cold raises the internal resistance and heat lowers it (slide 127). That is why engine starts are weak in the cold.",
+   "el": "Το κρύο αυξάνει την εσωτερική αντίσταση και η ζέστη τη μειώνει (slide 127). Γι' αυτό οι εκκινήσεις είναι αδύναμες στο κρύο."
   },
   "status": "new"
  },
@@ -642,8 +642,8 @@
    null
   ],
   "x": {
-   "en": "The internal resistance belongs to the battery. The load changes the current, and so the drop I × r, but not r itself. Slide 45 is wrong on this point.",
-   "el": "Η εσωτερική αντίσταση ανήκει στη μπαταρία. Το φορτίο αλλάζει το ρεύμα, άρα και την πτώση I × r, αλλά όχι την ίδια την r. Το slide 45 κάνει λάθος σε αυτό."
+   "en": "The internal resistance belongs to the battery. The load changes the current, and so the drop I × r, but not r itself. Slide 127 is wrong on this point.",
+   "el": "Η εσωτερική αντίσταση ανήκει στη μπαταρία. Το φορτίο αλλάζει το ρεύμα, άρα και την πτώση I × r, αλλά όχι την ίδια την r. Το slide 127 κάνει λάθος σε αυτό."
   },
   "status": "new"
  },
@@ -678,8 +678,8 @@
    "source_type_mix"
   ],
   "x": {
-   "en": "A current source keeps the current constant; a voltage source keeps the voltage constant. Current sources in parallel add algebraically (slide 33).",
-   "el": "Η πηγή ρεύματος κρατά σταθερό το ρεύμα· η πηγή τάσης κρατά σταθερή την τάση. Πηγές ρεύματος σε παράλληλη σύνδεση προστίθενται αλγεβρικά (slide 33)."
+   "en": "A current source keeps the current constant; a voltage source keeps the voltage constant. Current sources in parallel add algebraically (slide 115).",
+   "el": "Η πηγή ρεύματος κρατά σταθερό το ρεύμα· η πηγή τάσης κρατά σταθερή την τάση. Πηγές ρεύματος σε παράλληλη σύνδεση προστίθενται αλγεβρικά (slide 115)."
   },
   "status": "new"
  },
