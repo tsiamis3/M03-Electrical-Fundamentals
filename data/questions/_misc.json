@@ -1094,5 +1094,81 @@
  "marking_decimal": {
   "en": "The letter replaces the decimal point: 4n7 = 4.7 nF, 47n = 47 nF.",
   "el": "Το γράμμα παίρνει τη θέση της υποδιαστολής: 4n7 = 4,7 nF, 47n = 47 nF."
+ },
+ "cap_like_resistor": {
+  "en": "Capacitors combine the opposite way to resistors: parallel adds, series uses reciprocals.",
+  "el": "Οι πυκνωτές συνδυάζονται αντίθετα από τις αντιστάσεις: τα παράλληλα προστίθενται, η σειρά θέλει αντίστροφα."
+ },
+ "cap_largest": {
+  "en": "In series the total is below the smallest capacitor.",
+  "el": "Σε σειρά η ολική είναι κάτω από τον μικρότερο πυκνωτή."
+ },
+ "subtracted": {
+  "en": "Values are never subtracted when combining components.",
+  "el": "Οι τιμές δεν αφαιρούνται ποτέ όταν συνδυάζεις στοιχεία."
+ },
+ "cap_series_v": {
+  "en": "In series the voltages differ (smaller C, more volts); the charge is the same.",
+  "el": "Σε σειρά οι τάσεις διαφέρουν (μικρότερη C, περισσότερα volt)· το φορτίο είναι ίδιο."
+ },
+ "cap_series_c": {
+  "en": "The capacitors may have any values; what they share in series is the charge.",
+  "el": "Οι πυκνωτές μπορεί να έχουν οποιαδήποτε τιμή· σε σειρά μοιράζονται το ίδιο φορτίο."
+ },
+ "cap_divider_resistor": {
+  "en": "For capacitors E = Q / C: the smaller capacitor takes the larger voltage (the reverse of resistors).",
+  "el": "Για πυκνωτές E = Q / C: ο μικρότερος πυκνωτής παίρνει τη μεγαλύτερη τάση (το αντίθετο από τις αντιστάσεις)."
+ },
+ "cap_blocks_ac": {
+  "en": "A capacitor blocks steady DC, but on AC it keeps charging and discharging, so current flows.",
+  "el": "Ο πυκνωτής μπλοκάρει το σταθερό DC, αλλά στο AC φορτίζεται και εκφορτίζεται συνεχώς, άρα ρέει ρεύμα."
+ },
+ "cap_crosses": {
+  "en": "No electron crosses the dielectric; current flows in the circuit outside it.",
+  "el": "Κανένα ηλεκτρόνιο δεν περνά το διηλεκτρικό· το ρεύμα κυκλοφορεί στο κύκλωμα έξω από αυτό."
+ },
+ "xc_direct": {
+  "en": "X_C = 1 / (2πfC): more frequency or more capacitance means less reactance.",
+  "el": "X_C = 1 / (2πfC): μεγαλύτερη συχνότητα ή χωρητικότητα σημαίνει μικρότερη αντίσταση αντίδρασης."
+ },
+ "xc_no_f": {
+  "en": "X_C depends on both frequency and capacitance.",
+  "el": "Η X_C εξαρτάται και από τη συχνότητα και από τη χωρητικότητα."
+ },
+ "xc_inverted": {
+  "en": "X_C is 1 divided by 2πfC, not 2πfC itself.",
+  "el": "Η X_C είναι 1 διά 2πfC, όχι το ίδιο το 2πfC."
+ },
+ "xc_wrong_f": {
+  "en": "Use the frequency of the supply in the question (aircraft AC is 400 Hz).",
+  "el": "Χρησιμοποίησε τη συχνότητα της τροφοδοσίας της ερώτησης (το AC των αεροσκαφών είναι 400 Hz)."
+ },
+ "ice_eli": {
+  "en": "ICE: in a capacitor I leads E. ELI: in an inductor E leads I.",
+  "el": "ICE: στον πυκνωτή το I προηγείται του E. ELI: στο πηνίο το E προηγείται του I."
+ },
+ "phase_resistive": {
+  "en": "Only in a pure resistance are current and voltage in phase.",
+  "el": "Μόνο σε καθαρή αντίσταση είναι ρεύμα και τάση σε φάση."
+ },
+ "exp_linear": {
+  "en": "Exponential means the same percentage, not the same amount, in each interval.",
+  "el": "Εκθετικό σημαίνει το ίδιο ποσοστό, όχι το ίδιο ποσό, σε κάθε διάστημα."
+ },
+ "cap_const_current": {
+  "en": "The charging current is largest at the start and falls as the capacitor charges.",
+  "el": "Το ρεύμα φόρτισης είναι μέγιστο στην αρχή και πέφτει όσο φορτίζεται ο πυκνωτής."
+ },
+ "slope_area": {
+  "en": "Charge = current × time: the area under the I–t graph, not its slope.",
+  "el": "Φορτίο = ρεύμα × χρόνος: το εμβαδόν κάτω από τη γραφική I–t, όχι η κλίση της."
+ },
+ "peak_only": {
+  "en": "The peak current alone is not the charge; add up current × time over the whole graph.",
+  "el": "Το μέγιστο ρεύμα μόνο του δεν είναι φορτίο· άθροισε ρεύμα × χρόνο σε όλη τη γραφική."
+ },
+ "test_in_circuit": {
+  "en": "Test capacitors out of the circuit, after switching off and discharging them.",
+  "el": "Οι πυκνωτές ελέγχονται εκτός κυκλώματος, αφού διακοπεί η τροφοδοσία και εκφορτιστούν."
  }
 }

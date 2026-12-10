@@ -1,0 +1,614 @@
+[
+ {
+  "id": "L15-series-less",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Capacitors connected in series have a total capacitance that is:",
+   "el": "Πυκνωτές σε σειρά έχουν ολική χωρητικότητα που είναι:"
+  },
+  "o": [
+   {
+    "en": "the sum of the capacitances",
+    "el": "το άθροισμα των χωρητικοτήτων"
+   },
+   {
+    "en": "less than the smallest capacitor",
+    "el": "μικρότερη από τον μικρότερο πυκνωτή"
+   },
+   {
+    "en": "equal to the largest capacitor",
+    "el": "ίση με τον μεγαλύτερο πυκνωτή"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cap_like_resistor",
+   null,
+   "cap_largest"
+  ],
+  "x": {
+   "en": "Series increases the effective plate separation: C_T is less than the smallest (slide 24). The reverse of resistors.",
+   "el": "Η σειρά αυξάνει την ενεργό απόσταση των οπλισμών: η C_T είναι μικρότερη από τη μικρότερη (slide 24). Το αντίθετο από τις αντιστάσεις."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-series-calc",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "4 μF and 12 μF are connected in series. The total capacitance is:",
+   "el": "4 μF και 12 μF συνδέονται σε σειρά. Η ολική χωρητικότητα είναι:"
+  },
+  "o": [
+   {
+    "en": "16 μF",
+    "el": "16 μF"
+   },
+   {
+    "en": "3 μF",
+    "el": "3 μF"
+   },
+   {
+    "en": "8 μF",
+    "el": "8 μF"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cap_like_resistor",
+   null,
+   "par_average"
+  ],
+  "x": {
+   "en": "C_T = 4 × 12 / 16 = 3 μF.",
+   "el": "C_T = 4 × 12 / 16 = 3 μF."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-parallel-calc",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "330 μF and 220 μF are connected in parallel. The total capacitance is:",
+   "el": "330 μF και 220 μF συνδέονται παράλληλα. Η ολική χωρητικότητα είναι:"
+  },
+  "o": [
+   {
+    "en": "550 μF",
+    "el": "550 μF"
+   },
+   {
+    "en": "132 μF",
+    "el": "132 μF"
+   },
+   {
+    "en": "110 μF",
+    "el": "110 μF"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "cap_like_resistor",
+   "subtracted"
+  ],
+  "x": {
+   "en": "In parallel capacitances add: 550 μF (slide 27).",
+   "el": "Παράλληλα οι χωρητικότητες προστίθενται: 550 μF (slide 27)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-series-charge",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a series string of capacitors, the quantity that is the same for every capacitor is:",
+   "el": "Σε σειρά πυκνωτών, το μέγεθος που είναι ίδιο σε κάθε πυκνωτή είναι:"
+  },
+  "o": [
+   {
+    "en": "the voltage",
+    "el": "η τάση"
+   },
+   {
+    "en": "the charge",
+    "el": "το φορτίο"
+   },
+   {
+    "en": "the capacitance",
+    "el": "η χωρητικότητα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cap_series_v",
+   null,
+   "cap_series_c"
+  ],
+  "x": {
+   "en": "The same current charges them all, so each holds the same charge Q (slide 24).",
+   "el": "Το ίδιο ρεύμα τους φορτίζει όλους, άρα όλοι έχουν το ίδιο φορτίο Q (slide 24)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-series-voltage",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "10 μF and 40 μF are in series across 100 V. The voltage across the 10 μF capacitor is:",
+   "el": "10 μF και 40 μF σε σειρά σε 100 V. Η τάση στον πυκνωτή των 10 μF είναι:"
+  },
+  "o": [
+   {
+    "en": "20 V",
+    "el": "20 V"
+   },
+   {
+    "en": "50 V",
+    "el": "50 V"
+   },
+   {
+    "en": "80 V",
+    "el": "80 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "cap_divider_resistor",
+   "drop_equal",
+   null
+  ],
+  "x": {
+   "en": "C_T = 8 μF, Q = 800 μC; E = Q / C = 800 / 10 = 80 V. The smaller capacitor takes the larger voltage.",
+   "el": "C_T = 8 μF, Q = 800 μC· E = Q / C = 800 / 10 = 80 V. Ο μικρότερος πυκνωτής παίρνει τη μεγαλύτερη τάση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-series-rating",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Two capacitors rated 50 V each are connected in series. Compared with one of them, the combination:",
+   "el": "Δύο πυκνωτές ονομαστικής τάσης 50 V ο καθένας συνδέονται σε σειρά. Σε σύγκριση με τον έναν, ο συνδυασμός:"
+  },
+  "o": [
+   {
+    "en": "can withstand a higher total voltage",
+    "el": "αντέχει μεγαλύτερη συνολική τάση"
+   },
+   {
+    "en": "has a higher capacitance",
+    "el": "έχει μεγαλύτερη χωρητικότητα"
+   },
+   {
+    "en": "can withstand only 25 V",
+    "el": "αντέχει μόνο 25 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "cap_like_resistor",
+   "cap_series_v"
+  ],
+  "x": {
+   "en": "The voltage is shared, so the string withstands more than either one (slide 24); its capacitance is lower.",
+   "el": "Η τάση μοιράζεται, άρα η σειρά αντέχει περισσότερο από τον καθένα (slide 24)· η χωρητικότητά της είναι μικρότερη."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-ac-pass",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A capacitor in an AC circuit:",
+   "el": "Ένας πυκνωτής σε κύκλωμα AC:"
+  },
+  "o": [
+   {
+    "en": "blocks all current, as on DC",
+    "el": "μπλοκάρει κάθε ρεύμα, όπως στο DC"
+   },
+   {
+    "en": "appears to pass current, because it charges and discharges continuously",
+    "el": "φαίνεται να περνά ρεύμα, επειδή φορτίζεται και εκφορτίζεται συνεχώς"
+   },
+   {
+    "en": "lets electrons cross the dielectric",
+    "el": "αφήνει ηλεκτρόνια να περάσουν το διηλεκτρικό"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cap_blocks_ac",
+   null,
+   "cap_crosses"
+  ],
+  "x": {
+   "en": "No electron crosses the dielectric, but current flows continuously in the rest of the circuit (slide 28).",
+   "el": "Κανένα ηλεκτρόνιο δεν περνά το διηλεκτρικό, αλλά ρεύμα κυκλοφορεί συνεχώς στο υπόλοιπο κύκλωμα (slide 28)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-xc-f",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The frequency applied to a capacitor is doubled. Its capacitive reactance:",
+   "el": "Η συχνότητα σε έναν πυκνωτή διπλασιάζεται. Η χωρητική του αντίσταση:"
+  },
+  "o": [
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   },
+   {
+    "en": "halves",
+    "el": "υποδιπλασιάζεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδια"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "xc_direct",
+   null,
+   "xc_no_f"
+  ],
+  "x": {
+   "en": "X_C = 1 / (2πfC): X_C is inversely proportional to frequency.",
+   "el": "X_C = 1 / (2πfC): η X_C είναι αντιστρόφως ανάλογη της συχνότητας."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-xc-c",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A larger capacitor is fitted at the same frequency. The capacitive reactance:",
+   "el": "Τοποθετείται μεγαλύτερος πυκνωτής στην ίδια συχνότητα. Η χωρητική αντίσταση:"
+  },
+  "o": [
+   {
+    "en": "decreases",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "increases",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "does not depend on C",
+    "el": "δεν εξαρτάται από τη C"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "xc_direct",
+   "xc_no_f"
+  ],
+  "x": {
+   "en": "Larger C → smaller X_C: a larger capacitor never charges fully in each half cycle (slide 30).",
+   "el": "Μεγαλύτερη C → μικρότερη X_C: ένας μεγαλύτερος πυκνωτής δεν φορτίζεται ποτέ πλήρως σε κάθε μισό κύκλο (slide 30)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-xc-sample",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "An 80 μF capacitor is on a 110 V, 60 Hz supply. Its capacitive reactance is about:",
+   "el": "Πυκνωτής 80 μF σε τροφοδοσία 110 V, 60 Hz. Η χωρητική του αντίσταση είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "33 Ω",
+    "el": "33 Ω"
+   },
+   {
+    "en": "30 kΩ",
+    "el": "30 kΩ"
+   },
+   {
+    "en": "0.03 Ω",
+    "el": "0,03 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "micro_kilo",
+   "xc_inverted"
+  ],
+  "x": {
+   "en": "X_C = 1 / (6.28 × 60 × 0.000 080) ≈ 33.2 Ω (slide 32).",
+   "el": "X_C = 1 / (6,28 × 60 × 0,000 080) ≈ 33,2 Ω (slide 32)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-xc-current",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The same capacitor (X_C ≈ 33.2 Ω) on 110 V. The current is about:",
+   "el": "Ο ίδιος πυκνωτής (X_C ≈ 33,2 Ω) στα 110 V. Το ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "3.3 A",
+    "el": "3,3 A"
+   },
+   {
+    "en": "0.30 A",
+    "el": "0,30 A"
+   },
+   {
+    "en": "3 650 A",
+    "el": "3 650 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "multiplied"
+  ],
+  "x": {
+   "en": "I = E / X_C = 110 / 33.2 ≈ 3.3 A (slide 33).",
+   "el": "I = E / X_C = 110 / 33,2 ≈ 3,3 A (slide 33)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-xc-400",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A 2 μF capacitor is across a 115 V, 400 Hz aircraft bus. The current is about:",
+   "el": "Πυκνωτής 2 μF στα άκρα ζυγού αεροσκάφους 115 V, 400 Hz. Το ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.58 A",
+    "el": "0,58 A"
+   },
+   {
+    "en": "22 900 A",
+    "el": "22 900 A"
+   },
+   {
+    "en": "0.087 A",
+    "el": "0,087 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "xc_inverted",
+   "xc_wrong_f"
+  ],
+  "x": {
+   "en": "X_C = 1 / (6.28 × 400 × 2 × 10⁻⁶) ≈ 199 Ω; I = 115 / 199 ≈ 0.58 A.",
+   "el": "X_C = 1 / (6,28 × 400 × 2 × 10⁻⁶) ≈ 199 Ω· I = 115 / 199 ≈ 0,58 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-xc-parallel",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "Two capacitive reactances of 100 Ω and 200 Ω are in parallel. The total reactance is:",
+   "el": "Δύο χωρητικές αντιστάσεις 100 Ω και 200 Ω είναι παράλληλα. Η ολική είναι:"
+  },
+  "o": [
+   {
+    "en": "300 Ω",
+    "el": "300 Ω"
+   },
+   {
+    "en": "66.7 Ω",
+    "el": "66,7 Ω"
+   },
+   {
+    "en": "150 Ω",
+    "el": "150 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "par_add_series",
+   null,
+   "par_average"
+  ],
+  "x": {
+   "en": "Reactances combine like resistances: 100 × 200 / 300 ≈ 66.7 Ω (slide 34).",
+   "el": "Οι αντιστάσεις αντίδρασης συνδυάζονται όπως οι αντιστάσεις: 100 × 200 / 300 ≈ 66,7 Ω (slide 34)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-phase",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a purely capacitive AC circuit:",
+   "el": "Σε καθαρά χωρητικό κύκλωμα AC:"
+  },
+  "o": [
+   {
+    "en": "current lags voltage by 90°",
+    "el": "το ρεύμα καθυστερεί της τάσης κατά 90°"
+   },
+   {
+    "en": "current and voltage are in phase",
+    "el": "ρεύμα και τάση είναι σε φάση"
+   },
+   {
+    "en": "current leads voltage by 90°",
+    "el": "το ρεύμα προηγείται της τάσης κατά 90°"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ice_eli",
+   "phase_resistive",
+   null
+  ],
+  "x": {
+   "en": "ICE: in a capacitor the current leads the voltage by 90° (slide 36). Lagging is the inductor (ELI).",
+   "el": "ICE: στον πυκνωτή το ρεύμα προηγείται της τάσης κατά 90° (slide 36). Η καθυστέρηση είναι του πηνίου (ELI)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-exponential",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "While a capacitor charges through a resistor, its charging current:",
+   "el": "Όσο ένας πυκνωτής φορτίζεται μέσω αντίστασης, το ρεύμα φόρτισης:"
+  },
+  "o": [
+   {
+    "en": "falls by the same proportion in equal time intervals",
+    "el": "πέφτει κατά το ίδιο ποσοστό σε ίσα χρονικά διαστήματα"
+   },
+   {
+    "en": "falls by the same amount in every second",
+    "el": "πέφτει κατά το ίδιο ποσό κάθε δευτερόλεπτο"
+   },
+   {
+    "en": "stays constant until full charge",
+    "el": "μένει σταθερό μέχρι την πλήρη φόρτιση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "exp_linear",
+   "cap_const_current"
+  ],
+  "x": {
+   "en": "That is the definition of exponential decay (slide 37): in each time constant it falls to 37 % of its value.",
+   "el": "Αυτός είναι ο ορισμός της εκθετικής μείωσης (slide 37): σε κάθε σταθερά χρόνου πέφτει στο 37 % της τιμής του."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-area-charge",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "On a graph of charging current against time, the charge that has flowed is given by:",
+   "el": "Σε διάγραμμα ρεύματος φόρτισης–χρόνου, το φορτίο που πέρασε δίνεται από:"
+  },
+  "o": [
+   {
+    "en": "the slope of the curve",
+    "el": "την κλίση της καμπύλης"
+   },
+   {
+    "en": "the area under the curve",
+    "el": "το εμβαδόν κάτω από την καμπύλη"
+   },
+   {
+    "en": "the highest current",
+    "el": "το μέγιστο ρεύμα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "slope_area",
+   null,
+   "peak_only"
+  ],
+  "x": {
+   "en": "Q = I × t, so charge is the area under the I–t graph: squares × (ΔI × Δt) per square (slide 37).",
+   "el": "Q = I × t, άρα το φορτίο είναι το εμβαδόν κάτω από τη γραφική I–t: τετράγωνα × (ΔI × Δt) ανά τετράγωνο (slide 37)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L15-testing",
+  "lesson": "L15",
+  "topic": "3.09",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Before removing a high-voltage capacitor from a circuit, you should:",
+   "el": "Πριν αφαιρέσεις έναν πυκνωτή υψηλής τάσης από ένα κύκλωμα, πρέπει:"
+  },
+  "o": [
+   {
+    "en": "measure its capacitance in place",
+    "el": "να μετρήσεις τη χωρητικότητά του επί τόπου"
+   },
+   {
+    "en": "switch off and discharge it",
+    "el": "να διακόψεις την τροφοδοσία και να τον εκφορτίσεις"
+   },
+   {
+    "en": "charge it to its working voltage",
+    "el": "να τον φορτίσεις στην τάση λειτουργίας"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "test_in_circuit",
+   null,
+   "test_charge"
+  ],
+  "x": {
+   "en": "A charged high-voltage capacitor can injure you: switch off and discharge it first (slide 39).",
+   "el": "Ένας φορτισμένος πυκνωτής υψηλής τάσης μπορεί να σε τραυματίσει: διέκοψε την τροφοδοσία και εκφόρτισέ τον πρώτα (slide 39)."
+  },
+  "status": "new"
+ }
+]
