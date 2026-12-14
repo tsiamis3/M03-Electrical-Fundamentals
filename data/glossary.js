@@ -303,7 +303,9 @@ window.M3_GLOSSARY = {
    "el": "Δίοδος εκπομπής φωτός",
    "info": "A diode that gives off light when current flows through it the forward way (module 4).",
    "seen": {
-    "lessons": [],
+    "lessons": [
+     "L10"
+    ],
     "deep": []
    }
   },
