@@ -588,6 +588,46 @@ window.M3_GLOSSARY = {
    }
   },
   {
+   "key": "bus",
+   "alias": [
+    "Bus",
+    "buses",
+    "Buses",
+    "busbar",
+    "busbars",
+    "bus bar",
+    "bus bars"
+   ],
+   "cat": "Aircraft systems",
+   "full": "Bus (busbar)",
+   "el": "Ζυγός (μπάρα διανομής)",
+   "info": "A common conductor, often a thick copper or aluminium bar, fed by the sources (generators, battery) and from which many loads take power, each through its own circuit breaker. Every load on a bus is in parallel with the others, so each gets the full bus voltage and can be switched on its own. Aircraft have DC buses (28 V) and AC buses (115 V, 400 Hz), named by role: main, essential, emergency, battery, hot battery bus.",
+   "seen": {
+    "lessons": [
+     "L01",
+     "L02",
+     "L05",
+     "L08",
+     "L09",
+     "L14",
+     "L15",
+     "L18"
+    ],
+    "deep": [
+     "L05",
+     "L06",
+     "L09",
+     "L11",
+     "L15",
+     "L18",
+     "em-emc",
+     "em-paschen",
+     "em-skin",
+     "em-tdr"
+    ]
+   }
+  },
+  {
    "key": "VHF",
    "cat": "Avionics and radio",
    "full": "Very high frequency",
