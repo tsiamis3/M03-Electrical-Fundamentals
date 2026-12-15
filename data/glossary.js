@@ -973,7 +973,9 @@ window.M3_GLOSSARY = {
    "el": "Οργανισμός προτύπων ASTM",
    "info": "Publishes material and test standards; ASTM B258 defines the AWG diameters.",
    "seen": {
-    "lessons": [],
+    "lessons": [
+     "L09"
+    ],
     "deep": [
      "L09"
     ]
