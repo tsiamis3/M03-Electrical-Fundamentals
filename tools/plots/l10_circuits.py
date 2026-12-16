@@ -82,5 +82,41 @@ class L10Circuits:
             getattr(self, name)()
 
 
+
+
+class RheostatPotFigure(L10Circuits):
+    """Rheostat and potentiometer side by side, each drawn as a track with its wiper and numbered terminals."""
+
+    def draw(self):
+        d = self._drawing()
+        # --- rheostat: track A–C, wiper B; only A and B are used ---
+        d.add(elm.Label().at((1.5, 4.4)).label("Rheostat", fontsize=17))
+        d.add(elm.Label().at((1.5, 3.7)).label("2 terminals used", fontsize=13))
+        rh = d.add(elm.Potentiometer().at((0, 0)).right(3))
+        d.add(elm.Line().at(rh.start).left(1.2))
+        d.add(elm.Dot(open=True).label("A", loc="left"))
+        d.add(elm.Line().at(rh.end).right(1.2))
+        d.add(elm.Dot(open=True).label("C (not used)", loc="right"))
+        d.add(elm.Line().at(rh.tap).up(1.2))
+        d.add(elm.Dot(open=True).label("B (wiper)", loc="top"))
+        d.add(elm.Label().at((1.5, -1.7)).label("R between A and B\nchanges with the wiper", fontsize=13))
+        d.add(elm.ResistorVar().at((-0.2, -3.6)).right(3.4).label("symbol", loc="bottom", fontsize=12, ofst=0.5))
+        # --- potentiometer: track 1–3, wiper 2; all three are used ---
+        x0 = 9
+        d.add(elm.Label().at((x0 + 1.5, 4.4)).label("Potentiometer", fontsize=17))
+        d.add(elm.Label().at((x0 + 1.5, 3.7)).label("3 terminals used", fontsize=13))
+        pt = d.add(elm.Potentiometer().at((x0, 0)).right(3))
+        d.add(elm.Line().at(pt.start).left(1.2))
+        d.add(elm.Dot(open=True).label("1", loc="left"))
+        d.add(elm.Line().at(pt.end).right(1.2))
+        d.add(elm.Dot(open=True).label("3", loc="right"))
+        d.add(elm.Line().at(pt.tap).up(1.2))
+        d.add(elm.Dot(open=True).label("2 (wiper)", loc="top"))
+        d.add(elm.Label().at((x0 + 1.5, -1.7)).label("source across 1–3,\noutput between 2 and 3", fontsize=13))
+        d.add(elm.Potentiometer().at((x0 - 0.2, -3.6)).right(3.4).label("symbol", loc="bottom", fontsize=12, ofst=0.5))
+        self._save(d, "rheostat-vs-pot")
+
+
 if __name__ == "__main__":
     L10Circuits().all()
+    RheostatPotFigure().draw()
