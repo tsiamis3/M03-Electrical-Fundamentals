@@ -1,0 +1,3494 @@
+[
+ {
+  "id": "L12-h-valence-copper",
+  "lesson": "L12",
+  "topic": "3.01",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A good conductor such as copper has in its outer (valence) shell:",
+   "el": "Ένας καλός αγωγός, όπως ο χαλκός, έχει στην εξωτερική (σθένους) στιβάδα του:"
+  },
+  "o": [
+   {
+    "en": "one loosely held electron",
+    "el": "ένα χαλαρά δεμένο ηλεκτρόνιο"
+   },
+   {
+    "en": "a full shell of eight electrons",
+    "el": "πλήρη στιβάδα με οκτώ ηλεκτρόνια"
+   },
+   {
+    "en": "four valence electrons",
+    "el": "τέσσερα ηλεκτρόνια σθένους"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "full_shell",
+   "valence_four"
+  ],
+  "x": {
+   "en": "A single, loosely held valence electron easily becomes a free electron. A full shell makes an insulator; four valence electrons make a semiconductor (Si, Ge).",
+   "el": "Ένα μόνο, χαλαρά δεμένο ηλεκτρόνιο σθένους γίνεται εύκολα ελεύθερο. Πλήρης στιβάδα σημαίνει μονωτή· τέσσερα ηλεκτρόνια σθένους σημαίνουν ημιαγωγό (Si, Ge)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-isotope",
+  "lesson": "L12",
+  "topic": "3.01",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Two atoms have the same number of protons but different numbers of neutrons. They are:",
+   "el": "Δύο άτομα έχουν τον ίδιο αριθμό πρωτονίων αλλά διαφορετικό αριθμό νετρονίων. Είναι:"
+  },
+  "o": [
+   {
+    "en": "ions of the same element",
+    "el": "ιόντα του ίδιου στοιχείου"
+   },
+   {
+    "en": "isotopes of the same element",
+    "el": "ισότοπα του ίδιου στοιχείου"
+   },
+   {
+    "en": "atoms of two different elements",
+    "el": "άτομα δύο διαφορετικών στοιχείων"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "isotope_mixup",
+   null,
+   "protons_decide"
+  ],
+  "x": {
+   "en": "The protons decide the element. Different neutrons → isotopes; different electrons → ions.",
+   "el": "Τα πρωτόνια καθορίζουν το στοιχείο. Διαφορετικά νετρόνια → ισότοπα· διαφορετικά ηλεκτρόνια → ιόντα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-anion",
+  "lesson": "L12",
+  "topic": "3.01",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A neutral chlorine atom gains one electron. It becomes:",
+   "el": "Ένα ουδέτερο άτομο χλωρίου κερδίζει ένα ηλεκτρόνιο. Γίνεται:"
+  },
+  "o": [
+   {
+    "en": "a positive ion (cation)",
+    "el": "θετικό ιόν (κατιόν)"
+   },
+   {
+    "en": "an atom of a different element",
+    "el": "άτομο άλλου στοιχείου"
+   },
+   {
+    "en": "a negative ion (anion)",
+    "el": "αρνητικό ιόν (ανιόν)"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ion_sign",
+   "ion_not_element",
+   null
+  ],
+  "x": {
+   "en": "An extra electron gives one more negative charge than the protons: a negative ion. The protons, and so the element, do not change.",
+   "el": "Ένα επιπλέον ηλεκτρόνιο δίνει ένα αρνητικό φορτίο περισσότερο από τα πρωτόνια: αρνητικό ιόν. Τα πρωτόνια, άρα και το στοιχείο, δεν αλλάζουν."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-mass-nucleus",
+  "lesson": "L12",
+  "topic": "3.01",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Almost all the mass of an atom is in:",
+   "el": "Σχεδόν όλη η μάζα ενός ατόμου βρίσκεται:"
+  },
+  "o": [
+   {
+    "en": "the nucleus (protons and neutrons)",
+    "el": "στον πυρήνα (πρωτόνια και νετρόνια)"
+   },
+   {
+    "en": "the electron shells",
+    "el": "στις στιβάδες των ηλεκτρονίων"
+   },
+   {
+    "en": "the valence electrons",
+    "el": "στα ηλεκτρόνια σθένους"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "electron_mass",
+   "electron_mass"
+  ],
+  "x": {
+   "en": "A proton or neutron is about 1836 times heavier than an electron, so the nucleus carries the mass. The electrons decide the chemistry and the electricity.",
+   "el": "Ένα πρωτόνιο ή νετρόνιο είναι περίπου 1836 φορές βαρύτερο από ένα ηλεκτρόνιο, άρα η μάζα είναι στον πυρήνα. Τα ηλεκτρόνια καθορίζουν τη χημεία και τον ηλεκτρισμό."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-sodium-valence",
+  "lesson": "L12",
+  "topic": "3.01",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A neutral sodium atom has 11 electrons. With the shells filled in order (2, 8, …), how many valence electrons does it have?",
+   "el": "Ένα ουδέτερο άτομο νατρίου έχει 11 ηλεκτρόνια. Αν οι στιβάδες γεμίζουν με τη σειρά (2, 8, …), πόσα ηλεκτρόνια σθένους έχει;"
+  },
+  "o": [
+   {
+    "en": "1",
+    "el": "1"
+   },
+   {
+    "en": "3",
+    "el": "3"
+   },
+   {
+    "en": "9",
+    "el": "9"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "shell_fill_count",
+   "shell_fill_count"
+  ],
+  "x": {
+   "en": "11 = 2 (n = 1) + 8 (n = 2) + 1 (n = 3). The single outer electron is easily lost: sodium is a good conductor.",
+   "el": "11 = 2 (n = 1) + 8 (n = 2) + 1 (n = 3). Το ένα εξωτερικό ηλεκτρόνιο φεύγει εύκολα: το νάτριο είναι καλός αγωγός."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-insulator-why",
+  "lesson": "L12",
+  "topic": "3.01",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An insulator conducts very poorly because:",
+   "el": "Ένας μονωτής άγει πολύ άσχημα επειδή:"
+  },
+  "o": [
+   {
+    "en": "it contains no electrons",
+    "el": "δεν περιέχει ηλεκτρόνια"
+   },
+   {
+    "en": "its electrons are tightly bound: it has almost no free electrons",
+    "el": "τα ηλεκτρόνιά του είναι σφιχτά δεμένα: δεν έχει σχεδόν καθόλου ελεύθερα ηλεκτρόνια"
+   },
+   {
+    "en": "its protons block the moving electrons",
+    "el": "τα πρωτόνιά του εμποδίζουν τα ηλεκτρόνια που κινούνται"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "no_electrons",
+   null,
+   "proton_block"
+  ],
+  "x": {
+   "en": "Every material has electrons. What matters is whether some of them are free to move. In an insulator the outer shells are (nearly) full and hold their electrons tightly.",
+   "el": "Κάθε υλικό έχει ηλεκτρόνια. Αυτό που μετράει είναι αν κάποια είναι ελεύθερα να κινηθούν. Σε έναν μονωτή οι εξωτερικές στιβάδες είναι (σχεδόν) γεμάτες και κρατούν σφιχτά τα ηλεκτρόνιά τους."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-semi-between",
+  "lesson": "L12",
+  "topic": "3.01",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A semiconductor conducts:",
+   "el": "Ένας ημιαγωγός άγει:"
+  },
+  "o": [
+   {
+    "en": "better than a conductor",
+    "el": "καλύτερα από έναν αγωγό"
+   },
+   {
+    "en": "worse than an insulator",
+    "el": "χειρότερα από έναν μονωτή"
+   },
+   {
+    "en": "better than an insulator but worse than a conductor, depending on conditions such as temperature",
+    "el": "καλύτερα από μονωτή αλλά χειρότερα από αγωγό, ανάλογα με τις συνθήκες, π.χ. τη θερμοκρασία"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "semi_mixup",
+   "semi_mixup",
+   null
+  ],
+  "x": {
+   "en": "Semiconductors (silicon, germanium) are in between: how many free electrons they have depends on temperature, light and impurities.",
+   "el": "Οι ημιαγωγοί (πυρίτιο, γερμάνιο) είναι ενδιάμεσοι: πόσα ελεύθερα ηλεκτρόνια έχουν εξαρτάται από τη θερμοκρασία, το φως και τις προσμίξεις."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-element",
+  "lesson": "L12",
+  "topic": "3.01",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which of these is an element?",
+   "el": "Ποιο από τα παρακάτω είναι στοιχείο;"
+  },
+  "o": [
+   {
+    "en": "water (H₂O)",
+    "el": "το νερό (H₂O)"
+   },
+   {
+    "en": "copper (Cu)",
+    "el": "ο χαλκός (Cu)"
+   },
+   {
+    "en": "table salt (NaCl)",
+    "el": "το αλάτι (NaCl)"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "element_mixup",
+   null,
+   "element_mixup"
+  ],
+  "x": {
+   "en": "Copper cannot be split into simpler substances by chemical means. Water and salt are compounds of two elements each.",
+   "el": "Ο χαλκός δεν διασπάται σε απλούστερες ουσίες με χημικά μέσα. Το νερό και το αλάτι είναι ενώσεις δύο στοιχείων το καθένα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-weight-slugs",
+  "lesson": "L12",
+  "topic": "3.01",
+  "d": 1,
+  "units": "imperial",
+  "q": {
+   "en": "A battery has a mass of 2 slugs. Its weight (g = 32.2 ft/s²) is:",
+   "el": "Μια μπαταρία έχει μάζα 2 slugs. Το βάρος της (g = 32,2 ft/s²) είναι:"
+  },
+  "o": [
+   {
+    "en": "2 lbf",
+    "el": "2 lbf"
+   },
+   {
+    "en": "64.4 lbf",
+    "el": "64,4 lbf"
+   },
+   {
+    "en": "0.062 lbf",
+    "el": "0,062 lbf"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "mass_weight",
+   null,
+   "divided_g"
+  ],
+  "x": {
+   "en": "W = m × g = 2 × 32.2 = 64.4 lbf.",
+   "el": "W = m × g = 2 × 32,2 = 64,4 lbf."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-lose-electrons",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An object becomes positively charged when it:",
+   "el": "Ένα σώμα φορτίζεται θετικά όταν:"
+  },
+  "o": [
+   {
+    "en": "loses electrons",
+    "el": "χάνει ηλεκτρόνια"
+   },
+   {
+    "en": "gains protons",
+    "el": "κερδίζει πρωτόνια"
+   },
+   {
+    "en": "gains electrons",
+    "el": "κερδίζει ηλεκτρόνια"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "protons_fixed",
+   "tribo_sign"
+  ],
+  "x": {
+   "en": "Only electrons move from body to body; the protons stay in the nuclei. A shortage of electrons leaves the body positive.",
+   "el": "Μόνο τα ηλεκτρόνια μετακινούνται από σώμα σε σώμα· τα πρωτόνια μένουν στους πυρήνες. Η έλλειψη ηλεκτρονίων αφήνει το σώμα θετικό."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-why-stays",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Static charge stays on an insulator but not on a grounded metal object, because:",
+   "el": "Το στατικό φορτίο μένει πάνω σε έναν μονωτή αλλά όχι σε ένα γειωμένο μεταλλικό αντικείμενο, επειδή:"
+  },
+  "o": [
+   {
+    "en": "the insulator gives the charge no path to leave",
+    "el": "ο μονωτής δεν δίνει στο φορτίο δρόμο να φύγει"
+   },
+   {
+    "en": "metals cannot carry electric charge",
+    "el": "τα μέταλλα δεν μπορούν να έχουν ηλεκτρικό φορτίο"
+   },
+   {
+    "en": "the insulator keeps making new charge",
+    "el": "ο μονωτής παράγει συνεχώς νέο φορτίο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "conductor_leaks",
+   "conservation"
+  ],
+  "x": {
+   "en": "A grounded conductor lets the charge flow away at once. On an insulator the electrons cannot move, so the charge stays until it finds a path (a spark).",
+   "el": "Ένας γειωμένος αγωγός αφήνει το φορτίο να φύγει αμέσως. Σε έναν μονωτή τα ηλεκτρόνια δεν κινούνται, άρα το φορτίο μένει μέχρι να βρει δρόμο (σπινθήρας)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-faraday-cage",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Lightning strikes an aircraft in flight. The occupants are protected mainly because:",
+   "el": "Κεραυνός χτυπά αεροσκάφος εν πτήσει. Οι επιβαίνοντες προστατεύονται κυρίως επειδή:"
+  },
+  "o": [
+   {
+    "en": "the rubber tyres insulate the aircraft",
+    "el": "τα λάστιχα μονώνουν το αεροσκάφος"
+   },
+   {
+    "en": "the cabin air is a perfect insulator",
+    "el": "ο αέρας της καμπίνας είναι τέλειος μονωτής"
+   },
+   {
+    "en": "the charge stays on the outer skin; inside a closed conductor there is no field",
+    "el": "το φορτίο μένει στο εξωτερικό κέλυφος· μέσα σε κλειστό αγωγό δεν υπάρχει πεδίο"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "tyres_myth",
+   "air_insulator",
+   null
+  ],
+  "x": {
+   "en": "Excess charge sits on the outer surface of a conductor and the field inside a hollow conductor is zero: the metal skin acts as a Faraday cage.",
+   "el": "Το πλεονάζον φορτίο κάθεται στην εξωτερική επιφάνεια ενός αγωγού και το πεδίο μέσα σε κοίλο αγωγό είναι μηδέν: το μεταλλικό κέλυφος λειτουργεί ως κλωβός Faraday."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-wicks",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Static dischargers (wicks) on the trailing edges have sharp points because:",
+   "el": "Οι εκφορτιστές στατικού (wicks) στις ακμές εκφυγής έχουν αιχμηρές άκρες επειδή:"
+  },
+  "o": [
+   {
+    "en": "charge concentrates at sharp points and leaks into the air there",
+    "el": "το φορτίο συγκεντρώνεται στις αιχμές και διαρρέει εκεί στον αέρα"
+   },
+   {
+    "en": "sharp points collect charge from the air",
+    "el": "οι αιχμές μαζεύουν φορτίο από τον αέρα"
+   },
+   {
+    "en": "pointed ends reduce aerodynamic drag",
+    "el": "οι μυτερές άκρες μειώνουν την αεροδυναμική αντίσταση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "wick_collect",
+   "wick_drag"
+  ],
+  "x": {
+   "en": "On an irregular conductor the charge is densest at points and sharp edges. The wicks let it leak off gently, away from the radio antennas.",
+   "el": "Σε έναν ακανόνιστο αγωγό το φορτίο είναι πυκνότερο στις αιχμές και στις κοφτερές ακμές. Τα wicks το αφήνουν να διαρρέει ομαλά, μακριά από τις κεραίες."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-line-density",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Where electric field lines are drawn closer together, the field is:",
+   "el": "Όπου οι δυναμικές γραμμές σχεδιάζονται πιο πυκνά, το πεδίο είναι:"
+  },
+  "o": [
+   {
+    "en": "weaker",
+    "el": "ασθενέστερο"
+   },
+   {
+    "en": "stronger",
+    "el": "ισχυρότερο"
+   },
+   {
+    "en": "zero",
+    "el": "μηδέν"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "line_density",
+   null,
+   "line_density"
+  ],
+  "x": {
+   "en": "The density of the lines shows the strength of the field; their direction shows where a + test charge would be pushed.",
+   "el": "Η πυκνότητα των γραμμών δείχνει την ένταση του πεδίου· η φορά τους δείχνει πού θα σπρωχνόταν ένα θετικό φορτίο δοκιμής."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-wrist-strap",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A technician wears a grounding wrist strap before handling a circuit card. The purpose is to:",
+   "el": "Ο τεχνικός φοράει αντιστατικό βραχιόλι γείωσης πριν πιάσει μια κάρτα. Ο σκοπός είναι:"
+  },
+  "o": [
+   {
+    "en": "protect the technician from electric shock",
+    "el": "να προστατέψει τον τεχνικό από ηλεκτροπληξία"
+   },
+   {
+    "en": "charge the card to the same voltage as the aircraft",
+    "el": "να φορτίσει την κάρτα στην τάση του αεροσκάφους"
+   },
+   {
+    "en": "drain the static charge of the body safely to ground",
+    "el": "να διοχετεύσει με ασφάλεια το στατικό φορτίο του σώματος στη γη"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "strap_shock",
+   "esd_safe",
+   null
+  ],
+  "x": {
+   "en": "The strap protects the component: it keeps the body at ground potential so no ESD reaches the sensitive parts.",
+   "el": "Το βραχιόλι προστατεύει το εξάρτημα: κρατά το σώμα στο δυναμικό της γης ώστε να μη φτάσει ESD στα ευαίσθητα εξαρτήματα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-gas-ionize",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A gas is normally an insulator. It conducts when:",
+   "el": "Ένα αέριο είναι κανονικά μονωτής. Άγει όταν:"
+  },
+  "o": [
+   {
+    "en": "a very strong electric field ionizes it",
+    "el": "ένα πολύ ισχυρό ηλεκτρικό πεδίο το ιονίζει"
+   },
+   {
+    "en": "it is cooled",
+    "el": "ψύχεται"
+   },
+   {
+    "en": "its molecules get free valence electrons like a metal",
+    "el": "τα μόριά του αποκτούν ελεύθερα ηλεκτρόνια σθένους όπως ένα μέταλλο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "gas_cold",
+   "metal_liquid"
+  ],
+  "x": {
+   "en": "A strong field tears electrons from the gas molecules; the ions and electrons then carry the current. That is a spark or lightning.",
+   "el": "Ένα ισχυρό πεδίο αποσπά ηλεκτρόνια από τα μόρια του αερίου· τα ιόντα και τα ηλεκτρόνια μεταφέρουν μετά το ρεύμα. Αυτό είναι ο σπινθήρας ή ο κεραυνός."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-coul-half",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The distance between two charges is halved. The force between them becomes:",
+   "el": "Η απόσταση δύο φορτίων γίνεται η μισή. Η δύναμη μεταξύ τους γίνεται:"
+  },
+  "o": [
+   {
+    "en": "twice as large",
+    "el": "διπλάσια"
+   },
+   {
+    "en": "four times as large",
+    "el": "τετραπλάσια"
+   },
+   {
+    "en": "one quarter",
+    "el": "το ένα τέταρτο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "forgot_square_d",
+   null,
+   "coul_direct"
+  ],
+  "x": {
+   "en": "F ∝ 1/r². Half the distance: 1/(½)² = 4 times the force.",
+   "el": "F ∝ 1/r². Μισή απόσταση: 1/(½)² = 4 φορές η δύναμη."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-coul-both",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "Both charges are doubled and the distance between them is also doubled. The force:",
+   "el": "Και τα δύο φορτία διπλασιάζονται και η απόστασή τους διπλασιάζεται επίσης. Η δύναμη:"
+  },
+  "o": [
+   {
+    "en": "stays the same",
+    "el": "μένει ίδια"
+   },
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   },
+   {
+    "en": "becomes four times as large",
+    "el": "τετραπλασιάζεται"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "forgot_square_d",
+   "distance_ignored"
+  ],
+  "x": {
+   "en": "The charges give 2 × 2 = 4 times; the distance gives 1/2² = 1/4. Together: 4 × ¼ = 1.",
+   "el": "Τα φορτία δίνουν 2 × 2 = 4 φορές· η απόσταση δίνει 1/2² = 1/4. Μαζί: 4 × ¼ = 1."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-excess-e",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A body carries a charge of −3.2 nC. How many excess electrons is that? (e = 1.6 × 10⁻¹⁹ C)",
+   "el": "Ένα σώμα έχει φορτίο −3,2 nC. Πόσα πλεονάζοντα ηλεκτρόνια είναι αυτά; (e = 1,6 × 10⁻¹⁹ C)"
+  },
+  "o": [
+   {
+    "en": "2 × 10¹⁹",
+    "el": "2 × 10¹⁹"
+   },
+   {
+    "en": "5.1 × 10⁻²⁸",
+    "el": "5,1 × 10⁻²⁸"
+   },
+   {
+    "en": "2 × 10¹⁰",
+    "el": "2 × 10¹⁰"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "nano_conv",
+   "multiplied",
+   null
+  ],
+  "x": {
+   "en": "n = Q / e = 3.2 × 10⁻⁹ / 1.6 × 10⁻¹⁹ = 2 × 10¹⁰ electrons.",
+   "el": "n = Q / e = 3,2 × 10⁻⁹ / 1,6 × 10⁻¹⁹ = 2 × 10¹⁰ ηλεκτρόνια."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-coul-calc",
+  "lesson": "L12",
+  "topic": "3.02",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "Two charges of 4 μC and 5 μC are 0.2 m apart in vacuum (k = 9 × 10⁹ N·m²/C²). The force between them is:",
+   "el": "Δύο φορτία 4 μC και 5 μC απέχουν 0,2 m στο κενό (k = 9 × 10⁹ N·m²/C²). Η δύναμη μεταξύ τους είναι:"
+  },
+  "o": [
+   {
+    "en": "0.9 N",
+    "el": "0,9 N"
+   },
+   {
+    "en": "4.5 N",
+    "el": "4,5 N"
+   },
+   {
+    "en": "4.5 × 10⁶ N",
+    "el": "4,5 × 10⁶ N"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "forgot_square_d",
+   null,
+   "micro_milli"
+  ],
+  "x": {
+   "en": "F = 9 × 10⁹ × 4 × 10⁻⁶ × 5 × 10⁻⁶ / 0.2² = 0.18 / 0.04 = 4.5 N.",
+   "el": "F = 9 × 10⁹ × 4 × 10⁻⁶ × 5 × 10⁻⁶ / 0,2² = 0,18 / 0,04 = 4,5 N."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-pd-def",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The potential difference between two points is:",
+   "el": "Η διαφορά δυναμικού μεταξύ δύο σημείων είναι:"
+  },
+  "o": [
+   {
+    "en": "the rate of flow of charge between them",
+    "el": "ο ρυθμός ροής φορτίου μεταξύ τους"
+   },
+   {
+    "en": "the energy per unit charge to move charge from one to the other",
+    "el": "η ενέργεια ανά μονάδα φορτίου για να μετακινηθεί φορτίο από το ένα στο άλλο"
+   },
+   {
+    "en": "the opposition to current between them",
+    "el": "η αντίσταση στο ρεύμα μεταξύ τους"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "voltage_current",
+   null,
+   "resistance_pd"
+  ],
+  "x": {
+   "en": "V = W / Q: joules per coulomb. Rate of flow is current; opposition is resistance.",
+   "el": "V = W / Q: joule ανά coulomb. Ο ρυθμός ροής είναι το ρεύμα· η αντίσταση είναι η αντίσταση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-emf-which",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A 24 V battery drives 0.2 A through a lamp that has 6 V across it. Which of these is an emf?",
+   "el": "Μια μπαταρία 24 V δίνει 0,2 A σε έναν λαμπτήρα που έχει 6 V στα άκρα του. Ποιο από αυτά είναι ΗΕΔ (emf);"
+  },
+  "o": [
+   {
+    "en": "the 6 V across the lamp",
+    "el": "τα 6 V στα άκρα του λαμπτήρα"
+   },
+   {
+    "en": "the 0.2 A through the lamp",
+    "el": "τα 0,2 A μέσα από τον λαμπτήρα"
+   },
+   {
+    "en": "the 24 V the battery provides",
+    "el": "τα 24 V που δίνει η μπαταρία"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "emf_pd",
+   "voltage_current",
+   null
+  ],
+  "x": {
+   "en": "The emf belongs to the source, which gives the charges energy. The 6 V across a load is a potential difference (energy taken).",
+   "el": "Η ΗΕΔ ανήκει στην πηγή, που δίνει ενέργεια στα φορτία. Τα 6 V σε ένα φορτίο είναι διαφορά δυναμικού (ενέργεια που αφαιρείται)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-siemens",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The unit of conductance is the:",
+   "el": "Η μονάδα της αγωγιμότητας είναι το:"
+  },
+  "o": [
+   {
+    "en": "siemens (S)",
+    "el": "siemens (S)"
+   },
+   {
+    "en": "ohm (Ω)",
+    "el": "ohm (Ω)"
+   },
+   {
+    "en": "coulomb (C)",
+    "el": "coulomb (C)"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "G_R_mixup",
+   "unit_coulomb"
+  ],
+  "x": {
+   "en": "G = 1/R, in siemens: 1 S = 1 A/V.",
+   "el": "G = 1/R, σε siemens: 1 S = 1 A/V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-ampere-def",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "One ampere is:",
+   "el": "Ένα ampere είναι:"
+  },
+  "o": [
+   {
+    "en": "one joule per coulomb",
+    "el": "ένα joule ανά coulomb"
+   },
+   {
+    "en": "one coulomb per second",
+    "el": "ένα coulomb ανά δευτερόλεπτο"
+   },
+   {
+    "en": "6.24 × 10¹⁸ electrons",
+    "el": "6,24 × 10¹⁸ ηλεκτρόνια"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "watt_volt",
+   null,
+   "one_coulomb"
+  ],
+  "x": {
+   "en": "Current is the rate of flow of charge: I = Q / t, 1 A = 1 C/s. 6.24 × 10¹⁸ electrons is a charge (1 C), with no time in it.",
+   "el": "Το ρεύμα είναι ο ρυθμός ροής φορτίου: I = Q / t, 1 A = 1 C/s. Τα 6,24 × 10¹⁸ ηλεκτρόνια είναι φορτίο (1 C), χωρίς χρόνο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-mega",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "4.7 MΩ is the same as:",
+   "el": "Τα 4,7 MΩ είναι ίσα με:"
+  },
+  "o": [
+   {
+    "en": "4 700 Ω",
+    "el": "4 700 Ω"
+   },
+   {
+    "en": "0.0047 Ω",
+    "el": "0,0047 Ω"
+   },
+   {
+    "en": "4 700 000 Ω",
+    "el": "4 700 000 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "prefix_step",
+   "mega_milli",
+   null
+  ],
+  "x": {
+   "en": "Mega = 10⁶: 4.7 × 1 000 000 = 4 700 000 Ω. Capital M is mega, small m is milli.",
+   "el": "Mega = 10⁶: 4,7 × 1 000 000 = 4 700 000 Ω. Κεφαλαίο M είναι το mega, μικρό m το milli."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-micro-amps",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "0.000 22 A is the same as:",
+   "el": "Τα 0,000 22 A είναι ίσα με:"
+  },
+  "o": [
+   {
+    "en": "220 μA",
+    "el": "220 μA"
+   },
+   {
+    "en": "2.2 mA",
+    "el": "2,2 mA"
+   },
+   {
+    "en": "220 nA",
+    "el": "220 nA"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "prefix_step",
+   "milli_micro"
+  ],
+  "x": {
+   "en": "0.000 22 A = 0.22 mA = 220 μA (each step is × 1 000).",
+   "el": "0,000 22 A = 0,22 mA = 220 μA (κάθε βήμα είναι × 1 000)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-drift-slow",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The drift velocity of the electrons in a wire carrying current is:",
+   "el": "Η ταχύτητα ολίσθησης των ηλεκτρονίων σε ένα σύρμα που διαρρέεται από ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "close to the speed of light",
+    "el": "κοντά στην ταχύτητα του φωτός"
+   },
+   {
+    "en": "very slow, a fraction of a millimetre per second",
+    "el": "πολύ μικρή, κλάσμα του χιλιοστού ανά δευτερόλεπτο"
+   },
+   {
+    "en": "about the speed of sound",
+    "el": "περίπου όση η ταχύτητα του ήχου"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "signal_speed",
+   null,
+   "signal_speed"
+  ],
+  "x": {
+   "en": "About 0.07 mm/s for 1 A in 1 mm² copper. The push (the field) travels almost instantly, which is why the lamp lights at once.",
+   "el": "Περίπου 0,07 mm/s για 1 A σε χαλκό 1 mm². Η «ώθηση» (το πεδίο) διαδίδεται σχεδόν ακαριαία, γι' αυτό ο λαμπτήρας ανάβει αμέσως."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-franklin",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Conventional current is drawn from + to − because:",
+   "el": "Η συμβατική φορά ρεύματος σχεδιάζεται από + προς − επειδή:"
+  },
+  "o": [
+   {
+    "en": "it was agreed (Franklin) before electrons were known",
+    "el": "συμφωνήθηκε (Franklin) πριν γίνουν γνωστά τα ηλεκτρόνια"
+   },
+   {
+    "en": "positive charges are what move in metal wires",
+    "el": "στα μεταλλικά σύρματα κινούνται θετικά φορτία"
+   },
+   {
+    "en": "electrons really move from + to −",
+    "el": "τα ηλεκτρόνια πραγματικά κινούνται από + προς −"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "flow_direction",
+   "flow_direction"
+  ],
+  "x": {
+   "en": "The convention is older than the electron. Electrons actually move − → +. Either direction works for troubleshooting if you stick to one.",
+   "el": "Η σύμβαση είναι παλαιότερη από το ηλεκτρόνιο. Τα ηλεκτρόνια κινούνται στην πραγματικότητα − → +. Για αναζήτηση βλαβών δουλεύει οποιαδήποτε φορά, αρκεί να μένεις σε μία."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-v-from-energy",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A lamp uses 3 600 J of energy while 150 C of charge flow through it. The voltage across it is:",
+   "el": "Ένας λαμπτήρας καταναλώνει 3 600 J ενέργειας ενώ τον διαρρέουν 150 C φορτίου. Η τάση στα άκρα του είναι:"
+  },
+  "o": [
+   {
+    "en": "540 000 V",
+    "el": "540 000 V"
+   },
+   {
+    "en": "24 V",
+    "el": "24 V"
+   },
+   {
+    "en": "0.042 V",
+    "el": "0,042 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "multiplied",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "V = W / Q = 3 600 / 150 = 24 V.",
+   "el": "V = W / Q = 3 600 / 150 = 24 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-g-400",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A resistor of 400 Ω has a conductance of:",
+   "el": "Μια αντίσταση 400 Ω έχει αγωγιμότητα:"
+  },
+  "o": [
+   {
+    "en": "400 S",
+    "el": "400 S"
+   },
+   {
+    "en": "25 mS",
+    "el": "25 mS"
+   },
+   {
+    "en": "2.5 mS",
+    "el": "2,5 mS"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "G_R_mixup",
+   "prefix_step",
+   null
+  ],
+  "x": {
+   "en": "G = 1 / R = 1 / 400 = 0.0025 S = 2.5 mS.",
+   "el": "G = 1 / R = 1 / 400 = 0,0025 S = 2,5 mS."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-i-ms",
+  "lesson": "L12",
+  "topic": "3.03",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A charge of 0.9 C passes a point in 3 ms. The current is:",
+   "el": "Φορτίο 0,9 C περνά από ένα σημείο σε 3 ms. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "0.3 A",
+    "el": "0,3 A"
+   },
+   {
+    "en": "300 A",
+    "el": "300 A"
+   },
+   {
+    "en": "2.7 A",
+    "el": "2,7 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "prefix_step",
+   null,
+   "multiplied"
+  ],
+  "x": {
+   "en": "I = Q / t = 0.9 / 0.003 = 300 A. Convert ms to s first.",
+   "el": "I = Q / t = 0,9 / 0,003 = 300 A. Πρώτα μετάτρεψε τα ms σε s."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-power-sources",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which sources can supply the main electrical loads of an aircraft?",
+   "el": "Ποιες πηγές μπορούν να τροφοδοτήσουν τα κύρια ηλεκτρικά φορτία ενός αεροσκάφους;"
+  },
+  "o": [
+   {
+    "en": "thermocouples and photocells",
+    "el": "θερμοζεύγη και φωτοκύτταρα"
+   },
+   {
+    "en": "generators and batteries",
+    "el": "γεννήτριες και μπαταρίες"
+   },
+   {
+    "en": "piezoelectric crystals and batteries",
+    "el": "πιεζοηλεκτρικοί κρύσταλλοι και μπαταρίες"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "signal_power",
+   null,
+   "signal_power"
+  ],
+  "x": {
+   "en": "Only generators (magnetism + motion) and batteries (chemical action) give real power. The others give millivolts: they are sensors.",
+   "el": "Μόνο οι γεννήτριες (μαγνητισμός + κίνηση) και οι μπαταρίες (χημική δράση) δίνουν πραγματική ισχύ. Οι άλλες δίνουν millivolt: είναι αισθητήρες."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-seebeck",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A voltage produced by heating the junction of two different metals is the:",
+   "el": "Η τάση που παράγεται όταν θερμαίνεται η επαφή δύο διαφορετικών μετάλλων είναι το:"
+  },
+  "o": [
+   {
+    "en": "piezoelectric effect",
+    "el": "πιεζοηλεκτρικό φαινόμενο"
+   },
+   {
+    "en": "photovoltaic effect",
+    "el": "φωτοβολταϊκό φαινόμενο"
+   },
+   {
+    "en": "Seebeck effect",
+    "el": "φαινόμενο Seebeck"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "tc_piezo",
+   "pv_mixup",
+   null
+  ],
+  "x": {
+   "en": "Seebeck (1821): two different metals, a temperature difference → a small emf. This is the thermocouple.",
+   "el": "Seebeck (1821): δύο διαφορετικά μέταλλα, διαφορά θερμοκρασίας → μικρή ΗΕΔ. Αυτό είναι το θερμοζεύγος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-buzzer",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A buzzer makes sound when a voltage is applied to a crystal. It uses:",
+   "el": "Ένας βομβητής παράγει ήχο όταν εφαρμόζεται τάση σε έναν κρύσταλλο. Χρησιμοποιεί:"
+  },
+  "o": [
+   {
+    "en": "the reverse piezoelectric effect",
+    "el": "το αντίστροφο πιεζοηλεκτρικό φαινόμενο"
+   },
+   {
+    "en": "the Seebeck effect",
+    "el": "το φαινόμενο Seebeck"
+   },
+   {
+    "en": "the triboelectric effect",
+    "el": "το τριβοηλεκτρικό φαινόμενο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "piezo_mixup",
+   "tribo_mixup"
+  ],
+  "x": {
+   "en": "Piezo works both ways: pressure → voltage (sensors, microphones), voltage → movement (buzzers, small speakers).",
+   "el": "Το πιεζοηλεκτρικό δουλεύει και προς τις δύο κατευθύνσεις: πίεση → τάση (αισθητήρες, μικρόφωνα), τάση → κίνηση (βομβητές, μικρά ηχεία)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-no-charge-made",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A battery lights a lamp for an hour. During that hour the battery:",
+   "el": "Μια μπαταρία ανάβει έναν λαμπτήρα για μία ώρα. Σε αυτή την ώρα η μπαταρία:"
+  },
+  "o": [
+   {
+    "en": "creates the electrons that flow through the lamp",
+    "el": "δημιουργεί τα ηλεκτρόνια που περνούν από τον λαμπτήρα"
+   },
+   {
+    "en": "gives energy to charges that are already in the circuit",
+    "el": "δίνει ενέργεια σε φορτία που υπάρχουν ήδη στο κύκλωμα"
+   },
+   {
+    "en": "loses the mass of all the electrons it sent to the lamp",
+    "el": "χάνει τη μάζα όλων των ηλεκτρονίων που έστειλε στον λαμπτήρα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "charge_created",
+   null,
+   "charge_created"
+  ],
+  "x": {
+   "en": "A source does not make charge: it pushes the electrons already in the wires round the loop, and as many return to it as leave it.",
+   "el": "Μια πηγή δεν φτιάχνει φορτίο: σπρώχνει τα ηλεκτρόνια που υπάρχουν ήδη στα καλώδια γύρω από τον βρόχο, και όσα φεύγουν τόσα επιστρέφουν."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-aa-d",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An AA cell and a D cell of the same chemistry have:",
+   "el": "Ένα στοιχείο AA και ένα στοιχείο D της ίδιας χημείας έχουν:"
+  },
+  "o": [
+   {
+    "en": "the same voltage; the D cell lasts longer",
+    "el": "την ίδια τάση· το D διαρκεί περισσότερο"
+   },
+   {
+    "en": "different voltages: the D cell is higher",
+    "el": "διαφορετική τάση: του D είναι μεγαλύτερη"
+   },
+   {
+    "en": "different voltages: the AA cell is higher",
+    "el": "διαφορετική τάση: του AA είναι μεγαλύτερη"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "size_voltage",
+   "size_voltage"
+  ],
+  "x": {
+   "en": "Cell voltage depends only on the materials (about 1.5 V for zinc/MnO₂). Size sets the capacity.",
+   "el": "Η τάση του στοιχείου εξαρτάται μόνο από τα υλικά (περίπου 1,5 V για ψευδάργυρο/MnO₂). Το μέγεθος καθορίζει τη χωρητικότητα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-generator-method",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An engine-driven aircraft generator produces electricity from:",
+   "el": "Μια γεννήτρια αεροσκάφους που κινείται από τον κινητήρα παράγει ηλεκτρισμό από:"
+  },
+  "o": [
+   {
+    "en": "chemical action",
+    "el": "χημική δράση"
+   },
+   {
+    "en": "pressure",
+    "el": "πίεση"
+   },
+   {
+    "en": "magnetism and motion",
+    "el": "μαγνητισμό και κίνηση"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "source_mixup",
+   "source_mixup",
+   null
+  ],
+  "x": {
+   "en": "A conductor moving relative to a magnetic field gets an emf. Every aircraft generator works this way.",
+   "el": "Ένας αγωγός που κινείται σε σχέση με ένα μαγνητικό πεδίο αποκτά ΗΕΔ. Κάθε γεννήτρια αεροσκάφους δουλεύει έτσι."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-hole",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a solar cell a photon frees an electron. The place the electron leaves behind:",
+   "el": "Σε ένα ηλιακό κύτταρο ένα φωτόνιο ελευθερώνει ένα ηλεκτρόνιο. Η θέση που αφήνει πίσω το ηλεκτρόνιο:"
+  },
+  "o": [
+   {
+    "en": "becomes a free proton",
+    "el": "γίνεται ελεύθερο πρωτόνιο"
+   },
+   {
+    "en": "acts as a positive charge, called a hole",
+    "el": "συμπεριφέρεται ως θετικό φορτίο και λέγεται οπή"
+   },
+   {
+    "en": "stays neutral and plays no part",
+    "el": "μένει ουδέτερη και δεν παίζει ρόλο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "hole_literal",
+   null,
+   "hole_literal"
+  ],
+  "x": {
+   "en": "The missing electron is a hole: it behaves like a + charge and moves opposite to the electrons. Both carry the current.",
+   "el": "Το ηλεκτρόνιο που λείπει είναι μια οπή: συμπεριφέρεται σαν θετικό φορτίο και κινείται αντίθετα από τα ηλεκτρόνια. Και τα δύο μεταφέρουν ρεύμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-fire-tc",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A thermocouple fire-detection loop normally gives no output because:",
+   "el": "Ένας βρόχος ανίχνευσης φωτιάς με θερμοζεύγη κανονικά δεν δίνει έξοδο επειδή:"
+  },
+  "o": [
+   {
+    "en": "both junctions are at about the same temperature",
+    "el": "και οι δύο επαφές είναι περίπου στην ίδια θερμοκρασία"
+   },
+   {
+    "en": "the engine bay is too cold to make any voltage",
+    "el": "ο χώρος του κινητήρα είναι πολύ κρύος για να δώσει τάση"
+   },
+   {
+    "en": "the two wires are made of the same metal",
+    "el": "τα δύο σύρματα είναι από το ίδιο μέταλλο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "tc_absolute",
+   "same_metals"
+  ],
+  "x": {
+   "en": "The emf depends on the temperature difference between the junctions. A fire heats one junction, the difference appears and the alarm sounds.",
+   "el": "Η ΗΕΔ εξαρτάται από τη διαφορά θερμοκρασίας μεταξύ των επαφών. Η φωτιά ζεσταίνει τη μία επαφή, εμφανίζεται η διαφορά και χτυπά ο συναγερμός."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-friction-nuisance",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "On an aircraft, electricity produced by friction is:",
+   "el": "Σε ένα αεροσκάφος, ο ηλεκτρισμός από τριβή είναι:"
+  },
+  "o": [
+   {
+    "en": "a backup power source in flight",
+    "el": "εφεδρική πηγή ισχύος κατά την πτήση"
+   },
+   {
+    "en": "a static-charge hazard that must be controlled",
+    "el": "κίνδυνος στατικού φορτίου που πρέπει να ελέγχεται"
+   },
+   {
+    "en": "the source used by temperature sensors",
+    "el": "η πηγή που χρησιμοποιούν οι αισθητήρες θερμοκρασίας"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "friction_power",
+   null,
+   "source_mixup"
+  ],
+  "x": {
+   "en": "Friction gives only static charge: on the airframe and in the fuel. It is bonded, grounded and bled off with wicks.",
+   "el": "Η τριβή δίνει μόνο στατικό φορτίο: στην άτρακτο και στο καύσιμο. Αντιμετωπίζεται με γεφύρωση, γείωση και wicks."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-tc-linear",
+  "lesson": "L12",
+  "topic": "3.04",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A thermocouple gives about 4 mV for a temperature difference of 100 °C. For a difference of 350 °C it gives roughly:",
+   "el": "Ένα θερμοζεύγος δίνει περίπου 4 mV για διαφορά θερμοκρασίας 100 °C. Για διαφορά 350 °C δίνει περίπου:"
+  },
+  "o": [
+   {
+    "en": "14 mV",
+    "el": "14 mV"
+   },
+   {
+    "en": "49 mV",
+    "el": "49 mV"
+   },
+   {
+    "en": "1.1 mV",
+    "el": "1,1 mV"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "square_trap",
+   "inverted"
+  ],
+  "x": {
+   "en": "The output is (nearly) proportional to the difference: 4 mV × 3.5 = 14 mV.",
+   "el": "Η έξοδος είναι (σχεδόν) ανάλογη της διαφοράς: 4 mV × 3,5 = 14 mV."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-oxidation",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a cell, oxidation means that an electrode material:",
+   "el": "Σε ένα στοιχείο, οξείδωση σημαίνει ότι το υλικό ενός ηλεκτροδίου:"
+  },
+  "o": [
+   {
+    "en": "loses electrons",
+    "el": "χάνει ηλεκτρόνια"
+   },
+   {
+    "en": "gains electrons",
+    "el": "κερδίζει ηλεκτρόνια"
+   },
+   {
+    "en": "dissolves into the electrolyte without any electron transfer",
+    "el": "διαλύεται στον ηλεκτρολύτη χωρίς μεταφορά ηλεκτρονίων"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "redox_swap",
+   "redox_swap"
+  ],
+  "x": {
+   "en": "Oxidation = loss of electrons (Zn → Zn²⁺ + 2e⁻); reduction = gain. 'An Ox, Red Cat': oxidation at the anode.",
+   "el": "Οξείδωση = απώλεια ηλεκτρονίων (Zn → Zn²⁺ + 2e⁻)· αναγωγή = πρόσληψη. «An Ox, Red Cat»: οξείδωση στην άνοδο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-anode-discharge",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "While a cell is discharging, its anode is:",
+   "el": "Όταν ένα στοιχείο εκφορτίζεται, η άνοδός του είναι:"
+  },
+  "o": [
+   {
+    "en": "the positive electrode, where reduction happens",
+    "el": "το θετικό ηλεκτρόδιο, όπου γίνεται αναγωγή"
+   },
+   {
+    "en": "the electrolyte",
+    "el": "ο ηλεκτρολύτης"
+   },
+   {
+    "en": "the negative electrode, where oxidation happens",
+    "el": "το αρνητικό ηλεκτρόδιο, όπου γίνεται οξείδωση"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "redox_swap",
+   "electrode_inert",
+   null
+  ],
+  "x": {
+   "en": "On discharge the − electrode gives away electrons (oxidation), so it is the anode. On charge the names swap; the + and − terminals never do.",
+   "el": "Στην εκφόρτιση το − ηλεκτρόδιο δίνει ηλεκτρόνια (οξείδωση), άρα είναι η άνοδος. Στη φόρτιση τα ονόματα αλλάζουν· οι πόλοι + και − ποτέ."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-sg-flat",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A lead-acid cell is fully discharged. The specific gravity of its electrolyte is about:",
+   "el": "Ένα στοιχείο μολύβδου-οξέος είναι πλήρως εκφορτισμένο. Το ειδικό βάρος του ηλεκτρολύτη του είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "1.275",
+    "el": "1,275"
+   },
+   {
+    "en": "1.150",
+    "el": "1,150"
+   },
+   {
+    "en": "1.300",
+    "el": "1,300"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "sg_direction",
+   null,
+   "sg_direction"
+  ],
+  "x": {
+   "en": "On discharge the acid goes into the plates and water forms, so the SG falls to about 1.150. Full charge: 1.270–1.300.",
+   "el": "Στην εκφόρτιση το οξύ πηγαίνει στις πλάκες και σχηματίζεται νερό, οπότε το ειδικό βάρος πέφτει στο 1,150 περίπου. Πλήρης φόρτιση: 1,270–1,300."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-pbso4",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "When a lead-acid cell is fully discharged, both plates are mostly:",
+   "el": "Όταν ένα στοιχείο μολύβδου-οξέος είναι πλήρως εκφορτισμένο, και οι δύο πλάκες είναι κυρίως:"
+  },
+  "o": [
+   {
+    "en": "lead sulphate (PbSO₄)",
+    "el": "θειικός μόλυβδος (PbSO₄)"
+   },
+   {
+    "en": "spongy lead (Pb)",
+    "el": "σπογγώδης μόλυβδος (Pb)"
+   },
+   {
+    "en": "lead dioxide (PbO₂)",
+    "el": "διοξείδιο του μολύβδου (PbO₂)"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "discharged_state",
+   "plate_swap"
+  ],
+  "x": {
+   "en": "Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O. Both plates turn into lead sulphate, which stays on them, so charging can rebuild them.",
+   "el": "Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O. Και οι δύο πλάκες γίνονται θειικός μόλυβδος, που μένει πάνω τους, γι' αυτό η φόρτιση μπορεί να τις ξαναφτιάξει."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-sg-before-water",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Hydrometer readings of a lead-acid battery should be taken:",
+   "el": "Οι μετρήσεις με αραιόμετρο σε μπαταρία μολύβδου-οξέος πρέπει να γίνονται:"
+  },
+  "o": [
+   {
+    "en": "right after adding distilled water",
+    "el": "αμέσως μετά την προσθήκη απιονισμένου νερού"
+   },
+   {
+    "en": "before adding distilled water",
+    "el": "πριν από την προσθήκη απιονισμένου νερού"
+   },
+   {
+    "en": "only when the electrolyte is above 32 °C",
+    "el": "μόνο όταν ο ηλεκτρολύτης είναι πάνω από 32 °C"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "sg_after_water",
+   null,
+   "temp_range"
+  ],
+  "x": {
+   "en": "Fresh water sits on top and dilutes the sample: the reading comes out falsely low. Read first, then add water.",
+   "el": "Το φρέσκο νερό μένει από πάνω και αραιώνει το δείγμα: η ένδειξη βγαίνει ψεύτικα χαμηλή. Πρώτα μέτρηση, μετά νερό."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-nicad-hydrometer",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A hydrometer cannot show the state of charge of a NiCad battery because:",
+   "el": "Το αραιόμετρο δεν δείχνει την κατάσταση φόρτισης μιας μπαταρίας NiCad επειδή:"
+  },
+  "o": [
+   {
+    "en": "KOH is an alkali that damages the hydrometer",
+    "el": "το KOH είναι αλκάλιο που καταστρέφει το αραιόμετρο"
+   },
+   {
+    "en": "NiCad cells are sealed and can never be opened",
+    "el": "τα στοιχεία NiCad είναι σφραγισμένα και δεν ανοίγουν ποτέ"
+   },
+   {
+    "en": "the KOH is not used up, so its density hardly changes with charge",
+    "el": "το KOH δεν καταναλώνεται, άρα η πυκνότητά του σχεδόν δεν αλλάζει με τη φόρτιση"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "sg_nicad",
+   "sg_nicad",
+   null
+  ],
+  "x": {
+   "en": "The OH⁻ made at one plate is used at the other, so the electrolyte's density stays almost the same from full to flat.",
+   "el": "Τα OH⁻ που παράγονται στη μία πλάκα καταναλώνονται στην άλλη, οπότε η πυκνότητα του ηλεκτρολύτη μένει σχεδόν ίδια από πλήρη φόρτιση ως εκφόρτιση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-never-mix",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Tools, hydrometers and rooms for lead-acid and NiCad batteries are kept separate because:",
+   "el": "Τα εργαλεία, τα αραιόμετρα και οι χώροι για μπαταρίες μολύβδου-οξέος και NiCad κρατιούνται χωριστά επειδή:"
+  },
+  "o": [
+   {
+    "en": "traces of acid and alkali neutralize each other and ruin the cells",
+    "el": "ίχνη οξέος και αλκαλίου εξουδετερώνουν το ένα το άλλο και καταστρέφουν τα στοιχεία"
+   },
+   {
+    "en": "the two batteries have different cell voltages",
+    "el": "οι δύο μπαταρίες έχουν διαφορετική τάση στοιχείου"
+   },
+   {
+    "en": "NiCad tools are magnetized by the cadmium",
+    "el": "τα εργαλεία της NiCad μαγνητίζονται από το κάδμιο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "mix_reason",
+   "mix_reason"
+  ],
+  "x": {
+   "en": "Lead-acid uses sulphuric acid (H₂SO₄), NiCad potassium hydroxide (KOH). Even small traces of one damage the other permanently.",
+   "el": "Η μολύβδου-οξέος έχει θειικό οξύ (H₂SO₄), η NiCad υδροξείδιο του καλίου (KOH). Ακόμα και ίχνη του ενός καταστρέφουν μόνιμα το άλλο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-thermal-runaway",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Which risk belongs to the vented NiCad battery rather than the sealed lead-acid (SLA) battery?",
+   "el": "Ποιος κίνδυνος αφορά την ανοιχτή (vented) μπαταρία NiCad και όχι τη σφραγισμένη μολύβδου-οξέος (SLA);"
+  },
+  "o": [
+   {
+    "en": "sulphation when left discharged",
+    "el": "θείωση όταν μένει εκφορτισμένη"
+   },
+   {
+    "en": "thermal runaway",
+    "el": "θερμική διαφυγή (thermal runaway)"
+   },
+   {
+    "en": "acid spray from the vents",
+    "el": "ψεκασμός οξέος από τις τάπες"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "sulphation_nicad",
+   null,
+   "sulphation_nicad"
+  ],
+  "x": {
+   "en": "NiCad risks: thermal runaway, cell reversal, voltage depression. Sulphation and acid are lead-acid problems.",
+   "el": "Κίνδυνοι της NiCad: θερμική διαφυγή, αναστροφή στοιχείου, πτώση τάσης («μνήμη»). Η θείωση και το οξύ είναι προβλήματα της μολύβδου-οξέος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-cell-reversal",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "In a series battery, one weak cell runs flat before the others during a discharge. The other cells then:",
+   "el": "Σε μπαταρία με στοιχεία σε σειρά, ένα αδύναμο στοιχείο αδειάζει πριν από τα άλλα κατά την εκφόρτιση. Τα άλλα στοιχεία τότε:"
+  },
+  "o": [
+   {
+    "en": "recharge the weak cell",
+    "el": "επαναφορτίζουν το αδύναμο στοιχείο"
+   },
+   {
+    "en": "drive current through it backwards, reversing its polarity",
+    "el": "περνούν ρεύμα από αυτό ανάποδα και αντιστρέφουν την πολικότητά του"
+   },
+   {
+    "en": "stop the current, because the circuit opens",
+    "el": "σταματούν το ρεύμα, γιατί ανοίγει το κύκλωμα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "reversal_charge",
+   null,
+   "reversal_charge"
+  ],
+  "x": {
+   "en": "The same current flows through every series cell. The flat cell is driven backwards (cell reversal): it gasses, overheats and fails. Hence cell matching.",
+   "el": "Το ίδιο ρεύμα περνά από όλα τα στοιχεία σε σειρά. Το άδειο στοιχείο οδηγείται ανάποδα (αναστροφή): βγάζει αέρια, υπερθερμαίνεται και καταστρέφεται. Γι' αυτό τα στοιχεία ταιριάζονται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-elt-primary",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The lithium battery of an ELT (emergency locator transmitter) is:",
+   "el": "Η μπαταρία λιθίου ενός ELT (πομπός εντοπισμού έκτακτης ανάγκης) είναι:"
+  },
+  "o": [
+   {
+    "en": "a secondary battery, recharged by the aircraft",
+    "el": "δευτερογενής, που φορτίζεται από το αεροσκάφος"
+   },
+   {
+    "en": "a primary battery, replaced when used or expired",
+    "el": "πρωτογενής, που αντικαθίσταται όταν χρησιμοποιηθεί ή λήξει"
+   },
+   {
+    "en": "a nickel-cadmium battery",
+    "el": "μπαταρία νικελίου-καδμίου"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "primary_secondary",
+   null,
+   "electrolyte_mixup"
+  ],
+  "x": {
+   "en": "Lithium metal primary cells cannot be recharged: lithium would come back as dendrites, short the cell and could start a fire.",
+   "el": "Τα πρωτογενή στοιχεία μεταλλικού λιθίου δεν επαναφορτίζονται: το λίθιο θα ξαναγύριζε ως δενδρίτες, θα βραχυκύκλωνε το στοιχείο και θα μπορούσε να πάρει φωτιά."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-ah-current",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 36 Ah battery (5-hour rating) can supply, for 5 hours, a current of:",
+   "el": "Μια μπαταρία 36 Ah (ονομαστική πεντάωρη εκφόρτιση) μπορεί να δώσει για 5 ώρες ρεύμα:"
+  },
+  "o": [
+   {
+    "en": "180 A",
+    "el": "180 A"
+   },
+   {
+    "en": "0.14 A",
+    "el": "0,14 A"
+   },
+   {
+    "en": "7.2 A",
+    "el": "7,2 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "multiplied",
+   "inverted",
+   null
+  ],
+  "x": {
+   "en": "I = Ah / h = 36 / 5 = 7.2 A.",
+   "el": "I = Ah / h = 36 / 5 = 7,2 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-series-parallel-pack",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "Four 12 V, 20 Ah batteries: two in series make a pair, and two such pairs are connected in parallel. The result is:",
+   "el": "Τέσσερις μπαταρίες 12 V, 20 Ah: δύο σε σειρά κάνουν ένα ζεύγος, και δύο τέτοια ζεύγη συνδέονται παράλληλα. Το αποτέλεσμα είναι:"
+  },
+  "o": [
+   {
+    "en": "48 V, 20 Ah",
+    "el": "48 V, 20 Ah"
+   },
+   {
+    "en": "24 V, 40 Ah",
+    "el": "24 V, 40 Ah"
+   },
+   {
+    "en": "12 V, 80 Ah",
+    "el": "12 V, 80 Ah"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "series_parallel_batt",
+   null,
+   "series_parallel_batt"
+  ],
+  "x": {
+   "en": "Series pair: 24 V, 20 Ah. Two pairs in parallel: still 24 V, 20 + 20 = 40 Ah.",
+   "el": "Ζεύγος σε σειρά: 24 V, 20 Ah. Δύο ζεύγη παράλληλα: πάλι 24 V, 20 + 20 = 40 Ah."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-charge-current",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A battery has an EMF of 25.8 V and an internal resistance of 0.03 Ω. It is connected to a 28.5 V bus for charging. The charging current at the start is:",
+   "el": "Μια μπαταρία έχει ΗΕΔ 25,8 V και εσωτερική αντίσταση 0,03 Ω. Συνδέεται σε ζυγό 28,5 V για φόρτιση. Το ρεύμα φόρτισης στην αρχή είναι:"
+  },
+  "o": [
+   {
+    "en": "90 A",
+    "el": "90 A"
+   },
+   {
+    "en": "950 A",
+    "el": "950 A"
+   },
+   {
+    "en": "860 A",
+    "el": "860 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "rint_whole",
+   "rint_whole"
+  ],
+  "x": {
+   "en": "I = (V − E) / r = (28.5 − 25.8) / 0.03 = 2.7 / 0.03 = 90 A. As E rises the current tapers.",
+   "el": "I = (V − E) / r = (28,5 − 25,8) / 0,03 = 2,7 / 0,03 = 90 A. Καθώς ανεβαίνει η E, το ρεύμα μειώνεται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-heat-rint",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "During an engine start a battery with internal resistance 0.025 Ω supplies 400 A. The heat produced inside the battery is:",
+   "el": "Κατά την εκκίνηση ενός κινητήρα, μια μπαταρία με εσωτερική αντίσταση 0,025 Ω δίνει 400 A. Η θερμότητα που παράγεται μέσα στη μπαταρία είναι:"
+  },
+  "o": [
+   {
+    "en": "10 W",
+    "el": "10 W"
+   },
+   {
+    "en": "2 000 W",
+    "el": "2 000 W"
+   },
+   {
+    "en": "4 000 W",
+    "el": "4 000 W"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "i_r_power",
+   "half_factor",
+   null
+  ],
+  "x": {
+   "en": "P = I² × r = 400² × 0.025 = 160 000 × 0.025 = 4 000 W. (I × r = 10 V is the voltage lost inside.)",
+   "el": "P = I² × r = 400² × 0,025 = 160 000 × 0,025 = 4 000 W. (Το I × r = 10 V είναι η τάση που χάνεται μέσα.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-tc-junctions",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In an EGT thermocouple system, the reference (cold) junction is:",
+   "el": "Σε ένα σύστημα θερμοζευγών EGT, η επαφή αναφοράς (ψυχρή) βρίσκεται:"
+  },
+  "o": [
+   {
+    "en": "at the instrument or data computer",
+    "el": "στο όργανο ή στον υπολογιστή δεδομένων"
+   },
+   {
+    "en": "in the exhaust gas stream",
+    "el": "μέσα στα καυσαέρια"
+   },
+   {
+    "en": "not needed: one junction is enough",
+    "el": "δεν χρειάζεται: αρκεί μία επαφή"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "tc_junction_swap",
+   "tc_absolute"
+  ],
+  "x": {
+   "en": "The hot junction measures the gas; the reference junction sits at the instrument end. The emf comes from the difference between them.",
+   "el": "Η θερμή επαφή μετρά τα αέρια· η επαφή αναφοράς είναι στο όργανο. Η ΗΕΔ προκύπτει από τη διαφορά τους."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-photon-blue",
+  "lesson": "L12",
+  "topic": "3.05",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which light carries more energy per photon?",
+   "el": "Ποιο φως μεταφέρει περισσότερη ενέργεια ανά φωτόνιο;"
+  },
+  "o": [
+   {
+    "en": "red",
+    "el": "το κόκκινο"
+   },
+   {
+    "en": "blue",
+    "el": "το μπλε"
+   },
+   {
+    "en": "both the same, if equally bright",
+    "el": "και τα δύο ίδια, αν είναι εξίσου φωτεινά"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "photon_bright",
+   null,
+   "photon_bright"
+  ],
+  "x": {
+   "en": "Photon energy depends on frequency (colour): blue has a higher frequency than red. Brightness is the number of photons.",
+   "el": "Η ενέργεια του φωτονίου εξαρτάται από τη συχνότητα (χρώμα): το μπλε έχει μεγαλύτερη συχνότητα από το κόκκινο. Η φωτεινότητα είναι ο αριθμός των φωτονίων."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-ohm-direct",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "At constant resistance, the current through a resistor is:",
+   "el": "Με σταθερή αντίσταση, το ρεύμα μέσα από έναν αντιστάτη είναι:"
+  },
+  "o": [
+   {
+    "en": "directly proportional to the voltage",
+    "el": "ανάλογο της τάσης"
+   },
+   {
+    "en": "inversely proportional to the voltage",
+    "el": "αντιστρόφως ανάλογο της τάσης"
+   },
+   {
+    "en": "independent of the voltage",
+    "el": "ανεξάρτητο από την τάση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ohm_v_inverse",
+   "ohm_unchanged"
+  ],
+  "x": {
+   "en": "I = E / R: with R fixed, double the voltage gives double the current.",
+   "el": "I = E / R: με σταθερή R, διπλάσια τάση δίνει διπλάσιο ρεύμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-series-open",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "One lamp in a series string fails open. The other lamps:",
+   "el": "Ένας λαμπτήρας σε σειρά καίγεται (ανοιχτό κύκλωμα). Οι άλλοι λαμπτήρες:"
+  },
+  "o": [
+   {
+    "en": "stay lit",
+    "el": "μένουν αναμμένοι"
+   },
+   {
+    "en": "glow brighter",
+    "el": "ανάβουν πιο έντονα"
+   },
+   {
+    "en": "all go out",
+    "el": "σβήνουν όλοι"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "parallel_break",
+   "series_open",
+   null
+  ],
+  "x": {
+   "en": "A series circuit has only one path. An open anywhere stops the current everywhere.",
+   "el": "Ένα κύκλωμα σε σειρά έχει μόνο έναν δρόμο. Ένα άνοιγμα οπουδήποτε σταματά το ρεύμα παντού."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-kcl-charge",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Kirchhoff's current law is a consequence of:",
+   "el": "Ο νόμος ρευμάτων του Kirchhoff είναι συνέπεια:"
+  },
+  "o": [
+   {
+    "en": "the conservation of energy",
+    "el": "της διατήρησης της ενέργειας"
+   },
+   {
+    "en": "the conservation of charge",
+    "el": "της διατήρησης του φορτίου"
+   },
+   {
+    "en": "Ohm's law",
+    "el": "του νόμου του Ohm"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "kcl_energy",
+   null,
+   "kcl_energy"
+  ],
+  "x": {
+   "en": "Charge cannot pile up or vanish at a junction, so what flows in must flow out. KVL is the energy law.",
+   "el": "Το φορτίο δεν μπορεί να συσσωρεύεται ή να χάνεται σε έναν κόμβο, άρα όσο μπαίνει τόσο βγαίνει. Ο KVL είναι ο νόμος της ενέργειας."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-kvl-energy",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Kirchhoff's voltage law follows from:",
+   "el": "Ο νόμος τάσεων του Kirchhoff προκύπτει από:"
+  },
+  "o": [
+   {
+    "en": "the conservation of energy",
+    "el": "τη διατήρηση της ενέργειας"
+   },
+   {
+    "en": "the conservation of charge",
+    "el": "τη διατήρηση του φορτίου"
+   },
+   {
+    "en": "Coulomb's law",
+    "el": "τον νόμο του Coulomb"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "kvl_charge",
+   "kvl_charge"
+  ],
+  "x": {
+   "en": "Round a closed loop a charge gains from the sources exactly the energy it loses in the loads: the voltages add to zero.",
+   "el": "Γύρω από έναν κλειστό βρόχο ένα φορτίο κερδίζει από τις πηγές ακριβώς την ενέργεια που χάνει στα φορτία: οι τάσεις αθροίζουν μηδέν."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-negative-v",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A voltmeter reads −12 V at point B with respect to ground. This means:",
+   "el": "Ένα βολτόμετρο δείχνει −12 V στο σημείο B ως προς τη γη. Αυτό σημαίνει:"
+  },
+  "o": [
+   {
+    "en": "current flows backwards through B",
+    "el": "το ρεύμα περνά ανάποδα από το B"
+   },
+   {
+    "en": "the battery is connected the wrong way round",
+    "el": "η μπαταρία είναι συνδεδεμένη ανάποδα"
+   },
+   {
+    "en": "B is 12 V below the ground potential",
+    "el": "το B είναι 12 V κάτω από το δυναμικό της γης"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "negative_current",
+   "negative_current",
+   null
+  ],
+  "x": {
+   "en": "Voltages are measured from a reference point. Negative only means 'below the reference'; the circuit works the same.",
+   "el": "Οι τάσεις μετρώνται από ένα σημείο αναφοράς. Αρνητική σημαίνει μόνο «κάτω από την αναφορά»· το κύκλωμα λειτουργεί το ίδιο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-short-series",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "One resistor of a series circuit is short-circuited. The total current:",
+   "el": "Ένας αντιστάτης ενός κυκλώματος σε σειρά βραχυκυκλώνεται. Το ολικό ρεύμα:"
+  },
+  "o": [
+   {
+    "en": "increases",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "decreases",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδιο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ohm_inverse",
+   "ohm_unchanged"
+  ],
+  "x": {
+   "en": "The short removes that resistance from R_T. Smaller R_T with the same source voltage → more current.",
+   "el": "Το βραχυκύκλωμα βγάζει αυτή την αντίσταση από την R_T. Μικρότερη R_T με την ίδια τάση πηγής → περισσότερο ρεύμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-parallel-v",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Three different loads are connected in parallel on a 28 V bus. The voltage across the smallest load is:",
+   "el": "Τρία διαφορετικά φορτία συνδέονται παράλληλα σε ζυγό 28 V. Η τάση στο μικρότερο φορτίο είναι:"
+  },
+  "o": [
+   {
+    "en": "28 V / 3",
+    "el": "28 V / 3"
+   },
+   {
+    "en": "28 V",
+    "el": "28 V"
+   },
+   {
+    "en": "less than 28 V, because it is the smallest",
+    "el": "λιγότερο από 28 V, επειδή είναι το μικρότερο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "par_as_series",
+   null,
+   "par_as_series"
+  ],
+  "x": {
+   "en": "In parallel every branch is connected straight across the source: each has the full 28 V.",
+   "el": "Παράλληλα κάθε κλάδος συνδέεται απευθείας στην πηγή: ο καθένας έχει ολόκληρα τα 28 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-current-source",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An ideal current source:",
+   "el": "Μια ιδανική πηγή ρεύματος:"
+  },
+  "o": [
+   {
+    "en": "keeps its voltage constant whatever the load",
+    "el": "κρατά σταθερή την τάση της, όποιο κι αν είναι το φορτίο"
+   },
+   {
+    "en": "keeps its current constant whatever the load",
+    "el": "κρατά σταθερό το ρεύμα της, όποιο κι αν είναι το φορτίο"
+   },
+   {
+    "en": "gives zero current into a short circuit",
+    "el": "δίνει μηδενικό ρεύμα σε βραχυκύκλωμα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "source_type_mix",
+   null,
+   "source_type_mix"
+  ],
+  "x": {
+   "en": "A current source sets the current; the voltage across it adjusts to the load. A voltage source does the opposite.",
+   "el": "Μια πηγή ρεύματος καθορίζει το ρεύμα· η τάση της προσαρμόζεται στο φορτίο. Μια πηγή τάσης κάνει το αντίθετο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-no-load-emf",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A voltmeter is connected across a battery with no load. It reads:",
+   "el": "Ένα βολτόμετρο συνδέεται στα άκρα μιας μπαταρίας χωρίς φορτίο. Δείχνει:"
+  },
+  "o": [
+   {
+    "en": "zero",
+    "el": "μηδέν"
+   },
+   {
+    "en": "the EMF of the battery",
+    "el": "την ΗΕΔ της μπαταρίας"
+   },
+   {
+    "en": "the EMF minus the rated current × r",
+    "el": "την ΗΕΔ μείον το ονομαστικό ρεύμα × r"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "no_load_zero",
+   null,
+   "rint_ignored"
+  ],
+  "x": {
+   "en": "With no current there is no I × r drop inside, so the terminals show the full EMF. That is why a no-load reading says little about a battery under load.",
+   "el": "Χωρίς ρεύμα δεν υπάρχει πτώση I × r μέσα, άρα οι πόλοι δείχνουν όλη την ΗΕΔ. Γι' αυτό μια μέτρηση χωρίς φορτίο λέει λίγα για τη μπαταρία υπό φορτίο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-series-drop",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "47 Ω, 33 Ω and 20 Ω are in series across 50 V. The voltage drop across the 33 Ω resistor is:",
+   "el": "47 Ω, 33 Ω και 20 Ω είναι σε σειρά σε 50 V. Η πτώση τάσης στην αντίσταση 33 Ω είναι:"
+  },
+  "o": [
+   {
+    "en": "16.7 V",
+    "el": "16,7 V"
+   },
+   {
+    "en": "23.5 V",
+    "el": "23,5 V"
+   },
+   {
+    "en": "16.5 V",
+    "el": "16,5 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "drop_equal",
+   "wrong_resistor",
+   null
+  ],
+  "x": {
+   "en": "R_T = 100 Ω, I = 50 / 100 = 0.5 A, E = 0.5 × 33 = 16.5 V. (Or 50 × 33/100.)",
+   "el": "R_T = 100 Ω, I = 50 / 100 = 0,5 A, E = 0,5 × 33 = 16,5 V. (Ή 50 × 33/100.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-par-220-330",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "220 Ω and 330 Ω are connected in parallel. The total resistance is:",
+   "el": "220 Ω και 330 Ω συνδέονται παράλληλα. Η ολική αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "132 Ω",
+    "el": "132 Ω"
+   },
+   {
+    "en": "550 Ω",
+    "el": "550 Ω"
+   },
+   {
+    "en": "275 Ω",
+    "el": "275 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "par_add_series",
+   "par_average"
+  ],
+  "x": {
+   "en": "R_T = (220 × 330) / (220 + 330) = 72 600 / 550 = 132 Ω, less than the smaller branch.",
+   "el": "R_T = (220 × 330) / (220 + 330) = 72 600 / 550 = 132 Ω, μικρότερη από τον μικρότερο κλάδο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-cdiv-20-30",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "1.5 A enters 20 Ω in parallel with 30 Ω. The current in the 20 Ω branch is:",
+   "el": "1,5 A μπαίνουν σε 20 Ω παράλληλα με 30 Ω. Το ρεύμα στον κλάδο των 20 Ω είναι:"
+  },
+  "o": [
+   {
+    "en": "0.6 A",
+    "el": "0,6 A"
+   },
+   {
+    "en": "0.9 A",
+    "el": "0,9 A"
+   },
+   {
+    "en": "0.75 A",
+    "el": "0,75 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "cdiv_direct",
+   null,
+   "cdiv_same"
+  ],
+  "x": {
+   "en": "I₂₀ = I_T × R_other / (R₁ + R₂) = 1.5 × 30 / 50 = 0.9 A. The smaller resistance takes the larger current; 0.9 + 0.6 = 1.5 A.",
+   "el": "I₂₀ = I_T × R_άλλη / (R₁ + R₂) = 1,5 × 30 / 50 = 0,9 A. Η μικρότερη αντίσταση παίρνει το μεγαλύτερο ρεύμα· 0,9 + 0,6 = 1,5 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-sp-28",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 28 V supply feeds 4 Ω in series with two 12 Ω resistors in parallel. The supply current is:",
+   "el": "Μια πηγή 28 V τροφοδοτεί 4 Ω σε σειρά με δύο αντιστάσεις 12 Ω παράλληλα. Το ρεύμα της πηγής είναι:"
+  },
+  "o": [
+   {
+    "en": "1.0 A",
+    "el": "1,0 A"
+   },
+   {
+    "en": "2.8 A",
+    "el": "2,8 A"
+   },
+   {
+    "en": "4.7 A",
+    "el": "4,7 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "sp_all_series",
+   null,
+   "sp_forgot_series"
+  ],
+  "x": {
+   "en": "12 ∥ 12 = 6 Ω; R_T = 4 + 6 = 10 Ω; I = 28 / 10 = 2.8 A.",
+   "el": "12 ∥ 12 = 6 Ω· R_T = 4 + 6 = 10 Ω· I = 28 / 10 = 2,8 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-terminal-26",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A battery has EMF 26 V and internal resistance 0.08 Ω. It feeds a 2.52 Ω load. The terminal voltage is:",
+   "el": "Μια μπαταρία έχει ΗΕΔ 26 V και εσωτερική αντίσταση 0,08 Ω. Τροφοδοτεί φορτίο 2,52 Ω. Η πολική τάση είναι:"
+  },
+  "o": [
+   {
+    "en": "26 V",
+    "el": "26 V"
+   },
+   {
+    "en": "0.8 V",
+    "el": "0,8 V"
+   },
+   {
+    "en": "25.2 V",
+    "el": "25,2 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "rint_ignored",
+   "rint_drop_only",
+   null
+  ],
+  "x": {
+   "en": "I = E / (R + r) = 26 / 2.6 = 10 A; V = E − I·r = 26 − 0.8 = 25.2 V (= 10 × 2.52).",
+   "el": "I = E / (R + r) = 26 / 2,6 = 10 A· V = E − I·r = 26 − 0,8 = 25,2 V (= 10 × 2,52)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-ground-mid",
+  "lesson": "L12",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 12 V battery feeds two equal resistors in series. Ground is connected to the point between them. The voltages at the two ends of the chain are:",
+   "el": "Μια μπαταρία 12 V τροφοδοτεί δύο ίσες αντιστάσεις σε σειρά. Η γη συνδέεται στο σημείο ανάμεσά τους. Οι τάσεις στα δύο άκρα της σειράς είναι:"
+  },
+  "o": [
+   {
+    "en": "+6 V and −6 V",
+    "el": "+6 V και −6 V"
+   },
+   {
+    "en": "+12 V and 0 V",
+    "el": "+12 V και 0 V"
+   },
+   {
+    "en": "+6 V and +6 V",
+    "el": "+6 V και +6 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ground_drop",
+   "ground_sign"
+  ],
+  "x": {
+   "en": "Each resistor drops 6 V. The end on the + side is 6 V above ground, the other 6 V below it.",
+   "el": "Κάθε αντίσταση έχει πτώση 6 V. Το άκρο προς το + είναι 6 V πάνω από τη γη, το άλλο 6 V κάτω από αυτή."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-ptc-copper",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Copper has a positive temperature coefficient. As a copper winding heats up, its resistance:",
+   "el": "Ο χαλκός έχει θετικό θερμικό συντελεστή. Καθώς ένα χάλκινο τύλιγμα ζεσταίνεται, η αντίστασή του:"
+  },
+  "o": [
+   {
+    "en": "falls",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "stays the same",
+    "el": "μένει ίδια"
+   },
+   {
+    "en": "rises",
+    "el": "αυξάνεται"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "alpha_sign",
+   "alloy_stable",
+   null
+  ],
+  "x": {
+   "en": "Positive coefficient: R rises with temperature (about 0.427 % per °C for copper).",
+   "el": "Θετικός συντελεστής: η R αυξάνεται με τη θερμοκρασία (περίπου 0,427 % ανά °C για τον χαλκό)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-manganin",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A precision resistor whose value must hardly change with temperature is made of:",
+   "el": "Ένας αντιστάτης ακριβείας, που η τιμή του πρέπει σχεδόν να μην αλλάζει με τη θερμοκρασία, κατασκευάζεται από:"
+  },
+  "o": [
+   {
+    "en": "pure copper",
+    "el": "καθαρό χαλκό"
+   },
+   {
+    "en": "an alloy such as Manganin or Constantan",
+    "el": "κράμα όπως Manganin ή Constantan"
+   },
+   {
+    "en": "carbon",
+    "el": "άνθρακα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "pure_metal_stable",
+   null,
+   "pure_metal_stable"
+  ],
+  "x": {
+   "en": "Alloying gives coefficients close to zero. Pure metals rise with temperature; carbon falls.",
+   "el": "Η κραματοποίηση δίνει συντελεστές κοντά στο μηδέν. Τα καθαρά μέταλλα αυξάνουν με τη θερμοκρασία· ο άνθρακας μειώνεται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-rho-property",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The resistivity (specific resistance) ρ of a conductor:",
+   "el": "Η ειδική αντίσταση ρ ενός αγωγού:"
+  },
+  "o": [
+   {
+    "en": "depends on the material and temperature, not on the size of the wire",
+    "el": "εξαρτάται από το υλικό και τη θερμοκρασία, όχι από το μέγεθος του σύρματος"
+   },
+   {
+    "en": "doubles when the wire is twice as long",
+    "el": "διπλασιάζεται όταν το σύρμα γίνει διπλάσιο σε μήκος"
+   },
+   {
+    "en": "falls when the cross-section is larger",
+    "el": "μειώνεται όταν η διατομή είναι μεγαλύτερη"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "rho_shape",
+   "rho_shape"
+  ],
+  "x": {
+   "en": "R = ρL/A: the length and area enter separately. ρ is a property of the material, quoted at 20 °C.",
+   "el": "R = ρL/A: το μήκος και η διατομή μπαίνουν χωριστά. Η ρ είναι ιδιότητα του υλικού, δίνεται στους 20 °C."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-four-factors",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Which of these does NOT change the resistance of a metal wire?",
+   "el": "Ποιο από τα παρακάτω ΔΕΝ αλλάζει την αντίσταση ενός μεταλλικού σύρματος;"
+  },
+  "o": [
+   {
+    "en": "its temperature",
+    "el": "η θερμοκρασία του"
+   },
+   {
+    "en": "its cross-sectional area",
+    "el": "η διατομή του"
+   },
+   {
+    "en": "the voltage applied to it",
+    "el": "η τάση που εφαρμόζεται σε αυτό"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "factors_four",
+   "factors_four",
+   null
+  ],
+  "x": {
+   "en": "The four factors are material, length, area and temperature. For an ohmic conductor, more voltage just gives more current; R stays the same.",
+   "el": "Οι τέσσερις παράγοντες είναι υλικό, μήκος, διατομή και θερμοκρασία. Σε ωμικό αγωγό, περισσότερη τάση δίνει απλώς περισσότερο ρεύμα· η R μένει ίδια."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-rheostat-2t",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A rheostat is connected using:",
+   "el": "Ένας ροοστάτης συνδέεται με:"
+  },
+  "o": [
+   {
+    "en": "two terminals, in series with the load",
+    "el": "δύο ακροδέκτες, σε σειρά με το φορτίο"
+   },
+   {
+    "en": "three terminals, across the source",
+    "el": "τρεις ακροδέκτες, στα άκρα της πηγής"
+   },
+   {
+    "en": "two terminals, across the source",
+    "el": "δύο ακροδέκτες, στα άκρα της πηγής"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "pot_rheo_mixup",
+   "pot_rheo_mixup"
+  ],
+  "x": {
+   "en": "Rheostat: 2 terminals in series, it controls the current. Potentiometer: 3 terminals across the source, it controls a voltage.",
+   "el": "Ροοστάτης: 2 ακροδέκτες σε σειρά, ελέγχει το ρεύμα. Ποτενσιόμετρο: 3 ακροδέκτες στα άκρα της πηγής, ελέγχει μια τάση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-bridge-zero",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The galvanometer of a Wheatstone bridge reads zero when:",
+   "el": "Το γαλβανόμετρο μιας γέφυρας Wheatstone δείχνει μηδέν όταν:"
+  },
+  "o": [
+   {
+    "en": "all four resistors are equal",
+    "el": "και οι τέσσερις αντιστάσεις είναι ίσες"
+   },
+   {
+    "en": "the two midpoints are at the same potential",
+    "el": "τα δύο μεσαία σημεία είναι στο ίδιο δυναμικό"
+   },
+   {
+    "en": "the bridge is far from balance",
+    "el": "η γέφυρα είναι μακριά από την ισορροπία"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "bridge_equal_r",
+   null,
+   "bridge_full"
+  ],
+  "x": {
+   "en": "Balance needs equal ratios, R₂/R₁ = Rₓ/R₃. Then the midpoints are at the same potential and no current flows through the meter.",
+   "el": "Η ισορροπία θέλει ίσους λόγους, R₂/R₁ = Rₓ/R₃. Τότε τα μεσαία σημεία είναι στο ίδιο δυναμικό και από το όργανο δεν περνά ρεύμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-ldr-light",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "More light falls on a photoconductive cell (LDR). Its resistance:",
+   "el": "Περισσότερο φως πέφτει σε ένα φωτοαγώγιμο στοιχείο (LDR). Η αντίστασή του:"
+  },
+  "o": [
+   {
+    "en": "rises",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "falls",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "does not change: it responds to temperature",
+    "el": "δεν αλλάζει: αντιδρά στη θερμοκρασία"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ldr_rise",
+   null,
+   "ldr_temperature"
+  ],
+  "x": {
+   "en": "Light frees more charge carriers in the semiconductor, so the resistance falls.",
+   "el": "Το φως ελευθερώνει περισσότερους φορείς φορτίου στον ημιαγωγό, οπότε η αντίσταση μειώνεται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-vdr-use",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A voltage-dependent resistor (VDR) is typically used to:",
+   "el": "Ένας αντιστάτης εξαρτώμενος από την τάση (VDR) χρησιμοποιείται συνήθως για:"
+  },
+  "o": [
+   {
+    "en": "measure light level",
+    "el": "μέτρηση φωτεινότητας"
+   },
+   {
+    "en": "measure temperature",
+    "el": "μέτρηση θερμοκρασίας"
+   },
+   {
+    "en": "protect circuits against voltage spikes",
+    "el": "προστασία κυκλωμάτων από αιχμές τάσης"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "vdr_mixup",
+   "vdr_mixup",
+   null
+  ],
+  "x": {
+   "en": "A VDR is non-ohmic: at high voltage its resistance drops sharply and it diverts the spike. Light → LDR, temperature → thermistor.",
+   "el": "Ο VDR είναι μη ωμικός: σε υψηλή τάση η αντίστασή του πέφτει απότομα και εκτρέπει την αιχμή. Φως → LDR, θερμοκρασία → θερμίστορ."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-colour-10k",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A resistor is coded brown, black, orange, gold. Its value is:",
+   "el": "Ένας αντιστάτης έχει χρώματα καφέ, μαύρο, πορτοκαλί, χρυσό. Η τιμή του είναι:"
+  },
+  "o": [
+   {
+    "en": "10 kΩ ± 5 %",
+    "el": "10 kΩ ± 5 %"
+   },
+   {
+    "en": "1 kΩ ± 5 %",
+    "el": "1 kΩ ± 5 %"
+   },
+   {
+    "en": "103 Ω ± 5 %",
+    "el": "103 Ω ± 5 %"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "zeros_count",
+   "third_digit"
+  ],
+  "x": {
+   "en": "Brown 1, black 0, orange × 1 000 → 10 000 Ω = 10 kΩ; gold ± 5 %.",
+   "el": "Καφέ 1, μαύρο 0, πορτοκαλί × 1 000 → 10 000 Ω = 10 kΩ· χρυσό ± 5 %."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-colour-220",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A resistor is red, red, brown, silver. Its actual resistance may lie between:",
+   "el": "Ένας αντιστάτης είναι κόκκινο, κόκκινο, καφέ, ασημί. Η πραγματική αντίστασή του μπορεί να είναι μεταξύ:"
+  },
+  "o": [
+   {
+    "en": "209 Ω and 231 Ω",
+    "el": "209 Ω και 231 Ω"
+   },
+   {
+    "en": "198 Ω and 242 Ω",
+    "el": "198 Ω και 242 Ω"
+   },
+   {
+    "en": "176 Ω and 264 Ω",
+    "el": "176 Ω και 264 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "gold_silver_mixup",
+   null,
+   "tol_20_default"
+  ],
+  "x": {
+   "en": "Red 2, red 2, brown × 10 → 220 Ω; silver ± 10 % → ± 22 Ω: 198 to 242 Ω.",
+   "el": "Κόκκινο 2, κόκκινο 2, καφέ × 10 → 220 Ω· ασημί ± 10 % → ± 22 Ω: 198 έως 242 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-preferred",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Resistors are made only in preferred values (e.g. E12: 10, 12, 15, 18, 22 …) because:",
+   "el": "Οι αντιστάτες κατασκευάζονται μόνο σε προτιμώμενες τιμές (π.χ. E12: 10, 12, 15, 18, 22 …) επειδή:"
+  },
+  "o": [
+   {
+    "en": "other values cannot be made physically",
+    "el": "άλλες τιμές δεν μπορούν να κατασκευαστούν"
+   },
+   {
+    "en": "the steps are set so that, with the tolerance, neighbouring values cover the whole range",
+    "el": "τα βήματα είναι τέτοια ώστε, μαζί με την ανοχή, γειτονικές τιμές να καλύπτουν όλο το εύρος"
+   },
+   {
+    "en": "the colour code has only twelve colours",
+    "el": "ο χρωματικός κώδικας έχει μόνο δώδεκα χρώματα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "preferred_physics",
+   null,
+   "preferred_physics"
+  ],
+  "x": {
+   "en": "Each E12 step is about 20 % above the last, so with ± 10 % tolerance the ranges of neighbours meet: few types cover every value.",
+   "el": "Κάθε βήμα της E12 είναι περίπου 20 % πάνω από το προηγούμενο, άρα με ανοχή ± 10 % τα εύρη των γειτονικών τιμών ενώνονται: λίγοι τύποι καλύπτουν κάθε τιμή."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-rho-al",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "An aluminium conductor (ρ = 2.8 × 10⁻⁸ Ω·m) is 20 m long with a cross-section of 2.5 mm². Its resistance is:",
+   "el": "Ένας αγωγός αλουμινίου (ρ = 2,8 × 10⁻⁸ Ω·m) έχει μήκος 20 m και διατομή 2,5 mm². Η αντίστασή του είναι:"
+  },
+  "o": [
+   {
+    "en": "0.224 Ω",
+    "el": "0,224 Ω"
+   },
+   {
+    "en": "2.24 × 10⁻⁷ Ω",
+    "el": "2,24 × 10⁻⁷ Ω"
+   },
+   {
+    "en": "5.6 × 10⁻⁴ Ω",
+    "el": "5,6 × 10⁻⁴ Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "mm2_conversion",
+   "area_direct"
+  ],
+  "x": {
+   "en": "R = ρL/A = 2.8 × 10⁻⁸ × 20 / 2.5 × 10⁻⁶ = 0.224 Ω (1 mm² = 10⁻⁶ m²).",
+   "el": "R = ρL/A = 2,8 × 10⁻⁸ × 20 / 2,5 × 10⁻⁶ = 0,224 Ω (1 mm² = 10⁻⁶ m²)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-alpha-120",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A copper winding has 120 Ω at 0 °C (α = 0.004 27 per °C). At 60 °C its resistance is about:",
+   "el": "Ένα χάλκινο τύλιγμα έχει 120 Ω στους 0 °C (α = 0,004 27 ανά °C). Στους 60 °C η αντίστασή του είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "120.5 Ω",
+    "el": "120,5 Ω"
+   },
+   {
+    "en": "150.7 Ω",
+    "el": "150,7 Ω"
+   },
+   {
+    "en": "89.3 Ω",
+    "el": "89,3 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "alpha_once",
+   null,
+   "alpha_sign"
+  ],
+  "x": {
+   "en": "R = R₀(1 + αΔT) = 120 × (1 + 0.004 27 × 60) = 120 × 1.256 = 150.7 Ω.",
+   "el": "R = R₀(1 + αΔT) = 120 × (1 + 0,004 27 × 60) = 120 × 1,256 = 150,7 Ω."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-pot-40",
+  "lesson": "L12",
+  "topic": "3.07",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 5 kΩ linear potentiometer is across 12 V. The wiper is 40 % of the way from the grounded end. The output voltage (no load) is:",
+   "el": "Ένα γραμμικό ποτενσιόμετρο 5 kΩ είναι στα άκρα 12 V. Ο δρομέας είναι στο 40 % της διαδρομής από το γειωμένο άκρο. Η τάση εξόδου (χωρίς φορτίο) είναι:"
+  },
+  "o": [
+   {
+    "en": "7.2 V",
+    "el": "7,2 V"
+   },
+   {
+    "en": "2.4 V",
+    "el": "2,4 V"
+   },
+   {
+    "en": "4.8 V",
+    "el": "4,8 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "divider_wrong_part",
+   "divider_current",
+   null
+  ],
+  "x": {
+   "en": "The output is across the 40 % between wiper and ground: 12 × 0.4 = 4.8 V.",
+   "el": "Η έξοδος είναι στο 40 % μεταξύ δρομέα και γης: 12 × 0,4 = 4,8 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-power-def",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Power is:",
+   "el": "Ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "the total energy used",
+    "el": "η συνολική ενέργεια που καταναλώνεται"
+   },
+   {
+    "en": "the rate of doing work (energy per second)",
+    "el": "ο ρυθμός παραγωγής έργου (ενέργεια ανά δευτερόλεπτο)"
+   },
+   {
+    "en": "force multiplied by distance",
+    "el": "δύναμη επί απόσταση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "energy_power_mixup",
+   null,
+   "work_power"
+  ],
+  "x": {
+   "en": "P = W / t, in watts: 1 W = 1 J/s. Force × distance is work, in joules.",
+   "el": "P = W / t, σε watt: 1 W = 1 J/s. Δύναμη × απόσταση είναι έργο, σε joule."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-kwh",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The kilowatt-hour (kWh) is a unit of:",
+   "el": "Η κιλοβατώρα (kWh) είναι μονάδα:"
+  },
+  "o": [
+   {
+    "en": "energy",
+    "el": "ενέργειας"
+   },
+   {
+    "en": "power",
+    "el": "ισχύος"
+   },
+   {
+    "en": "charge",
+    "el": "φορτίου"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "energy_power_mixup",
+   "kwh_charge"
+  ],
+  "x": {
+   "en": "kW × h = power × time = energy. 1 kWh = 3.6 MJ.",
+   "el": "kW × h = ισχύς × χρόνος = ενέργεια. 1 kWh = 3,6 MJ."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-pe-toolbox",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 50 kg toolbox is lifted 2 m onto a stand (g = 9.81 m/s²). The potential energy it gains is:",
+   "el": "Μια εργαλειοθήκη 50 kg ανυψώνεται 2 m σε μια βάση (g = 9,81 m/s²). Η δυναμική ενέργεια που κερδίζει είναι:"
+  },
+  "o": [
+   {
+    "en": "100 J",
+    "el": "100 J"
+   },
+   {
+    "en": "981 J",
+    "el": "981 J"
+   },
+   {
+    "en": "490.5 J",
+    "el": "490,5 J"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "pe_no_g",
+   null,
+   "pe_half"
+  ],
+  "x": {
+   "en": "PE = m × g × h = 50 × 9.81 × 2 = 981 J.",
+   "el": "PE = m × g × h = 50 × 9,81 × 2 = 981 J."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-lamps-parallel",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A 60 W and a 100 W lamp, both rated 28 V, are connected in parallel on 28 V. Which one is brighter?",
+   "el": "Ένας λαμπτήρας 60 W και ένας 100 W, και οι δύο για 28 V, συνδέονται παράλληλα σε 28 V. Ποιος φωτίζει περισσότερο;"
+  },
+  "o": [
+   {
+    "en": "the 60 W lamp",
+    "el": "ο λαμπτήρας 60 W"
+   },
+   {
+    "en": "both equally",
+    "el": "και οι δύο το ίδιο"
+   },
+   {
+    "en": "the 100 W lamp",
+    "el": "ο λαμπτήρας 100 W"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "series_parallel_power",
+   "series_parallel_power",
+   null
+  ],
+  "x": {
+   "en": "In parallel each lamp gets its rated 28 V, so each gives its rated power: the 100 W lamp (lower R) is brighter.",
+   "el": "Παράλληλα ο καθένας παίρνει τα ονομαστικά 28 V, άρα δίνει την ονομαστική του ισχύ: ο 100 W (μικρότερη R) φωτίζει περισσότερο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-lamps-series",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "The same two lamps (60 W and 100 W, rated 28 V) are now connected in series on 28 V. Which one dissipates more power?",
+   "el": "Οι ίδιοι δύο λαμπτήρες (60 W και 100 W, για 28 V) συνδέονται τώρα σε σειρά σε 28 V. Ποιος καταναλώνει περισσότερη ισχύ;"
+  },
+  "o": [
+   {
+    "en": "the 60 W lamp",
+    "el": "ο λαμπτήρας 60 W"
+   },
+   {
+    "en": "the 100 W lamp",
+    "el": "ο λαμπτήρας 100 W"
+   },
+   {
+    "en": "both the same, since the current is the same",
+    "el": "και οι δύο το ίδιο, αφού το ρεύμα είναι ίδιο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "rating_fixed",
+   "series_parallel_power"
+  ],
+  "x": {
+   "en": "R = E²/P: the 60 W lamp has 13.1 Ω, the 100 W lamp 7.84 Ω. In series the current is the same, so P = I²R is larger in the larger R: the 60 W lamp (≈ 23 W against ≈ 14 W).",
+   "el": "R = E²/P: ο λαμπτήρας 60 W έχει 13,1 Ω, ο 100 W 7,84 Ω. Σε σειρά το ρεύμα είναι ίδιο, άρα P = I²R είναι μεγαλύτερη στη μεγαλύτερη R: ο 60 W (≈ 23 W έναντι ≈ 14 W)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-starter-cable",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Very thick cables are used in the engine starter circuit mainly to:",
+   "el": "Στο κύκλωμα της μίζας χρησιμοποιούνται πολύ χοντρά καλώδια κυρίως για να:"
+  },
+  "o": [
+   {
+    "en": "increase the resistance of the circuit",
+    "el": "αυξηθεί η αντίσταση του κυκλώματος"
+   },
+   {
+    "en": "store charge for the start",
+    "el": "αποθηκεύουν φορτίο για την εκκίνηση"
+   },
+   {
+    "en": "keep the I²R heating and the voltage drop low at very high current",
+    "el": "κρατηθούν χαμηλά η θέρμανση I²R και η πτώση τάσης σε πολύ μεγάλο ρεύμα"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "area_direct",
+   "wire_store",
+   null
+  ],
+  "x": {
+   "en": "Hundreds of amperes flow. Thicker wire → less R → less I²R heat and less I × R drop, so more voltage reaches the starter.",
+   "el": "Περνούν εκατοντάδες ampere. Χοντρότερο καλώδιο → μικρότερη R → λιγότερη θερμότητα I²R και μικρότερη πτώση I × R, άρα περισσότερη τάση φτάνει στη μίζα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-heater-14",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A heater element of 14 Ω is connected to 28 V. Its power is:",
+   "el": "Ένα θερμαντικό στοιχείο 14 Ω συνδέεται σε 28 V. Η ισχύς του είναι:"
+  },
+  "o": [
+   {
+    "en": "56 W",
+    "el": "56 W"
+   },
+   {
+    "en": "2 W",
+    "el": "2 W"
+   },
+   {
+    "en": "392 W",
+    "el": "392 W"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "p_is_i",
+   "multiplied"
+  ],
+  "x": {
+   "en": "P = E² / R = 28² / 14 = 784 / 14 = 56 W. (28 / 14 = 2 A is the current.)",
+   "el": "P = E² / R = 28² / 14 = 784 / 14 = 56 W. (Τα 28 / 14 = 2 A είναι το ρεύμα.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-vmax-1k",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 1 kΩ resistor is rated at 0.5 W. The highest voltage it can safely have across it is about:",
+   "el": "Ένας αντιστάτης 1 kΩ έχει ονομαστική ισχύ 0,5 W. Η μέγιστη τάση που μπορεί να έχει με ασφάλεια είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "500 V",
+    "el": "500 V"
+   },
+   {
+    "en": "22.4 V",
+    "el": "22,4 V"
+   },
+   {
+    "en": "0.000 5 V",
+    "el": "0,000 5 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "no_sqrt",
+   null,
+   "inverted"
+  ],
+  "x": {
+   "en": "P = E²/R → E = √(P × R) = √(0.5 × 1 000) = √500 ≈ 22.4 V.",
+   "el": "P = E²/R → E = √(P × R) = √(0,5 × 1 000) = √500 ≈ 22,4 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-oven-kwh",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 2 kW galley oven runs for 3 hours. The energy it uses is:",
+   "el": "Ένας φούρνος galley 2 kW λειτουργεί 3 ώρες. Η ενέργεια που καταναλώνει είναι:"
+  },
+  "o": [
+   {
+    "en": "0.67 kWh",
+    "el": "0,67 kWh"
+   },
+   {
+    "en": "6 kW",
+    "el": "6 kW"
+   },
+   {
+    "en": "6 kWh (21.6 MJ)",
+    "el": "6 kWh (21,6 MJ)"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "energy_divided",
+   "energy_power_mixup",
+   null
+  ],
+  "x": {
+   "en": "W = P × t = 2 kW × 3 h = 6 kWh = 6 × 3.6 MJ = 21.6 MJ.",
+   "el": "W = P × t = 2 kW × 3 h = 6 kWh = 6 × 3,6 MJ = 21,6 MJ."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-motor-hp",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 2,
+  "units": "imperial",
+  "q": {
+   "en": "A 28 V motor draws 40 A. With no losses, its power is about:",
+   "el": "Ένας κινητήρας 28 V τραβά 40 A. Χωρίς απώλειες, η ισχύς του είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "1.5 hp",
+    "el": "1,5 hp"
+   },
+   {
+    "en": "0.67 hp",
+    "el": "0,67 hp"
+   },
+   {
+    "en": "1 120 hp",
+    "el": "1 120 hp"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "w_hp"
+  ],
+  "x": {
+   "en": "P = E × I = 28 × 40 = 1 120 W; 1 120 / 746 ≈ 1.5 hp.",
+   "el": "P = E × I = 28 × 40 = 1 120 W· 1 120 / 746 ≈ 1,5 hp."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L12-h-total-power",
+  "lesson": "L12",
+  "topic": "3.08",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "Three resistors in series dissipate 2 W, 3 W and 5 W. The power delivered by the source is:",
+   "el": "Τρεις αντιστάτες σε σειρά καταναλώνουν 2 W, 3 W και 5 W. Η ισχύς που δίνει η πηγή είναι:"
+  },
+  "o": [
+   {
+    "en": "5 W",
+    "el": "5 W"
+   },
+   {
+    "en": "10 W",
+    "el": "10 W"
+   },
+   {
+    "en": "3.3 W",
+    "el": "3,3 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "p_largest",
+   null,
+   "p_largest"
+  ],
+  "x": {
+   "en": "Total power is the sum of the individual powers, in series or in parallel: 2 + 3 + 5 = 10 W.",
+   "el": "Η ολική ισχύς είναι το άθροισμα των επιμέρους ισχύων, σε σειρά ή παράλληλα: 2 + 3 + 5 = 10 W."
+  },
+  "status": "new"
+ }
+]

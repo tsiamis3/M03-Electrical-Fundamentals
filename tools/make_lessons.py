@@ -44,12 +44,17 @@ def unit_of(topics):
 
 # Dates are not written here: lessons run on weekdays from START, one per day, skipping BREAKS.
 START = "2026-12-01"
-BREAKS = [("2026-12-24", "2027-01-06", "Christmas break")]
+BREAKS = [("2026-12-10", "2026-12-11", "No lessons"), ("2026-12-22", "2027-01-06", "Christmas break")]
+# Lessons that start on a fixed date: from that lesson on, the dates restart there.
+RESTART = {"L12": "2026-12-21"}   # Lesson 11 ended on 18 Dec; L12 (checkpoint) is on 21 Dec
 
 def schedule(n):
-    """The first n teaching days: Monday to Friday from START, outside the breaks."""
+    """The first n teaching days: Monday to Friday from START, outside the breaks, restarting at RESTART dates."""
     d, out = datetime.date.fromisoformat(START), []
     while len(out) < n:
+        fixed = RESTART.get(f"L{len(out) + 1:02d}")
+        if fixed and d.isoformat() < fixed:
+            d = datetime.date.fromisoformat(fixed)
         iso = d.isoformat()
         if d.weekday() < 5 and not any(a <= iso <= b for a, b, _ in BREAKS):
             out.append(iso)
@@ -69,7 +74,7 @@ PLAN = [
  (["3.07"], "1–24", "Resistance, resistivity, wire sizes", "Αντίσταση, ειδική αντίσταση, διατομές καλωδίων", "lesson"),
  (["3.07"], "25–60", "Variable resistors, Wheatstone bridge, colour code", "Μεταβλητές αντιστάσεις, γέφυρα Wheatstone, χρωματικός κώδικας", "lesson"),
  (["3.08"], "1–13", "Work, energy and power", "Έργο, ενέργεια και ισχύς", "lesson"),
- (["3.05", "3.06", "3.07", "3.08"], "", "DC exercises", "Ασκήσεις DC", "exercises"),
+ (["3.05", "3.06", "3.07", "3.08"], "", "Checkpoint: units A and B + DC exercises", "Checkpoint: ενότητες Α και Β + ασκήσεις DC", "exercises"),
  (["3.01", "3.02", "3.03", "3.04", "3.05", "3.06", "3.07", "3.08"], "", "Test 1: units A and B", "Τεστ 1: ενότητες Α και Β", "test"),
  (["3.09"], "1–23", "Capacitors: function, factors, types", "Πυκνωτές: λειτουργία, παράγοντες, τύποι", "lesson"),
  (["3.09"], "24–39", "Capacitors in circuits, RC, reactance", "Πυκνωτές σε κυκλώματα, RC, χωρητική αντίσταση", "lesson"),
