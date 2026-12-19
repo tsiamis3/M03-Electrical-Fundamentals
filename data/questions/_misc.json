@@ -1442,5 +1442,201 @@
  "cap_part_mixup": {
   "en": "Trimmers and varactors are capacitors; the AC-blocking inductor is a choke.",
   "el": "Το trimmer και το varactor είναι πυκνωτές· το πηνίο που φράζει το AC είναι το choke."
+ },
+ "valence_four": {
+  "en": "Four valence electrons is a semiconductor (silicon, germanium); a conductor has one loosely held electron.",
+  "el": "Τέσσερα ηλεκτρόνια σθένους έχει ο ημιαγωγός (πυρίτιο, γερμάνιο)· ένας αγωγός έχει ένα χαλαρά δεμένο ηλεκτρόνιο."
+ },
+ "protons_decide": {
+  "en": "Same number of protons means the same element; the neutrons only change the mass (isotopes).",
+  "el": "Ίδιος αριθμός πρωτονίων σημαίνει ίδιο στοιχείο· τα νετρόνια αλλάζουν μόνο τη μάζα (ισότοπα)."
+ },
+ "shell_fill_count": {
+  "en": "Fill the shells in order: 2 in the first, 8 in the second, the rest in the third. 11 = 2 + 8 + 1.",
+  "el": "Γέμισε τις στιβάδες με τη σειρά: 2 στην πρώτη, 8 στη δεύτερη, τα υπόλοιπα στην τρίτη. 11 = 2 + 8 + 1."
+ },
+ "no_electrons": {
+  "en": "Every material has electrons; in an insulator they are tightly bound, not free.",
+  "el": "Κάθε υλικό έχει ηλεκτρόνια· σε έναν μονωτή είναι σφιχτά δεμένα, όχι ελεύθερα."
+ },
+ "proton_block": {
+  "en": "Protons stay in the nuclei and block nothing. What matters is whether there are free electrons.",
+  "el": "Τα πρωτόνια μένουν στους πυρήνες και δεν εμποδίζουν τίποτα. Αυτό που μετράει είναι αν υπάρχουν ελεύθερα ηλεκτρόνια."
+ },
+ "protons_fixed": {
+  "en": "Protons are bound in the nuclei and do not move between bodies; only electrons transfer.",
+  "el": "Τα πρωτόνια είναι δεμένα στους πυρήνες και δεν μετακινούνται μεταξύ σωμάτων· μεταφέρονται μόνο ηλεκτρόνια."
+ },
+ "tyres_myth": {
+  "en": "In flight there is no ground at all. The protection comes from the conducting skin (Faraday cage).",
+  "el": "Κατά την πτήση δεν υπάρχει καθόλου γη. Η προστασία προέρχεται από το αγώγιμο κέλυφος (κλωβός Faraday)."
+ },
+ "air_insulator": {
+  "en": "Air breaks down in a lightning strike. The protection is the metal skin, which keeps the charge outside.",
+  "el": "Ο αέρας διασπάται σε κεραυνό. Η προστασία είναι το μεταλλικό κέλυφος, που κρατά το φορτίο έξω."
+ },
+ "wick_collect": {
+  "en": "Wicks get rid of the aircraft's charge; they do not collect more.",
+  "el": "Τα wicks απομακρύνουν το φορτίο του αεροσκάφους· δεν μαζεύουν περισσότερο."
+ },
+ "wick_drag": {
+  "en": "The points are there to leak charge into the air, not for aerodynamics.",
+  "el": "Οι αιχμές υπάρχουν για να διαρρέει το φορτίο στον αέρα, όχι για αεροδυναμικούς λόγους."
+ },
+ "line_density": {
+  "en": "Line density shows strength: closer lines, stronger field.",
+  "el": "Η πυκνότητα των γραμμών δείχνει την ένταση: πυκνότερες γραμμές, ισχυρότερο πεδίο."
+ },
+ "strap_shock": {
+  "en": "The strap protects the component from your static charge; it is not shock protection.",
+  "el": "Το βραχιόλι προστατεύει το εξάρτημα από το στατικό φορτίο σου· δεν είναι προστασία από ηλεκτροπληξία."
+ },
+ "gas_cold": {
+  "en": "Cooling does not make a gas conduct. A strong field ionizes it into ions and free electrons.",
+  "el": "Η ψύξη δεν κάνει ένα αέριο αγώγιμο. Ένα ισχυρό πεδίο το ιονίζει σε ιόντα και ελεύθερα ηλεκτρόνια."
+ },
+ "distance_ignored": {
+  "en": "The distance counts too: double the distance gives ¼ of the force.",
+  "el": "Μετράει και η απόσταση: διπλάσια απόσταση δίνει ¼ της δύναμης."
+ },
+ "nano_conv": {
+  "en": "Convert the prefix first: 1 nC = 10⁻⁹ C.",
+  "el": "Μετάτρεψε πρώτα το πρόθεμα: 1 nC = 10⁻⁹ C."
+ },
+ "micro_milli": {
+  "en": "μ is 10⁻⁶, not 10⁻³.",
+  "el": "Το μ είναι 10⁻⁶, όχι 10⁻³."
+ },
+ "unit_coulomb": {
+  "en": "The coulomb is the unit of charge.",
+  "el": "Το coulomb είναι η μονάδα του φορτίου."
+ },
+ "mega_milli": {
+  "en": "Capital M is mega (10⁶); small m is milli (10⁻³).",
+  "el": "Κεφαλαίο M είναι το mega (10⁶)· μικρό m το milli (10⁻³)."
+ },
+ "signal_power": {
+  "en": "Thermocouples, photocells and piezo crystals give millivolts and tiny currents: signals, not power.",
+  "el": "Θερμοζεύγη, φωτοκύτταρα και πιεζοκρύσταλλοι δίνουν millivolt και ελάχιστο ρεύμα: σήματα, όχι ισχύ."
+ },
+ "tribo_mixup": {
+  "en": "Triboelectric means charging by contact and friction (static electricity).",
+  "el": "Τριβοηλεκτρικό σημαίνει φόρτιση με επαφή και τριβή (στατικός ηλεκτρισμός)."
+ },
+ "charge_created": {
+  "en": "A source does not make charge: the electrons are already in the wires, and as many return as leave.",
+  "el": "Μια πηγή δεν φτιάχνει φορτίο: τα ηλεκτρόνια υπάρχουν ήδη στα καλώδια, και όσα φεύγουν τόσα επιστρέφουν."
+ },
+ "size_voltage": {
+  "en": "Cell voltage depends only on the materials; size sets the capacity.",
+  "el": "Η τάση του στοιχείου εξαρτάται μόνο από τα υλικά· το μέγεθος καθορίζει τη χωρητικότητα."
+ },
+ "friction_power": {
+  "en": "Friction only produces static charge: a hazard, never a useful supply.",
+  "el": "Η τριβή παράγει μόνο στατικό φορτίο: κίνδυνος, ποτέ χρήσιμη τροφοδοσία."
+ },
+ "sg_after_water": {
+  "en": "Fresh water dilutes the top of the electrolyte and gives a falsely low reading. Read first, then add water.",
+  "el": "Το φρέσκο νερό αραιώνει την επιφάνεια του ηλεκτρολύτη και δίνει ψεύτικα χαμηλή ένδειξη. Πρώτα μέτρηση, μετά νερό."
+ },
+ "sg_nicad": {
+  "en": "The reason is chemistry: in a NiCad the electrolyte's density hardly changes with the state of charge.",
+  "el": "Ο λόγος είναι χημικός: στη NiCad η πυκνότητα του ηλεκτρολύτη σχεδόν δεν αλλάζει με την κατάσταση φόρτισης."
+ },
+ "mix_reason": {
+  "en": "The danger is chemical: acid and alkali neutralize each other and ruin the electrolyte.",
+  "el": "Ο κίνδυνος είναι χημικός: οξύ και αλκάλιο εξουδετερώνουν το ένα το άλλο και καταστρέφουν τον ηλεκτρολύτη."
+ },
+ "sulphation_nicad": {
+  "en": "Sulphation and acid are lead-acid problems; a NiCad has neither sulphate nor acid.",
+  "el": "Η θείωση και το οξύ είναι προβλήματα της μολύβδου-οξέος· η NiCad δεν έχει ούτε θειικά ούτε οξύ."
+ },
+ "reversal_charge": {
+  "en": "In series the same current flows through every cell: a flat cell is driven backwards, not recharged, and the current does not stop.",
+  "el": "Σε σειρά το ίδιο ρεύμα περνά από κάθε στοιχείο: ένα άδειο στοιχείο οδηγείται ανάποδα, δεν επαναφορτίζεται, και το ρεύμα δεν σταματά."
+ },
+ "i_r_power": {
+  "en": "I × r is the voltage lost inside (in volts). The heat is I² × r.",
+  "el": "Το I × r είναι η τάση που χάνεται μέσα (σε volt). Η θερμότητα είναι I² × r."
+ },
+ "half_factor": {
+  "en": "There is no ½ here: P = I² × r.",
+  "el": "Εδώ δεν υπάρχει ½: P = I² × r."
+ },
+ "tc_junction_swap": {
+  "en": "The hot junction is in the gas; the reference junction is at the instrument.",
+  "el": "Η θερμή επαφή είναι στα αέρια· η επαφή αναφοράς είναι στο όργανο."
+ },
+ "ohm_v_inverse": {
+  "en": "At constant R, more voltage pushes more current: I = E / R.",
+  "el": "Με σταθερή R, περισσότερη τάση δίνει περισσότερο ρεύμα: I = E / R."
+ },
+ "series_open": {
+  "en": "An open in a series circuit breaks the only path: the current is zero everywhere.",
+  "el": "Ένα άνοιγμα σε κύκλωμα σειράς κόβει τον μοναδικό δρόμο: το ρεύμα είναι μηδέν παντού."
+ },
+ "kcl_energy": {
+  "en": "KCL says charge cannot pile up at a junction (conservation of charge). KVL is the energy law.",
+  "el": "Ο KCL λέει ότι το φορτίο δεν συσσωρεύεται σε κόμβο (διατήρηση φορτίου). Ο KVL είναι ο νόμος της ενέργειας."
+ },
+ "kvl_charge": {
+  "en": "KVL is about energy per charge round a loop (conservation of energy); charge conservation gives KCL.",
+  "el": "Ο KVL αφορά την ενέργεια ανά φορτίο γύρω από βρόχο (διατήρηση ενέργειας)· η διατήρηση φορτίου δίνει τον KCL."
+ },
+ "negative_current": {
+  "en": "A negative voltage only says the point is below the reference; nothing is reversed.",
+  "el": "Αρνητική τάση σημαίνει μόνο ότι το σημείο είναι κάτω από την αναφορά· τίποτα δεν είναι ανάποδα."
+ },
+ "no_load_zero": {
+  "en": "With no current there is no drop inside: the voltmeter reads the full EMF.",
+  "el": "Χωρίς ρεύμα δεν υπάρχει πτώση μέσα: το βολτόμετρο δείχνει όλη την ΗΕΔ."
+ },
+ "pure_metal_stable": {
+  "en": "Pure metals change resistance noticeably with temperature (up); carbon changes too (down). Alloys such as Manganin and Constantan hardly change.",
+  "el": "Τα καθαρά μέταλλα αλλάζουν αισθητά αντίσταση με τη θερμοκρασία (αύξηση)· και ο άνθρακας αλλάζει (μείωση). Κράματα όπως Manganin και Constantan σχεδόν δεν αλλάζουν."
+ },
+ "rho_shape": {
+  "en": "R depends on length and area; ρ is a property of the material (and temperature) only.",
+  "el": "Η R εξαρτάται από μήκος και διατομή· η ρ είναι ιδιότητα μόνο του υλικού (και της θερμοκρασίας)."
+ },
+ "factors_four": {
+  "en": "The four factors are material, length, cross-sectional area and temperature.",
+  "el": "Οι τέσσερις παράγοντες είναι υλικό, μήκος, διατομή και θερμοκρασία."
+ },
+ "ldr_rise": {
+  "en": "More light frees more carriers: the resistance falls.",
+  "el": "Περισσότερο φως ελευθερώνει περισσότερους φορείς: η αντίσταση μειώνεται."
+ },
+ "preferred_physics": {
+  "en": "Any value could be made. The steps are chosen so that the tolerance bands cover the range with few types.",
+  "el": "Οποιαδήποτε τιμή θα μπορούσε να φτιαχτεί. Τα βήματα επιλέγονται ώστε οι ζώνες ανοχής να καλύπτουν το εύρος με λίγους τύπους."
+ },
+ "work_power": {
+  "en": "Force × distance is work (J); power is work per unit time (W).",
+  "el": "Δύναμη × απόσταση είναι έργο (J)· ισχύς είναι έργο ανά μονάδα χρόνου (W)."
+ },
+ "kwh_charge": {
+  "en": "kWh = kW × h: power × time = energy. Charge is in coulombs or ampere-hours.",
+  "el": "kWh = kW × h: ισχύς × χρόνος = ενέργεια. Το φορτίο μετριέται σε coulomb ή αμπερώρια."
+ },
+ "pe_no_g": {
+  "en": "PE = m × g × h: don't forget g.",
+  "el": "PE = m × g × h: μην ξεχνάς το g."
+ },
+ "pe_half": {
+  "en": "No ½ in potential energy: PE = m g h. The ½ belongs to kinetic energy.",
+  "el": "Δεν υπάρχει ½ στη δυναμική ενέργεια: PE = m g h. Το ½ ανήκει στην κινητική."
+ },
+ "wire_store": {
+  "en": "Wires do not store charge; a thicker wire just has less resistance.",
+  "el": "Τα καλώδια δεν αποθηκεύουν φορτίο· ένα χοντρότερο καλώδιο έχει απλώς μικρότερη αντίσταση."
+ },
+ "w_hp": {
+  "en": "1 120 is in watts; divide by 746 to get horsepower.",
+  "el": "Το 1 120 είναι σε watt· διαίρεσε με 746 για ίππους (hp)."
+ },
+ "p_largest": {
+  "en": "Total power is the sum of all the powers, in any connection.",
+  "el": "Η ολική ισχύς είναι το άθροισμα όλων των ισχύων, σε κάθε συνδεσμολογία."
  }
 }

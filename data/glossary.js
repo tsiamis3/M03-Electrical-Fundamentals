@@ -20,6 +20,7 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L01",
      "L03",
+     "L12",
      "L14",
      "L15",
      "L16",
@@ -68,6 +69,7 @@ window.M3_GLOSSARY = {
     "deep": [
      "L07",
      "L09",
+     "L14",
      "L17",
      "em-paschen",
      "em-skin",
@@ -126,6 +128,7 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L03",
+     "L12",
      "L13"
     ],
     "deep": []
@@ -142,6 +145,7 @@ window.M3_GLOSSARY = {
      "L01",
      "L03",
      "L09",
+     "L12",
      "L13",
      "L16",
      "L17"
@@ -167,7 +171,8 @@ window.M3_GLOSSARY = {
      "L15"
     ],
     "deep": [
-     "L07"
+     "L07",
+     "L14"
     ]
    }
   },
@@ -199,6 +204,7 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L10",
+     "L12",
      "L13"
     ],
     "deep": [
@@ -216,6 +222,7 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L10",
+     "L12",
      "L13"
     ],
     "deep": [
@@ -231,7 +238,8 @@ window.M3_GLOSSARY = {
    "info": "Its resistance falls as the light on it gets stronger (lesson 10).",
    "seen": {
     "lessons": [
-     "L10"
+     "L10",
+     "L12"
     ],
     "deep": []
    }
@@ -244,7 +252,8 @@ window.M3_GLOSSARY = {
    "info": "Non-ohmic: its resistance falls sharply above a threshold voltage; used against voltage spikes (lesson 10).",
    "seen": {
     "lessons": [
-     "L10"
+     "L10",
+     "L12"
     ],
     "deep": [
      "L10"
@@ -273,6 +282,7 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L09",
+     "L12",
      "L13"
     ],
     "deep": [
@@ -349,6 +359,7 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L06",
+     "L12",
      "L13"
     ],
     "deep": [
@@ -367,6 +378,7 @@ window.M3_GLOSSARY = {
      "L04",
      "L05",
      "L06",
+     "L12",
      "L13"
     ],
     "deep": [
@@ -385,6 +397,7 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L05",
      "L06",
+     "L12",
      "L13"
     ],
     "deep": [
@@ -403,6 +416,7 @@ window.M3_GLOSSARY = {
      "L04",
      "L05",
      "L06",
+     "L12",
      "L13"
     ],
     "deep": [
@@ -748,7 +762,8 @@ window.M3_GLOSSARY = {
    "info": "A sudden flow of static charge. It damages electronics, so we use wrist straps, ESD bags and grounded benches (lesson 2).",
    "seen": {
     "lessons": [
-     "L02"
+     "L02",
+     "L12"
     ],
     "deep": [
      "L02"
@@ -831,6 +846,7 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L10",
      "L11",
+     "L12",
      "L13"
     ],
     "deep": []

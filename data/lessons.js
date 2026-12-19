@@ -3,7 +3,7 @@ window.M3_LESSONS = {
  "course": "M03",
  "breaks": [
   {
-   "from": "2026-12-24",
+   "from": "2026-12-22",
    "to": "2027-01-06",
    "label": "Christmas break"
   }
@@ -359,7 +359,7 @@ window.M3_LESSONS = {
   {
    "id": "L12",
    "n": 12,
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "topics": [
     "3.05",
     "3.06",
@@ -369,8 +369,8 @@ window.M3_LESSONS = {
    "slides": "",
    "unit": "B",
    "title": {
-    "en": "DC exercises",
-    "el": "Ασκήσεις DC"
+    "en": "Checkpoint: units A and B + DC exercises",
+    "el": "Checkpoint: ενότητες Α και Β + ασκήσεις DC"
    },
    "kind": "exercises",
    "status": "published",
@@ -380,7 +380,7 @@ window.M3_LESSONS = {
   {
    "id": "L13",
    "n": 13,
-   "date": "2026-12-17",
+   "date": "2027-01-07",
    "topics": [
     "3.01",
     "3.02",
@@ -405,7 +405,7 @@ window.M3_LESSONS = {
   {
    "id": "L14",
    "n": 14,
-   "date": "2026-12-18",
+   "date": "2027-01-08",
    "topics": [
     "3.09"
    ],
@@ -423,7 +423,7 @@ window.M3_LESSONS = {
   {
    "id": "L15",
    "n": 15,
-   "date": "2026-12-21",
+   "date": "2027-01-11",
    "topics": [
     "3.09"
    ],
@@ -441,7 +441,7 @@ window.M3_LESSONS = {
   {
    "id": "L16",
    "n": 16,
-   "date": "2026-12-22",
+   "date": "2027-01-12",
    "topics": [
     "3.10"
    ],
@@ -459,7 +459,7 @@ window.M3_LESSONS = {
   {
    "id": "L17",
    "n": 17,
-   "date": "2026-12-23",
+   "date": "2027-01-13",
    "topics": [
     "3.10"
    ],
@@ -477,7 +477,7 @@ window.M3_LESSONS = {
   {
    "id": "L18",
    "n": 18,
-   "date": "2027-01-07",
+   "date": "2027-01-14",
    "topics": [
     "3.11"
    ],
@@ -495,7 +495,7 @@ window.M3_LESSONS = {
   {
    "id": "L19",
    "n": 19,
-   "date": "2027-01-08",
+   "date": "2027-01-15",
    "topics": [
     "3.09",
     "3.10",
@@ -515,7 +515,7 @@ window.M3_LESSONS = {
   {
    "id": "L20",
    "n": 20,
-   "date": "2027-01-11",
+   "date": "2027-01-18",
    "topics": [
     "3.13"
    ],
@@ -533,7 +533,7 @@ window.M3_LESSONS = {
   {
    "id": "L21",
    "n": 21,
-   "date": "2027-01-12",
+   "date": "2027-01-19",
    "topics": [
     "3.14"
    ],
@@ -551,7 +551,7 @@ window.M3_LESSONS = {
   {
    "id": "L22",
    "n": 22,
-   "date": "2027-01-13",
+   "date": "2027-01-20",
    "topics": [
     "3.14"
    ],
@@ -569,7 +569,7 @@ window.M3_LESSONS = {
   {
    "id": "L23",
    "n": 23,
-   "date": "2027-01-14",
+   "date": "2027-01-21",
    "topics": [
     "3.16"
    ],
@@ -587,7 +587,7 @@ window.M3_LESSONS = {
   {
    "id": "L24",
    "n": 24,
-   "date": "2027-01-15",
+   "date": "2027-01-22",
    "topics": [
     "3.13",
     "3.14",
@@ -607,7 +607,7 @@ window.M3_LESSONS = {
   {
    "id": "L25",
    "n": 25,
-   "date": "2027-01-18",
+   "date": "2027-01-25",
    "topics": [
     "3.12"
    ],
@@ -625,7 +625,7 @@ window.M3_LESSONS = {
   {
    "id": "L26",
    "n": 26,
-   "date": "2027-01-19",
+   "date": "2027-01-26",
    "topics": [
     "3.12"
    ],
@@ -643,7 +643,7 @@ window.M3_LESSONS = {
   {
    "id": "L27",
    "n": 27,
-   "date": "2027-01-20",
+   "date": "2027-01-27",
    "topics": [
     "3.12"
    ],
@@ -661,7 +661,7 @@ window.M3_LESSONS = {
   {
    "id": "L28",
    "n": 28,
-   "date": "2027-01-21",
+   "date": "2027-01-28",
    "topics": [
     "3.12"
    ],
@@ -679,7 +679,7 @@ window.M3_LESSONS = {
   {
    "id": "L29",
    "n": 29,
-   "date": "2027-01-22",
+   "date": "2027-01-29",
    "topics": [
     "3.15"
    ],
@@ -697,7 +697,7 @@ window.M3_LESSONS = {
   {
    "id": "L30",
    "n": 30,
-   "date": "2027-01-25",
+   "date": "2027-02-01",
    "topics": [
     "3.15"
    ],
@@ -715,7 +715,7 @@ window.M3_LESSONS = {
   {
    "id": "L31",
    "n": 31,
-   "date": "2027-01-26",
+   "date": "2027-02-02",
    "topics": [
     "3.17"
    ],
@@ -733,7 +733,7 @@ window.M3_LESSONS = {
   {
    "id": "L32",
    "n": 32,
-   "date": "2027-01-27",
+   "date": "2027-02-03",
    "topics": [
     "3.18"
    ],
@@ -751,7 +751,7 @@ window.M3_LESSONS = {
   {
    "id": "L33",
    "n": 33,
-   "date": "2027-01-28",
+   "date": "2027-02-04",
    "topics": [
     "3.12",
     "3.15",
@@ -772,7 +772,7 @@ window.M3_LESSONS = {
   {
    "id": "L34",
    "n": 34,
-   "date": "2027-01-29",
+   "date": "2027-02-05",
    "topics": [
     "3.12",
     "3.15",
@@ -793,7 +793,7 @@ window.M3_LESSONS = {
   {
    "id": "L35",
    "n": 35,
-   "date": "2027-02-01",
+   "date": "2027-02-08",
    "topics": [
     "3.01",
     "3.02",
