@@ -296,7 +296,7 @@ window.M3_LESSONS = {
    "topics": [
     "3.06"
    ],
-   "slides": "109–127",
+   "slides": "27–45",
    "unit": "B",
    "title": {
     "en": "Parallel circuits, KCL, internal resistance",
@@ -374,8 +374,8 @@ window.M3_LESSONS = {
    "slides": "",
    "unit": "B",
    "title": {
-    "en": "Checkpoint: units A and B + DC exercises",
-    "el": "Checkpoint: ενότητες Α και Β + ασκήσεις DC"
+    "en": "Checkpoint: units A and B",
+    "el": "Checkpoint: ενότητες Α και Β"
    },
    "kind": "exercises",
    "status": "published",

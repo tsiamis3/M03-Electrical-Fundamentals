@@ -238,8 +238,7 @@ window.M3_GLOSSARY = {
    "info": "Its resistance falls as the light on it gets stronger (lesson 10).",
    "seen": {
     "lessons": [
-     "L10",
-     "L12"
+     "L10"
     ],
     "deep": []
    }
@@ -252,8 +251,7 @@ window.M3_GLOSSARY = {
    "info": "Non-ohmic: its resistance falls sharply above a threshold voltage; used against voltage spikes (lesson 10).",
    "seen": {
     "lessons": [
-     "L10",
-     "L12"
+     "L10"
     ],
     "deep": [
      "L10"
@@ -343,7 +341,8 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L05",
-     "L06"
+     "L06",
+     "L12"
     ],
     "deep": [
      "L06"
@@ -476,7 +475,8 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L04",
-     "L06"
+     "L06",
+     "L12"
     ],
     "deep": [
      "L04",
@@ -626,6 +626,7 @@ window.M3_GLOSSARY = {
      "L08",
      "L09",
      "L11",
+     "L12",
      "L14",
      "L15",
      "L18"
@@ -846,7 +847,6 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L10",
      "L11",
-     "L12",
      "L13"
     ],
     "deep": []
