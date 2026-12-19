@@ -44,9 +44,9 @@ def unit_of(topics):
 
 # Dates are not written here: lessons run on weekdays from START, one per day, skipping BREAKS.
 START = "2026-12-01"
-BREAKS = [("2026-12-22", "2027-01-06", "Christmas break")]
-# Lessons that start on a fixed date (the course fell behind the plan): from that lesson on, the dates restart there.
-RESTART = {"L12": "2026-12-21"}   # Lessons 1–11 took until 18 Dec; L12 (checkpoint) is on 21 Dec
+BREAKS = [("2026-12-10", "2026-12-11", "No lessons"), ("2026-12-22", "2027-01-06", "Christmas break")]
+# Lessons that start on a fixed date: from that lesson on, the dates restart there.
+RESTART = {"L12": "2026-12-21"}   # Lesson 11 ended on 18 Dec; L12 (checkpoint) is on 21 Dec
 
 def schedule(n):
     """The first n teaching days: Monday to Friday from START, outside the breaks, restarting at RESTART dates."""

@@ -3,6 +3,11 @@ window.M3_LESSONS = {
  "course": "M03",
  "breaks": [
   {
+   "from": "2026-12-10",
+   "to": "2026-12-11",
+   "label": "No lessons"
+  },
+  {
    "from": "2026-12-22",
    "to": "2027-01-06",
    "label": "Christmas break"
@@ -287,7 +292,7 @@ window.M3_LESSONS = {
   {
    "id": "L08",
    "n": 8,
-   "date": "2026-12-10",
+   "date": "2026-12-14",
    "topics": [
     "3.06"
    ],
@@ -305,7 +310,7 @@ window.M3_LESSONS = {
   {
    "id": "L09",
    "n": 9,
-   "date": "2026-12-11",
+   "date": "2026-12-15",
    "topics": [
     "3.07"
    ],
@@ -323,7 +328,7 @@ window.M3_LESSONS = {
   {
    "id": "L10",
    "n": 10,
-   "date": "2026-12-14",
+   "date": "2026-12-16",
    "topics": [
     "3.07"
    ],
@@ -341,7 +346,7 @@ window.M3_LESSONS = {
   {
    "id": "L11",
    "n": 11,
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "topics": [
     "3.08"
    ],
