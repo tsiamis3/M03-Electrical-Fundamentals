@@ -325,6 +325,14 @@ class MapPage {
     svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
     // Swallow the click that ends a drag, so panning never opens a city by accident.
     svg.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+    // A click on empty map (sea or land, not a city or village) closes the details that are open.
+    svg.addEventListener('click', e => {
+      if (this.sel && !e.target.closest('.city, .vil')) {
+        this.tourAt = -1;
+        this.intro();
+        if (this.phone()) this.sheet('peek');
+      }
+    });
     svg.addEventListener('wheel', e => { e.preventDefault(); const [px, py] = rel(e); this.zoomBy(Math.exp(-e.deltaY * .0015), px, py); }, {passive: false});
     svg.addEventListener('dblclick', e => { const [px, py] = rel(e); this.zoomBy(1.8, px, py); });
     $('zin').addEventListener('click', () => this.zoomBy(1.5));
