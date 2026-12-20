@@ -3,75 +3,334 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Electrical Fundamentals · M03</title>
+<title>Map of Module 3 · M03</title>
 <link rel="stylesheet" href="assets/lab.css?v=afd871c9">
+<style>
+/* The exploration map. Islands = units, cities = syllabus topics, villages = going-deeper pages. */
+main.map-page { max-width: 1400px; }
+.map-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.map-bar .btn { min-height: 44px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--mute); font-size: 14px; margin: 0 0 12px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 2px solid #10223a; }
+.legend i.v { width: 10px; height: 10px; background: var(--arc); }
+.legend i.x { width: 10px; height: 10px; background: var(--hazard); border-radius: 2px; transform: rotate(45deg); }
+.map-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+@media (min-width: 1000px) { .map-grid { grid-template-columns: minmax(0, 1fr) 380px; height: min(78vh, 820px); min-height: 600px; } }
+.mapwrap { overflow: auto; background: radial-gradient(ellipse at 40% 40%, #2f78c8, #12305a 80%); touch-action: pan-x pan-y; }
+#map { display: block; width: 100%; min-width: 860px; height: auto; }
+@media (min-width: 1000px) { #map { height: 100%; min-width: 0; } }
+.wave { fill: none; stroke: #ffffff2a; stroke-width: 2; }
+.land { stroke-width: 3; }
+.rname { font: italic 800 30px var(--display); fill: #10223a; opacity: .5; }
+.road { fill: none; stroke: #7a5a3a; stroke-width: 3; stroke-dasharray: 2 7; stroke-linecap: round; opacity: .75; }
+.road.hot { stroke: #ff5a36; opacity: 1; stroke-width: 4; }
+.lane { stroke: #10223a; stroke-width: 1.2; stroke-dasharray: 2 3; opacity: .45; }
+.city { cursor: pointer; }
+.city .dot { stroke: #10223a; stroke-width: 3; }
+.city.done .dot { fill: #ff5a36; }
+.city.todo .dot { fill: #fff; }
+.city .num { font: 800 15px var(--body); text-anchor: middle; dominant-baseline: central; fill: #10223a; pointer-events: none; }
+.city.done .num { fill: #fff; }
+.city .lbl { font: 700 19px var(--display); fill: #10223a; paint-order: stroke; stroke: #ffffffd0; stroke-width: 4px; stroke-linejoin: round; }
+.city .sub { font: italic 14px var(--body); fill: #33465f; paint-order: stroke; stroke: #ffffffb0; stroke-width: 3px; }
+.halo { fill: none; stroke: #ff5a36; stroke-width: 3; opacity: 0; }
+.city.sel .halo { opacity: 1; }
+.vil { cursor: pointer; }
+.vil .vd { fill: var(--arc); stroke: #10223a; stroke-width: 1.5; }
+.vil.x .vd { fill: var(--hazard); }
+.vil .vl { font: 600 var(--vf, 9px) var(--body); fill: #10223a; paint-order: stroke; stroke: #ffffffe0; stroke-width: 3px; stroke-linejoin: round; opacity: 0; pointer-events: none; transition: opacity .25s; }
+.vil:hover .vl, .vil:focus-visible .vl, .vil.sel .vl { opacity: 1; }
+.vil:hover .vd { stroke: #ff5a36; stroke-width: 2.5; }
+.city:focus, .vil:focus { outline: none; }
+.city:focus-visible .halo { opacity: 1; stroke: var(--arc); }
+#villages .vil.near .vd { stroke-width: 2.2; }
+.vil.sel .vd { stroke: #ff5a36; stroke-width: 3; }
+.pulse { fill: none; stroke: var(--arc); stroke-width: 4; pointer-events: none; animation: pulse 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes pulse { from { transform: scale(.8); opacity: 1; } to { transform: scale(1.8); opacity: 0; } }
+.legend i.n { background: transparent; border-color: var(--arc); box-shadow: 0 0 0 3px #8fe3ff55; }
+.here { font: 800 15px var(--body); fill: #fff; }
+.mpanel { background: linear-gradient(var(--bench-2), var(--bench)); padding: 20px clamp(16px, 3vw, 26px) 26px; overflow: auto; border-top: 4px solid var(--copper); }
+@media (min-width: 1000px) { .mpanel { border-top: 0; border-left: 4px solid var(--copper); } }
+.mpanel h2 { font-size: clamp(26px, 3vw, 32px); margin: 6px 0 2px; }
+.mpanel h3 { font-size: 18px; margin: 18px 0 6px; color: var(--copper-hi); }
+.mpanel ul { margin: 0; padding-left: 20px; }
+.mpanel li { margin: 4px 0; }
+.mpanel span.alt { display: block; color: var(--mute); font-size: .9em; font-style: italic; }
+.tag { display: inline-block; padding: 2px 10px; border-radius: 12px; font-size: 13px; font-weight: 600; color: #10223a; margin: 0 6px 6px 0; }
+.kw { color: var(--mute); font-style: italic; margin: 0 0 8px; }
+.fbox { font: 600 15px/1.6 var(--mono); background: rgba(255, 90, 54, .08); border-left: 4px solid #ff5a36; padding: 8px 12px; border-radius: 4px; overflow-wrap: anywhere; }
+.qbox { background: rgba(143, 227, 255, .07); border: 1px solid var(--line); padding: 12px 14px; border-radius: 8px; }
+.qbox .a { margin-top: 8px; display: none; } .qbox.open .a { display: block; }
+.qbox button { margin-top: 8px; }
+.lessons-list li small { color: var(--mute); }
+.vlist li.x::marker { content: "◆ "; color: var(--hazard); }
+.vlist li::marker { color: var(--arc); }
+.chipbar { display: flex; flex-wrap: wrap; gap: 6px; }
+.chipbar button { font: 400 14px var(--body); }
+.prog { display: flex; height: 12px; border-radius: 6px; overflow: hidden; background: var(--line); margin: 10px 0 4px; }
+.prog b { background: #ff5a36; }
+</style>
 </head>
 <body>
-<main>
-  <section class="panel" id="today" aria-live="polite"></section>
-  <div class="cols">
-    <section class="panel"><h2>Lesson log</h2><ol class="log" id="log"></ol>
-      <p class="small"><a href="lessons.html">All 35 lessons</a></p></section>
-    <aside>
-      <section class="panel"><h2>Practise</h2><div id="practice"></div></section>
-      <section class="panel"><h2>Reference</h2>
-        <p><a href="formulas.html">Formula sheet</a><br><span class="mute small">Every formula used in the course decks.</span></p>
-        <p><a href="units.html">Units and prefixes</a><br><span class="mute small">SI, imperial and CGS, with a prefix converter.</span></p>
-        <p><a href="sims.html">Simulations</a><br><span class="mute small">PhET for now, our own lab later.</span></p>
-      </section>
-    </aside>
+<main class="map-page">
+  <div class="map-bar">
+    <button class="btn" id="tour" type="button">Tour ▶</button>
+    <button class="btn alt" id="prev" type="button" aria-label="Previous topic">◀</button>
+    <button class="btn alt" id="next" type="button" aria-label="Next topic">▶</button>
+    <button class="btn alt" id="all" type="button">Whole map</button>
+  </div>
+  <p class="legend" id="legend"></p>
+  <div class="map-grid">
+    <div class="mapwrap" id="wrap">
+      <svg id="map" viewBox="0 0 1400 860" role="img" aria-label="Map of topics 3.01 to 3.18">
+        <defs><linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+        <g id="waves"></g><g id="lands"></g><g id="roads"></g><g id="lanes"></g><g id="villages"></g><g id="cities"></g><g id="deco"></g>
+      </svg>
+    </div>
+    <aside class="mpanel" id="panel" aria-live="polite"></aside>
   </div>
 </main>
 <footer>M03 Electrical Fundamentals, course site for aircraft maintenance students</footer>
 <script src="data/lessons.js?v=170e36c1"></script>
 <script src="data/bank.js?v=dc381a52"></script>
-<script src="assets/core.js?v=f279e7c0"></script>
+<script src="data/map.js?v=69f99793"></script>
+<script src="assets/core.js?v=d2a06ce1"></script>
 <script>
-// Home page: the latest published lesson, the lesson log around it, and quick practice links.
-class HomePage {
-  constructor() { this.bank = new Bank(window.M3_BANK); this.today = new Date().toISOString().slice(0, 10); }
-
-  latest() {
-    const pub = Site.published().filter(l => l.date <= this.today);
-    return pub[pub.length - 1] || Site.published()[0];
+// Exploration map. Data: data/map.js (built by tools/build_map.py from data/map/topics.json + deep pages)
+// and data/lessons.js (dates, which lessons are done). Text follows the site's EN / ΕΛ switch.
+class MapPage {
+  constructor() {
+    this.m = window.M3_MAP;
+    this.by = Object.fromEntries(this.m.topics.map(t => [t.id, t]));
+    this.today = new Date().toISOString().slice(0, 10);
+    this.bank = new Bank(window.M3_BANK);
+    this.view = [0, 0, 1400, 860];
+    this.sel = null; this.tourAt = -1;
+    this.svg = $('map');
   }
+  // Text in the chosen language. EN+ΕΛ shows English on the map and both in the panel.
+  L(o) { return Lang.get() === 'el' ? (o.el || o.en) : (o.en || o.el); }
+  ui(en, el) { return Lang.get() === 'el' ? el : en; }
+  lessonsOf(id) { return Site.lessons().filter(l => l.topics.length <= 2 && l.topics.includes(id)); }
+  // A topic is done when every teaching lesson on it has taken place.
+  done(id) { const ls = this.lessonsOf(id).filter(l => l.kind === 'lesson'); return ls.length > 0 && ls.every(l => l.date < this.today); }
+  villagesOf(id) { return this.m.villages.filter(v => v.city === id); }
+  alsoOf(id) { return this.m.villages.filter(v => (v.also || []).includes(id)); }
 
-  renderToday() {
-    const l = this.latest();
-    if (!l) { $('today').innerHTML = '<h2>No lessons published yet</h2><p class="mute">The first lesson appears here on its day.</p>'; return; }
-    const n = this.bank.pick({lessons: [l.id]}).length;
-    const when = l.date === this.today ? 'Today' : Site.fmtDate(l.date);
-    $('today').innerHTML = `<div class="today"><div class="no">${l.n}<small>${esc(when)}</small></div><div>
-      <h2>${esc(l.title.en)}</h2>
-      <p class="mute">Deck ${esc(l.topics.join(', '))}${l.slides ? ', slides ' + esc(l.slides) : ''}. ${n} exercises.</p>
-      <div class="row"><a class="btn" href="lesson.html?id=${l.id}">Open the notes</a>
-      <a class="btn alt" href="lesson.html?id=${l.id}#exercises">Do the exercises</a></div></div></div>`;
-  }
-
-  renderLog() {
-    const all = Site.lessons(), cur = this.latest(), i = Math.max(0, all.indexOf(cur));
-    const slice = all.slice(Math.max(0, i - 3), i + 4);
-    const best = Store.get('best', {});
-    $('log').innerHTML = slice.map(l => {
-      const pub = l.status === 'published', b = best['lesson-' + l.id];
-      const title = pub ? `<a href="lesson.html?id=${l.id}">${esc(l.title.en)}</a>` : esc(l.title.en);
-      return `<li class="${pub ? '' : 'planned'}"><span class="n">${l.n}</span><span class="d">${esc(Site.fmtDate(l.date))}</span>
-        <span class="t">${title}<small>${esc((l.unit && l.unit !== 'R' ? 'Unit ' + l.unit + ' · ' : '') + (l.topics.length > 3 ? 'Review' : 'Deck ' + l.topics.join(', ')))}</small></span>
-        <span class="q">${b ? b.ok + '/' + b.n : ''}</span></li>`;
+  // ---------- drawing ----------
+  drawStatic() {
+    let w = '';
+    for (let y = 40; y < 860; y += 55) { let d = `M0 ${y}`; for (let x = 0; x <= 1400; x += 70) d += ' q17 -9 35 0 t35 0'; w += `<path class="wave" d="${d}" transform="translate(${(y * 37) % 70 - 35} 0)"/>`; }
+    $('waves').innerHTML = w;
+    const blob = (u, seed) => {
+      const n = 14, p = [];
+      for (let k = 0; k < n; k++) { const a = k / n * 2 * Math.PI, j = .86 + .22 * Math.sin(seed * 7.3 + k * 2.17) * Math.cos(seed * 1.9 + k * .83); p.push([u.cx + Math.cos(a) * u.rx * j, u.cy + Math.sin(a) * u.ry * j]); }
+      let d = `M${((p[0][0] + p[1][0]) / 2).toFixed(1)} ${((p[0][1] + p[1][1]) / 2).toFixed(1)}`;
+      for (let k = 1; k <= n; k++) { const c = p[k % n], q = p[(k + 1) % n]; d += ` Q${c[0].toFixed(1)} ${c[1].toFixed(1)} ${((c[0] + q[0]) / 2).toFixed(1)} ${((c[1] + q[1]) / 2).toFixed(1)}`; }
+      return d + 'Z';
+    };
+    this.blobs = Object.entries(this.m.regions).map(([k, u], i) => [k, u, blob(u, i + 1)]);
+    const by = this.by;
+    $('roads').innerHTML = this.m.roads.map(([a, b]) => {
+      const p = by[a], q = by[b], mx = (p.x + q.x) / 2 + (q.y - p.y) * .15, my = (p.y + q.y) / 2 - (q.x - p.x) * .15;
+      return `<path class="road" data-a="${a}" data-b="${b}" d="M${p.x} ${p.y} Q${mx} ${my} ${q.x} ${q.y}"/>`;
     }).join('');
+    this.placeVillages();
+  }
+  // Villages sit on one or two rings around their city, leaving the space below free for the city's name.
+  placeVillages() {
+    this.vpos = {};
+    let lanes = '', dots = '';
+    this.m.topics.forEach(t => {
+      const vs = this.villagesOf(t.id); if (!vs.length) return;
+      const ring1 = Math.min(vs.length, 7);
+      vs.forEach((v, i) => {
+        const inner = i < ring1, k = inner ? i : i - ring1, n = inner ? ring1 : vs.length - ring1;
+        const r = inner ? 44 : 64;
+        // spread over the upper ~250° (from 145° to 395°, i.e. avoiding the bottom where the label is)
+        const a0 = 150, a1 = 390, a = (a0 + (n === 1 ? (a1 - a0) / 2 : (a1 - a0) * k / (n - 1)) + (inner ? 0 : 12)) * Math.PI / 180;
+        const x = t.x + Math.cos(a) * r, y = t.y + Math.sin(a) * r;
+        this.vpos[v.id] = [x, y];
+        const right = Math.cos(a) >= 0, lx = x + (right ? 9 : -9);
+        const name = this.L(v.t), short = name.length > 48 ? name.slice(0, 46) + '…' : name;
+        lanes += `<line class="lane" x1="${t.x}" y1="${t.y}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`;
+        const mark = v.extra ? `<rect class="vd" x="${(x - 5.5).toFixed(1)}" y="${(y - 5.5).toFixed(1)}" width="11" height="11" transform="rotate(45 ${x.toFixed(1)} ${y.toFixed(1)})"/>`
+          : `<circle class="vd" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5.5"/>`;
+        dots += `<g class="vil${v.extra ? ' x' : ''}" data-v="${v.id}" data-city="${t.id}" tabindex="0" role="link" aria-label="${esc(name)}">${mark}
+          <text class="vl" x="${lx.toFixed(1)}" y="${(y + 3).toFixed(1)}" text-anchor="${right ? 'start' : 'end'}">${esc(short)}</text></g>`;
+      });
+    });
+    $('lanes').innerHTML = lanes; $('villages').innerHTML = dots;
+    $('villages').querySelectorAll('.vil').forEach(g => {
+      const go = () => this.showVillage(g.dataset.v);
+      g.addEventListener('click', go);
+      g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+    });
+  }
+  drawText() {
+    $('lands').innerHTML = this.blobs.map(([k, u, d]) => `<path d="${d}" fill="#ffffff44" transform="translate(0 10)"/><path class="land" d="${d}" fill="${u.c}" stroke="${u.s}"/><path d="${d}" fill="url(#sh)"/><text class="rname" x="${u.nx}" y="${u.ny}">${esc(this.L(u))}</text>`).join('');
+    $('cities').innerHTML = this.m.topics.map(t => {
+      const up = ['3.07', '3.08', '3.18'].includes(t.id), ly = up ? -34 : 42;
+      return `<g class="city ${this.done(t.id) ? 'done' : 'todo'}" data-id="${t.id}" tabindex="0" role="button" aria-label="${t.id} ${esc(this.L(t.t))}">
+        <circle class="halo" cx="${t.x}" cy="${t.y}" r="31"/><circle class="dot" cx="${t.x}" cy="${t.y}" r="22"/>
+        <text class="num" x="${t.x}" y="${t.y}">${t.id.slice(2)}</text>
+        <text class="lbl" x="${t.x}" y="${t.y + ly}" text-anchor="middle">${esc(this.L(t.t))}</text>
+        <text class="sub" x="${t.x}" y="${t.y + ly + 18}" text-anchor="middle">${esc(this.L(t.k))}</text></g>`;
+    }).join('');
+    $('cities').querySelectorAll('.city').forEach(g => {
+      const go = () => this.showCity(g.dataset.id, true);
+      g.addEventListener('click', go);
+      g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+    });
+    // "We are here": a flag by the first topic in teaching order that is not done yet.
+    const next = this.m.tour.find(id => !this.done(id)), brk = (window.M3_LESSONS.breaks || []).find(b => b.to >= this.today && b.label !== 'No lessons');
+    let deco = '';
+    if (next) { const t = this.by[next]; deco += `<circle class="pulse" cx="${t.x}" cy="${t.y}" r="30"/>`; }
+    if (brk) deco += `<text class="here" x="560" y="815">${this.ui('Winter break', 'Χειμερινό διάλειμμα')}: ${this.dm(brk.from)} – ${this.dm(brk.to)}</text>`;
+    deco += `<g transform="translate(1330 800)"><circle r="40" fill="#ffffff22" stroke="#fff" stroke-width="2"/><path fill="#fff" opacity=".85" d="M0 -36 L8 0 L0 36 L-8 0Z"/><path d="M-36 0 L0 -6 L36 0 L0 6Z" fill="#ffffff88"/></g>`;
+    $('deco').innerHTML = deco;
+    $('legend').innerHTML = `<span><i style="background:#ff5a36"></i>${this.ui('Covered', 'Καλύφθηκε')}</span>
+      <span><i style="background:#fff"></i>${this.ui('Coming up', 'Έρχεται')}</span>
+      ${next ? `<span><i class="n"></i>${this.ui('Next stop', 'Επόμενη στάση')}: ${next} ${esc(this.L(this.by[next].t))}</span>` : ''}
+      <span><i class="v"></i>${this.ui('Village: a going-deeper section of a lesson (not examined)', 'Χωριό: ενότητα «σε βάθος» από μάθημα (εκτός ύλης)')}</span>
+      <span><i class="x"></i>${this.ui('Village: a going-deeper topic page (not examined)', 'Χωριό: θεματική σελίδα σε βάθος (εκτός ύλης)')}</span>
+      <span>${this.ui('Dotted road: one topic builds on the other', 'Διακεκομμένος δρόμος: το ένα κεφάλαιο χτίζει πάνω στο άλλο')}</span>`;
+    if (this.sel) this.mark();
+  }
+  dm(iso) { const [, m, d] = iso.split('-'); return `${+d}/${+m}`; }
+
+  // ---------- camera ----------
+  fly(to) {
+    const from = this.view.slice(), t0 = performance.now(), dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 550;
+    const step = now => {
+      const k = dur ? Math.min(1, (now - t0) / dur) : 1, e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      this.view = from.map((f, i) => f + (to[i] - f) * e);
+      this.svg.setAttribute('viewBox', this.view.map(v => v.toFixed(1)).join(' '));
+      this.fontScale();
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+  // Village names stay about 13 px on screen at any zoom.
+  fontScale() { const px = this.svg.getBoundingClientRect().width || 1400; this.svg.style.setProperty('--vf', (13 * this.view[2] / px).toFixed(2) + 'px'); }
+  zoomTo(t) {
+    const w = 700, h = w * 860 / 1400;
+    this.fly([Math.max(0, Math.min(1400 - w, t.x - w / 2)), Math.max(0, Math.min(860 - h, t.y - h / 2 + 10)), w, h]);
+    this.svg.classList.add('zoom');
+    const w0 = $('wrap'); w0.scrollLeft = (w0.scrollWidth - w0.clientWidth) / 2;   // phones: keep the city in sight
+  }
+  whole() { this.fly([0, 0, 1400, 860]); this.svg.classList.remove('zoom'); }
+
+  // ---------- panel ----------
+  mark() {
+    const id = this.sel && this.sel.city, vid = this.sel && this.sel.v;
+    document.querySelectorAll('.city').forEach(c => c.classList.toggle('sel', c.dataset.id === id));
+    document.querySelectorAll('.vil').forEach(c => { c.classList.toggle('near', c.dataset.city === id); c.classList.toggle('sel', c.dataset.v === vid); });
+    document.querySelectorAll('.road').forEach(r => r.classList.toggle('hot', r.dataset.a === id || r.dataset.b === id));
+  }
+  both(o) { return Lang.t(o); }
+  lessonLine(l) {
+    const date = Site.fmtDate(l.date), pub = l.status === 'published';
+    const name = `${this.ui('Lesson', 'Μάθημα')} ${l.n}: ${this.L(l.title)}`;
+    return `<li>${pub ? `<a href="lesson.html?id=${l.id}">${esc(name)}</a>` : esc(name)} <small>· ${esc(date)}${l.slides ? ' · ' + this.ui('slides', 'διαφάνειες') + ' ' + esc(l.slides) : ''}${this.done(l.topics[0]) || l.date < this.today ? '' : ' · ' + this.ui('coming', 'έρχεται')}</small></li>`;
+  }
+  showCity(id, zoom) {
+    const t = this.by[id], u = this.m.regions[t.u];
+    this.sel = {city: id}; this.mark();
+    if (zoom) this.zoomTo(t);
+    const ls = this.lessonsOf(id), vs = this.villagesOf(id), also = this.alsoOf(id);
+    const needs = this.m.roads.filter(r => r[1] === id).map(r => r[0]), leads = this.m.roads.filter(r => r[0] === id).map(r => r[1]);
+    const chip = x => `<button class="chip" type="button" data-go="${x}">${x} ${esc(this.L(this.by[x].t))}</button>`;
+    const nq = this.bank.pick({topics: [id]}).length;
+    const vli = v => `<li class="${v.extra ? 'x' : ''}"><a href="${v.href}">${this.both(v.t)}</a>${v.lesson ? ` <small class="mute">· L${+v.lesson.slice(1)}</small>` : ''}</li>`;
+    $('panel').innerHTML = `
+      <span class="tag" style="background:${u.c}">${this.ui('Unit', 'Ενότητα')} ${t.u} · ${esc(this.L(u))}</span>
+      <span class="tag" style="background:${this.done(id) ? '#ff5a36' : '#fff'};color:${this.done(id) ? '#fff' : '#10223a'}">${this.done(id) ? this.ui('Covered', 'Καλύφθηκε') : this.ui('Coming up', 'Έρχεται')}</span>
+      <h2>${t.id} ${this.both(t.t)}</h2>
+      <p class="kw">${esc(this.L(t.k))}</p>
+      <h3>${this.ui('The lessons', 'Τα μαθήματα')}</h3>
+      <ul class="lessons-list">${ls.map(l => this.lessonLine(l)).join('') || `<li class="mute">—</li>`}</ul>
+      <h3>${this.ui('Key ideas', 'Βασικές ιδέες')}</h3>
+      <ul>${t.i.map(x => `<li>${this.both(x)}</li>`).join('')}</ul>
+      <h3>${this.ui('Formulas', 'Τύποι')}</h3><div class="fbox">${esc(t.f)}</div>
+      <h3>${this.ui('Think about it', 'Σκέψου')}</h3>
+      <div class="qbox" id="qb"><div>${this.both(t.q)}</div><button class="btn alt" type="button" id="qa">${this.ui('Show the answer', 'Δείξε την απάντηση')}</button><div class="a">${this.both(t.a)}</div></div>
+      ${vs.length || also.length ? `<h3>${this.ui('Villages: going deeper (not examined)', 'Χωριά: σε βάθος (εκτός ύλης)')}</h3>
+        <ul class="vlist">${vs.map(vli).join('')}</ul>
+        ${also.length ? `<p class="small mute" style="margin:8px 0 4px">${this.ui('Also connected, in a neighbouring city:', 'Συνδέονται επίσης, σε γειτονική πόλη:')}</p><ul class="vlist">${also.map(vli).join('')}</ul>` : ''}` : ''}
+      ${nq ? `<p style="margin-top:18px"><a class="btn" href="practice.html?topic=${id}">${this.ui('Practise', 'Εξάσκηση')}: ${nq} ${this.ui('questions', 'ερωτήσεις')}</a></p>` : ''}
+      ${needs.length ? `<h3>${this.ui('Builds on', 'Χρειάζεται')}</h3><div class="chipbar">${needs.map(chip).join('')}</div>` : ''}
+      ${leads.length ? `<h3>${this.ui('Leads to', 'Οδηγεί σε')}</h3><div class="chipbar">${leads.map(chip).join('')}</div>` : ''}`;
+    $('qa').addEventListener('click', () => $('qb').classList.toggle('open'));
+    $('panel').querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { this.tourAt = this.m.tour.indexOf(b.dataset.go); this.showCity(b.dataset.go, true); }));
+    $('panel').scrollTop = 0;
+    history.replaceState(null, '', '#' + id);
+  }
+  showVillage(vid) {
+    const v = this.m.villages.find(x => x.id === vid), t = this.by[v.city], l = v.lesson && Site.lesson(v.lesson);
+    this.sel = {city: v.city, v: vid}; this.mark();
+    if (!this.svg.classList.contains('zoom')) this.zoomTo(t);
+    $('panel').innerHTML = `
+      <span class="tag" style="background:${v.extra ? '#f0c23b' : '#8fe3ff'}">${this.ui('Village · not examined', 'Χωριό · εκτός ύλης')}</span>
+      <h2>${this.both(v.t)}</h2>
+      <p class="kw">${this.ui('Near', 'Κοντά στην πόλη')} ${t.id} ${esc(this.L(t.t))}${l ? ` · ${this.ui('from the going-deeper page of lesson', 'από τη σελίδα «σε βάθος» του μαθήματος')} ${l.n}` : ''}</p>
+      <p>${v.extra
+        ? this.ui('A stand-alone going-deeper page: the physics behind the course, for whoever wants more. It is not needed for the exam.', 'Αυτόνομη σελίδα σε βάθος: η φυσική πίσω από το μάθημα, για όποιον θέλει παραπάνω. Δεν χρειάζεται για την εξέταση.')
+        : this.ui('One section of a lesson\'s going-deeper page: theory, a worked problem and its solution. It is not needed for the exam.', 'Μία ενότητα από τη σελίδα «σε βάθος» ενός μαθήματος: θεωρία, άσκηση και λύση. Δεν χρειάζεται για την εξέταση.')}</p>
+      <p class="row"><a class="btn" href="${v.href}">${this.ui('Read it', 'Διάβασέ το')}</a>
+        ${l ? `<a class="btn alt" href="lesson.html?id=${l.id}">${this.ui('Lesson', 'Μάθημα')} ${l.n}</a>` : ''}</p>
+      ${v.also && v.also.length ? `<h3>${this.ui('Also connected to', 'Συνδέεται επίσης με')}</h3><div class="chipbar">${v.also.map(x => `<button class="chip" type="button" data-go="${x}">${x} ${esc(this.L(this.by[x].t))}</button>`).join('')}</div>` : ''}
+      <p style="margin-top:18px"><button class="btn alt" type="button" data-go="${t.id}">← ${t.id} ${esc(this.L(t.t))}</button></p>`;
+    $('panel').querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => this.showCity(b.dataset.go, true)));
+    $('panel').scrollTop = 0;
+  }
+  intro() {
+    this.sel = null; this.mark();
+    const doneN = this.m.topics.filter(t => this.done(t.id)).length, all = this.m.topics.length;
+    const nextL = Site.lessons().find(l => l.date >= this.today);
+    $('panel').innerHTML = `
+      <h2>${this.ui('Explore the course', 'Εξερεύνησε το μάθημα')}</h2>
+      <div class="prog" aria-hidden="true"><b style="width:${Math.round(100 * doneN / all)}%"></b></div>
+      <p class="small mute">${doneN} / ${all} ${this.ui('topics covered', 'κεφάλαια καλύφθηκαν')}</p>
+      <p>${this.ui('Every <b>city</b> is a topic of the syllabus (3.01–3.18), on six islands, one per unit. The small <b>villages</b> around a city are the going-deeper pages: the physics behind it, not needed for the exam.', 'Κάθε <b>πόλη</b> είναι ένα κεφάλαιο της ύλης (3.01–3.18), σε έξι νησιά, ένα για κάθε ενότητα. Τα μικρά <b>χωριά</b> γύρω της είναι οι σελίδες «σε βάθος»: η φυσική από πίσω, εκτός ύλης.')}</p>
+      <p>${this.ui('Click a city for its lessons, key ideas and practice, or a village to read on. <b>Tour</b> goes through the topics in teaching order; the arrow keys move back and forth.', 'Πάτα μια πόλη για τα μαθήματα, τις βασικές ιδέες και την εξάσκηση, ή ένα χωριό για να διαβάσεις. Η <b>Ξενάγηση</b> περνά τα κεφάλαια με τη σειρά της διδασκαλίας· τα βέλη πάνε μπρος-πίσω.')}</p>
+      ${nextL ? `<h3>${this.ui('Next lesson', 'Επόμενο μάθημα')}</h3><ul class="lessons-list">${this.lessonLine(nextL)}</ul>` : ''}
+      <p style="margin-top:16px"><a href="today.html">${this.ui('Today and the lesson log', 'Σήμερα και ημερολόγιο μαθημάτων')}</a> · <a href="lessons.html">${this.ui('All lessons', 'Όλα τα μαθήματα')}</a></p>`;
+    history.replaceState(null, '', location.pathname + location.search);
+  }
+  step(d) {
+    const n = this.m.tour.length;
+    this.tourAt = this.tourAt < 0 ? (d > 0 ? 0 : n - 1) : (this.tourAt + d + n) % n;
+    this.showCity(this.m.tour[this.tourAt], true);
   }
 
-  renderPractice() {
-    const qs = this.bank.pick(), lessons = [...new Set(qs.map(q => q.lesson))];
-    $('practice').innerHTML = `<p>${qs.length} questions from ${lessons.length} lesson${lessons.length === 1 ? '' : 's'} so far.</p>
-      <div class="row"><a class="btn" href="practice.html?n=10">10 random questions</a></div>
-      <p class="small mute" style="margin-top:10px">Pick lessons or topics in <a href="practice.html">Practice</a>.</p>`;
+  init() {
+    Site.header('A map of the whole module: topics are cities, going-deeper pages are the villages around them.');
+    this.drawStatic(); this.drawText();
+    $('tour').addEventListener('click', () => this.step(1));
+    $('next').addEventListener('click', () => this.step(1));
+    $('prev').addEventListener('click', () => this.step(-1));
+    $('all').addEventListener('click', () => { this.whole(); this.intro(); this.tourAt = -1; });
+    document.addEventListener('keydown', e => {
+      if (e.target.closest && e.target.closest('input,textarea')) return;
+      if (e.key === 'ArrowRight') this.step(1);
+      else if (e.key === 'ArrowLeft') this.step(-1);
+      else if (e.key === 'Escape') { this.whole(); this.intro(); this.tourAt = -1; }
+    });
+    const relabel = () => {
+      $('tour').textContent = this.ui('Tour ▶', 'Ξενάγηση ▶'); $('all').textContent = this.ui('Whole map', 'Όλος ο χάρτης');
+      this.drawText(); this.placeVillages(); this.mark();
+      if (this.sel && this.sel.v) this.showVillage(this.sel.v); else if (this.sel) this.showCity(this.sel.city, false); else this.intro();
+    };
+    const h = location.hash.slice(1);
+    document.addEventListener('langchange', relabel);
+    addEventListener('resize', () => this.fontScale()); this.fontScale();
+    relabel();
+    if (this.by[h]) { this.tourAt = this.m.tour.indexOf(h); this.showCity(h, true); }
   }
-
-  init() { Site.header('Notes and exercises for every lesson of Module 3. New material appears after each class.');
-    this.renderToday(); this.renderLog(); this.renderPractice(); }
 }
-new HomePage().init();
+new MapPage().init();
 </script>
 </body>
 </html>

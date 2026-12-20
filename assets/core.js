@@ -6,7 +6,8 @@ const SITE = {
   TITLE: 'Electrical Fundamentals',
   KICKER: 'EASA Part-66 · Module 3',
   LINKS: [
-    {label: 'Home', href: 'index.html'},
+    {label: 'Map', href: 'index.html'},
+    {label: 'Today', href: 'today.html'},
     {label: 'Lessons', href: 'lessons.html'},
     {label: 'Practice', href: 'practice.html'},
     {label: 'Quizzes', href: 'quizzes.html'},
