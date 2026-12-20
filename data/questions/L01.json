@@ -36,42 +36,6 @@
   "status": "new"
  },
  {
-  "id": "L01-weight-imp",
-  "lesson": "L01",
-  "topic": "3.01",
-  "d": 2,
-  "units": "imperial",
-  "q": {
-   "en": "A component of mass 3 slugs weighs (g = 32.2 ft/s²):",
-   "el": "Εξάρτημα μάζας 3 slugs έχει βάρος (g = 32,2 ft/s²):"
-  },
-  "o": [
-   {
-    "en": "96.6 lbf",
-    "el": "96,6 lbf"
-   },
-   {
-    "en": "10.7 lbf",
-    "el": "10,7 lbf"
-   },
-   {
-    "en": "3 lbf",
-    "el": "3 lbf"
-   }
-  ],
-  "a": 0,
-  "tags": [
-   null,
-   "divided_g",
-   "mass_weight"
-  ],
-  "x": {
-   "en": "W = m × g = 3 slug × 32.2 ft/s² = 96.6 lbf (1 lbf = 1 slug·ft/s²).",
-   "el": "W = m × g = 3 slug × 32,2 ft/s² = 96,6 lbf (1 lbf = 1 slug·ft/s²)."
-  },
-  "status": "new"
- },
- {
   "id": "L01-mass-g",
   "lesson": "L01",
   "topic": "3.01",
@@ -199,8 +163,8 @@
     "el": "18"
    },
    {
-    "en": "1836",
-    "el": "1836"
+    "en": "about 1 837",
+    "el": "περίπου 1 837"
    }
   ],
   "a": 2,
@@ -210,8 +174,8 @@
    null
   ],
   "x": {
-   "en": "m_p / m_e ≈ 1836. That is why electrons hardly count in an atom's mass.",
-   "el": "m_p / m_e ≈ 1836. Γι' αυτό τα ηλεκτρόνια σχεδόν δεν μετράνε στη μάζα του ατόμου."
+   "en": "The notes give m_p ≈ 1 837 × m_e (slide 6). That is why electrons hardly count in an atom's mass.",
+   "el": "Οι σημειώσεις δίνουν m_p ≈ 1 837 × m_e (διαφάνεια 6). Γι' αυτό τα ηλεκτρόνια σχεδόν δεν μετρούν στη μάζα του ατόμου."
   },
   "status": "new"
  },

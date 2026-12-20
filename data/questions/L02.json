@@ -294,21 +294,21 @@
   "d": 1,
   "units": "—",
   "q": {
-   "en": "A hollow metal sphere is charged. Inside the sphere:",
-   "el": "Κούφια μεταλλική σφαίρα φορτίζεται. Μέσα στη σφαίρα:"
+   "en": "A hollow metal sphere is charged. The inner surface of the sphere:",
+   "el": "Μια κοίλη μεταλλική σφαίρα φορτίζεται. Η εσωτερική επιφάνεια της σφαίρας:"
   },
   "o": [
    {
-    "en": "there is no charge and no field",
-    "el": "δεν υπάρχει φορτίο ούτε πεδίο"
+    "en": "is neutral: the charge is on the outside surface",
+    "el": "είναι ουδέτερη: το φορτίο είναι στην εξωτερική επιφάνεια"
    },
    {
     "en": "the charge is spread over the inner surface",
     "el": "το φορτίο απλώνεται στην εσωτερική επιφάνεια"
    },
    {
-    "en": "the field is strongest at the centre",
-    "el": "το πεδίο είναι ισχυρότερο στο κέντρο"
+    "en": "holds most of the charge",
+    "el": "έχει το μεγαλύτερο μέρος του φορτίου"
    }
   ],
   "a": 0,
@@ -318,8 +318,8 @@
    "outer_surface"
   ],
   "x": {
-   "en": "Like charges push each other to the outer surface. Inside, the field is zero: a Faraday cage.",
-   "el": "Τα όμοια φορτία σπρώχνονται στην εξωτερική επιφάνεια. Μέσα το πεδίο είναι μηδέν: κλωβός Faraday."
+   "en": "Like charges push each other to the outside surface; the inner surface is neutral (slide 9). That is why the operators of a Van de Graaff generator are safest inside the sphere.",
+   "el": "Τα όμοια φορτία σπρώχνονται στην εξωτερική επιφάνεια· η εσωτερική είναι ουδέτερη (διαφάνεια 9). Γι' αυτό οι χειριστές μιας γεννήτριας Van de Graaff είναι πιο ασφαλείς μέσα στη σφαίρα."
   },
   "status": "new"
  },
@@ -699,8 +699,8 @@
     "el": "πάντα: είναι ιδανικός αγωγός"
    },
    {
-    "en": "only if electrons are put into it, e.g. from a heated cathode",
-    "el": "μόνο αν βάλουμε μέσα ηλεκτρόνια, π.χ. από θερμαινόμενη κάθοδο"
+    "en": "only if electrons are injected into it",
+    "el": "μόνο αν εισαχθούν μέσα ηλεκτρόνια"
    },
    {
     "en": "only through the ions it contains",
@@ -714,8 +714,8 @@
    "vacuum_ions"
   ],
   "x": {
-   "en": "A vacuum has no carriers of its own. Electrons put into it travel freely (vacuum tubes, X-ray tubes).",
-   "el": "Το κενό δεν έχει δικούς του φορείς. Ηλεκτρόνια που μπαίνουν σε αυτό κινούνται ελεύθερα (λυχνίες κενού, λυχνίες ακτίνων Χ)."
+   "en": "A vacuum has no electrons of its own to carry current; electrons injected into it move with nothing to stop them (slide 17).",
+   "el": "Το κενό δεν έχει δικά του ηλεκτρόνια για να μεταφέρουν ρεύμα· ηλεκτρόνια που εισάγονται κινούνται χωρίς τίποτα να τα εμποδίζει (διαφάνεια 17)."
   },
   "status": "new"
  }

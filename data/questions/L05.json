@@ -15,8 +15,8 @@
     "el": "η τάση του είναι πολύ χαμηλή για φόρτιση"
    },
    {
-    "en": "the zinc dissolves and the products move away, so a charging current mostly makes gas",
-    "el": "ο ψευδάργυρος διαλύεται και τα προϊόντα απομακρύνονται, οπότε το ρεύμα φόρτισης κυρίως βγάζει αέριο"
+    "en": "one of its metals (the zinc) is consumed in the reaction, which cannot be reversed",
+    "el": "ένα από τα μέταλλά του (ο ψευδάργυρος) καταναλώνεται στην αντίδραση, που δεν αντιστρέφεται"
    },
    {
     "en": "its electrolyte is a paste, and pastes do not conduct",
@@ -30,8 +30,8 @@
    "electrolyte_paste"
   ],
   "x": {
-   "en": "Recharging needs the products to stay on the electrodes. In a dry cell Zn goes into solution as Zn²⁺ and the can is eaten; charging makes hydrogen, the pressure rises and the cell can burst.",
-   "el": "Για επαναφόρτιση τα προϊόντα πρέπει να μένουν πάνω στα ηλεκτρόδια. Στο ξηρό στοιχείο ο Zn διαλύεται ως Zn²⁺ και το κέλυφος τρώγεται· η φόρτιση βγάζει υδρογόνο, η πίεση ανεβαίνει και το στοιχείο μπορεί να σκάσει."
+   "en": "In a primary cell one of the metals is consumed on discharge, so the reaction is not reversible; trying to recharge it is dangerous and can make it explode (slide 3).",
+   "el": "Στο πρωτογενές στοιχείο ένα από τα μέταλλα καταναλώνεται στην εκφόρτιση, οπότε η αντίδραση δεν αντιστρέφεται· η απόπειρα φόρτισης είναι επικίνδυνη και μπορεί να προκαλέσει έκρηξη (διαφάνεια 3)."
   },
   "status": "new"
  },
@@ -47,12 +47,12 @@
   },
   "o": [
    {
-    "en": "is oxidized: it gives electrons to the external circuit",
-    "el": "οξειδώνεται: δίνει ηλεκτρόνια στο εξωτερικό κύκλωμα"
+    "en": "gives electrons to the external circuit",
+    "el": "δίνει ηλεκτρόνια στο εξωτερικό κύκλωμα"
    },
    {
-    "en": "is reduced: it takes electrons from the external circuit",
-    "el": "ανάγεται: παίρνει ηλεκτρόνια από το εξωτερικό κύκλωμα"
+    "en": "takes electrons from the external circuit",
+    "el": "παίρνει ηλεκτρόνια από το εξωτερικό κύκλωμα"
    },
    {
     "en": "takes no part in the reaction; only the electrolyte reacts",
@@ -66,8 +66,8 @@
    "electrode_inert"
   ],
   "x": {
-   "en": "The − material (e.g. Zn → Zn²⁺ + 2e⁻) loses electrons: oxidation. That electrode is the anode on discharge.",
-   "el": "Το υλικό του − (π.χ. Zn → Zn²⁺ + 2e⁻) χάνει ηλεκτρόνια: οξείδωση. Στην εκφόρτιση είναι η άνοδος."
+   "en": "On discharge electrons leave the negative electrode (the anode, −) and flow through the external circuit to the positive one (slides 3 and 10).",
+   "el": "Στην εκφόρτιση τα ηλεκτρόνια φεύγουν από το αρνητικό ηλεκτρόδιο (άνοδος, −) και περνούν από το εξωτερικό κύκλωμα στο θετικό (διαφάνειες 3 και 10)."
   },
   "status": "new"
  },
@@ -104,42 +104,6 @@
   "x": {
    "en": "The electrolyte conducts ions, not electrons. That forces the electrons through the external circuit, and the ions close the loop inside.",
    "el": "Ο ηλεκτρολύτης άγει ιόντα, όχι ηλεκτρόνια. Έτσι τα ηλεκτρόνια αναγκάζονται να περάσουν από το εξωτερικό κύκλωμα, και τα ιόντα κλείνουν τον βρόχο μέσα."
-  },
-  "status": "new"
- },
- {
-  "id": "L05-charge-names",
-  "lesson": "L05",
-  "topic": "3.05",
-  "d": 2,
-  "units": "—",
-  "q": {
-   "en": "While a secondary cell is being charged, its negative (−) terminal:",
-   "el": "Όταν ένα δευτερογενές στοιχείο φορτίζεται, ο αρνητικός (−) πόλος του:"
-  },
-  "o": [
-   {
-    "en": "becomes positive",
-    "el": "γίνεται θετικός"
-   },
-   {
-    "en": "is still the anode, as on discharge",
-    "el": "παραμένει άνοδος, όπως στην εκφόρτιση"
-   },
-   {
-    "en": "stays negative, but is now the cathode (reduction)",
-    "el": "μένει αρνητικός, αλλά τώρα είναι η κάθοδος (αναγωγή)"
-   }
-  ],
-  "a": 2,
-  "tags": [
-   "polarity_flip",
-   "redox_swap",
-   null
-  ],
-  "x": {
-   "en": "The charger pushes electrons into the − electrode, so the reaction there is a reduction: it is the cathode. Polarity does not change; the anode/cathode names do.",
-   "el": "Ο φορτιστής σπρώχνει ηλεκτρόνια στο − ηλεκτρόδιο, άρα εκεί γίνεται αναγωγή: είναι η κάθοδος. Η πολικότητα δεν αλλάζει· αλλάζουν τα ονόματα άνοδος/κάθοδος."
   },
   "status": "new"
  },
