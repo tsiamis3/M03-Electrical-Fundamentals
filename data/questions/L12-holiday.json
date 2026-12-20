@@ -36,42 +36,6 @@
   "status": "new"
  },
  {
-  "id": "L12-h-isotope",
-  "lesson": "L12",
-  "topic": "3.01",
-  "d": 1,
-  "units": "—",
-  "q": {
-   "en": "Two atoms have the same number of protons but different numbers of neutrons. They are:",
-   "el": "Δύο άτομα έχουν τον ίδιο αριθμό πρωτονίων αλλά διαφορετικό αριθμό νετρονίων. Είναι:"
-  },
-  "o": [
-   {
-    "en": "ions of the same element",
-    "el": "ιόντα του ίδιου στοιχείου"
-   },
-   {
-    "en": "isotopes of the same element",
-    "el": "ισότοπα του ίδιου στοιχείου"
-   },
-   {
-    "en": "atoms of two different elements",
-    "el": "άτομα δύο διαφορετικών στοιχείων"
-   }
-  ],
-  "a": 1,
-  "tags": [
-   "isotope_mixup",
-   null,
-   "protons_decide"
-  ],
-  "x": {
-   "en": "The protons decide the element. Different neutrons → isotopes; different electrons → ions.",
-   "el": "Τα πρωτόνια καθορίζουν το στοιχείο. Διαφορετικά νετρόνια → ισότοπα· διαφορετικά ηλεκτρόνια → ιόντα."
-  },
-  "status": "new"
- },
- {
   "id": "L12-h-anion",
   "lesson": "L12",
   "topic": "3.01",
@@ -392,78 +356,6 @@
   "x": {
    "en": "A grounded conductor lets the charge flow away at once. On an insulator the electrons cannot move, so the charge stays until it finds a path (a spark).",
    "el": "Ένας γειωμένος αγωγός αφήνει το φορτίο να φύγει αμέσως. Σε έναν μονωτή τα ηλεκτρόνια δεν κινούνται, άρα το φορτίο μένει μέχρι να βρει δρόμο (σπινθήρας)."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-faraday-cage",
-  "lesson": "L12",
-  "topic": "3.02",
-  "d": 2,
-  "units": "—",
-  "q": {
-   "en": "Lightning strikes an aircraft in flight. The occupants are protected mainly because:",
-   "el": "Κεραυνός χτυπά αεροσκάφος εν πτήσει. Οι επιβαίνοντες προστατεύονται κυρίως επειδή:"
-  },
-  "o": [
-   {
-    "en": "the rubber tyres insulate the aircraft",
-    "el": "τα λάστιχα μονώνουν το αεροσκάφος"
-   },
-   {
-    "en": "the cabin air is a perfect insulator",
-    "el": "ο αέρας της καμπίνας είναι τέλειος μονωτής"
-   },
-   {
-    "en": "the charge stays on the outer skin; inside a closed conductor there is no field",
-    "el": "το φορτίο μένει στο εξωτερικό κέλυφος· μέσα σε κλειστό αγωγό δεν υπάρχει πεδίο"
-   }
-  ],
-  "a": 2,
-  "tags": [
-   "tyres_myth",
-   "air_insulator",
-   null
-  ],
-  "x": {
-   "en": "Excess charge sits on the outer surface of a conductor and the field inside a hollow conductor is zero: the metal skin acts as a Faraday cage.",
-   "el": "Το πλεονάζον φορτίο κάθεται στην εξωτερική επιφάνεια ενός αγωγού και το πεδίο μέσα σε κοίλο αγωγό είναι μηδέν: το μεταλλικό κέλυφος λειτουργεί ως κλωβός Faraday."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-wicks",
-  "lesson": "L12",
-  "topic": "3.02",
-  "d": 1,
-  "units": "—",
-  "q": {
-   "en": "Static dischargers (wicks) on the trailing edges have sharp points because:",
-   "el": "Οι εκφορτιστές στατικού (wicks) στις ακμές εκφυγής έχουν αιχμηρές άκρες επειδή:"
-  },
-  "o": [
-   {
-    "en": "charge concentrates at sharp points and leaks into the air there",
-    "el": "το φορτίο συγκεντρώνεται στις αιχμές και διαρρέει εκεί στον αέρα"
-   },
-   {
-    "en": "sharp points collect charge from the air",
-    "el": "οι αιχμές μαζεύουν φορτίο από τον αέρα"
-   },
-   {
-    "en": "pointed ends reduce aerodynamic drag",
-    "el": "οι μυτερές άκρες μειώνουν την αεροδυναμική αντίσταση"
-   }
-  ],
-  "a": 0,
-  "tags": [
-   null,
-   "wick_collect",
-   "wick_drag"
-  ],
-  "x": {
-   "en": "On an irregular conductor the charge is densest at points and sharp edges. The wicks let it leak off gently, away from the radio antennas.",
-   "el": "Σε έναν ακανόνιστο αγωγό το φορτίο είναι πυκνότερο στις αιχμές και στις κοφτερές ακμές. Τα wicks το αφήνουν να διαρρέει ομαλά, μακριά από τις κεραίες."
   },
   "status": "new"
  },
@@ -951,8 +843,8 @@
     "el": "κοντά στην ταχύτητα του φωτός"
    },
    {
-    "en": "very slow, a fraction of a millimetre per second",
-    "el": "πολύ μικρή, κλάσμα του χιλιοστού ανά δευτερόλεπτο"
+    "en": "very slow",
+    "el": "πολύ αργή"
    },
    {
     "en": "about the speed of sound",
@@ -966,8 +858,8 @@
    "signal_speed"
   ],
   "x": {
-   "en": "About 0.07 mm/s for 1 A in 1 mm² copper. The push (the field) travels almost instantly, which is why the lamp lights at once.",
-   "el": "Περίπου 0,07 mm/s για 1 A σε χαλκό 1 mm². Η «ώθηση» (το πεδίο) διαδίδεται σχεδόν ακαριαία, γι' αυτό ο λαμπτήρας ανάβει αμέσως."
+   "en": "The drift velocity is very slow; the push travels along the wire almost instantly, which is why the lamp lights at once (3.03, slides 13–14).",
+   "el": "Η ταχύτητα ολίσθησης είναι πολύ αργή· η ώθηση διαδίδεται κατά μήκος του σύρματος σχεδόν ακαριαία, γι' αυτό η λάμπα ανάβει αμέσως (3.03, διαφάνειες 13–14)."
   },
   "status": "new"
  },
@@ -1260,42 +1152,6 @@
   "status": "new"
  },
  {
-  "id": "L12-h-aa-d",
-  "lesson": "L12",
-  "topic": "3.04",
-  "d": 1,
-  "units": "—",
-  "q": {
-   "en": "An AA cell and a D cell of the same chemistry have:",
-   "el": "Ένα στοιχείο AA και ένα στοιχείο D της ίδιας χημείας έχουν:"
-  },
-  "o": [
-   {
-    "en": "the same voltage; the D cell lasts longer",
-    "el": "την ίδια τάση· το D διαρκεί περισσότερο"
-   },
-   {
-    "en": "different voltages: the D cell is higher",
-    "el": "διαφορετική τάση: του D είναι μεγαλύτερη"
-   },
-   {
-    "en": "different voltages: the AA cell is higher",
-    "el": "διαφορετική τάση: του AA είναι μεγαλύτερη"
-   }
-  ],
-  "a": 0,
-  "tags": [
-   null,
-   "size_voltage",
-   "size_voltage"
-  ],
-  "x": {
-   "en": "Cell voltage depends only on the materials (about 1.5 V for zinc/MnO₂). Size sets the capacity.",
-   "el": "Η τάση του στοιχείου εξαρτάται μόνο από τα υλικά (περίπου 1,5 V για ψευδάργυρο/MnO₂). Το μέγεθος καθορίζει τη χωρητικότητα."
-  },
-  "status": "new"
- },
- {
   "id": "L12-h-generator-method",
   "lesson": "L12",
   "topic": "3.04",
@@ -1434,8 +1290,8 @@
    "source_mixup"
   ],
   "x": {
-   "en": "Friction gives only static charge: on the airframe and in the fuel. It is bonded, grounded and bled off with wicks.",
-   "el": "Η τριβή δίνει μόνο στατικό φορτίο: στην άτρακτο και στο καύσιμο. Αντιμετωπίζεται με γεφύρωση, γείωση και wicks."
+   "en": "Friction gives only static charge, on the airframe and in the fuel: a hazard that is controlled by bonding and grounding.",
+   "el": "Η τριβή δίνει μόνο στατικό φορτίο, στην άτρακτο και στο καύσιμο: κίνδυνος που ελέγχεται με γεφύρωση και γείωση."
   },
   "status": "new"
  },
@@ -1472,78 +1328,6 @@
   "x": {
    "en": "The output is (nearly) proportional to the difference: 4 mV × 3.5 = 14 mV.",
    "el": "Η έξοδος είναι (σχεδόν) ανάλογη της διαφοράς: 4 mV × 3,5 = 14 mV."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-oxidation",
-  "lesson": "L12",
-  "topic": "3.05",
-  "d": 1,
-  "units": "—",
-  "q": {
-   "en": "In a cell, oxidation means that an electrode material:",
-   "el": "Σε ένα στοιχείο, οξείδωση σημαίνει ότι το υλικό ενός ηλεκτροδίου:"
-  },
-  "o": [
-   {
-    "en": "loses electrons",
-    "el": "χάνει ηλεκτρόνια"
-   },
-   {
-    "en": "gains electrons",
-    "el": "κερδίζει ηλεκτρόνια"
-   },
-   {
-    "en": "dissolves into the electrolyte without any electron transfer",
-    "el": "διαλύεται στον ηλεκτρολύτη χωρίς μεταφορά ηλεκτρονίων"
-   }
-  ],
-  "a": 0,
-  "tags": [
-   null,
-   "redox_swap",
-   "redox_swap"
-  ],
-  "x": {
-   "en": "Oxidation = loss of electrons (Zn → Zn²⁺ + 2e⁻); reduction = gain. 'An Ox, Red Cat': oxidation at the anode.",
-   "el": "Οξείδωση = απώλεια ηλεκτρονίων (Zn → Zn²⁺ + 2e⁻)· αναγωγή = πρόσληψη. «An Ox, Red Cat»: οξείδωση στην άνοδο."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-anode-discharge",
-  "lesson": "L12",
-  "topic": "3.05",
-  "d": 2,
-  "units": "—",
-  "q": {
-   "en": "While a cell is discharging, its anode is:",
-   "el": "Όταν ένα στοιχείο εκφορτίζεται, η άνοδός του είναι:"
-  },
-  "o": [
-   {
-    "en": "the positive electrode, where reduction happens",
-    "el": "το θετικό ηλεκτρόδιο, όπου γίνεται αναγωγή"
-   },
-   {
-    "en": "the electrolyte",
-    "el": "ο ηλεκτρολύτης"
-   },
-   {
-    "en": "the negative electrode, where oxidation happens",
-    "el": "το αρνητικό ηλεκτρόδιο, όπου γίνεται οξείδωση"
-   }
-  ],
-  "a": 2,
-  "tags": [
-   "redox_swap",
-   "electrode_inert",
-   null
-  ],
-  "x": {
-   "en": "On discharge the − electrode gives away electrons (oxidation), so it is the anode. On charge the names swap; the + and − terminals never do.",
-   "el": "Στην εκφόρτιση το − ηλεκτρόδιο δίνει ηλεκτρόνια (οξείδωση), άρα είναι η άνοδος. Στη φόρτιση τα ονόματα αλλάζουν· οι πόλοι + και − ποτέ."
   },
   "status": "new"
  },
@@ -1796,42 +1580,6 @@
   "x": {
    "en": "The same current flows through every series cell. The flat cell is driven backwards (cell reversal): it gasses, overheats and fails. Hence cell matching.",
    "el": "Το ίδιο ρεύμα περνά από όλα τα στοιχεία σε σειρά. Το άδειο στοιχείο οδηγείται ανάποδα (αναστροφή): βγάζει αέρια, υπερθερμαίνεται και καταστρέφεται. Γι' αυτό τα στοιχεία ταιριάζονται."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-elt-primary",
-  "lesson": "L12",
-  "topic": "3.05",
-  "d": 1,
-  "units": "—",
-  "q": {
-   "en": "The lithium battery of an ELT (emergency locator transmitter) is:",
-   "el": "Η μπαταρία λιθίου ενός ELT (πομπός εντοπισμού έκτακτης ανάγκης) είναι:"
-  },
-  "o": [
-   {
-    "en": "a secondary battery, recharged by the aircraft",
-    "el": "δευτερογενής, που φορτίζεται από το αεροσκάφος"
-   },
-   {
-    "en": "a primary battery, replaced when used or expired",
-    "el": "πρωτογενής, που αντικαθίσταται όταν χρησιμοποιηθεί ή λήξει"
-   },
-   {
-    "en": "a nickel-cadmium battery",
-    "el": "μπαταρία νικελίου-καδμίου"
-   }
-  ],
-  "a": 1,
-  "tags": [
-   "primary_secondary",
-   null,
-   "electrolyte_mixup"
-  ],
-  "x": {
-   "en": "Lithium metal primary cells cannot be recharged: lithium would come back as dendrites, short the cell and could start a fire.",
-   "el": "Τα πρωτογενή στοιχεία μεταλλικού λιθίου δεν επαναφορτίζονται: το λίθιο θα ξαναγύριζε ως δενδρίτες, θα βραχυκύκλωνε το στοιχείο και θα μπορούσε να πάρει φωτιά."
   },
   "status": "new"
  },
@@ -2120,78 +1868,6 @@
   "x": {
    "en": "A series circuit has only one path. An open anywhere stops the current everywhere.",
    "el": "Ένα κύκλωμα σε σειρά έχει μόνο έναν δρόμο. Ένα άνοιγμα οπουδήποτε σταματά το ρεύμα παντού."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-kcl-charge",
-  "lesson": "L12",
-  "topic": "3.06",
-  "d": 2,
-  "units": "—",
-  "q": {
-   "en": "Kirchhoff's current law is a consequence of:",
-   "el": "Ο νόμος ρευμάτων του Kirchhoff είναι συνέπεια:"
-  },
-  "o": [
-   {
-    "en": "the conservation of energy",
-    "el": "της διατήρησης της ενέργειας"
-   },
-   {
-    "en": "the conservation of charge",
-    "el": "της διατήρησης του φορτίου"
-   },
-   {
-    "en": "Ohm's law",
-    "el": "του νόμου του Ohm"
-   }
-  ],
-  "a": 1,
-  "tags": [
-   "kcl_energy",
-   null,
-   "kcl_energy"
-  ],
-  "x": {
-   "en": "Charge cannot pile up or vanish at a junction, so what flows in must flow out. KVL is the energy law.",
-   "el": "Το φορτίο δεν μπορεί να συσσωρεύεται ή να χάνεται σε έναν κόμβο, άρα όσο μπαίνει τόσο βγαίνει. Ο KVL είναι ο νόμος της ενέργειας."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-kvl-energy",
-  "lesson": "L12",
-  "topic": "3.06",
-  "d": 2,
-  "units": "—",
-  "q": {
-   "en": "Kirchhoff's voltage law follows from:",
-   "el": "Ο νόμος τάσεων του Kirchhoff προκύπτει από:"
-  },
-  "o": [
-   {
-    "en": "the conservation of energy",
-    "el": "τη διατήρηση της ενέργειας"
-   },
-   {
-    "en": "the conservation of charge",
-    "el": "τη διατήρηση του φορτίου"
-   },
-   {
-    "en": "Coulomb's law",
-    "el": "τον νόμο του Coulomb"
-   }
-  ],
-  "a": 0,
-  "tags": [
-   null,
-   "kvl_charge",
-   "kvl_charge"
-  ],
-  "x": {
-   "en": "Round a closed loop a charge gains from the sources exactly the energy it loses in the loads: the voltages add to zero.",
-   "el": "Γύρω από έναν κλειστό βρόχο ένα φορτίο κερδίζει από τις πηγές ακριβώς την ενέργεια που χάνει στα φορτία: οι τάσεις αθροίζουν μηδέν."
   },
   "status": "new"
  },
@@ -2952,42 +2628,6 @@
   "status": "new"
  },
  {
-  "id": "L12-h-preferred",
-  "lesson": "L12",
-  "topic": "3.07",
-  "d": 2,
-  "units": "—",
-  "q": {
-   "en": "Resistors are made only in preferred values (e.g. E12: 10, 12, 15, 18, 22 …) because:",
-   "el": "Οι αντιστάτες κατασκευάζονται μόνο σε προτιμώμενες τιμές (π.χ. E12: 10, 12, 15, 18, 22 …) επειδή:"
-  },
-  "o": [
-   {
-    "en": "other values cannot be made physically",
-    "el": "άλλες τιμές δεν μπορούν να κατασκευαστούν"
-   },
-   {
-    "en": "the steps are set so that, with the tolerance, neighbouring values cover the whole range",
-    "el": "τα βήματα είναι τέτοια ώστε, μαζί με την ανοχή, γειτονικές τιμές να καλύπτουν όλο το εύρος"
-   },
-   {
-    "en": "the colour code has only twelve colours",
-    "el": "ο χρωματικός κώδικας έχει μόνο δώδεκα χρώματα"
-   }
-  ],
-  "a": 1,
-  "tags": [
-   "preferred_physics",
-   null,
-   "preferred_physics"
-  ],
-  "x": {
-   "en": "Each E12 step is about 20 % above the last, so with ± 10 % tolerance the ranges of neighbours meet: few types cover every value.",
-   "el": "Κάθε βήμα της E12 είναι περίπου 20 % πάνω από το προηγούμενο, άρα με ανοχή ± 10 % τα εύρη των γειτονικών τιμών ενώνονται: λίγοι τύποι καλύπτουν κάθε τιμή."
-  },
-  "status": "new"
- },
- {
   "id": "L12-h-rho-al",
   "lesson": "L12",
   "topic": "3.07",
@@ -3128,78 +2768,6 @@
   "x": {
    "en": "P = W / t, in watts: 1 W = 1 J/s. Force × distance is work, in joules.",
    "el": "P = W / t, σε watt: 1 W = 1 J/s. Δύναμη × απόσταση είναι έργο, σε joule."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-kwh",
-  "lesson": "L12",
-  "topic": "3.08",
-  "d": 1,
-  "units": "—",
-  "q": {
-   "en": "The kilowatt-hour (kWh) is a unit of:",
-   "el": "Η κιλοβατώρα (kWh) είναι μονάδα:"
-  },
-  "o": [
-   {
-    "en": "energy",
-    "el": "ενέργειας"
-   },
-   {
-    "en": "power",
-    "el": "ισχύος"
-   },
-   {
-    "en": "charge",
-    "el": "φορτίου"
-   }
-  ],
-  "a": 0,
-  "tags": [
-   null,
-   "energy_power_mixup",
-   "kwh_charge"
-  ],
-  "x": {
-   "en": "kW × h = power × time = energy. 1 kWh = 3.6 MJ.",
-   "el": "kW × h = ισχύς × χρόνος = ενέργεια. 1 kWh = 3,6 MJ."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-pe-toolbox",
-  "lesson": "L12",
-  "topic": "3.08",
-  "d": 1,
-  "units": "SI",
-  "q": {
-   "en": "A 50 kg toolbox is lifted 2 m onto a stand (g = 9.81 m/s²). The potential energy it gains is:",
-   "el": "Μια εργαλειοθήκη 50 kg ανυψώνεται 2 m σε μια βάση (g = 9,81 m/s²). Η δυναμική ενέργεια που κερδίζει είναι:"
-  },
-  "o": [
-   {
-    "en": "100 J",
-    "el": "100 J"
-   },
-   {
-    "en": "981 J",
-    "el": "981 J"
-   },
-   {
-    "en": "490.5 J",
-    "el": "490,5 J"
-   }
-  ],
-  "a": 1,
-  "tags": [
-   "pe_no_g",
-   null,
-   "pe_half"
-  ],
-  "x": {
-   "en": "PE = m × g × h = 50 × 9.81 × 2 = 981 J.",
-   "el": "PE = m × g × h = 50 × 9,81 × 2 = 981 J."
   },
   "status": "new"
  },
@@ -3380,42 +2948,6 @@
   "x": {
    "en": "P = E²/R → E = √(P × R) = √(0.5 × 1 000) = √500 ≈ 22.4 V.",
    "el": "P = E²/R → E = √(P × R) = √(0,5 × 1 000) = √500 ≈ 22,4 V."
-  },
-  "status": "new"
- },
- {
-  "id": "L12-h-oven-kwh",
-  "lesson": "L12",
-  "topic": "3.08",
-  "d": 1,
-  "units": "SI",
-  "q": {
-   "en": "A 2 kW galley oven runs for 3 hours. The energy it uses is:",
-   "el": "Ένας φούρνος galley 2 kW λειτουργεί 3 ώρες. Η ενέργεια που καταναλώνει είναι:"
-  },
-  "o": [
-   {
-    "en": "0.67 kWh",
-    "el": "0,67 kWh"
-   },
-   {
-    "en": "6 kW",
-    "el": "6 kW"
-   },
-   {
-    "en": "6 kWh (21.6 MJ)",
-    "el": "6 kWh (21,6 MJ)"
-   }
-  ],
-  "a": 2,
-  "tags": [
-   "energy_divided",
-   "energy_power_mixup",
-   null
-  ],
-  "x": {
-   "en": "W = P × t = 2 kW × 3 h = 6 kWh = 6 × 3.6 MJ = 21.6 MJ.",
-   "el": "W = P × t = 2 kW × 3 h = 6 kWh = 6 × 3,6 MJ = 21,6 MJ."
   },
   "status": "new"
  },
