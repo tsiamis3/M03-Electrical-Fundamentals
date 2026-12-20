@@ -2638,5 +2638,173 @@
  "acm_growl": {
   "en": "A three-phase motor with a lead off growls (and refuses to turn); grunting means overload.",
   "el": "Τριφασικός με ανοιχτή γραμμή «γρυλίζει» (και δεν γυρίζει)· το «grunt» σημαίνει υπερφόρτωση."
+ },
+ "ex_turns_inverted": {
+  "en": "Secondary voltage = primary voltage × N₂ / N₁: fewer secondary turns give less voltage.",
+  "el": "Τάση δευτερεύοντος = τάση πρωτεύοντος × N₂ / N₁: λιγότερες σπείρες στο δευτερεύον δίνουν μικρότερη τάση."
+ },
+ "ex_current_same_ratio": {
+  "en": "Current goes the opposite way to voltage: step the voltage up and the current steps down by the same ratio.",
+  "el": "Το ρεύμα πάει ανάποδα από την τάση: όταν η τάση ανεβαίνει, το ρεύμα πέφτει με τον ίδιο λόγο."
+ },
+ "ex_current_unchanged": {
+  "en": "Power in = power out (ideal): if the voltage changes, the current must change too.",
+  "el": "Ισχύς εισόδου = ισχύς εξόδου (ιδανικά): αν αλλάξει η τάση, πρέπει να αλλάξει και το ρεύμα."
+ },
+ "ex_coupling_inverse": {
+  "en": "Coefficient of coupling = flux that cuts the secondary / flux of the primary; it is never above 1.",
+  "el": "Συντελεστής σύζευξης = ροή που κόβει το δευτερεύον / ροή του πρωτεύοντος· δεν ξεπερνά ποτέ το 1."
+ },
+ "ex_loss_linear": {
+  "en": "Copper losses are I²R: they go with the square of the current, so × 2 current gives × 4 loss.",
+  "el": "Οι απώλειες χαλκού είναι I²R: πάνε με το τετράγωνο του ρεύματος, άρα × 2 ρεύμα δίνει × 4 απώλειες."
+ },
+ "ex_poles_pairs": {
+  "en": "f = P × N / 120 uses the number of poles P, not pairs of poles.",
+  "el": "Το f = P × N / 120 θέλει τον αριθμό πόλων P, όχι ζευγών πόλων."
+ },
+ "ex_rpm_not_rps": {
+  "en": "N is in rpm: the 120 already contains the 60 s per minute. Do not divide by 60 again.",
+  "el": "Το N είναι σε rpm: το 120 περιέχει ήδη τα 60 s του λεπτού. Μη διαιρείς ξανά με το 60."
+ },
+ "ex_star_delta_mixup": {
+  "en": "Star (wye): line voltage = 1.73 × phase voltage, line current = phase current. Delta: line voltage = phase voltage, line current = 1.73 × phase current.",
+  "el": "Αστέρας (wye): πολική τάση = 1,73 × φασική, πολικό ρεύμα = φασικό. Τρίγωνο: πολική τάση = φασική, πολικό ρεύμα = 1,73 × φασικό."
+ },
+ "ex_root3_divided": {
+  "en": "Going from phase to line in star you multiply by 1.73, not divide.",
+  "el": "Από φασική σε πολική τάση στον αστέρα πολλαπλασιάζεις επί 1,73, δεν διαιρείς."
+ },
+ "ex_kva_kw_mixup": {
+  "en": "kVA is apparent power (V × I); kW = kVA × PF is the true power, always the smaller one.",
+  "el": "Τα kVA είναι φαινόμενη ισχύς (V × I)· τα kW = kVA × PF είναι η πραγματική ισχύς, πάντα η μικρότερη."
+ },
+ "ex_slip_rotor": {
+  "en": "Slip is the speed difference as a percentage of the SYNCHRONOUS speed, not of the rotor speed.",
+  "el": "Η ολίσθηση είναι η διαφορά στροφών ως ποσοστό των ΣΥΓΧΡΟΝΩΝ στροφών, όχι των στροφών του δρομέα."
+ },
+ "ex_slip_zero": {
+  "en": "An induction motor's rotor can never reach synchronous speed: with no slip no current is induced and there is no torque.",
+  "el": "Ο δρομέας ενός επαγωγικού κινητήρα δεν φτάνει ποτέ τις σύγχρονες στροφές: χωρίς ολίσθηση δεν επάγεται ρεύμα και δεν υπάρχει ροπή."
+ },
+ "ex_cemf_ignored": {
+  "en": "At rest there is no counter EMF, so only the armature resistance limits the current: I = E / R.",
+  "el": "Σε στάση δεν υπάρχει αντι-ΗΕΔ, άρα μόνο η αντίσταση του τυμπάνου περιορίζει το ρεύμα: I = E / R."
+ },
+ "ex_cemf_added": {
+  "en": "The counter EMF opposes the applied voltage: only the difference drives current through the armature.",
+  "el": "Η αντι-ΗΕΔ αντιτίθεται στην εφαρμοζόμενη τάση: μόνο η διαφορά τους σπρώχνει ρεύμα στο τύμπανο."
+ },
+ "ex_drive_ratio": {
+  "en": "The generator turns FASTER than the crankshaft: multiply by the drive ratio.",
+  "el": "Η γεννήτρια γυρίζει ΠΙΟ ΓΡΗΓΟΡΑ από τον στροφαλοφόρο: πολλαπλασίασε με τον λόγο μετάδοσης."
+ },
+ "ex_kilo": {
+  "en": "Check the prefix: 1 kW = 1 000 W.",
+  "el": "Έλεγξε το πρόθεμα: 1 kW = 1 000 W."
+ },
+ "ex_efficiency_add": {
+  "en": "Losses come off the input: output = input − losses, never more than the input.",
+  "el": "Οι απώλειες αφαιρούνται από την είσοδο: έξοδος = είσοδος − απώλειες, ποτέ περισσότερο από την είσοδο."
+ },
+ "ex_dc_transformer": {
+  "en": "A transformer needs a CHANGING flux: pure DC gives no induced voltage in the secondary (only pulsating DC or AC works).",
+  "el": "Ο μετασχηματιστής θέλει ΜΕΤΑΒΑΛΛΟΜΕΝΗ ροή: καθαρό DC δεν επάγει τάση στο δευτερεύον (μόνο παλμικό DC ή AC)."
+ },
+ "ex_ct_open": {
+  "en": "Never leave a current transformer's secondary open while the line carries current: dangerously high voltage and overheating. Short it with a jumper.",
+  "el": "Ποτέ ανοιχτό το δευτερεύον μετασχηματιστή ρεύματος όσο η γραμμή άγει: επικίνδυνα υψηλή τάση και υπερθέρμανση. Βραχυκύκλωσέ το με βραχυκυκλωτήρα (jumper)."
+ },
+ "ex_reverse_leads": {
+  "en": "Swapping the two supply leads of a DC motor reverses BOTH field and armature, so the torque keeps its direction. Reverse only one of them.",
+  "el": "Αν αλλάξεις τα δύο καλώδια τροφοδοσίας ενός κινητήρα DC, αντιστρέφονται ΚΑΙ το πεδίο ΚΑΙ το τύμπανο, άρα η ροπή μένει ίδια. Αντίστρεψε μόνο το ένα."
+ },
+ "ex_rheostat_speed": {
+  "en": "Shunt motor: more rheostat resistance → less field current → weaker field and counter EMF → the motor speeds UP.",
+  "el": "Κινητήρας παράλληλης διέγερσης: περισσότερη αντίσταση στον ροοστάτη → λιγότερο ρεύμα πεδίου → ασθενέστερο πεδίο και αντι-ΗΕΔ → ο κινητήρας ΕΠΙΤΑΧΥΝΕΙ."
+ },
+ "ex_series_noload": {
+  "en": "A series motor's speed depends on the load: with no load it can race until the armature flies apart.",
+  "el": "Οι στροφές του κινητήρα σειράς εξαρτώνται από το φορτίο: χωρίς φορτίο μπορεί να «τρέξει» μέχρι να διαλυθεί το τύμπανο."
+ },
+ "ex_series_gen": {
+  "en": "A series generator's voltage rises with load (very poor regulation), so it is never used as an aircraft generator.",
+  "el": "Η τάση της γεννήτριας σειράς ανεβαίνει με το φορτίο (πολύ κακή ρύθμιση), γι' αυτό δεν χρησιμοποιείται ποτέ ως γεννήτρια αεροσκάφους."
+ },
+ "ex_neutral_plane": {
+  "en": "The brushes short the coil they touch: they must do it when that coil's EMF is zero, in the neutral plane.",
+  "el": "Οι ψήκτρες βραχυκυκλώνουν το πηνίο που ακουμπούν: πρέπει να το κάνουν όταν η ΗΕΔ του είναι μηδέν, στο ουδέτερο επίπεδο."
+ },
+ "ex_commutator_slip": {
+  "en": "Slip rings take the AC out unchanged; the commutator reverses the connections every half turn and gives DC.",
+  "el": "Τα δαχτυλίδια (slip rings) βγάζουν το AC όπως είναι· ο συλλέκτης αντιστρέφει τις συνδέσεις κάθε μισή στροφή και δίνει DC."
+ },
+ "ex_revolving_field": {
+  "en": "Rotating field, stationary armature: the heavy load current is taken straight from the stator, with no sliding contacts.",
+  "el": "Στρεφόμενο πεδίο, σταθερό τύμπανο: το μεγάλο ρεύμα φορτίου παίρνεται κατευθείαν από τον στάτη, χωρίς ολισθαίνουσες επαφές."
+ },
+ "ex_reverse_3ph": {
+  "en": "Three-phase motor: swap any two of the three leads to reverse it.",
+  "el": "Τριφασικός κινητήρας: για αντιστροφή, άλλαξε μεταξύ τους δύο οποιεσδήποτε από τις τρεις γραμμές."
+ },
+ "ex_phase_loss": {
+  "en": "Running three-phase motor loses one lead: it keeps running at about one-third of its rated power (two-phase: one-half), but will not start.",
+  "el": "Τριφασικός κινητήρας που χάνει μία γραμμή εν λειτουργία: συνεχίζει με περίπου το ένα τρίτο της ονομαστικής ισχύος (διφασικός: το μισό), αλλά δεν ξεκινά."
+ },
+ "ex_shaded_pole": {
+  "en": "Shaded-pole motor: very weak starting torque and low power factor, so it drives small fans.",
+  "el": "Κινητήρας σκιασμένου πόλου: πολύ ασθενής ροπή εκκίνησης και χαμηλός συντελεστής ισχύος, γι' αυτό κινεί μικρούς ανεμιστήρες."
+ },
+ "ex_series_starter": {
+  "en": "Engine starters need a high starting torque: that is the series motor's main advantage.",
+  "el": "Οι εκκινητές κινητήρων θέλουν μεγάλη ροπή εκκίνησης: αυτό είναι το κύριο πλεονέκτημα του κινητήρα σειράς."
+ },
+ "ex_smoothing_place": {
+  "en": "Smoothing: the capacitor goes in PARALLEL with the load (bypasses the ripple), the inductor in SERIES (opposes changes of current).",
+  "el": "Εξομάλυνση: ο πυκνωτής μπαίνει ΠΑΡΑΛΛΗΛΑ στο φορτίο (παρακάμπτει την κυμάτωση), το πηνίο σε ΣΕΙΡΑ (αντιτίθεται στις μεταβολές του ρεύματος)."
+ },
+ "ex_z_added": {
+  "en": "R and X are at right angles: Z = √(R² + X²), not R + X.",
+  "el": "Τα R και X είναι κάθετα: Z = √(R² + X²), όχι R + X."
+ },
+ "ex_pf_inverted": {
+  "en": "Power factor = true power / apparent power (W / VA); it is never above 1.",
+  "el": "Συντελεστής ισχύος = πραγματική / φαινόμενη ισχύς (W / VA)· δεν ξεπερνά ποτέ το 1."
+ },
+ "ex_avg_rms": {
+  "en": "Average = 0.637 × peak; RMS (effective) = 0.707 × peak. Do not mix them.",
+  "el": "Μέση τιμή = 0,637 × κορυφή· RMS (ενεργός) = 0,707 × κορυφή. Μην τα μπερδεύεις."
+ },
+ "ex_capacity_mult": {
+  "en": "Capacity (Ah) = I × t, so t = Ah / I.",
+  "el": "Χωρητικότητα (Ah) = I × t, άρα t = Ah / I."
+ },
+ "ex_area_linear": {
+  "en": "R = ρL / A and A ∝ d²: double the diameter → four times the area → one quarter of the resistance.",
+  "el": "R = ρL / A και A ∝ d²: διπλάσια διάμετρος → τετραπλάσια διατομή → το ένα τέταρτο της αντίστασης."
+ },
+ "ex_thermo_same": {
+  "en": "A thermocouple needs two different metals AND a temperature difference between the junctions.",
+  "el": "Το θερμοζεύγος θέλει δύο διαφορετικά μέταλλα ΚΑΙ διαφορά θερμοκρασίας ανάμεσα στις επαφές."
+ },
+ "ex_coulomb_linear": {
+  "en": "Coulomb's force goes with 1/r²: three times the distance gives 1/9 of the force.",
+  "el": "Η δύναμη Coulomb πάει με 1/r²: τριπλάσια απόσταση δίνει το 1/9 της δύναμης."
+ },
+ "ex_xl_milli": {
+  "en": "Convert mH to H first: 10 mH = 0.01 H.",
+  "el": "Μετάτρεψε πρώτα τα mH σε H: 10 mH = 0,01 H."
+ },
+ "ex_auto_isolation": {
+  "en": "An autotransformer has a single winding: it is smaller, lighter and cheaper, but gives NO electrical isolation.",
+  "el": "Ο αυτομετασχηματιστής έχει ένα τύλιγμα: είναι μικρότερος, ελαφρύτερος και φθηνότερος, αλλά ΔΕΝ δίνει ηλεκτρική απομόνωση."
+ },
+ "ex_tap_ratio": {
+  "en": "Autotransformer: the output is the input × (turns the load spans / turns the source spans).",
+  "el": "Αυτομετασχηματιστής: έξοδος = είσοδος × (σπείρες που πιάνει το φορτίο / σπείρες που πιάνει η πηγή)."
+ },
+ "ex_sync_poles": {
+  "en": "Synchronous speed = 120 × f / P with P the number of poles.",
+  "el": "Σύγχρονες στροφές = 120 × f / P, με P τον αριθμό πόλων."
  }
 }

@@ -1,0 +1,722 @@
+[
+ {
+  "id": "L35-shell3",
+  "lesson": "L35",
+  "topic": "3.01",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The maximum number of electrons in the third shell (n = 3) is:",
+   "el": "Ο μέγιστος αριθμός ηλεκτρονίων στην τρίτη στιβάδα (n = 3) είναι:"
+  },
+  "o": [
+   {
+    "en": "18",
+    "el": "18"
+   },
+   {
+    "en": "8",
+    "el": "8"
+   },
+   {
+    "en": "6",
+    "el": "6"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "octet_mixup",
+   "forgot_square"
+  ],
+  "x": {
+   "en": "2n² = 2 × 3² = 18 (Lesson 1).",
+   "el": "2n² = 2 × 3² = 18 (Μάθημα 1)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-coulomb3",
+  "lesson": "L35",
+  "topic": "3.02",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The distance between two point charges is tripled. The force between them becomes:",
+   "el": "Η απόσταση ανάμεσα σε δύο σημειακά φορτία τριπλασιάζεται. Η δύναμη ανάμεσά τους γίνεται:"
+  },
+  "o": [
+   {
+    "en": "1/3 of the original",
+    "el": "το 1/3 της αρχικής"
+   },
+   {
+    "en": "1/9 of the original",
+    "el": "το 1/9 της αρχικής"
+   },
+   {
+    "en": "3 times the original",
+    "el": "3 φορές η αρχική"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_coulomb_linear",
+   null,
+   "inverse_mixup"
+  ],
+  "x": {
+   "en": "F = k q₁ q₂ / r²: 3 × r → F / 3² = F / 9 (Lessons 1–2).",
+   "el": "F = k q₁ q₂ / r²: 3 × r → F / 3² = F / 9 (Μαθήματα 1–2)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-i-qt",
+  "lesson": "L35",
+  "topic": "3.03",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "90 C pass a point in a wire in 3 minutes. The current is:",
+   "el": "90 C περνούν από ένα σημείο σύρματος σε 3 λεπτά. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "30 A",
+    "el": "30 A"
+   },
+   {
+    "en": "16 200 A",
+    "el": "16 200 A"
+   },
+   {
+    "en": "0.5 A",
+    "el": "0,5 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "minutes",
+   "multiplied",
+   null
+  ],
+  "x": {
+   "en": "I = Q / t = 90 / 180 s = 0.5 A (Lesson 3).",
+   "el": "I = Q / t = 90 / 180 s = 0,5 A (Μάθημα 3)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-thermocouple",
+  "lesson": "L35",
+  "topic": "3.04",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A thermocouple produces a voltage when:",
+   "el": "Ένα θερμοζεύγος παράγει τάση όταν:"
+  },
+  "o": [
+   {
+    "en": "its two junctions of different metals are at different temperatures",
+    "el": "οι δύο επαφές του, από διαφορετικά μέταλλα, έχουν διαφορετική θερμοκρασία"
+   },
+   {
+    "en": "both junctions are equally hot",
+    "el": "και οι δύο επαφές είναι εξίσου ζεστές"
+   },
+   {
+    "en": "it is squeezed",
+    "el": "συμπιέζεται"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ex_thermo_same",
+   "tc_piezo"
+  ],
+  "x": {
+   "en": "Two different metals and a temperature difference between the junctions (Lesson 4).",
+   "el": "Δύο διαφορετικά μέταλλα και διαφορά θερμοκρασίας ανάμεσα στις επαφές (Μάθημα 4)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-capacity",
+  "lesson": "L35",
+  "topic": "3.05",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 40 Ah battery supplies a steady 5 A. It lasts about:",
+   "el": "Μπαταρία 40 Ah δίνει σταθερά 5 A. Διαρκεί περίπου:"
+  },
+  "o": [
+   {
+    "en": "200 h",
+    "el": "200 h"
+   },
+   {
+    "en": "8 h",
+    "el": "8 h"
+   },
+   {
+    "en": "35 h",
+    "el": "35 h"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_capacity_mult",
+   null,
+   "ex_capacity_mult"
+  ],
+  "x": {
+   "en": "t = Ah / I = 40 / 5 = 8 h (Lesson 5).",
+   "el": "t = Ah / I = 40 / 5 = 8 h (Μάθημα 5)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-divider",
+  "lesson": "L35",
+  "topic": "3.06",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 12 V source feeds 10 Ω and 30 Ω in series. The voltage across the 30 Ω resistor is:",
+   "el": "Πηγή 12 V τροφοδοτεί 10 Ω και 30 Ω σε σειρά. Η τάση στα άκρα της αντίστασης 30 Ω είναι:"
+  },
+  "o": [
+   {
+    "en": "3 V",
+    "el": "3 V"
+   },
+   {
+    "en": "12 V",
+    "el": "12 V"
+   },
+   {
+    "en": "9 V",
+    "el": "9 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "divider_wrong_part",
+   "full_voltage_series",
+   null
+  ],
+  "x": {
+   "en": "E₃₀ = 12 × 30 / 40 = 9 V (Lesson 7).",
+   "el": "E₃₀ = 12 × 30 / 40 = 9 V (Μάθημα 7)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-wire-d",
+  "lesson": "L35",
+  "topic": "3.07",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A wire is replaced by one of the same material and length but twice the diameter. Its resistance becomes:",
+   "el": "Ένα σύρμα αντικαθίσταται με άλλο ίδιου υλικού και μήκους αλλά διπλάσιας διαμέτρου. Η αντίστασή του γίνεται:"
+  },
+  "o": [
+   {
+    "en": "one quarter",
+    "el": "το ένα τέταρτο"
+   },
+   {
+    "en": "half",
+    "el": "η μισή"
+   },
+   {
+    "en": "four times",
+    "el": "τετραπλάσια"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ex_area_linear",
+   "area_direct"
+  ],
+  "x": {
+   "en": "R = ρL / A; twice the diameter → four times the area → R ÷ 4 (Lesson 9).",
+   "el": "R = ρL / A· διπλάσια διάμετρος → τετραπλάσια διατομή → R ÷ 4 (Μάθημα 9)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-p-i2r",
+  "lesson": "L35",
+  "topic": "3.08",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A current of 2 A flows through a 50 Ω resistor. The power dissipated is:",
+   "el": "Ρεύμα 2 A διαρρέει αντίσταση 50 Ω. Η ισχύς που καταναλώνεται είναι:"
+  },
+  "o": [
+   {
+    "en": "100 W",
+    "el": "100 W"
+   },
+   {
+    "en": "200 W",
+    "el": "200 W"
+   },
+   {
+    "en": "25 W",
+    "el": "25 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "power_linear",
+   null,
+   "multiplied"
+  ],
+  "x": {
+   "en": "P = I² × R = 2² × 50 = 200 W (Lesson 11).",
+   "el": "P = I² × R = 2² × 50 = 200 W (Μάθημα 11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-rc-full",
+  "lesson": "L35",
+  "topic": "3.09",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 100 μF capacitor charges through 47 kΩ. It is practically fully charged after about:",
+   "el": "Πυκνωτής 100 μF φορτίζεται μέσω 47 kΩ. Πρακτικά έχει φορτιστεί πλήρως μετά από περίπου:"
+  },
+  "o": [
+   {
+    "en": "4.7 s",
+    "el": "4,7 s"
+   },
+   {
+    "en": "0.9 s",
+    "el": "0,9 s"
+   },
+   {
+    "en": "23.5 s",
+    "el": "23,5 s"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "tau_five",
+   "tau_divided",
+   null
+  ],
+  "x": {
+   "en": "τ = RC = 47 000 × 0.000 1 = 4.7 s; full charge ≈ 5 τ = 23.5 s (Lesson 14).",
+   "el": "τ = RC = 47 000 × 0,000 1 = 4,7 s· πλήρης φόρτιση ≈ 5 τ = 23,5 s (Μάθημα 14)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-gauss",
+  "lesson": "L35",
+  "topic": "3.10",
+  "d": 1,
+  "units": "CGS",
+  "q": {
+   "en": "A flux density of 0.25 T expressed in gauss is:",
+   "el": "Μαγνητική επαγωγή 0,25 T εκφρασμένη σε gauss είναι:"
+  },
+  "o": [
+   {
+    "en": "2 500 G",
+    "el": "2 500 G"
+   },
+   {
+    "en": "250 G",
+    "el": "250 G"
+   },
+   {
+    "en": "25 G",
+    "el": "25 G"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "gauss_step",
+   "gauss_step"
+  ],
+  "x": {
+   "en": "1 T = 10 000 G: 0.25 × 10 000 = 2 500 G (Lesson 17).",
+   "el": "1 T = 10 000 G: 0,25 × 10 000 = 2 500 G (Μάθημα 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-xl",
+  "lesson": "L35",
+  "topic": "3.11",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The inductive reactance of a 10 mH coil at 400 Hz is about:",
+   "el": "Η επαγωγική αντίσταση πηνίου 10 mH στα 400 Hz είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "25 132.74 Ω",
+    "el": "25 132,74 Ω"
+   },
+   {
+    "en": "25.13 Ω",
+    "el": "25,13 Ω"
+   },
+   {
+    "en": "0.04 Ω",
+    "el": "0,04 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_xl_milli",
+   null,
+   "xl_as_xc"
+  ],
+  "x": {
+   "en": "X_L = 2πfL = 6.28 × 400 × 0.01 ≈ 25.13 Ω (Lesson 18).",
+   "el": "X_L = 2πfL = 6,28 × 400 × 0,01 ≈ 25,13 Ω (Μάθημα 18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-starter-type",
+  "lesson": "L35",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Engine starters and landing-gear motors are usually series DC motors because they have:",
+   "el": "Οι εκκινητές κινητήρων και οι κινητήρες συστήματος προσγείωσης είναι συνήθως κινητήρες DC σειράς επειδή έχουν:"
+  },
+  "o": [
+   {
+    "en": "a constant speed at any load",
+    "el": "σταθερές στροφές σε κάθε φορτίο"
+   },
+   {
+    "en": "no brushes",
+    "el": "καθόλου ψήκτρες"
+   },
+   {
+    "en": "a high starting torque",
+    "el": "μεγάλη ροπή εκκίνησης"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ex_series_starter",
+   "ex_series_starter",
+   null
+  ],
+  "x": {
+   "en": "The large starting current passes through both field and armature, giving a high starting torque, the series motor's principal advantage (Lesson 27, slides 69–70).",
+   "el": "Το μεγάλο ρεύμα εκκίνησης περνά και από το πεδίο και από το τύμπανο και δίνει μεγάλη ροπή εκκίνησης, το κύριο πλεονέκτημα του κινητήρα σειράς (Μάθημα 27, slides 69–70)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-peak",
+  "lesson": "L35",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "The aircraft AC bus is 115 V RMS. Its peak voltage is about:",
+   "el": "Ο ζυγός AC του αεροσκάφους είναι 115 V RMS. Η τάση κορυφής του είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "163 V",
+    "el": "163 V"
+   },
+   {
+    "en": "81 V",
+    "el": "81 V"
+   },
+   {
+    "en": "73 V",
+    "el": "73 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "peak_divided",
+   "ex_avg_rms"
+  ],
+  "x": {
+   "en": "Vp = 1.414 × Vrms = 1.414 × 115 ≈ 163 V (Lesson 20).",
+   "el": "Vp = 1,414 × Vrms = 1,414 × 115 ≈ 163 V (Μάθημα 20)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-z-series",
+  "lesson": "L35",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A series circuit has R = 30 Ω and X_L = 40 Ω on 115 V AC. The current is:",
+   "el": "Κύκλωμα σειράς έχει R = 30 Ω και X_L = 40 Ω σε 115 V AC. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "1.64 A",
+    "el": "1,64 A"
+   },
+   {
+    "en": "3.83 A",
+    "el": "3,83 A"
+   },
+   {
+    "en": "2.3 A",
+    "el": "2,3 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ex_z_added",
+   "phase_resistive",
+   null
+  ],
+  "x": {
+   "en": "Z = √(30² + 40²) = 50 Ω; I = E / Z = 115 / 50 = 2.3 A (Μαθήματα 21–22).",
+   "el": "Z = √(30² + 40²) = 50 Ω· I = E / Z = 115 / 50 = 2,3 A (Μαθήματα 21–22)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-pf",
+  "lesson": "L35",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A motor on 230 V draws 10 A and takes 1 840 W of true power. Its power factor is:",
+   "el": "Κινητήρας στα 230 V παίρνει 10 A και 1 840 W πραγματικής ισχύος. Ο συντελεστής ισχύος του είναι:"
+  },
+  "o": [
+   {
+    "en": "0.8",
+    "el": "0,8"
+   },
+   {
+    "en": "1.25",
+    "el": "1,25"
+   },
+   {
+    "en": "1",
+    "el": "1"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ex_pf_inverted",
+   "ex_kva_kw_mixup"
+  ],
+  "x": {
+   "en": "Apparent power = 230 × 10 = 2 300 VA; PF = true / apparent = 1 840 / 2 300 = 0.8 (80 %) (Lessons 21–22).",
+   "el": "Φαινόμενη ισχύς = 230 × 10 = 2 300 VA· PF = πραγματική / φαινόμενη = 1 840 / 2 300 = 0,8 (80 %) (Μαθήματα 21–22)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-tr",
+  "lesson": "L35",
+  "topic": "3.15",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A transformer with a turns ratio of 8 to 1 is fed with 200 V. The secondary voltage is:",
+   "el": "Μετασχηματιστής με λόγο σπειρών 8 προς 1 τροφοδοτείται με 200 V. Η τάση του δευτερεύοντος είναι:"
+  },
+  "o": [
+   {
+    "en": "1 600 V",
+    "el": "1 600 V"
+   },
+   {
+    "en": "25 V",
+    "el": "25 V"
+   },
+   {
+    "en": "192 V",
+    "el": "192 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_turns_inverted",
+   null,
+   "ex_turns_inverted"
+  ],
+  "x": {
+   "en": "E₂ = 200 × 1 / 8 = 25 V (Lesson 29, slide 24).",
+   "el": "E₂ = 200 × 1 / 8 = 25 V (Μάθημα 29, slide 24)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-smoothing",
+  "lesson": "L35",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a capacitor filter after a rectifier, the capacitor is connected:",
+   "el": "Σε φίλτρο πυκνωτή μετά από ανορθωτή, ο πυκνωτής συνδέεται:"
+  },
+  "o": [
+   {
+    "en": "in series with the load",
+    "el": "σε σειρά με το φορτίο"
+   },
+   {
+    "en": "in series with the rectifier input",
+    "el": "σε σειρά με την είσοδο του ανορθωτή"
+   },
+   {
+    "en": "in parallel with the load",
+    "el": "παράλληλα με το φορτίο"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ex_smoothing_place",
+   "ex_smoothing_place",
+   null
+  ],
+  "x": {
+   "en": "The capacitor offers a low impedance to the ripple and bypasses it to ground, while the DC reaches the load (Lesson 23).",
+   "el": "Ο πυκνωτής έχει μικρή σύνθετη αντίσταση στην κυμάτωση και την παρακάμπτει στη γη, ενώ το DC φτάνει στο φορτίο (Μάθημα 23)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-alt-f",
+  "lesson": "L35",
+  "topic": "3.17",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 4-pole alternator turns at 12 000 rpm. Its frequency is:",
+   "el": "Εναλλακτήρας 4 πόλων γυρίζει με 12 000 rpm. Η συχνότητά του είναι:"
+  },
+  "o": [
+   {
+    "en": "400 Hz",
+    "el": "400 Hz"
+   },
+   {
+    "en": "200 Hz",
+    "el": "200 Hz"
+   },
+   {
+    "en": "800 Hz",
+    "el": "800 Hz"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ex_poles_pairs",
+   "ex_poles_pairs"
+  ],
+  "x": {
+   "en": "f = P × N / 120 = 4 × 12 000 / 120 = 400 Hz (Lesson 31, slide 11).",
+   "el": "f = P × N / 120 = 4 × 12 000 / 120 = 400 Hz (Μάθημα 31, slide 11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-auto-iso",
+  "lesson": "L35",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Compared with a two-winding transformer, an autotransformer:",
+   "el": "Σε σύγκριση με μετασχηματιστή δύο τυλιγμάτων, ο αυτομετασχηματιστής:"
+  },
+  "o": [
+   {
+    "en": "isolates the primary from the secondary better",
+    "el": "απομονώνει καλύτερα το πρωτεύον από το δευτερεύον"
+   },
+   {
+    "en": "is lighter but gives no electrical isolation",
+    "el": "είναι ελαφρύτερος αλλά δεν δίνει ηλεκτρική απομόνωση"
+   },
+   {
+    "en": "can only step the voltage down",
+    "el": "μπορεί μόνο να υποβιβάσει την τάση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_auto_isolation",
+   null,
+   "ex_auto_isolation"
+  ],
+  "x": {
+   "en": "One winding does double duty: smaller, lighter, cheaper, lower losses, but no isolation. It can step up or down (Lesson 30, slides 29–30).",
+   "el": "Ένα τύλιγμα κάνει διπλή δουλειά: μικρότερος, ελαφρύτερος, φθηνότερος, λιγότερες απώλειες, αλλά χωρίς απομόνωση. Ανυψώνει ή υποβιβάζει (Μάθημα 30, slides 29–30)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L35-split-phase",
+  "lesson": "L35",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a split-phase or capacitor-start motor, the starting winding is disconnected:",
+   "el": "Σε κινητήρα διαιρεμένης φάσης ή εκκίνησης με πυκνωτή, το τύλιγμα εκκίνησης αποσυνδέεται:"
+  },
+  "o": [
+   {
+    "en": "never: it stays in circuit all the time",
+    "el": "ποτέ: μένει συνεχώς στο κύκλωμα"
+   },
+   {
+    "en": "by the pilot when the motor reaches synchronous speed",
+    "el": "από τον πιλότο όταν ο κινητήρας φτάσει τις σύγχρονες στροφές"
+   },
+   {
+    "en": "by a centrifugal switch at about 25 % of rated speed",
+    "el": "από φυγοκεντρικό διακόπτη στο 25 % περίπου των ονομαστικών στροφών"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ex_shaded_pole",
+   "ex_slip_zero",
+   null
+  ],
+  "x": {
+   "en": "A centrifugal switch drops the starting winding out at about 25 % of rated speed (Lesson 32, slides 25, 27).",
+   "el": "Ένας φυγοκεντρικός διακόπτης βγάζει εκτός το τύλιγμα εκκίνησης στο 25 % περίπου των ονομαστικών στροφών (Μάθημα 32, slides 25, 27)."
+  },
+  "status": "new"
+ }
+]

@@ -1,0 +1,614 @@
+[
+ {
+  "id": "L33-tr-stepdown",
+  "lesson": "L33",
+  "topic": "3.15",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A step-down transformer has a turns ratio of 5 to 1. With 115 V on the primary, the secondary gives:",
+   "el": "Μετασχηματιστής υποβιβασμού έχει λόγο σπειρών 5 προς 1. Με 115 V στο πρωτεύον, το δευτερεύον δίνει:"
+  },
+  "o": [
+   {
+    "en": "23 V",
+    "el": "23 V"
+   },
+   {
+    "en": "575 V",
+    "el": "575 V"
+   },
+   {
+    "en": "110 V",
+    "el": "110 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ex_turns_inverted",
+   "ex_turns_inverted"
+  ],
+  "x": {
+   "en": "E₂ = E₁ × N₂ / N₁ = 115 × 1 / 5 = 23 V (slides 6, 24).",
+   "el": "E₂ = E₁ × N₂ / N₁ = 115 × 1 / 5 = 23 V (slides 6, 24)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-tr-current",
+  "lesson": "L33",
+  "topic": "3.15",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 1 to 4 step-up transformer takes 6 A from a 28 V supply. Ignoring losses, the secondary current is:",
+   "el": "Μετασχηματιστής ανύψωσης 1 προς 4 παίρνει 6 A από πηγή 28 V. Χωρίς απώλειες, το ρεύμα του δευτερεύοντος είναι:"
+  },
+  "o": [
+   {
+    "en": "24 A",
+    "el": "24 A"
+   },
+   {
+    "en": "1.5 A",
+    "el": "1,5 A"
+   },
+   {
+    "en": "6 A",
+    "el": "6 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_current_same_ratio",
+   null,
+   "ex_current_unchanged"
+  ],
+  "x": {
+   "en": "Secondary voltage = 28 × 4 = 112 V; power in = power out = 28 × 6 = 168 W, so I₂ = 168 / 112 = 1.5 A (slide 24).",
+   "el": "Τάση δευτερεύοντος = 28 × 4 = 112 V· ισχύς εισόδου = ισχύς εξόδου = 28 × 6 = 168 W, άρα I₂ = 168 / 112 = 1,5 A (slide 24)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-tr-turns",
+  "lesson": "L33",
+  "topic": "3.15",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A transformer primary of 1 200 turns is fed with 115 V. How many secondary turns give 23 V?",
+   "el": "Το πρωτεύον μετασχηματιστή έχει 1 200 σπείρες και τροφοδοτείται με 115 V. Πόσες σπείρες στο δευτερεύον δίνουν 23 V;"
+  },
+  "o": [
+   {
+    "en": "6 000 turns",
+    "el": "6 000 σπείρες"
+   },
+   {
+    "en": "1 200 turns",
+    "el": "1 200 σπείρες"
+   },
+   {
+    "en": "240 turns",
+    "el": "240 σπείρες"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ex_turns_inverted",
+   "ex_turns_inverted",
+   null
+  ],
+  "x": {
+   "en": "N₂ = N₁ × E₂ / E₁ = 1 200 × 23 / 115 = 240 turns (ratio 5 : 1).",
+   "el": "N₂ = N₁ × E₂ / E₁ = 1 200 × 23 / 115 = 240 σπείρες (λόγος 5 : 1)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-coupling",
+  "lesson": "L33",
+  "topic": "3.15",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "The primary of a transformer sets up 10 000 lines of force; 9 500 of them cut the secondary. The coefficient of coupling is:",
+   "el": "Το πρωτεύον μετασχηματιστή δημιουργεί 10 000 δυναμικές γραμμές· οι 9 500 κόβουν το δευτερεύον. Ο συντελεστής σύζευξης είναι:"
+  },
+  "o": [
+   {
+    "en": "0.95",
+    "el": "0,95"
+   },
+   {
+    "en": "1.05",
+    "el": "1,05"
+   },
+   {
+    "en": "0.05",
+    "el": "0,05"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ex_coupling_inverse",
+   "ex_coupling_inverse"
+  ],
+  "x": {
+   "en": "k = 9 500 / 10 000 = 0.95: 500 lines are leakage flux (slide 11).",
+   "el": "k = 9 500 / 10 000 = 0,95: οι 500 γραμμές είναι ροή σκέδασης (slide 11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-auto-tap",
+  "lesson": "L33",
+  "topic": "3.15",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "An autotransformer has 230 V across its whole winding. The load is connected between the middle tap and the bottom end. The load voltage is:",
+   "el": "Αυτομετασχηματιστής έχει 230 V σε όλο το τύλιγμα. Το φορτίο συνδέεται ανάμεσα στη μεσαία λήψη και στο κάτω άκρο. Η τάση στο φορτίο είναι:"
+  },
+  "o": [
+   {
+    "en": "460 V",
+    "el": "460 V"
+   },
+   {
+    "en": "115 V",
+    "el": "115 V"
+   },
+   {
+    "en": "230 V",
+    "el": "230 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_tap_ratio",
+   null,
+   "ex_tap_ratio"
+  ],
+  "x": {
+   "en": "Half the turns → half the voltage: 230 × 0.5 = 115 V (slide 30).",
+   "el": "Οι μισές σπείρες → η μισή τάση: 230 × 0,5 = 115 V (slide 30)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-cu-loss",
+  "lesson": "L33",
+  "topic": "3.15",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A transformer has 60 W of copper loss at half load. At full load (twice the current) its copper loss is about:",
+   "el": "Ένας μετασχηματιστής έχει 60 W απώλειες χαλκού στο μισό φορτίο. Στο πλήρες φορτίο (διπλάσιο ρεύμα) οι απώλειες χαλκού είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "120 W",
+    "el": "120 W"
+   },
+   {
+    "en": "60 W",
+    "el": "60 W"
+   },
+   {
+    "en": "240 W",
+    "el": "240 W"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ex_loss_linear",
+   "ex_loss_linear",
+   null
+  ],
+  "x": {
+   "en": "Copper loss = I²R: twice the current → 2² = 4 times the loss: 4 × 60 = 240 W (slide 15). Core losses hardly change with load (slide 16).",
+   "el": "Απώλειες χαλκού = I²R: διπλάσιο ρεύμα → 2² = 4 φορές οι απώλειες: 4 × 60 = 240 W (slide 15). Οι απώλειες πυρήνα σχεδόν δεν αλλάζουν με το φορτίο (slide 16)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-alt-f",
+  "lesson": "L33",
+  "topic": "3.17",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 6-pole AC generator turns at 8 000 rpm. Its frequency is:",
+   "el": "Γεννήτρια AC 6 πόλων γυρίζει με 8 000 rpm. Η συχνότητά της είναι:"
+  },
+  "o": [
+   {
+    "en": "400 Hz",
+    "el": "400 Hz"
+   },
+   {
+    "en": "200 Hz",
+    "el": "200 Hz"
+   },
+   {
+    "en": "6.67 Hz",
+    "el": "6,67 Hz"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ex_poles_pairs",
+   "ex_rpm_not_rps"
+  ],
+  "x": {
+   "en": "f = P × N / 120 = 6 × 8 000 / 120 = 400 Hz, the generator of slide 26. (Slide 11 says \"cycles per minute\": the result is in cycles per second, Hz.)",
+   "el": "f = P × N / 120 = 6 × 8 000 / 120 = 400 Hz, η γεννήτρια του slide 26. (Το slide 11 γράφει «κύκλοι ανά λεπτό»: το αποτέλεσμα είναι σε κύκλους ανά δευτερόλεπτο, Hz.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-alt-rpm",
+  "lesson": "L33",
+  "topic": "3.17",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "An 8-pole alternator must give 400 Hz. Its speed must be:",
+   "el": "Εναλλακτήρας 8 πόλων πρέπει να δίνει 400 Hz. Οι στροφές του πρέπει να είναι:"
+  },
+  "o": [
+   {
+    "en": "12 000 rpm",
+    "el": "12 000 rpm"
+   },
+   {
+    "en": "6 000 rpm",
+    "el": "6 000 rpm"
+   },
+   {
+    "en": "3 000 rpm",
+    "el": "3 000 rpm"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_poles_pairs",
+   null,
+   "ex_poles_pairs"
+  ],
+  "x": {
+   "en": "N = 120 × f / P = 120 × 400 / 8 = 6 000 rpm (slides 10–11).",
+   "el": "N = 120 × f / P = 120 × 400 / 8 = 6 000 rpm (slides 10–11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-star-line",
+  "lesson": "L33",
+  "topic": "3.17",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A star (wye) connected alternator has 115 V per phase. Its line voltage is about:",
+   "el": "Εναλλακτήρας σε σύνδεση αστέρα (wye) έχει 115 V ανά φάση. Η πολική τάση του είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "115 V",
+    "el": "115 V"
+   },
+   {
+    "en": "66 V",
+    "el": "66 V"
+   },
+   {
+    "en": "199 V",
+    "el": "199 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ex_star_delta_mixup",
+   "ex_root3_divided",
+   null
+  ],
+  "x": {
+   "en": "Star: line voltage = 1.73 × phase voltage = 1.73 × 115 ≈ 199 V, the 115/200 V of aircraft systems (Lesson 31, slides 22, 26).",
+   "el": "Αστέρας: πολική τάση = 1,73 × φασική = 1,73 × 115 ≈ 199 V, τα 115/200 V των αεροσκαφών (Μάθημα 31, slides 22, 26)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-delta-line-i",
+  "lesson": "L33",
+  "topic": "3.17",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In a balanced delta connection each phase carries 20 A. The line current is about:",
+   "el": "Σε ισορροπημένη σύνδεση τριγώνου κάθε φάση διαρρέεται από 20 A. Το πολικό ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "34.6 A",
+    "el": "34,6 A"
+   },
+   {
+    "en": "20 A",
+    "el": "20 A"
+   },
+   {
+    "en": "60 A",
+    "el": "60 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ex_star_delta_mixup",
+   "ex_star_delta_mixup"
+  ],
+  "x": {
+   "en": "Delta: line current = 1.73 × phase current = 1.73 × 20 ≈ 34.6 A; line voltage = phase voltage (slide 23).",
+   "el": "Τρίγωνο: πολικό ρεύμα = 1,73 × φασικό = 1,73 × 20 ≈ 34,6 A· πολική τάση = φασική (slide 23)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-kw",
+  "lesson": "L33",
+  "topic": "3.17",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "An aircraft AC generator is rated 40 kVA at a power factor of 75 %. The true power it delivers at full rating is:",
+   "el": "Γεννήτρια AC αεροσκάφους έχει ονομαστικά 40 kVA με συντελεστή ισχύος 75 %. Η πραγματική ισχύς που δίνει στο πλήρες φορτίο είναι:"
+  },
+  "o": [
+   {
+    "en": "53.3 kW",
+    "el": "53,3 kW"
+   },
+   {
+    "en": "30 kW",
+    "el": "30 kW"
+   },
+   {
+    "en": "40 kW",
+    "el": "40 kW"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_pf_inverted",
+   null,
+   "ex_kva_kw_mixup"
+  ],
+  "x": {
+   "en": "kW = kVA × PF = 40 × 0.75 = 30 kW (Lesson 30, slide 28; Lesson 31, slide 9). kVA is the apparent power.",
+   "el": "kW = kVA × PF = 40 × 0,75 = 30 kW (Μάθημα 30, slide 28· Μάθημα 31, slide 9). Τα kVA είναι η φαινόμενη ισχύς."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-sync",
+  "lesson": "L33",
+  "topic": "3.18",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 4-pole induction motor runs on 400 Hz. Its synchronous speed is:",
+   "el": "Επαγωγικός κινητήρας 4 πόλων λειτουργεί στα 400 Hz. Οι σύγχρονες στροφές του είναι:"
+  },
+  "o": [
+   {
+    "en": "24 000 rpm",
+    "el": "24 000 rpm"
+   },
+   {
+    "en": "6 000 rpm",
+    "el": "6 000 rpm"
+   },
+   {
+    "en": "12 000 rpm",
+    "el": "12 000 rpm"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ex_poles_pairs",
+   "ex_sync_poles",
+   null
+  ],
+  "x": {
+   "en": "N = 120 × f / P = 120 × 400 / 4 = 12 000 rpm (slides 6–7); the rotor turns slightly slower.",
+   "el": "N = 120 × f / P = 120 × 400 / 4 = 12 000 rpm (slides 6–7)· ο δρομέας γυρίζει λίγο πιο αργά."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-slip",
+  "lesson": "L33",
+  "topic": "3.18",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The synchronous speed of a motor is 12 000 rpm and its rotor turns at 11 400 rpm. The slip is:",
+   "el": "Οι σύγχρονες στροφές ενός κινητήρα είναι 12 000 rpm και ο δρομέας του γυρίζει με 11 400 rpm. Η ολίσθηση είναι:"
+  },
+  "o": [
+   {
+    "en": "5 %",
+    "el": "5 %"
+   },
+   {
+    "en": "5.3 %",
+    "el": "5,3 %"
+   },
+   {
+    "en": "0 %",
+    "el": "0 %"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ex_slip_rotor",
+   "ex_slip_zero"
+  ],
+  "x": {
+   "en": "Slip = (12 000 − 11 400) / 12 000 = 600 / 12 000 = 5 % of the synchronous speed (slide 9).",
+   "el": "Ολίσθηση = (12 000 − 11 400) / 12 000 = 600 / 12 000 = 5 % των σύγχρονων στροφών (slide 9)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-poles",
+  "lesson": "L33",
+  "topic": "3.18",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A 400 Hz induction motor's nameplate gives a rated speed of 7 800 rpm. How many poles per phase does it have?",
+   "el": "Η πινακίδα επαγωγικού κινητήρα 400 Hz δίνει ονομαστικές στροφές 7 800 rpm. Πόσους πόλους ανά φάση έχει;"
+  },
+  "o": [
+   {
+    "en": "3",
+    "el": "3"
+   },
+   {
+    "en": "6",
+    "el": "6"
+   },
+   {
+    "en": "12",
+    "el": "12"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_poles_pairs",
+   null,
+   "ex_poles_pairs"
+  ],
+  "x": {
+   "en": "P = 120 × f / N = 120 × 400 / 7 800 = 6.15 → 6 poles; it is not exact because the rated speed is a little below the synchronous 8 000 rpm (slides 6–7).",
+   "el": "P = 120 × f / N = 120 × 400 / 7 800 = 6,15 → 6 πόλοι· δεν βγαίνει ακριβώς γιατί οι ονομαστικές στροφές είναι λίγο κάτω από τις σύγχρονες 8 000 rpm (slides 6–7)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-dc-start",
+  "lesson": "L33",
+  "topic": "3.12",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 28 V DC motor has an armature resistance of 0.05 Ω. At the instant of starting the armature current is:",
+   "el": "Κινητήρας DC 28 V έχει αντίσταση τυμπάνου 0,05 Ω. Τη στιγμή της εκκίνησης το ρεύμα του τυμπάνου είναι:"
+  },
+  "o": [
+   {
+    "en": "1.4 A",
+    "el": "1,4 A"
+   },
+   {
+    "en": "0 A",
+    "el": "0 A"
+   },
+   {
+    "en": "560 A",
+    "el": "560 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "multiplied",
+   "ex_cemf_ignored",
+   null
+  ],
+  "x": {
+   "en": "At rest there is no counter EMF: I = E / R = 28 / 0.05 = 560 A (slide 76).",
+   "el": "Σε στάση δεν υπάρχει αντι-ΗΕΔ: I = E / R = 28 / 0,05 = 560 A (slide 76)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-gen-drive",
+  "lesson": "L33",
+  "topic": "3.12",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A DC generator is driven at 1.5 times the engine crankshaft speed. At an engine cruise speed of 2 400 rpm the generator turns at:",
+   "el": "Γεννήτρια DC κινείται με 1,5 φορές τις στροφές του στροφαλοφόρου. Με στροφές πλεύσης 2 400 rpm η γεννήτρια γυρίζει με:"
+  },
+  "o": [
+   {
+    "en": "1 600 rpm",
+    "el": "1 600 rpm"
+   },
+   {
+    "en": "3 600 rpm",
+    "el": "3 600 rpm"
+   },
+   {
+    "en": "2 400 rpm",
+    "el": "2 400 rpm"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ex_drive_ratio",
+   null,
+   "ex_drive_ratio"
+  ],
+  "x": {
+   "en": "2 400 × 1.5 = 3 600 rpm, well above the \"coming-in\" speed of about 1 500 rpm (slide 45).",
+   "el": "2 400 × 1,5 = 3 600 rpm, πολύ πάνω από τις στροφές «coming-in» των περίπου 1 500 rpm (slide 45)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L33-starter-power",
+  "lesson": "L33",
+  "topic": "3.12",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A starter-generator needs 24 V and 1 500 A peak to start the engine. The peak power drawn is:",
+   "el": "Ένας starter-generator χρειάζεται 24 V και 1 500 A αιχμή για να εκκινήσει τον κινητήρα. Η ισχύς αιχμής που απορροφά είναι:"
+  },
+  "o": [
+   {
+    "en": "36 000 kW",
+    "el": "36 000 kW"
+   },
+   {
+    "en": "3.6 kW",
+    "el": "3,6 kW"
+   },
+   {
+    "en": "36 kW",
+    "el": "36 kW"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "ex_kilo",
+   "ex_kilo",
+   null
+  ],
+  "x": {
+   "en": "P = E × I = 24 × 1 500 = 36 000 W = 36 kW (slide 92; P = E × I from Lesson 11).",
+   "el": "P = E × I = 24 × 1 500 = 36 000 W = 36 kW (slide 92· P = E × I από το Μάθημα 11)."
+  },
+  "status": "new"
+ }
+]
