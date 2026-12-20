@@ -252,42 +252,6 @@
   "status": "new"
  },
  {
-  "id": "L02-lines",
-  "lesson": "L02",
-  "topic": "3.02",
-  "d": 2,
-  "units": "—",
-  "q": {
-   "en": "Electric field lines:",
-   "el": "Οι δυναμικές γραμμές του ηλεκτρικού πεδίου:"
-  },
-  "o": [
-   {
-    "en": "cross where the field is strongest",
-    "el": "τέμνονται εκεί όπου το πεδίο είναι ισχυρότερο"
-   },
-   {
-    "en": "never cross",
-    "el": "δεν τέμνονται ποτέ"
-   },
-   {
-    "en": "form closed loops around a single charge",
-    "el": "σχηματίζουν κλειστούς βρόχους γύρω από ένα φορτίο"
-   }
-  ],
-  "a": 1,
-  "tags": [
-   "lines_cross",
-   null,
-   "closed_loops"
-  ],
-  "x": {
-   "en": "The field has one direction at each point, so two lines can never cross. They start on + and end on −.",
-   "el": "Το πεδίο έχει μία φορά σε κάθε σημείο, άρα δύο γραμμές δεν τέμνονται ποτέ. Ξεκινούν από + και καταλήγουν σε −."
-  },
-  "status": "new"
- },
- {
   "id": "L02-hollow",
   "lesson": "L02",
   "topic": "3.02",
