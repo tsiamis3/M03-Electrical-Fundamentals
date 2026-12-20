@@ -845,7 +845,8 @@ window.M3_LESSONS = {
     "3.13",
     "3.15"
    ],
-   "deep": "deep/maxwell.md"
+   "deep": "deep/maxwell.md",
+   "kind": "deep"
   },
   {
    "id": "em-vectors",
@@ -859,7 +860,8 @@ window.M3_LESSONS = {
     "3.10",
     "3.11"
    ],
-   "deep": "deep/em-vectors.md"
+   "deep": "deep/em-vectors.md",
+   "kind": "deep"
   },
   {
    "id": "em-vector-maxwell",
@@ -874,7 +876,8 @@ window.M3_LESSONS = {
     "3.11",
     "3.13"
    ],
-   "deep": "deep/em-vector-maxwell.md"
+   "deep": "deep/em-vector-maxwell.md",
+   "kind": "deep"
   },
   {
    "id": "em-poynting",
@@ -887,7 +890,8 @@ window.M3_LESSONS = {
     "3.08",
     "3.13"
    ],
-   "deep": "deep/em-poynting.md"
+   "deep": "deep/em-poynting.md",
+   "kind": "deep"
   },
   {
    "id": "em-skin",
@@ -900,7 +904,8 @@ window.M3_LESSONS = {
     "3.13",
     "3.15"
    ],
-   "deep": "deep/em-skin.md"
+   "deep": "deep/em-skin.md",
+   "kind": "deep"
   },
   {
    "id": "em-hysteresis",
@@ -912,7 +917,8 @@ window.M3_LESSONS = {
     "3.10",
     "3.15"
    ],
-   "deep": "deep/em-hysteresis.md"
+   "deep": "deep/em-hysteresis.md",
+   "kind": "deep"
   },
   {
    "id": "em-paschen",
@@ -924,7 +930,8 @@ window.M3_LESSONS = {
     "3.02",
     "3.03"
    ],
-   "deep": "deep/em-paschen.md"
+   "deep": "deep/em-paschen.md",
+   "kind": "deep"
   },
   {
    "id": "em-lightning",
@@ -936,7 +943,8 @@ window.M3_LESSONS = {
     "3.02",
     "3.11"
    ],
-   "deep": "deep/em-lightning.md"
+   "deep": "deep/em-lightning.md",
+   "kind": "deep"
   },
   {
    "id": "em-antennas",
@@ -947,7 +955,8 @@ window.M3_LESSONS = {
    "topics": [
     "3.13"
    ],
-   "deep": "deep/em-antennas.md"
+   "deep": "deep/em-antennas.md",
+   "kind": "deep"
   },
   {
    "id": "em-tdr",
@@ -959,7 +968,8 @@ window.M3_LESSONS = {
     "3.06",
     "3.14"
    ],
-   "deep": "deep/em-tdr.md"
+   "deep": "deep/em-tdr.md",
+   "kind": "deep"
   },
   {
    "id": "em-emc",
@@ -971,7 +981,8 @@ window.M3_LESSONS = {
     "3.11",
     "3.13"
    ],
-   "deep": "deep/em-emc.md"
+   "deep": "deep/em-emc.md",
+   "kind": "deep"
   },
   {
    "id": "em-relativity",
@@ -983,7 +994,8 @@ window.M3_LESSONS = {
     "3.02",
     "3.10"
    ],
-   "deep": "deep/em-relativity.md"
+   "deep": "deep/em-relativity.md",
+   "kind": "deep"
   },
   {
    "id": "em-laplace",
@@ -995,7 +1007,32 @@ window.M3_LESSONS = {
     "3.02",
     "3.09"
    ],
-   "deep": "deep/em-laplace.md"
+   "deep": "deep/em-laplace.md",
+   "kind": "deep"
+  },
+  {
+   "id": "easa-preferred-values",
+   "title": {
+    "en": "EASA 3.07: preferred values",
+    "el": "EASA 3.07: τιμές προτίμησης"
+   },
+   "topics": [
+    "3.07"
+   ],
+   "deep": "deep/easa-preferred-values.md",
+   "kind": "easa"
+  },
+  {
+   "id": "easa-energy",
+   "title": {
+    "en": "EASA 3.08: kinetic and potential energy",
+    "el": "EASA 3.08: κινητική και δυναμική ενέργεια"
+   },
+   "topics": [
+    "3.08"
+   ],
+   "deep": "deep/easa-energy.md",
+   "kind": "easa"
   }
  ]
 };

@@ -18,8 +18,8 @@
   <article class="notebook" id="deep"><p>Loading…</p></article>
   <nav class="row" id="back"></nav>
 </main>
-<script src="data/lessons.js?v=170e36c1"></script>
-<script src="data/glossary.js?v=8bdbb987"></script>
+<script src="data/lessons.js?v=b61ce642"></script>
+<script src="data/glossary.js?v=f9b5faa2"></script>
 <script src="assets/sims.js?v=19c3f20d"></script>
 <script src="assets/core.js?v=30bae071"></script>
 <script>
@@ -46,7 +46,7 @@ class DeepPage {
     // Extras (deep/<id>.md not tied to one lesson) are listed in M3_LESSONS.extras.
     const x = !l && ((window.M3_LESSONS || {}).extras || []).find(e => e.id === this.id);
     if (x) {
-      Site.header(`Going deeper · ${esc(x.title.en)}`);
+      Site.header(x.kind === 'easa' ? `In the EASA syllabus, not in the course notes · ${esc(x.title.en)}` : `Going deeper · ${esc(x.title.en)}`);
       document.title = `${x.title.en} · M03`;
       $('back').innerHTML = '<a class="btn alt" href="lessons.html#extras">Back to the lessons</a>';
     } else {

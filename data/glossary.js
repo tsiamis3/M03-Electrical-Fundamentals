@@ -311,10 +311,10 @@ window.M3_GLOSSARY = {
    "el": "Δίοδος εκπομπής φωτός",
    "info": "A diode that gives off light when current flows through it the forward way (module 4).",
    "seen": {
-    "lessons": [
+    "lessons": [],
+    "deep": [
      "L10"
-    ],
-    "deep": []
+    ]
    }
   },
   {
@@ -340,7 +340,6 @@ window.M3_GLOSSARY = {
    "info": "The alkaline electrolyte of alkaline and nickel-cadmium cells (lessons 5–6).",
    "seen": {
     "lessons": [
-     "L05",
      "L06",
      "L12"
     ],
@@ -458,7 +457,6 @@ window.M3_GLOSSARY = {
    "info": "A small gas turbine that supplies electrical power and bleed air on the ground and for engine start. Often started by the battery.",
    "seen": {
     "lessons": [
-     "L04",
      "L05"
     ],
     "deep": [
@@ -518,10 +516,7 @@ window.M3_GLOSSARY = {
    "el": "Πομπός εντοπισμού έκτακτης ανάγκης",
    "info": "Transmits on 406 MHz (and 121.5 MHz) after a crash so rescuers can find the aircraft. Runs on a lithium battery.",
    "seen": {
-    "lessons": [
-     "L04",
-     "L05"
-    ],
+    "lessons": [],
     "deep": []
    }
   },
@@ -628,8 +623,7 @@ window.M3_GLOSSARY = {
      "L11",
      "L12",
      "L14",
-     "L15",
-     "L18"
+     "L15"
     ],
     "deep": [
      "L05",
@@ -845,11 +839,13 @@ window.M3_GLOSSARY = {
    "info": "The EU aviation authority. Part-66 (this course) sets the licence of maintenance engineers.",
    "seen": {
     "lessons": [
-     "L10",
      "L11",
      "L13"
     ],
-    "deep": []
+    "deep": [
+     "easa-energy",
+     "easa-preferred-values"
+    ]
    }
   },
   {
@@ -990,9 +986,7 @@ window.M3_GLOSSARY = {
    "el": "Οργανισμός προτύπων ASTM",
    "info": "Publishes material and test standards; ASTM B258 defines the AWG diameters.",
    "seen": {
-    "lessons": [
-     "L09"
-    ],
+    "lessons": [],
     "deep": [
      "L09"
     ]

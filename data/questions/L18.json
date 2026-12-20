@@ -582,8 +582,8 @@
   "d": 2,
   "units": "SI",
   "q": {
-   "en": "Two coils with L_P = 0.4 H and L_S = 0.1 H are perfectly coupled. The primary current changes at 50 A/s. The voltage induced in the secondary is:",
-   "el": "Δύο πηνία με L_P = 0,4 H και L_S = 0,1 H έχουν τέλεια σύζευξη. Το ρεύμα του πρωτεύοντος μεταβάλλεται με 50 A/s. Η τάση που επάγεται στο δευτερεύον είναι:"
+   "en": "Two coupled coils have a mutual inductance of 0.2 H. The primary current changes at 50 A/s. The voltage induced in the secondary is:",
+   "el": "Δύο συζευγμένα πηνία έχουν αμοιβαία επαγωγή 0,2 H. Το ρεύμα του πρωτεύοντος μεταβάλλεται με 50 A/s. Η τάση που επάγεται στο δευτερεύον είναι:"
   },
   "o": [
    {
@@ -606,8 +606,8 @@
    "mutual_sum"
   ],
   "x": {
-   "en": "M = √(0.4 × 0.1) = 0.2 H; E_S = M × dI/dt = 0.2 × 50 = 10 V (slide 18).",
-   "el": "M = √(0,4 × 0,1) = 0,2 H· E_S = M × dI/dt = 0,2 × 50 = 10 V (slide 18)."
+   "en": "E_S = M × (rate of change of primary current) = 0.2 × 50 = 10 V.",
+   "el": "E_S = M × (ρυθμός μεταβολής του ρεύματος του πρωτεύοντος) = 0,2 × 50 = 10 V."
   },
   "status": "new"
  },

@@ -30,14 +30,18 @@ def main():
         el = sections(ROOT / les["deep"])
         en = sections(ROOT / les["deep"].replace("deep/", "deep/en/"))
         for n in sorted(el):
-            villages.append({"id": f"{les['id']}-{n}", "city": les["topics"][0], "lesson": les["id"],
+            villages.append({"id": f"{les['id']}-{n}", "city": les["topics"][0], "lesson": les["id"], "kind": "deep",
                              "href": f"deep.html?id={les['id']}#s{n}",
                              "t": {"en": en.get(n, el[n]), "el": el[n]}})
     # An extra touches several topics: put its village by the least crowded one, list it in the others.
     for x in L.get("extras", []):
-        count = {t: sum(v["city"] == t for v in villages) for t in x["topics"]}
+        if x.get("kind") == "easa":      # EASA items not in the notes: always next to their own topic
+            villages.append({"id": x["id"], "city": x["topics"][0], "also": x["topics"][1:], "extra": True, "kind": "easa",
+                             "href": f"deep.html?id={x['id']}", "t": x["title"]})
+            continue
+        count = {t: sum(v["city"] == t and v.get("kind") == "deep" for v in villages) for t in x["topics"]}
         home = min(x["topics"], key=lambda t: (count[t], t))
-        villages.append({"id": x["id"], "city": home, "also": [t for t in x["topics"] if t != home], "extra": True,
+        villages.append({"id": x["id"], "city": home, "also": [t for t in x["topics"] if t != home], "extra": True, "kind": "deep",
                          "href": f"deep.html?id={x['id']}", "t": x["title"]})
     m["villages"] = villages
     out = ROOT / "data/map.js"

@@ -252,42 +252,6 @@
   "status": "new"
  },
  {
-  "id": "L06-h2",
-  "lesson": "L06",
-  "topic": "3.05",
-  "d": 2,
-  "units": "—",
-  "q": {
-   "en": "Battery-room ventilation must keep hydrogen below 1 % because it can explode above about:",
-   "el": "Ο εξαερισμός του χώρου μπαταριών κρατά το υδρογόνο κάτω από 1 % επειδή μπορεί να εκραγεί πάνω από περίπου:"
-  },
-  "o": [
-   {
-    "en": "4 % by volume",
-    "el": "4 % κατ' όγκο"
-   },
-   {
-    "en": "40 % by volume",
-    "el": "40 % κατ' όγκο"
-   },
-   {
-    "en": "0.1 % by volume",
-    "el": "0,1 % κατ' όγκο"
-   }
-  ],
-  "a": 0,
-  "tags": [
-   null,
-   "h2_limit",
-   "h2_limit"
-  ],
-  "x": {
-   "en": "Explosive above about 4 %; 1 % keeps a safety margin.",
-   "el": "Εκρηκτικό πάνω από περίπου 4 %· το 1 % δίνει περιθώριο ασφαλείας."
-  },
-  "status": "new"
- },
- {
   "id": "L06-memory",
   "lesson": "L06",
   "topic": "3.05",

@@ -540,42 +540,6 @@
   "status": "new"
  },
  {
-  "id": "L10-white-giga",
-  "lesson": "L10",
-  "topic": "3.07",
-  "d": 2,
-  "units": "—",
-  "q": {
-   "en": "A white third band multiplies the first two digits by 10⁹. That prefix is:",
-   "el": "Λευκή τρίτη ζώνη πολλαπλασιάζει τα δύο πρώτα ψηφία επί 10⁹. Το πρόθεμα αυτό είναι:"
-  },
-  "o": [
-   {
-    "en": "tera (T)",
-    "el": "tera (T)"
-   },
-   {
-    "en": "giga (G)",
-    "el": "giga (G)"
-   },
-   {
-    "en": "mega (M)",
-    "el": "mega (M)"
-   }
-  ],
-  "a": 1,
-  "tags": [
-   "deck_tera",
-   null,
-   "prefix_step"
-  ],
-  "x": {
-   "en": "10⁹ is giga; tera is 10¹² and mega 10⁶ (Lesson 3). The colour chart on slide 42 wrongly says TERA.",
-   "el": "Το 10⁹ είναι giga· tera είναι το 10¹² και mega το 10⁶ (μάθημα 3). Ο πίνακας χρωμάτων στο slide 42 γράφει λάθος TERA."
-  },
-  "status": "new"
- },
- {
   "id": "L10-wire-wound",
   "lesson": "L10",
   "topic": "3.07",
