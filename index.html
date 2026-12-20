@@ -8,12 +8,14 @@
 <style>
 /* The exploration map. Islands = units, cities = syllabus topics, villages = going-deeper pages. */
 /* The map is the whole page: no site header, one link to the classic site. */
-html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
-body { background: #12305a; }
-main.map-page { max-width: none; margin: 0; padding: 0; height: 100svh; }
+/* Pull-to-refresh (Chrome Android) needs: a root that is not overflow:hidden, no overscroll-behavior on html/body,
+   and a place to pull that is not touch-action:none. The map itself takes every gesture, so the bar on top is that place. */
+html, body { margin: 0; }
+body { background: #12305a; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+main.map-page { max-width: none; margin: 0; padding: 0; height: 100vh; height: 100svh; }
+.city, .vil, .map-bar button, .zoomctl button { -webkit-tap-highlight-color: transparent; }
 .map-bar { position: absolute; left: 0; right: 0; top: 0; z-index: 4; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
-  padding: 10px 12px; background: linear-gradient(#0b1f3ae6, #0b1f3a00); pointer-events: none; }
-.map-bar > * { pointer-events: auto; }
+  padding: 10px 12px; background: #0b1f3ad9; border-bottom: 1px solid #ffffff22; touch-action: pan-y; }
 .map-bar .btn { min-height: 44px; padding: 8px 14px; }
 .map-bar .btn.alt { background: #0b1f3acc; }
 .map-bar h1 { margin: 0 6px 0 0; font: 900 22px var(--display); color: #fff; text-shadow: 0 2px 6px #000a; }
@@ -40,7 +42,7 @@ main.map-page { max-width: none; margin: 0; padding: 0; height: 100svh; }
 .legend i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 2px solid #10223a; }
 .legend i.v { width: 10px; height: 10px; background: var(--arc); }
 .legend i.x { width: 10px; height: 10px; background: var(--hazard); border-radius: 2px; transform: rotate(45deg); }
-.map-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden; height: 100svh; }
+.map-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden; height: 100vh; height: 100svh; }
 @media (min-width: 1000px) { .map-grid { grid-template-columns: minmax(0, 1fr) 400px; } }
 .mapwrap { position: relative; overflow: hidden; background: radial-gradient(ellipse at 40% 40%, #2f78c8, #12305a 80%); }
 /* The map handles its own drag, pinch and wheel; the page must not scroll or zoom underneath. */
