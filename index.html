@@ -7,29 +7,53 @@
 <link rel="stylesheet" href="assets/lab.css?v=afd871c9">
 <style>
 /* The exploration map. Islands = units, cities = syllabus topics, villages = going-deeper pages. */
-main.map-page { max-width: 1400px; }
-.map-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
-.map-bar .btn { min-height: 44px; }
+/* The map is the whole page: no site header, one link to the classic site. */
+html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+body { background: #12305a; }
+main.map-page { max-width: none; margin: 0; padding: 0; height: 100svh; }
+.map-bar { position: absolute; left: 0; right: 0; top: 0; z-index: 4; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  padding: 10px 12px; background: linear-gradient(#0b1f3ae6, #0b1f3a00); pointer-events: none; }
+.map-bar > * { pointer-events: auto; }
+.map-bar .btn { min-height: 44px; padding: 8px 14px; }
+.map-bar .btn.alt { background: #0b1f3acc; }
+.map-bar h1 { margin: 0 6px 0 0; font: 900 22px var(--display); color: #fff; text-shadow: 0 2px 6px #000a; }
+.map-bar h1 small { display: block; font: 600 12px var(--mono); color: var(--copper-hi); }
+.map-bar .spacer { flex: 1; }
+.map-bar .lang { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #0b1f3acc; }
+.map-bar .lang button { min-height: 44px; min-width: 44px; padding: 0 10px; border: 0; background: transparent; color: var(--text); font: 600 14px var(--body); cursor: pointer; }
+.map-bar .lang button[aria-pressed=true] { background: var(--copper); color: #1a0f07; }
+.legend-box { position: relative; }
+.legend-box summary { list-style: none; cursor: pointer; }
+.legend-box summary::-webkit-details-marker { display: none; }
+.legend-box .legend { position: absolute; top: 52px; left: 0; width: min(420px, 88vw); flex-direction: column; align-items: flex-start;
+  background: #0b1f3af2; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; color: var(--text); z-index: 5; }
+.classic { color: var(--arc); font-weight: 600; text-decoration: none; padding: 10px 6px; }
+.classic:hover { text-decoration: underline; }
+@media (max-width: 999px) {
+  .map-bar { gap: 6px; padding: 8px; }
+  .map-bar h1 { display: none; }
+  .map-bar .btn { padding: 8px 11px; font-size: 15px; }
+  .classic .long { display: none; }
+}
 .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--mute); font-size: 14px; margin: 0 0 12px; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .legend i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 2px solid #10223a; }
 .legend i.v { width: 10px; height: 10px; background: var(--arc); }
 .legend i.x { width: 10px; height: 10px; background: var(--hazard); border-radius: 2px; transform: rotate(45deg); }
-.map-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
-  height: calc(100svh - 16px); min-height: 460px; scroll-margin-top: 8px; }
-@media (min-width: 1000px) { .map-grid { grid-template-columns: minmax(0, 1fr) 380px; height: min(78vh, 820px); min-height: 600px; } }
+.map-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden; height: 100svh; }
+@media (min-width: 1000px) { .map-grid { grid-template-columns: minmax(0, 1fr) 400px; } }
 .mapwrap { position: relative; overflow: hidden; background: radial-gradient(ellipse at 40% 40%, #2f78c8, #12305a 80%); }
 /* The map handles its own drag, pinch and wheel; the page must not scroll or zoom underneath. */
 #map { display: block; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
 #map.dragging { cursor: grabbing; }
-.zoomctl { position: absolute; right: 10px; top: 10px; display: flex; flex-direction: column; gap: 6px; z-index: 2; }
+.zoomctl { position: absolute; right: 10px; bottom: 16px; display: flex; flex-direction: column; gap: 6px; z-index: 2; }
 .zoomctl button { width: 44px; height: 44px; border-radius: 22px; border: 2px solid #10223a; background: #ffffffe8; color: #10223a; font: 800 22px var(--body); cursor: pointer; }
-.hint { position: absolute; left: 10px; top: 10px; z-index: 2; margin: 0; padding: 4px 10px; border-radius: 12px; background: #10223acc; color: #fff; font-size: 13px; pointer-events: none; transition: opacity .6s; }
+.hint { position: absolute; left: 50%; transform: translateX(-50%); bottom: 18px; white-space: nowrap; z-index: 2; margin: 0; padding: 4px 10px; border-radius: 12px; background: #10223acc; color: #fff; font-size: 13px; pointer-events: none; transition: opacity .6s; }
 .hint.off { opacity: 0; }
 .vhit { fill: transparent; }
 /* Phones and tablets: the panel is a bottom sheet over the map. */
 @media (max-width: 999px) {
-  main.map-page { padding: 0 8px; }
+  .zoomctl { bottom: 104px; } .hint { bottom: 106px; }
   .mpanel { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; border-radius: 16px 16px 0 0; border-top: 4px solid var(--copper);
     padding-top: 0; box-shadow: 0 -8px 24px #0008; transition: height .3s ease; overscroll-behavior: contain; }
   .mpanel[data-sheet=peek] { height: 92px; overflow: hidden; }
@@ -96,15 +120,19 @@ main.map-page { max-width: 1400px; }
 </head>
 <body>
 <main class="map-page">
-  <div class="map-bar">
-    <button class="btn" id="tour" type="button">Tour ▶</button>
-    <button class="btn alt" id="prev" type="button" aria-label="Previous topic">◀</button>
-    <button class="btn alt" id="next" type="button" aria-label="Next topic">▶</button>
-    <button class="btn alt" id="all" type="button">Whole map</button>
-  </div>
-  <details class="legend-box" id="legendBox"><summary class="small mute">Legend</summary><p class="legend" id="legend"></p></details>
   <div class="map-grid">
     <div class="mapwrap" id="wrap">
+      <div class="map-bar">
+        <h1><small>EASA Part-66 · M03</small>Electrical Fundamentals</h1>
+        <button class="btn" id="tour" type="button">Tour ▶</button>
+        <button class="btn alt" id="prev" type="button" aria-label="Previous topic">◀</button>
+        <button class="btn alt" id="next" type="button" aria-label="Next topic">▶</button>
+        <button class="btn alt" id="all" type="button">Whole map</button>
+        <details class="legend-box" id="legendBox"><summary class="btn alt" aria-label="Legend">?</summary><p class="legend" id="legend"></p></details>
+        <span class="spacer"></span>
+        <span class="lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="el">ΕΛ</button><button type="button" data-lang="both">EN+ΕΛ</button></span>
+        <a class="classic" id="classic" href="today.html">Classic site ↗</a>
+      </div>
       <div class="zoomctl"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div>
       <p class="hint" id="hint"></p>
       <svg id="map" viewBox="0 0 1400 860" role="img" aria-label="Map of topics 3.01 to 3.18">
@@ -115,11 +143,10 @@ main.map-page { max-width: 1400px; }
     <aside class="mpanel" id="panel" data-sheet="half"><button class="grip" type="button" id="grip" aria-label="Show more or less"></button><div id="pbody" aria-live="polite"></div></aside>
   </div>
 </main>
-<footer>M03 Electrical Fundamentals, course site for aircraft maintenance students</footer>
 <script src="data/lessons.js?v=170e36c1"></script>
 <script src="data/bank.js?v=dc381a52"></script>
 <script src="data/map.js?v=69f99793"></script>
-<script src="assets/core.js?v=d2a06ce1"></script>
+<script src="assets/core.js?v=30bae071"></script>
 <script>
 // Exploration map. Data: data/map.js (built by tools/build_map.py from data/map/topics.json + deep pages)
 // and data/lessons.js (dates, which lessons are done). Text follows the site's EN / ΕΛ switch.
@@ -310,7 +337,7 @@ class MapPage {
     h.classList.toggle('off', !on);
   }
   // Phones: bring the whole map box on screen (the site header sits above it).
-  toMap() { const g = document.querySelector('.map-grid'), r = g.getBoundingClientRect(); if (Math.abs(r.top) > 40) g.scrollIntoView({block: 'start', behavior: 'smooth'}); }
+  toMap() { const g = document.querySelector('.map-grid'), r = g.getBoundingClientRect(); if (false) g.scrollIntoView({block: 'start', behavior: 'smooth'}); }
   // Bottom sheet on phones: peek → half → full.
   sheet(state) {
     const p = $('panel');
@@ -391,8 +418,7 @@ class MapPage {
       <p class="small mute">${doneN} / ${all} ${this.ui('topics covered', 'κεφάλαια καλύφθηκαν')}</p>
       <p>${this.ui('Every <b>city</b> is a topic of the syllabus (3.01–3.18), on six islands, one per unit. The small <b>villages</b> around a city are the going-deeper pages: the physics behind it, not needed for the exam.', 'Κάθε <b>πόλη</b> είναι ένα κεφάλαιο της ύλης (3.01–3.18), σε έξι νησιά, ένα για κάθε ενότητα. Τα μικρά <b>χωριά</b> γύρω της είναι οι σελίδες «σε βάθος»: η φυσική από πίσω, εκτός ύλης.')}</p>
       <p>${this.ui('Click a city for its lessons, key ideas and practice, or a village to read on. <b>Tour</b> goes through the topics in teaching order; the arrow keys move back and forth.', 'Πάτα μια πόλη για τα μαθήματα, τις βασικές ιδέες και την εξάσκηση, ή ένα χωριό για να διαβάσεις. Η <b>Ξενάγηση</b> περνά τα κεφάλαια με τη σειρά της διδασκαλίας· τα βέλη πάνε μπρος-πίσω.')}</p>
-      ${nextL ? `<h3>${this.ui('Next lesson', 'Επόμενο μάθημα')}</h3><ul class="lessons-list">${this.lessonLine(nextL)}</ul>` : ''}
-      <p style="margin-top:16px"><a href="today.html">${this.ui('Today and the lesson log', 'Σήμερα και ημερολόγιο μαθημάτων')}</a> · <a href="lessons.html">${this.ui('All lessons', 'Όλα τα μαθήματα')}</a></p>`;
+      ${nextL ? `<h3>${this.ui('Next lesson', 'Επόμενο μάθημα')}</h3><ul class="lessons-list">${this.lessonLine(nextL)}</ul>` : ''}`;
     history.replaceState(null, '', location.pathname + location.search);
   }
   step(d) {
@@ -402,7 +428,11 @@ class MapPage {
   }
 
   init() {
-    Site.header('A map of the whole module: topics are cities, going-deeper pages are the villages around them.');
+    // No site header here: the map is the page. Language buttons live in the map bar.
+    const langBtns = document.querySelectorAll('.map-bar .lang button');
+    const showLang = () => langBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === Lang.get()));
+    langBtns.forEach(b => b.addEventListener('click', () => { Lang.set(b.dataset.lang); showLang(); }));
+    showLang();
     this.drawStatic(); this.drawText();
     if (this.phone()) $('panel').dataset.sheet = 'peek';
     // Phones open on the part of the map we are working on (the next stop); "Whole map" shows everything.
@@ -410,7 +440,7 @@ class MapPage {
     this.set(this.phone() ? this.fit(nx.x - 120, 430, 900) : this.wholeView()); this.gestures(); this.hint(true);
     setTimeout(() => this.hint(false), 6000);
     $('grip').addEventListener('click', () => this.sheet());
-    if (!this.phone()) $('legendBox').open = true;
+    document.addEventListener('click', e => { if (!e.target.closest('#legendBox')) $('legendBox').open = false; });
     $('tour').addEventListener('click', () => this.step(1));
     $('next').addEventListener('click', () => this.step(1));
     $('prev').addEventListener('click', () => this.step(-1));
@@ -423,6 +453,7 @@ class MapPage {
     });
     const relabel = () => {
       $('tour').textContent = this.ui('Tour ▶', 'Ξενάγηση ▶'); $('all').textContent = this.ui('Whole map', 'Όλος ο χάρτης');
+      $('classic').innerHTML = this.ui('Classic site ↗', 'Κλασικό site ↗');
       this.drawText(); this.placeVillages(); this.mark();
       if (this.sel && this.sel.v) this.showVillage(this.sel.v); else if (this.sel) this.showCity(this.sel.city, false); else this.intro();
     };
