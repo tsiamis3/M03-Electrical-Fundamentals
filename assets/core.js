@@ -7,7 +7,7 @@ const SITE = {
   KICKER: 'EASA Part-66 · Module 3',
   LINKS: [
     {label: 'Map', href: 'index.html'},
-    {label: 'Today', href: 'today.html'},
+    {label: 'Home', href: 'today.html'},
     {label: 'Lessons', href: 'lessons.html'},
     {label: 'Practice', href: 'practice.html'},
     {label: 'Quizzes', href: 'quizzes.html'},
