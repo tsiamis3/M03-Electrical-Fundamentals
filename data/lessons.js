@@ -770,7 +770,7 @@ window.M3_LESSONS = {
     "el": "Ασκήσεις μηχανών"
    },
    "kind": "exercises",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L33.md",
    "deep": ""
   },
@@ -791,7 +791,7 @@ window.M3_LESSONS = {
     "el": "Τεστ 4: μηχανές"
    },
    "kind": "test",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L34.md",
    "deep": ""
   },
@@ -826,7 +826,7 @@ window.M3_LESSONS = {
     "el": "Mock exam 1"
    },
    "kind": "test",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L35.md",
    "deep": ""
   }
