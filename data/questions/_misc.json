@@ -1918,5 +1918,301 @@
  "milli_forgot_h": {
   "en": "Change mH to henries first: 10 mH = 0.01 H.",
   "el": "Πρώτα μετάτρεψε τα mH σε henry: 10 mH = 0,01 H."
+ },
+ "dc_max_position": {
+  "en": "Maximum voltage when the sides cut the lines at right angles: the plane of the loop is then parallel to the field.",
+  "el": "Μέγιστη τάση όταν οι πλευρές κόβουν τις γραμμές κάθετα: τότε το επίπεδο του βρόχου είναι παράλληλο στο πεδίο."
+ },
+ "dc_distance": {
+  "en": "What counts is how many lines are cut per second, not how close the conductor is to a pole.",
+  "el": "Μετράει πόσες γραμμές κόβονται ανά δευτερόλεπτο, όχι πόσο κοντά στον πόλο είναι ο αγωγός."
+ },
+ "dc_slip_comm": {
+  "en": "Slip rings give AC (alternator); the commutator gives DC.",
+  "el": "Οι δακτύλιοι ολίσθησης δίνουν AC (εναλλακτήρας)· ο συλλέκτης δίνει DC."
+ },
+ "dc_emf_same": {
+  "en": "The emf is generated the same way in AC and DC generators; only the collection of the current differs.",
+  "el": "Η ΗΕΔ παράγεται με τον ίδιο τρόπο σε γεννήτριες AC και DC· διαφέρει μόνο η συλλογή του ρεύματος."
+ },
+ "dc_comm_reverses": {
+  "en": "The commutator reverses the loop's connections so that the external current never reverses (slide 13; slide 14 is worded wrongly).",
+  "el": "Ο συλλέκτης αντιστρέφει τις συνδέσεις του βρόχου ώστε το εξωτερικό ρεύμα να μην αντιστρέφεται ποτέ (slide 13· το slide 14 είναι λάθος διατυπωμένο)."
+ },
+ "dc_loop_dc": {
+  "en": "Inside the loop the current is AC; only the commutator makes it DC outside.",
+  "el": "Μέσα στον βρόχο το ρεύμα είναι AC· μόνο ο συλλέκτης το κάνει DC προς τα έξω."
+ },
+ "dc_neutral_max": {
+  "en": "A shorted coil with emf drives a high current and an arc. The brushes short coils only when their emf is zero.",
+  "el": "Πηνίο που βραχυκυκλώνεται ενώ έχει ΗΕΔ δίνει μεγάλο ρεύμα και τόξο. Οι ψήκτρες βραχυκυκλώνουν πηνία μόνο όταν η ΗΕΔ τους είναι μηδέν."
+ },
+ "dc_spark_normal": {
+  "en": "Correctly set brushes give no sparking; sparking means commutation is wrong.",
+  "el": "Σωστά ρυθμισμένες ψήκτρες δεν δίνουν σπινθήρες· οι σπινθήρες σημαίνουν κακή μεταγωγή."
+ },
+ "dc_ripple_once": {
+  "en": "There is a maximum in each half-turn, and the commutator makes both positive: two per revolution.",
+  "el": "Υπάρχει ένα μέγιστο σε κάθε μισή στροφή και ο συλλέκτης τα κάνει και τα δύο θετικά: δύο ανά στροφή."
+ },
+ "dc_segments": {
+  "en": "Two segments per loop: 2 for 1 loop, 4 for 2, 8 for 4.",
+  "el": "Δύο τομείς ανά βρόχο: 2 για 1 βρόχο, 4 για 2, 8 για 4."
+ },
+ "dc_loops_turns": {
+  "en": "More loops smooth the output; more turns per loop raise the voltage.",
+  "el": "Περισσότεροι βρόχοι εξομαλύνουν την έξοδο· περισσότερες σπείρες ανά βρόχο αυξάνουν την τάση."
+ },
+ "dc_speed_inverse": {
+  "en": "The output voltage is proportional to the speed: faster gives more volts.",
+  "el": "Η τάση εξόδου είναι ανάλογη της ταχύτητας: πιο γρήγορα, περισσότερα volt."
+ },
+ "dc_speed_square": {
+  "en": "The voltage is proportional to the speed, not to its square.",
+  "el": "Η τάση είναι ανάλογη της ταχύτητας, όχι του τετραγώνου της."
+ },
+ "dc_yoke": {
+  "en": "The yoke is part of the magnetic circuit and the mechanical frame; it carries flux, not current.",
+  "el": "Ο ζυγός είναι μέρος του μαγνητικού κυκλώματος και του μηχανικού σκελετού· άγει ροή, όχι ρεύμα."
+ },
+ "dc_odd_poles": {
+  "en": "There is one north pole for each south pole: the number of poles is always even.",
+  "el": "Για κάθε βόρειο πόλο υπάρχει ένας νότιος: ο αριθμός των πόλων είναι πάντα άρτιος."
+ },
+ "dc_air_gap": {
+  "en": "Air has high reluctance: a shorter air gap means more flux for the same field current.",
+  "el": "Ο αέρας έχει μεγάλη μαγνητική αντίσταση: μικρότερο διάκενο, περισσότερη ροή με το ίδιο ρεύμα πεδίου."
+ },
+ "dc_gramme": {
+  "en": "In the Gramme ring the windings on the inner side cut few lines; the drum winding surrounds the core.",
+  "el": "Στον δακτύλιο Gramme τα τυλίγματα στην εσωτερική πλευρά κόβουν λίγες γραμμές· το τύλιγμα του drum περιβάλλει τον πυρήνα."
+ },
+ "dc_lap_wave": {
+  "en": "Lap: parallel paths, high current. Wave: coils in series, voltages add, high voltage.",
+  "el": "Lap: παράλληλοι δρόμοι, μεγάλο ρεύμα. Wave: πηνία σε σειρά, οι τάσεις προστίθενται, υψηλή τάση."
+ },
+ "dc_brush_mica": {
+  "en": "Carbon is the brush material; mica insulates the segments.",
+  "el": "Ο άνθρακας είναι το υλικό των ψηκτρών· η μαρμαρυγία μονώνει τους τομείς."
+ },
+ "dc_grease": {
+  "en": "Oil or grease must never be used on a commutator.",
+  "el": "Λάδι ή γράσο δεν μπαίνει ποτέ σε συλλέκτη."
+ },
+ "dc_carbon_r": {
+  "en": "Carbon's contact resistance is fairly high, so a large brush is needed to carry the armature current.",
+  "el": "Η αντίσταση επαφής του άνθρακα είναι αρκετά μεγάλη, γι' αυτό χρειάζεται μεγάλη ψήκτρα για το ρεύμα του τυμπάνου."
+ },
+ "dc_series_shunt": {
+  "en": "Series field: few turns of heavy wire carrying the load current. Shunt field: many turns of fine wire across the supply.",
+  "el": "Πεδίο σειράς: λίγες σπείρες χοντρού σύρματος με το ρεύμα του φορτίου. Παράλληλο πεδίο: πολλές σπείρες λεπτού σύρματος στα άκρα της τάσης."
+ },
+ "dc_series_load": {
+  "en": "In a series generator more load current means a stronger field and a higher voltage: poor regulation.",
+  "el": "Στη γεννήτρια σειράς περισσότερο ρεύμα φορτίου σημαίνει ισχυρότερο πεδίο και μεγαλύτερη τάση: κακή ρύθμιση."
+ },
+ "dc_series_aircraft": {
+  "en": "The series generator's voltage changes with load (very poor regulation): it is never used on aircraft.",
+  "el": "Η τάση της γεννήτριας σειράς αλλάζει με το φορτίο (πολύ κακή ρύθμιση): δεν χρησιμοποιείται ποτέ σε αεροσκάφη."
+ },
+ "dc_permanent": {
+  "en": "Practical DC machines use electromagnets: permanent magnets that strong would be too big.",
+  "el": "Οι πρακτικές μηχανές DC έχουν ηλεκτρομαγνήτες: τόσο ισχυροί μόνιμοι μαγνήτες θα ήταν πολύ μεγάλοι."
+ },
+ "dc_shunt_load": {
+  "en": "In a shunt generator more load means more IR drop in the armature, a lower voltage and so a weaker field.",
+  "el": "Στην παράλληλη γεννήτρια περισσότερο φορτίο σημαίνει μεγαλύτερη πτώση IR στο τύμπανο, χαμηλότερη τάση και άρα ασθενέστερο πεδίο."
+ },
+ "dc_drop_added": {
+  "en": "The IR drop in the armature is subtracted from the induced voltage, not added.",
+  "el": "Η πτώση IR στο τύμπανο αφαιρείται από την επαγόμενη τάση, δεν προστίθεται."
+ },
+ "dc_drop_only": {
+  "en": "2 V is only the IR drop; the terminal voltage is the induced voltage minus that drop.",
+  "el": "Τα 2 V είναι μόνο η πτώση IR· η τάση ακροδεκτών είναι η επαγόμενη μείον αυτή την πτώση."
+ },
+ "dc_drop_sign": {
+  "en": "Terminal = induced − IR drop, so induced = terminal + IR drop.",
+  "el": "Ακροδέκτες = επαγόμενη − πτώση IR, άρα επαγόμενη = ακροδέκτες + πτώση IR."
+ },
+ "dc_rheostat_dir": {
+  "en": "More field resistance → less field current → weaker field → less voltage.",
+  "el": "Περισσότερη αντίσταση πεδίου → λιγότερο ρεύμα πεδίου → ασθενέστερο πεδίο → λιγότερη τάση."
+ },
+ "dc_compound_degree": {
+  "en": "Flat: same voltage; under: full-load lower; over: full-load higher.",
+  "el": "Flat: ίδια τάση· under: χαμηλότερη σε πλήρες φορτίο· over: υψηλότερη σε πλήρες φορτίο."
+ },
+ "dc_differential": {
+  "en": "In a differential machine the series field opposes the shunt field: the voltage drops a lot with load.",
+  "el": "Στη διαφορική μηχανή το πεδίο σειράς αντιτίθεται στο παράλληλο: η τάση πέφτει πολύ με το φορτίο."
+ },
+ "dc_diverter": {
+  "en": "The diverter bypasses part of the series-field current, so it sets how strongly the generator is compounded.",
+  "el": "Ο diverter παρακάμπτει μέρος του ρεύματος του πεδίου σειράς, άρα ρυθμίζει πόσο ισχυρή είναι η σύνθεση."
+ },
+ "dc_interpole_mix": {
+  "en": "A pole between the main poles is an interpole; it fights armature reaction.",
+  "el": "Ο πόλος ανάμεσα στους κύριους πόλους είναι ο βοηθητικός πόλος (interpole)· καταπολεμά την αντίδραση τυμπάνου."
+ },
+ "dc_arm_reaction": {
+  "en": "Armature reaction is magnetic: the armature current's field bends the main flux; more load, more distortion.",
+  "el": "Η αντίδραση τυμπάνου είναι μαγνητική: το πεδίο του ρεύματος του τυμπάνου λυγίζει την κύρια ροή· περισσότερο φορτίο, περισσότερη παραμόρφωση."
+ },
+ "dc_shift_dir": {
+  "en": "In a generator the distorted neutral plane moves forward, in the direction of rotation; the brushes follow it.",
+  "el": "Στη γεννήτρια το παραμορφωμένο ουδέτερο επίπεδο μετακινείται προς τα εμπρός, κατά τη φορά περιστροφής· οι ψήκτρες το ακολουθούν."
+ },
+ "dc_comp_series": {
+  "en": "To follow the armature current they must carry it: compensating windings and interpoles are in series with the armature.",
+  "el": "Για να ακολουθούν το ρεύμα του τυμπάνου πρέπει να το διαρρέονται: τυλίγματα αντιστάθμισης και interpoles είναι σε σειρά με το τύμπανο."
+ },
+ "dc_interpole_pol": {
+  "en": "Generator interpole: same polarity as the NEXT main pole in the direction of rotation.",
+  "el": "Interpole γεννήτριας: ίδια πολικότητα με τον ΕΠΟΜΕΝΟ κύριο πόλο κατά τη φορά περιστροφής."
+ },
+ "dc_power_add": {
+  "en": "Power is volts × amperes, not volts + amperes.",
+  "el": "Ισχύς = volt × ampere, όχι volt + ampere."
+ },
+ "dc_drive_ratio": {
+  "en": "The generator turns 1⅛ to 1½ times faster than the crankshaft: multiply by the ratio.",
+  "el": "Η γεννήτρια γυρίζει 1⅛ έως 1½ φορές πιο γρήγορα από τον στροφαλοφόρο: πολλαπλασίασε με τον λόγο."
+ },
+ "dc_terminals": {
+  "en": "B: positive armature; E: negative armature; A: shunt field.",
+  "el": "B: θετικός τυμπάνου· E: αρνητικός τυμπάνου· A: παράλληλο πεδίο."
+ },
+ "dc_force_attract": {
+  "en": "The force on a current in a field is neither attraction nor repulsion: it is at right angles to wire and field.",
+  "el": "Η δύναμη σε ρεύμα μέσα σε πεδίο δεν είναι ούτε έλξη ούτε άπωση: είναι κάθετη σε αγωγό και πεδίο."
+ },
+ "dc_weak_side": {
+  "en": "Where the two fields add the field is strong; the wire moves towards the weak side.",
+  "el": "Όπου τα δύο πεδία προστίθενται το πεδίο είναι ισχυρό· ο αγωγός κινείται προς την ασθενή πλευρά."
+ },
+ "dc_parallel_force": {
+  "en": "Same direction: the fields cancel between the wires, so they are drawn together. Opposite: they repel.",
+  "el": "Ίδια φορά: τα πεδία ακυρώνονται ανάμεσα στους αγωγούς, έτσι έλκονται. Αντίθετη: απωθούνται."
+ },
+ "dc_motor_rule": {
+  "en": "Right-hand motor rule (electron flow): index finger = field, second finger = current, thumb = motion.",
+  "el": "Κανόνας δεξιού χεριού για κινητήρες (ροή ηλεκτρονίων): δείκτης = πεδίο, μέσος = ρεύμα, αντίχειρας = κίνηση."
+ },
+ "dc_torque_position": {
+  "en": "The coil turns until its plane is perpendicular to the field and stops there: zero torque. Torque is maximum with the plane parallel to the field.",
+  "el": "Το πηνίο γυρίζει μέχρι το επίπεδό του να γίνει κάθετο στο πεδίο και σταματά εκεί: μηδενική ροπή. Μέγιστη ροπή με το επίπεδο παράλληλο στο πεδίο."
+ },
+ "dc_motor_comm": {
+  "en": "The motor's commutator keeps the torque in one direction by reversing the coil current at the right moment.",
+  "el": "Ο συλλέκτης του κινητήρα κρατά τη ροπή προς μία φορά αντιστρέφοντας το ρεύμα του πηνίου τη σωστή στιγμή."
+ },
+ "dc_single_coil": {
+  "en": "One coil gives torque that drops to zero twice per turn; many coils keep some near the poles at all times.",
+  "el": "Ένα πηνίο δίνει ροπή που μηδενίζεται δύο φορές ανά στροφή· πολλά πηνία κρατούν πάντα κάποια κοντά στους πόλους."
+ },
+ "dc_motor_types": {
+  "en": "Series: highest starting torque, speed varies with load. Shunt: lower starting torque, nearly constant speed. Compound: in between.",
+  "el": "Σειράς: μέγιστη ροπή εκκίνησης, η ταχύτητα αλλάζει με το φορτίο. Shunt: μικρότερη ροπή εκκίνησης, σχεδόν σταθερή ταχύτητα. Compound: ενδιάμεσα."
+ },
+ "dc_series_runaway": {
+  "en": "A series motor runs fast on light load and dangerously fast on no load.",
+  "el": "Ο κινητήρας σειράς τρέχει γρήγορα με ελαφρύ φορτίο και επικίνδυνα γρήγορα χωρίς φορτίο."
+ },
+ "dc_cemf_ignored": {
+  "en": "4 A is the running current, limited by the counter EMF. With resistance alone: I = E / R.",
+  "el": "Τα 4 A είναι το ρεύμα λειτουργίας, που το περιορίζει η αντι-ΗΕΔ. Μόνο με την αντίσταση: I = E / R."
+ },
+ "dc_cemf_drop": {
+  "en": "0.4 V is only the drop across the armature resistance; the counter EMF is the rest of the supply voltage.",
+  "el": "Τα 0,4 V είναι μόνο η πτώση στην αντίσταση του τυμπάνου· η αντι-ΗΕΔ είναι το υπόλοιπο της τάσης τροφοδοσίας."
+ },
+ "dc_cemf_bigger": {
+  "en": "The counter EMF is always a little less than the supply voltage, never more, while the motor draws current.",
+  "el": "Η αντι-ΗΕΔ είναι πάντα λίγο μικρότερη από την τάση τροφοδοσίας, ποτέ μεγαλύτερη, όσο ο κινητήρας τραβά ρεύμα."
+ },
+ "dc_cemf_speed": {
+  "en": "Counter EMF grows with speed. Slower → less counter EMF → more current.",
+  "el": "Η αντι-ΗΕΔ μεγαλώνει με την ταχύτητα. Πιο αργά → λιγότερη αντι-ΗΕΔ → περισσότερο ρεύμα."
+ },
+ "dc_reverse_both": {
+  "en": "Swapping the supply leads reverses both field and armature: the torque stays the same way. Reverse only one of them.",
+  "el": "Η αντιμετάθεση των αγωγών τροφοδοσίας αντιστρέφει και πεδίο και τύμπανο: η ροπή μένει ίδια. Αντίστρεψε μόνο το ένα."
+ },
+ "dc_split_field": {
+  "en": "Split field: two oppositely wound field windings; an SPDT switch picks one, so the field (not the armature) reverses.",
+  "el": "Split field: δύο τυλίγματα πεδίου με αντίθετη φορά· ένας διακόπτης SPDT επιλέγει το ένα, έτσι αντιστρέφεται το πεδίο (όχι το τύμπανο)."
+ },
+ "dc_field_speed": {
+  "en": "Weaker field → less counter EMF → the motor must turn faster to make it up: weaker field, higher speed.",
+  "el": "Ασθενέστερο πεδίο → λιγότερη αντι-ΗΕΔ → ο κινητήρας πρέπει να γυρίσει πιο γρήγορα για να την αναπληρώσει: ασθενέστερο πεδίο, μεγαλύτερη ταχύτητα."
+ },
+ "dc_cu_formula": {
+  "en": "Copper loss = I² × R: square the current and multiply by the resistance.",
+  "el": "Απώλειες χαλκού = I² × R: τετράγωνο του ρεύματος επί την αντίσταση."
+ },
+ "dc_cu_fixed": {
+  "en": "Copper losses depend on the current: they are proportional to its square.",
+  "el": "Οι απώλειες χαλκού εξαρτώνται από το ρεύμα: είναι ανάλογες του τετραγώνου του."
+ },
+ "dc_loss_kinds": {
+  "en": "Electrical losses: copper (I²R) and iron (hysteresis + eddy currents). Friction is a mechanical loss.",
+  "el": "Ηλεκτρικές απώλειες: χαλκού (I²R) και σιδήρου (υστέρηση + δινορρεύματα). Η τριβή είναι μηχανική απώλεια."
+ },
+ "dc_hyst_lam": {
+  "en": "Laminations cut eddy currents. Hysteresis loss needs the magnetization to reverse, which the DC field never does.",
+  "el": "Τα ελάσματα κόβουν τα δινορρεύματα. Η υστέρηση χρειάζεται αναστροφή της μαγνήτισης, που το πεδίο DC δεν κάνει ποτέ."
+ },
+ "dc_lam_thin": {
+  "en": "Thinner insulated sheets break the eddy paths into smaller loops: less loss.",
+  "el": "Πιο λεπτά μονωμένα φύλλα σπάνε τους δρόμους των δινορρευμάτων σε μικρότερους βρόχους: λιγότερες απώλειες."
+ },
+ "dc_emery": {
+  "en": "Emery contains metallic particles that can cause shorts between segments. Use 000 or finer sandpaper.",
+  "el": "Το σμυριδόχαρτο έχει μεταλλικά σωματίδια που μπορεί να βραχυκυκλώσουν τους τομείς. Χρησιμοποίησε γυαλόχαρτο 000 ή λεπτότερο."
+ },
+ "dc_high_mica": {
+  "en": "Mica is an insulator: standing above the copper it lifts the brushes off the segments.",
+  "el": "Η μαρμαρυγία είναι μονωτής: όταν εξέχει από τον χαλκό σηκώνει τις ψήκτρες από τους τομείς."
+ },
+ "dc_lube": {
+  "en": "Lubricate only if the manufacturer calls for it; most aircraft motors need none between overhauls.",
+  "el": "Λίπανση μόνο αν το ζητά ο κατασκευαστής· οι περισσότεροι κινητήρες αεροσκαφών δεν χρειάζονται καθόλου μεταξύ γενικών επισκευών."
+ },
+ "dc_fuse_logic": {
+  "en": "A short or ground draws a large current and blows the fuse. Fuse intact and no current: an open circuit.",
+  "el": "Βραχυκύκλωμα ή γείωση τραβά μεγάλο ρεύμα και καίει την ασφάλεια. Ασφάλεια γερή και χωρίς ρεύμα: ανοιχτό κύκλωμα."
+ },
+ "dc_chatter": {
+  "en": "Low battery: its open-circuit voltage closes the relay, the heavy motor current pulls the voltage below hold-in, the relay opens, and so on.",
+  "el": "Χαμηλή μπαταρία: η τάση ανοιχτού κυκλώματος κλείνει το ρελέ, το μεγάλο ρεύμα του κινητήρα ρίχνει την τάση κάτω από το όριο συγκράτησης, το ρελέ ανοίγει, κ.ο.κ."
+ },
+ "dc_sg_direct": {
+  "en": "The direct cranking starter must disengage; the starter-generator stays engaged and becomes the generator.",
+  "el": "Ο direct cranking starter πρέπει να αποσυμπλέκεται· ο starter-generator μένει συνδεδεμένος και γίνεται γεννήτρια."
+ },
+ "dc_sg_windings": {
+  "en": "Starting uses the heavy series (C) field for high torque; generating uses the shunt field.",
+  "el": "Η εκκίνηση χρησιμοποιεί το χοντρό πεδίο σειράς (C) για μεγάλη ροπή· η παραγωγή χρησιμοποιεί το παράλληλο πεδίο."
+ },
+ "dc_sg_comp": {
+  "en": "The compensating and interpole windings work in both modes; they give almost sparkless commutation.",
+  "el": "Τα τυλίγματα αντιστάθμισης και interpole δουλεύουν και στις δύο λειτουργίες· δίνουν σχεδόν χωρίς σπινθήρες μεταγωγή."
+ },
+ "dc_kilo": {
+  "en": "24 × 1 500 = 36 000 W = 36 kW: check the powers of ten.",
+  "el": "24 × 1 500 = 36 000 W = 36 kW: έλεγξε τις δυνάμεις του δέκα."
+ },
+ "dc_undercurrent": {
+  "en": "1 500 A is the peak at the start; the undercurrent relay drops out when the current falls below 200 A.",
+  "el": "Τα 1 500 A είναι η κορυφή στην αρχή· το ρελέ undercurrent ανοίγει όταν το ρεύμα πέσει κάτω από 200 A."
+ },
+ "dc_cutout": {
+  "en": "The battery cutout relay opens the battery circuit during the start: the starter's heavy drain would damage the battery.",
+  "el": "Το ρελέ battery cutout ανοίγει το κύκλωμα της μπαταρίας στην εκκίνηση: το μεγάλο ρεύμα του εκκινητή θα την έβλαπτε."
+ },
+ "dc_sg_adv": {
+  "en": "The starter-generator still needs a 24 V high-current source to start; its gain is one unit instead of two.",
+  "el": "Ο starter-generator χρειάζεται και πάλι πηγή 24 V μεγάλου ρεύματος για την εκκίνηση· το κέρδος του είναι μία μονάδα αντί για δύο."
  }
 }

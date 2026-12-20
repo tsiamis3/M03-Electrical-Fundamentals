@@ -31,7 +31,8 @@ window.M3_GLOSSARY = {
      "L21",
      "L22",
      "L23",
-     "L24"
+     "L24",
+     "L25"
     ],
     "deep": [
      "L03",
@@ -41,6 +42,7 @@ window.M3_GLOSSARY = {
      "L20",
      "L21",
      "L22",
+     "L25",
      "em-antennas",
      "em-skin",
      "em-tdr",
@@ -75,7 +77,11 @@ window.M3_GLOSSARY = {
      "L19",
      "L20",
      "L21",
-     "L23"
+     "L23",
+     "L25",
+     "L26",
+     "L27",
+     "L28"
     ],
     "deep": [
      "L07",
@@ -85,6 +91,10 @@ window.M3_GLOSSARY = {
      "L20",
      "L21",
      "L23",
+     "L25",
+     "L26",
+     "L27",
+     "L28",
      "em-paschen",
      "em-skin",
      "em-tdr",
@@ -117,7 +127,11 @@ window.M3_GLOSSARY = {
      "L13",
      "L17",
      "L18",
-     "L19"
+     "L19",
+     "L25",
+     "L26",
+     "L27",
+     "L28"
     ],
     "deep": [
      "L03",
@@ -128,6 +142,9 @@ window.M3_GLOSSARY = {
      "L08",
      "L11",
      "L18",
+     "L25",
+     "L27",
+     "L28",
      "em-vectors",
      "maxwell"
     ]
@@ -474,7 +491,8 @@ window.M3_GLOSSARY = {
      "L05"
     ],
     "deep": [
-     "L06"
+     "L06",
+     "L28"
     ]
    }
   },
@@ -638,7 +656,8 @@ window.M3_GLOSSARY = {
      "L12",
      "L14",
      "L15",
-     "L20"
+     "L20",
+     "L28"
     ],
     "deep": [
      "L05",
@@ -648,6 +667,9 @@ window.M3_GLOSSARY = {
      "L15",
      "L18",
      "L20",
+     "L25",
+     "L26",
+     "L27",
      "em-emc",
      "em-paschen",
      "em-skin",
@@ -874,6 +896,9 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [],
     "deep": [
+     "L25",
+     "L26",
+     "L28",
      "em-tdr"
     ]
    }
@@ -1143,7 +1168,11 @@ window.M3_GLOSSARY = {
      "L20",
      "L21",
      "L22",
-     "L23"
+     "L23",
+     "L25",
+     "L26",
+     "L27",
+     "L28"
     ],
     "deep": []
    }

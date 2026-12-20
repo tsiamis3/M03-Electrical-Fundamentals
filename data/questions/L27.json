@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L27-force-dir",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The force on a current-carrying wire in a magnetic field is:",
+   "el": "Η δύναμη σε αγωγό με ρεύμα μέσα σε μαγνητικό πεδίο είναι:"
+  },
+  "o": [
+   {
+    "en": "an attraction towards the nearer pole",
+    "el": "έλξη προς τον πλησιέστερο πόλο"
+   },
+   {
+    "en": "at right angles to both the wire and the field",
+    "el": "κάθετη και στον αγωγό και στο πεδίο"
+   },
+   {
+    "en": "along the lines of force, from N to S",
+    "el": "κατά μήκος των δυναμικών γραμμών, από Β προς Ν"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_force_attract",
+   null,
+   "dc_force_attract"
+  ],
+  "x": {
+   "en": "The force is not one of attraction or repulsion; it is at right angles to the wire and to the field (slide 47).",
+   "el": "Η δύναμη δεν είναι έλξη ή άπωση· είναι κάθετη στον αγωγό και στο πεδίο (slide 47)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-weak-side",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A current-carrying wire in a magnetic field is always pushed:",
+   "el": "Ένας αγωγός με ρεύμα μέσα σε μαγνητικό πεδίο σπρώχνεται πάντα:"
+  },
+  "o": [
+   {
+    "en": "away from the side where the field is strongest",
+    "el": "μακριά από την πλευρά όπου το πεδίο είναι ισχυρότερο"
+   },
+   {
+    "en": "towards the side where the field is strongest",
+    "el": "προς την πλευρά όπου το πεδίο είναι ισχυρότερο"
+   },
+   {
+    "en": "along its own length",
+    "el": "κατά μήκος του εαυτού του"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_weak_side",
+   "dc_force_attract"
+  ],
+  "x": {
+   "en": "The fields add on one side and subtract on the other; the wire is pushed away from the strong field (slides 49–50).",
+   "el": "Τα πεδία προστίθενται στη μία πλευρά και αφαιρούνται στην άλλη· ο αγωγός σπρώχνεται μακριά από το ισχυρό πεδίο (slides 49–50)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-parallel-wires",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Two parallel conductors carry current in the same direction. They:",
+   "el": "Δύο παράλληλοι αγωγοί διαρρέονται από ρεύμα ίδιας φοράς. Αυτοί:"
+  },
+  "o": [
+   {
+    "en": "repel each other",
+    "el": "απωθούνται"
+   },
+   {
+    "en": "feel no force",
+    "el": "δεν δέχονται δύναμη"
+   },
+   {
+    "en": "attract each other",
+    "el": "έλκονται"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_parallel_force",
+   "dc_parallel_force",
+   null
+  ],
+  "x": {
+   "en": "Between the wires the fields cancel; each wire moves towards the weaker field, towards the other: attraction (slide 51).",
+   "el": "Ανάμεσα στους αγωγούς τα πεδία ακυρώνονται· κάθε αγωγός κινείται προς το ασθενέστερο πεδίο, προς τον άλλον: έλξη (slide 51)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-motor-rule",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In the right-hand motor rule of the notes (electron flow), the thumb shows:",
+   "el": "Στον κανόνα του δεξιού χεριού για κινητήρες των σημειώσεων (ροή ηλεκτρονίων), ο αντίχειρας δείχνει:"
+  },
+  "o": [
+   {
+    "en": "the direction of the magnetic field",
+    "el": "τη φορά του μαγνητικού πεδίου"
+   },
+   {
+    "en": "the direction of the electron flow",
+    "el": "τη φορά της ροής ηλεκτρονίων"
+   },
+   {
+    "en": "the direction the wire moves",
+    "el": "τη φορά κίνησης του αγωγού"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_motor_rule",
+   "dc_motor_rule",
+   null
+  ],
+  "x": {
+   "en": "Index finger along the field, second finger along the current, thumb gives the motion of the wire (slide 53).",
+   "el": "Δείκτης κατά το πεδίο, μέσος κατά το ρεύμα, ο αντίχειρας δίνει την κίνηση του αγωγού (slide 53)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-motor-commutator",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a DC motor, the commutator:",
+   "el": "Σε κινητήρα DC, ο συλλέκτης:"
+  },
+  "o": [
+   {
+    "en": "reverses the current in the coil each time the coil is about to stop",
+    "el": "αντιστρέφει το ρεύμα στο πηνίο κάθε φορά που το πηνίο πάει να σταματήσει"
+   },
+   {
+    "en": "turns the DC supply into AC for the field",
+    "el": "μετατρέπει την τροφοδοσία DC σε AC για το πεδίο"
+   },
+   {
+    "en": "keeps the coil current always in the same direction",
+    "el": "κρατά το ρεύμα του πηνίου πάντα προς την ίδια φορά"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_motor_comm",
+   "dc_motor_comm"
+  ],
+  "x": {
+   "en": "Without it the coil would line up and stop (zero torque). Reversing the coil current at that point keeps it rotating (slides 55–56).",
+   "el": "Χωρίς αυτόν το πηνίο θα ευθυγραμμιζόταν και θα σταματούσε (μηδενική ροπή). Η αντιστροφή του ρεύματος εκεί το κρατά σε περιστροφή (slides 55–56)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-dead-positions",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Why does a practical DC motor have many armature coils instead of one?",
+   "el": "Γιατί ένας πρακτικός κινητήρας DC έχει πολλά πηνία στο τύμπανο αντί για ένα;"
+  },
+  "o": [
+   {
+    "en": "a single coil has two positions per turn with no torque",
+    "el": "ένα μόνο πηνίο έχει δύο θέσεις ανά στροφή χωρίς ροπή"
+   },
+   {
+    "en": "a single coil would draw no current",
+    "el": "ένα μόνο πηνίο δεν θα τραβούσε ρεύμα"
+   },
+   {
+    "en": "to reduce the number of commutator segments",
+    "el": "για να μειωθούν οι τομείς του συλλέκτη"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_single_coil",
+   "dc_single_coil"
+  ],
+  "x": {
+   "en": "A one-coil motor has two positions with no torque at all; many coils make the torque continuous and strong, with many segments (slides 61–62).",
+   "el": "Κινητήρας με ένα πηνίο έχει δύο θέσεις χωρίς καθόλου ροπή· πολλά πηνία κάνουν τη ροπή συνεχή και ισχυρή, με πολλούς τομείς (slides 61–62)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-laminated",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The armature core of a DC motor is made of insulated soft-iron laminations because a solid core would:",
+   "el": "Ο πυρήνας του τυμπάνου κινητήρα DC γίνεται από μονωμένα ελάσματα μαλακού σιδήρου γιατί ένας συμπαγής πυρήνας θα:"
+  },
+  "o": [
+   {
+    "en": "carry less magnetic flux",
+    "el": "έφερε λιγότερη μαγνητική ροή"
+   },
+   {
+    "en": "be too heavy to rotate",
+    "el": "ήταν πολύ βαρύς για να περιστραφεί"
+   },
+   {
+    "en": "heat up and waste energy",
+    "el": "ζεσταινόταν και θα σπαταλούσε ενέργεια"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "lamination_flux",
+   "lamination_weight",
+   null
+  ],
+  "x": {
+   "en": "A solid iron core revolving in the field would heat and use energy needlessly (eddy currents) (slide 64).",
+   "el": "Ένας συμπαγής σιδερένιος πυρήνας που περιστρέφεται στο πεδίο θα ζεσταινόταν και θα σπαταλούσε ενέργεια (δινορρεύματα) (slide 64)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-series-start",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which DC motor has the highest starting torque?",
+   "el": "Ποιος κινητήρας DC έχει τη μεγαλύτερη ροπή εκκίνησης;"
+  },
+  "o": [
+   {
+    "en": "shunt",
+    "el": "παράλληλος (shunt)"
+   },
+   {
+    "en": "series",
+    "el": "σειράς"
+   },
+   {
+    "en": "differential compound",
+    "el": "διαφορικά σύνθετος"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_motor_types",
+   null,
+   "dc_motor_types"
+  ],
+  "x": {
+   "en": "The large starting current flows through field and armature together: high starting torque, the series motor's main advantage (slide 69).",
+   "el": "Το μεγάλο ρεύμα εκκίνησης περνά μαζί από πεδίο και τύμπανο: μεγάλη ροπή εκκίνησης, το κύριο πλεονέκτημα του κινητήρα σειράς (slide 69)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-series-noload",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A series motor should never run with its load removed because:",
+   "el": "Ένας κινητήρας σειράς δεν πρέπει ποτέ να λειτουργεί χωρίς φορτίο γιατί:"
+  },
+  "o": [
+   {
+    "en": "it stalls and burns out",
+    "el": "μπλοκάρει και καίγεται"
+   },
+   {
+    "en": "its speed may rise until the armature flies apart",
+    "el": "η ταχύτητά του μπορεί να ανέβει μέχρι να διαλυθεί το τύμπανο"
+   },
+   {
+    "en": "its starting torque falls to zero",
+    "el": "η ροπή εκκίνησης πέφτει στο μηδέν"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_series_runaway",
+   null,
+   "dc_series_runaway"
+  ],
+  "x": {
+   "en": "A series motor runs fast at light load; with no load it may run so fast that the armature flies apart (slide 70).",
+   "el": "Ο κινητήρας σειράς τρέχει γρήγορα με ελαφρύ φορτίο· χωρίς φορτίο μπορεί να τρέξει τόσο γρήγορα που το τύμπανο να διαλυθεί (slide 70)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-series-uses",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "On aircraft, series motors are typically used for:",
+   "el": "Στα αεροσκάφη, οι κινητήρες σειράς χρησιμοποιούνται συνήθως για:"
+  },
+  "o": [
+   {
+    "en": "drives that need a constant speed at all loads",
+    "el": "κινήσεις που θέλουν σταθερή ταχύτητα σε κάθε φορτίο"
+   },
+   {
+    "en": "loads that may be disconnected while running",
+    "el": "φορτία που μπορεί να αποσυνδεθούν ενώ λειτουργεί"
+   },
+   {
+    "en": "engine starters and landing gear",
+    "el": "εκκινητές κινητήρων και σύστημα προσγείωσης"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_motor_types",
+   "dc_series_runaway",
+   null
+  ],
+  "x": {
+   "en": "High starting torque under heavy load: engine starters, landing gear, cowl flaps, wing flaps (slide 70).",
+   "el": "Μεγάλη ροπή εκκίνησης υπό βαρύ φορτίο: εκκινητές, σύστημα προσγείωσης, cowl flaps, πτερύγια (slide 70)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-shunt-speed",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The speed of a shunt motor, when its load changes:",
+   "el": "Η ταχύτητα ενός παράλληλου (shunt) κινητήρα, όταν αλλάζει το φορτίο:"
+  },
+  "o": [
+   {
+    "en": "varies very little",
+    "el": "μεταβάλλεται πολύ λίγο"
+   },
+   {
+    "en": "varies a lot, as in a series motor",
+    "el": "μεταβάλλεται πολύ, όπως σε κινητήρα σειράς"
+   },
+   {
+    "en": "rises without limit at no load",
+    "el": "ανεβαίνει χωρίς όριο χωρίς φορτίο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_motor_types",
+   "dc_series_runaway"
+  ],
+  "x": {
+   "en": "Shunt motor: field current constant, speed varies very little with load; at no load only slightly faster (slide 71).",
+   "el": "Παράλληλος κινητήρας: σταθερό ρεύμα πεδίου, η ταχύτητα αλλάζει πολύ λίγο με το φορτίο· χωρίς φορτίο ελάχιστα πιο γρήγορα (slide 71)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-compound-torque",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The starting torque of a cumulative compound motor is:",
+   "el": "Η ροπή εκκίνησης ενός αθροιστικά σύνθετου κινητήρα είναι:"
+  },
+  "o": [
+   {
+    "en": "higher than a series motor's",
+    "el": "μεγαλύτερη από του κινητήρα σειράς"
+   },
+   {
+    "en": "lower than a shunt motor's",
+    "el": "μικρότερη από του shunt"
+   },
+   {
+    "en": "higher than a shunt motor's, lower than a series motor's",
+    "el": "μεγαλύτερη από του shunt, μικρότερη από του κινητήρα σειράς"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_motor_types",
+   "dc_motor_types",
+   null
+  ],
+  "x": {
+   "en": "The series winding raises the starting torque above the shunt motor's, but not to the series motor's (slides 72–73).",
+   "el": "Το τύλιγμα σειράς ανεβάζει τη ροπή εκκίνησης πάνω από του shunt, αλλά όχι μέχρι του κινητήρα σειράς (slides 72–73)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-differential-motor",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The differential compound motor is rarely used in aircraft because:",
+   "el": "Ο διαφορικά σύνθετος κινητήρας σπάνια χρησιμοποιείται σε αεροσκάφη γιατί:"
+  },
+  "o": [
+   {
+    "en": "its speed characteristic is unstable",
+    "el": "η χαρακτηριστική ταχύτητάς του είναι ασταθής"
+   },
+   {
+    "en": "its starting torque is the highest of all",
+    "el": "η ροπή εκκίνησής του είναι η μεγαλύτερη από όλους"
+   },
+   {
+    "en": "its series field aids the shunt field",
+    "el": "το πεδίο σειράς ενισχύει το παράλληλο πεδίο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_motor_types",
+   "dc_differential"
+  ],
+  "x": {
+   "en": "More load → more current but less total flux; the speed is nearly constant, but the characteristic is unstable (slide 74).",
+   "el": "Περισσότερο φορτίο → περισσότερο ρεύμα αλλά λιγότερη συνολική ροή· η ταχύτητα σχεδόν σταθερή, αλλά η χαρακτηριστική ασταθής (slide 74)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-stall-current",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 28 V DC motor has an armature resistance of 0.1 Ω. If only this resistance limited the current, the current would be:",
+   "el": "Κινητήρας DC 28 V έχει αντίσταση τυμπάνου 0,1 Ω. Αν μόνο αυτή η αντίσταση περιόριζε το ρεύμα, το ρεύμα θα ήταν:"
+  },
+  "o": [
+   {
+    "en": "2.8 A",
+    "el": "2,8 A"
+   },
+   {
+    "en": "280 A",
+    "el": "280 A"
+   },
+   {
+    "en": "4 A",
+    "el": "4 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "multiplied",
+   null,
+   "dc_cemf_ignored"
+  ],
+  "x": {
+   "en": "I = E / R = 28 / 0.1 = 280 A. In normal running the counter EMF keeps it to about 4 A (slide 76).",
+   "el": "I = E / R = 28 / 0,1 = 280 A. Σε κανονική λειτουργία η αντι-ΗΕΔ το κρατά περίπου στα 4 A (slide 76)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-cemf-calc",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "The same 28 V motor (armature 0.1 Ω) draws 4 A while running. The counter EMF is about:",
+   "el": "Ο ίδιος κινητήρας 28 V (τύμπανο 0,1 Ω) τραβά 4 A ενώ λειτουργεί. Η αντι-ΗΕΔ είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "27.6 V",
+    "el": "27,6 V"
+   },
+   {
+    "en": "0.4 V",
+    "el": "0,4 V"
+   },
+   {
+    "en": "28.4 V",
+    "el": "28,4 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_cemf_drop",
+   "dc_cemf_bigger"
+  ],
+  "x": {
+   "en": "The armature resistance takes 4 × 0.1 = 0.4 V; the counter EMF opposes the rest: 28 − 0.4 = 27.6 V, just below the supply (slides 76–77).",
+   "el": "Η αντίσταση του τυμπάνου παίρνει 4 × 0,1 = 0,4 V· η αντι-ΗΕΔ αντιτίθεται στο υπόλοιπο: 28 − 0,4 = 27,6 V, λίγο κάτω από την τροφοδοσία (slides 76–77)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-load-current",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The load on a running DC motor increases. Then:",
+   "el": "Το φορτίο ενός κινητήρα DC που λειτουργεί αυξάνεται. Τότε:"
+  },
+  "o": [
+   {
+    "en": "it slows down, the counter EMF rises and the current falls",
+    "el": "επιβραδύνεται, η αντι-ΗΕΔ αυξάνεται και το ρεύμα πέφτει"
+   },
+   {
+    "en": "it slows down, the counter EMF falls and the current rises",
+    "el": "επιβραδύνεται, η αντι-ΗΕΔ πέφτει και το ρεύμα αυξάνεται"
+   },
+   {
+    "en": "its speed and current do not change",
+    "el": "η ταχύτητα και το ρεύμα του δεν αλλάζουν"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_cemf_speed",
+   null,
+   "dc_cemf_speed"
+  ],
+  "x": {
+   "en": "More load slows the motor; less counter EMF is generated, so more current is drawn from the source (slide 77).",
+   "el": "Περισσότερο φορτίο επιβραδύνει τον κινητήρα· παράγεται λιγότερη αντι-ΗΕΔ, οπότε τραβιέται περισσότερο ρεύμα από την πηγή (slide 77)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-swap-leads",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The two supply leads of a series DC motor are interchanged. The motor:",
+   "el": "Αντιμετατίθενται οι δύο αγωγοί τροφοδοσίας ενός κινητήρα DC σειράς. Ο κινητήρας:"
+  },
+  "o": [
+   {
+    "en": "reverses its direction",
+    "el": "αντιστρέφει τη φορά του"
+   },
+   {
+    "en": "stops, because the torques cancel",
+    "el": "σταματά, γιατί οι ροπές αλληλοαναιρούνται"
+   },
+   {
+    "en": "turns in the same direction as before",
+    "el": "γυρίζει προς την ίδια φορά όπως πριν"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_reverse_both",
+   "dc_reverse_both",
+   null
+  ],
+  "x": {
+   "en": "Interchanging the leads reverses the magnetism of both field and armature, leaving the torque in the same direction (slide 78).",
+   "el": "Η αντιμετάθεση των αγωγών αντιστρέφει τον μαγνητισμό και του πεδίου και του τυμπάνου, αφήνοντας τη ροπή προς την ίδια φορά (slide 78)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-split-field",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A split-field reversible motor has:",
+   "el": "Ένας αναστρέψιμος κινητήρας split-field έχει:"
+  },
+  "o": [
+   {
+    "en": "two armatures on one shaft",
+    "el": "δύο τύμπανα στον ίδιο άξονα"
+   },
+   {
+    "en": "two field windings wound in opposite directions, selected by a switch",
+    "el": "δύο τυλίγματα πεδίου με αντίθετη φορά, που επιλέγονται με διακόπτη"
+   },
+   {
+    "en": "a switch that reverses both field and armature",
+    "el": "διακόπτη που αντιστρέφει και πεδίο και τύμπανο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_split_field",
+   null,
+   "dc_reverse_both"
+  ],
+  "x": {
+   "en": "Two field windings wound in opposite directions on the same pole; a single-pole double-throw switch sends the current through one or the other (slide 78).",
+   "el": "Δύο τυλίγματα πεδίου με αντίθετη φορά στον ίδιο πόλο· ένας διακόπτης μονού πόλου διπλής θέσης στέλνει το ρεύμα στο ένα ή στο άλλο (slide 78)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L27-field-rheostat",
+  "lesson": "L27",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The resistance of the rheostat in series with a shunt motor's field is increased. The motor:",
+   "el": "Αυξάνεται η αντίσταση του ροοστάτη σε σειρά με το πεδίο ενός παράλληλου κινητήρα. Ο κινητήρας:"
+  },
+  "o": [
+   {
+    "en": "speeds up",
+    "el": "επιταχύνεται"
+   },
+   {
+    "en": "slows down",
+    "el": "επιβραδύνεται"
+   },
+   {
+    "en": "stops",
+    "el": "σταματά"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_field_speed",
+   "dc_field_speed"
+  ],
+  "x": {
+   "en": "Less field current → weaker field → less counter EMF → more armature current and torque → the motor speeds up to a higher steady speed (slides 81–82).",
+   "el": "Λιγότερο ρεύμα πεδίου → ασθενέστερο πεδίο → λιγότερη αντι-ΗΕΔ → περισσότερο ρεύμα τυμπάνου και ροπή → ο κινητήρας επιταχύνεται σε υψηλότερη σταθερή ταχύτητα (slides 81–82)."
+  },
+  "status": "new"
+ }
+]

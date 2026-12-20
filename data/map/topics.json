@@ -881,14 +881,14 @@
      "el": "Αντιστροφή φοράς, έλεγχος ταχύτητας, starter-generator."
     }
    ],
-   "f": "I = (E − E_c)/R_a",
+   "f": "V = E − I·R (generator, slide 33) · I = E/R = 28/0.1 = 280 A without counter EMF",
    "q": {
-    "en": "Why does a stalled motor burn out?",
-    "el": "Γιατί ένας κινητήρας που μπλοκάρει καίγεται;"
+    "en": "A 28 V motor has an armature resistance of only 0.1 Ω. Why does it draw about 4 A when running, not 280 A?",
+    "el": "Ένας κινητήρας 28 V έχει αντίσταση τυμπάνου μόνο 0,1 Ω. Γιατί τραβά περίπου 4 A όταν γυρίζει, και όχι 280 A;"
    },
    "a": {
-    "en": "No rotation, no counter emf: from 4 A to 280 A.",
-    "el": "Χωρίς περιστροφή δεν υπάρχει counter EMF: από 4 A πάει σε 280 A."
+    "en": "The turning armature generates a counter EMF that opposes the applied voltage. At standstill there is none: hence the high starting current.",
+    "el": "Το τύμπανο που γυρίζει παράγει αντι-ΗΕΔ που αντιτίθεται στην εφαρμοζόμενη τάση. Στάσιμο δεν έχει: γι' αυτό το μεγάλο ρεύμα εκκίνησης."
    },
    "isle": "M",
    "up": false
