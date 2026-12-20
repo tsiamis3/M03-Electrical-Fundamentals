@@ -623,9 +623,9 @@ window.M3_LESSONS = {
     "el": "Γεννήτρια DC: αρχή και κατασκευή"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L25.md",
-   "deep": ""
+   "deep": "deep/L25.md"
   },
   {
    "id": "L26",
@@ -641,9 +641,9 @@ window.M3_LESSONS = {
     "el": "Τύποι γεννητριών DC, αντίδραση τυμπάνου"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L26.md",
-   "deep": ""
+   "deep": "deep/L26.md"
   },
   {
    "id": "L27",
@@ -659,9 +659,9 @@ window.M3_LESSONS = {
     "el": "Κινητήρες DC"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L27.md",
-   "deep": ""
+   "deep": "deep/L27.md"
   },
   {
    "id": "L28",
@@ -677,9 +677,9 @@ window.M3_LESSONS = {
     "el": "Απώλειες, συντήρηση, starter-generator"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L28.md",
-   "deep": ""
+   "deep": "deep/L28.md"
   },
   {
    "id": "L29",

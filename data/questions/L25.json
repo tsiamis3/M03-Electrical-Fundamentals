@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L25-max-position",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In the elementary generator, the induced voltage is maximum when the plane of the loop is:",
+   "el": "Στην απλή γεννήτρια, η επαγόμενη τάση είναι μέγιστη όταν το επίπεδο του βρόχου είναι:"
+  },
+  "o": [
+   {
+    "en": "perpendicular to the lines of force",
+    "el": "κάθετο στις δυναμικές γραμμές"
+   },
+   {
+    "en": "parallel to the lines of force",
+    "el": "παράλληλο στις δυναμικές γραμμές"
+   },
+   {
+    "en": "at 45° to the lines of force",
+    "el": "υπό γωνία 45° ως προς τις δυναμικές γραμμές"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_max_position",
+   null,
+   "dc_max_position"
+  ],
+  "x": {
+   "en": "With the plane parallel to the field, the sides move at right angles to the lines and cut the most lines per second (slide 4).",
+   "el": "Με το επίπεδο παράλληλο στο πεδίο, οι πλευρές κινούνται κάθετα στις γραμμές και κόβουν τις περισσότερες γραμμές ανά δευτερόλεπτο (slide 4)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-zero-position",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The induced voltage in the rotating loop is zero when the sides of the loop:",
+   "el": "Η επαγόμενη τάση στον βρόχο που περιστρέφεται είναι μηδέν όταν οι πλευρές του:"
+  },
+  "o": [
+   {
+    "en": "move parallel to the lines of force",
+    "el": "κινούνται παράλληλα στις δυναμικές γραμμές"
+   },
+   {
+    "en": "move at right angles to the lines of force",
+    "el": "κινούνται κάθετα στις δυναμικές γραμμές"
+   },
+   {
+    "en": "are closest to the poles",
+    "el": "βρίσκονται πιο κοντά στους πόλους"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_max_position",
+   "dc_distance"
+  ],
+  "x": {
+   "en": "Moving along the lines, the sides cut no lines: no voltage (slide 5).",
+   "el": "Κινούμενες κατά μήκος των γραμμών, οι πλευρές δεν κόβουν γραμμές: καμία τάση (slide 5)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-slip-commutator",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "What turns a basic AC generator into a basic DC generator?",
+   "el": "Τι μετατρέπει μια απλή γεννήτρια AC σε απλή γεννήτρια DC;"
+  },
+  "o": [
+   {
+    "en": "replacing the commutator with slip rings",
+    "el": "η αντικατάσταση του συλλέκτη από δακτυλίους ολίσθησης"
+   },
+   {
+    "en": "a different way of generating the emf in the loop",
+    "el": "ένας άλλος τρόπος παραγωγής της ΗΕΔ στον βρόχο"
+   },
+   {
+    "en": "replacing the slip rings with a commutator",
+    "el": "η αντικατάσταση των δακτυλίων ολίσθησης από συλλέκτη"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_slip_comm",
+   "dc_emf_same",
+   null
+  ],
+  "x": {
+   "en": "Two insulated half-cylinders (the commutator) in place of the slip rings give a DC generator; the emf in the loop is generated the same way (slides 9, 17).",
+   "el": "Δύο μονωμένοι ημικύλινδροι (ο συλλέκτης) στη θέση των δακτυλίων ολίσθησης δίνουν γεννήτρια DC· η ΗΕΔ στον βρόχο παράγεται με τον ίδιο τρόπο (slides 9, 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-loop-current",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a DC generator, the current inside the rotating loop itself:",
+   "el": "Σε γεννήτρια DC, το ρεύμα μέσα στον ίδιο τον βρόχο που περιστρέφεται:"
+  },
+  "o": [
+   {
+    "en": "always flows in the same direction",
+    "el": "κυκλοφορεί πάντα προς την ίδια φορά"
+   },
+   {
+    "en": "reverses every half-turn, as in an AC generator",
+    "el": "αντιστρέφεται κάθε μισή στροφή, όπως σε γεννήτρια AC"
+   },
+   {
+    "en": "is zero, because the commutator blocks it",
+    "el": "είναι μηδέν, γιατί ο συλλέκτης το εμποδίζει"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_loop_dc",
+   null,
+   "dc_loop_dc"
+  ],
+  "x": {
+   "en": "The current reverses in the loop exactly as in an AC generator; the commutator makes it flow one way through the external circuit (slide 13).",
+   "el": "Το ρεύμα αντιστρέφεται στον βρόχο ακριβώς όπως σε γεννήτρια AC· ο συλλέκτης το κάνει να κυκλοφορεί προς μία φορά στο εξωτερικό κύκλωμα (slide 13)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-neutral-plane",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The brushes of a DC generator are placed on the neutral plane so that:",
+   "el": "Οι ψήκτρες μιας γεννήτριας DC τοποθετούνται στο ουδέτερο επίπεδο ώστε:"
+  },
+  "o": [
+   {
+    "en": "the coil they short has no emf at that moment",
+    "el": "το πηνίο που βραχυκυκλώνουν να μην έχει ΗΕΔ εκείνη τη στιγμή"
+   },
+   {
+    "en": "the coil they short has its maximum emf",
+    "el": "το πηνίο που βραχυκυκλώνουν να έχει τη μέγιστη ΗΕΔ"
+   },
+   {
+    "en": "the output voltage is maximum",
+    "el": "η τάση εξόδου να είναι μέγιστη"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_neutral_max",
+   "dc_neutral_max"
+  ],
+  "x": {
+   "en": "A brush touching two segments shorts the loop; if an emf were generated then, an arc would damage the commutator. Correctly placed brushes do not spark (slide 15).",
+   "el": "Ψήκτρα που ακουμπά δύο τομείς βραχυκυκλώνει τον βρόχο· αν τότε παραγόταν ΗΕΔ, ένα τόξο θα κατέστρεφε τον συλλέκτη. Σωστά τοποθετημένες ψήκτρες δεν σπινθηρίζουν (slide 15)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-sparking",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Sparking between the brushes and the commutator is a sign of:",
+   "el": "Οι σπινθήρες μεταξύ ψηκτρών και συλλέκτη είναι ένδειξη:"
+  },
+  "o": [
+   {
+    "en": "improper commutation",
+    "el": "κακής μεταγωγής"
+   },
+   {
+    "en": "normal operation at full load",
+    "el": "κανονικής λειτουργίας σε πλήρες φορτίο"
+   },
+   {
+    "en": "a well-polished commutator",
+    "el": "καλά γυαλισμένου συλλέκτη"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_spark_normal",
+   "dc_spark_normal"
+  ],
+  "x": {
+   "en": "If the brushes are installed properly, no sparking occurs; sparking indicates improper commutation (slide 15).",
+   "el": "Αν οι ψήκτρες είναι σωστά τοποθετημένες, δεν υπάρχουν σπινθήρες· οι σπινθήρες δείχνουν κακή μεταγωγή (slide 15)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-ripple-count",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The output of a single-loop DC generator goes from zero to maximum:",
+   "el": "Η έξοδος γεννήτριας DC με έναν βρόχο πηγαίνει από το μηδέν στο μέγιστο:"
+  },
+  "o": [
+   {
+    "en": "once per revolution",
+    "el": "μία φορά ανά στροφή"
+   },
+   {
+    "en": "four times per revolution",
+    "el": "τέσσερις φορές ανά στροφή"
+   },
+   {
+    "en": "twice per revolution",
+    "el": "δύο φορές ανά στροφή"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_ripple_once",
+   "dc_ripple_once",
+   null
+  ],
+  "x": {
+   "en": "This variation, called ripple, happens twice per revolution of the loop (slide 16).",
+   "el": "Αυτή η διακύμανση, η κυμάτωση (ripple), συμβαίνει δύο φορές ανά στροφή του βρόχου (slide 16)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-segments",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An armature has 6 loops. How many commutator segments does it need?",
+   "el": "Ένα τύμπανο έχει 6 βρόχους. Πόσους τομείς συλλέκτη χρειάζεται;"
+  },
+  "o": [
+   {
+    "en": "6",
+    "el": "6"
+   },
+   {
+    "en": "12",
+    "el": "12"
+   },
+   {
+    "en": "3",
+    "el": "3"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_segments",
+   null,
+   "dc_segments"
+  ],
+  "x": {
+   "en": "Segments = 2 × loops = 2 × 6 = 12 (slide 16).",
+   "el": "Τομείς = 2 × βρόχοι = 2 × 6 = 12 (slide 16)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-more-loops",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Adding more loops (coils) to the armature, with the same turns per loop:",
+   "el": "Προσθέτοντας περισσότερους βρόχους (πηνία) στο τύμπανο, με τις ίδιες σπείρες ανά βρόχο:"
+  },
+  "o": [
+   {
+    "en": "raises the maximum voltage in proportion",
+    "el": "αυξάνει τη μέγιστη τάση αναλογικά"
+   },
+   {
+    "en": "reduces the ripple but does not raise the maximum voltage",
+    "el": "μειώνει την κυμάτωση αλλά δεν αυξάνει τη μέγιστη τάση"
+   },
+   {
+    "en": "increases the ripple",
+    "el": "αυξάνει την κυμάτωση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_loops_turns",
+   null,
+   "dc_loops_turns"
+  ],
+  "x": {
+   "en": "More loops bring the output closer to steady DC; only more turns per loop raise the voltage (slides 16–17).",
+   "el": "Περισσότεροι βρόχοι φέρνουν την έξοδο πιο κοντά σε σταθερό DC· μόνο περισσότερες σπείρες ανά βρόχο αυξάνουν την τάση (slides 16–17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-speed-voltage",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A DC generator gives 14 V at 2 000 rpm. With the same field and armature, at 4 000 rpm it gives about:",
+   "el": "Γεννήτρια DC δίνει 14 V στις 2 000 rpm. Με το ίδιο πεδίο και τύμπανο, στις 4 000 rpm δίνει περίπου:"
+  },
+  "o": [
+   {
+    "en": "7 V",
+    "el": "7 V"
+   },
+   {
+    "en": "56 V",
+    "el": "56 V"
+   },
+   {
+    "en": "28 V",
+    "el": "28 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_speed_inverse",
+   "dc_speed_square",
+   null
+  ],
+  "x": {
+   "en": "Output ∝ turns × flux × speed: 14 × 4 000 / 2 000 = 28 V (slide 17).",
+   "el": "Έξοδος ∝ σπείρες × ροή × ταχύτητα: 14 × 4 000 / 2 000 = 28 V (slide 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-turns-speed",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "The turns per loop are doubled and the speed is halved; the flux stays the same. The output voltage:",
+   "el": "Οι σπείρες ανά βρόχο διπλασιάζονται και η ταχύτητα υποδιπλασιάζεται· η ροή μένει ίδια. Η τάση εξόδου:"
+  },
+  "o": [
+   {
+    "en": "stays the same",
+    "el": "μένει ίδια"
+   },
+   {
+    "en": "doubles",
+    "el": "διπλασιάζεται"
+   },
+   {
+    "en": "is four times larger",
+    "el": "τετραπλασιάζεται"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_speed_inverse",
+   "dc_speed_inverse"
+  ],
+  "x": {
+   "en": "Output ∝ turns × flux × speed: 2 × 1 × ½ = 1, unchanged (slide 17).",
+   "el": "Έξοδος ∝ σπείρες × ροή × ταχύτητα: 2 × 1 × ½ = 1, αμετάβλητη (slide 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-yoke",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The two functions of the field frame (yoke) of a DC generator are:",
+   "el": "Οι δύο λειτουργίες του πλαισίου πεδίου (ζυγός, yoke) μιας γεννήτριας DC είναι:"
+  },
+  "o": [
+   {
+    "en": "to carry the armature current and to cool the machine",
+    "el": "να άγει το ρεύμα του τυμπάνου και να ψύχει τη μηχανή"
+   },
+   {
+    "en": "to insulate the poles and to hold the brushes",
+    "el": "να μονώνει τους πόλους και να κρατά τις ψήκτρες"
+   },
+   {
+    "en": "to complete the magnetic circuit and to support the other parts",
+    "el": "να κλείνει το μαγνητικό κύκλωμα και να στηρίζει τα άλλα μέρη"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_yoke",
+   "dc_yoke",
+   null
+  ],
+  "x": {
+   "en": "The frame completes the magnetic circuit between the poles and is the mechanical support of the generator (slide 19).",
+   "el": "Το πλαίσιο κλείνει το μαγνητικό κύκλωμα μεταξύ των πόλων και είναι η μηχανική στήριξη της γεννήτριας (slide 19)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-even-poles",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which number of field poles is possible in a DC generator?",
+   "el": "Ποιος αριθμός πόλων πεδίου είναι δυνατός σε γεννήτρια DC;"
+  },
+  "o": [
+   {
+    "en": "4",
+    "el": "4"
+   },
+   {
+    "en": "3",
+    "el": "3"
+   },
+   {
+    "en": "5",
+    "el": "5"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_odd_poles",
+   "dc_odd_poles"
+  ],
+  "x": {
+   "en": "The poles alternate N, S, N, S…, so there must always be an even number (slide 21).",
+   "el": "Οι πόλοι εναλλάσσονται Β, Ν, Β, Ν…, άρα ο αριθμός τους είναι πάντα άρτιος (slide 21)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-salient",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Salient (projecting) pole pieces make the generator more efficient because they:",
+   "el": "Οι προεξέχοντες (salient) πόλοι κάνουν τη γεννήτρια πιο αποδοτική γιατί:"
+  },
+  "o": [
+   {
+    "en": "increase the air gap to cool the armature",
+    "el": "μεγαλώνουν το διάκενο για να ψύχεται το τύμπανο"
+   },
+   {
+    "en": "shorten the air gap, which has high reluctance",
+    "el": "μικραίνουν το διάκενο αέρα, που έχει μεγάλη μαγνητική αντίσταση"
+   },
+   {
+    "en": "reduce the number of turns on the field coils",
+    "el": "μειώνουν τις σπείρες των πηνίων πεδίου"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_air_gap",
+   null,
+   "dc_air_gap"
+  ],
+  "x": {
+   "en": "Projecting poles reduce the air gap between pole and armature; air offers a great amount of reluctance (slide 22).",
+   "el": "Οι προεξέχοντες πόλοι μειώνουν το διάκενο μεταξύ πόλου και τυμπάνου· ο αέρας έχει μεγάλη μαγνητική αντίσταση (slide 22)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-drum",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The drum-type armature gives far more voltage than the Gramme ring because:",
+   "el": "Το τύμπανο τύπου drum δίνει πολύ περισσότερη τάση από τον δακτύλιο Gramme γιατί:"
+  },
+  "o": [
+   {
+    "en": "the whole length of each winding cuts the flux",
+    "el": "όλο το μήκος κάθε τυλίγματος κόβει τη ροή"
+   },
+   {
+    "en": "its windings are on the inner side of the ring",
+    "el": "τα τυλίγματά του είναι στην εσωτερική πλευρά του δακτυλίου"
+   },
+   {
+    "en": "it has no iron core",
+    "el": "δεν έχει σιδερένιο πυρήνα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_gramme",
+   "dc_gramme"
+  ],
+  "x": {
+   "en": "Each drum winding surrounds the core, so the entire conductor cuts flux; the inner windings of a Gramme ring cut few lines (slides 24–25).",
+   "el": "Κάθε τύλιγμα του drum περιβάλλει τον πυρήνα, έτσι όλος ο αγωγός κόβει ροή· τα εσωτερικά τυλίγματα του Gramme κόβουν λίγες γραμμές (slides 24–25)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-wave",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A generator designed for high voltage output uses:",
+   "el": "Μια γεννήτρια σχεδιασμένη για υψηλή τάση εξόδου χρησιμοποιεί:"
+  },
+  "o": [
+   {
+    "en": "a lap winding (parallel paths)",
+    "el": "τύλιγμα lap (παράλληλοι δρόμοι)"
+   },
+   {
+    "en": "a wave winding (coils in series)",
+    "el": "κυματοειδές τύλιγμα (πηνία σε σειρά)"
+   },
+   {
+    "en": "a Gramme-ring armature",
+    "el": "τύμπανο δακτυλίου Gramme"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_lap_wave",
+   null,
+   "dc_gramme"
+  ],
+  "x": {
+   "en": "The wave winding puts the coils in series, so the induced voltages add; lap windings (parallel paths) are for high current (slide 25).",
+   "el": "Το κυματοειδές τύλιγμα βάζει τα πηνία σε σειρά, οπότε οι επαγόμενες τάσεις προστίθενται· τα τυλίγματα lap (παράλληλοι δρόμοι) είναι για μεγάλο ρεύμα (slide 25)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-mica",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The copper segments of a commutator are insulated from each other by:",
+   "el": "Οι χάλκινοι τομείς του συλλέκτη μονώνονται μεταξύ τους με:"
+  },
+  "o": [
+   {
+    "en": "carbon",
+    "el": "άνθρακα"
+   },
+   {
+    "en": "grease",
+    "el": "γράσο"
+   },
+   {
+    "en": "mica",
+    "el": "μαρμαρυγία (mica)"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_brush_mica",
+   "dc_grease",
+   null
+  ],
+  "x": {
+   "en": "Wedge-shaped hard-drawn copper segments, insulated from each other by thin sheets of mica (slide 26; 'mice' on the slide is a typo).",
+   "el": "Σφηνοειδείς τομείς σκληρού χαλκού, μονωμένοι μεταξύ τους με λεπτά φύλλα μαρμαρυγίας (slide 26· το «mice» του slide είναι τυπογραφικό)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-brush-size",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Carbon brushes are made quite large because:",
+   "el": "Οι ψήκτρες άνθρακα γίνονται αρκετά μεγάλες γιατί:"
+  },
+  "o": [
+   {
+    "en": "carbon is a very good conductor",
+    "el": "ο άνθρακας είναι πολύ καλός αγωγός"
+   },
+   {
+    "en": "the contact resistance of carbon is fairly high",
+    "el": "η αντίσταση επαφής του άνθρακα είναι αρκετά μεγάλη"
+   },
+   {
+    "en": "they must be hard enough to polish the commutator",
+    "el": "πρέπει να είναι αρκετά σκληρές για να γυαλίζουν τον συλλέκτη"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_carbon_r",
+   null,
+   "dc_carbon_r"
+  ],
+  "x": {
+   "en": "Since the contact resistance of carbon is fairly high, the brush must be quite large to carry the armature current (slide 28).",
+   "el": "Επειδή η αντίσταση επαφής του άνθρακα είναι αρκετά μεγάλη, η ψήκτρα πρέπει να είναι μεγάλη για να περνά το ρεύμα του τυμπάνου (slide 28)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L25-no-grease",
+  "lesson": "L25",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "To reduce friction on a commutator you should:",
+   "el": "Για να μειωθεί η τριβή σε έναν συλλέκτη πρέπει:"
+  },
+  "o": [
+   {
+    "en": "keep its surface highly polished, with no oil or grease",
+    "el": "η επιφάνειά του να είναι καλά γυαλισμένη, χωρίς λάδι ή γράσο"
+   },
+   {
+    "en": "apply a thin film of grease",
+    "el": "να μπει ένα λεπτό στρώμα γράσου"
+   },
+   {
+    "en": "use a light oil",
+    "el": "να χρησιμοποιηθεί ελαφρύ λάδι"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_grease",
+   "dc_grease"
+  ],
+  "x": {
+   "en": "The commutator surface is highly polished to reduce friction; oil or grease must never be used on it (slide 28).",
+   "el": "Η επιφάνεια του συλλέκτη γυαλίζεται καλά για λιγότερη τριβή· λάδι ή γράσο δεν χρησιμοποιείται ποτέ (slide 28)."
+  },
+  "status": "new"
+ }
+]

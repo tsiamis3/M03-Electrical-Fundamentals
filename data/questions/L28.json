@@ -1,0 +1,722 @@
+[
+ {
+  "id": "L28-cu-calc",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A current of 100 A flows through armature windings of 0.02 Ω. The copper loss is:",
+   "el": "Ρεύμα 100 A περνά από τυλίγματα τυμπάνου 0,02 Ω. Οι απώλειες χαλκού είναι:"
+  },
+  "o": [
+   {
+    "en": "2 W",
+    "el": "2 W"
+   },
+   {
+    "en": "200 W",
+    "el": "200 W"
+   },
+   {
+    "en": "5 000 W",
+    "el": "5 000 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "i_r_power",
+   null,
+   "dc_cu_formula"
+  ],
+  "x": {
+   "en": "Copper loss = I²R = 100² × 0.02 = 200 W (slide 84).",
+   "el": "Απώλειες χαλκού = I²R = 100² × 0,02 = 200 W (slide 84)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-cu-double",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The load current of a DC machine doubles. Its copper losses become:",
+   "el": "Το ρεύμα φορτίου μιας μηχανής DC διπλασιάζεται. Οι απώλειες χαλκού γίνονται:"
+  },
+  "o": [
+   {
+    "en": "4 times larger",
+    "el": "4 φορές μεγαλύτερες"
+   },
+   {
+    "en": "2 times larger",
+    "el": "2 φορές μεγαλύτερες"
+   },
+   {
+    "en": "unchanged",
+    "el": "ίδιες"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "power_linear",
+   "dc_cu_fixed"
+  ],
+  "x": {
+   "en": "Copper losses are proportional to the square of the current: 2² = 4 (slide 84).",
+   "el": "Οι απώλειες χαλκού είναι ανάλογες του τετραγώνου του ρεύματος: 2² = 4 (slide 84)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-iron-losses",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The iron losses of a DC machine are:",
+   "el": "Οι απώλειες σιδήρου μιας μηχανής DC είναι:"
+  },
+  "o": [
+   {
+    "en": "copper and friction losses",
+    "el": "απώλειες χαλκού και τριβής"
+   },
+   {
+    "en": "I²R losses in the field windings",
+    "el": "απώλειες I²R στα τυλίγματα πεδίου"
+   },
+   {
+    "en": "hysteresis and eddy current losses",
+    "el": "απώλειες υστέρησης και δινορρευμάτων"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_loss_kinds",
+   "dc_loss_kinds",
+   null
+  ],
+  "x": {
+   "en": "Iron losses are subdivided into hysteresis and eddy current losses; copper losses are I²R in the windings; friction is mechanical (slide 84).",
+   "el": "Οι απώλειες σιδήρου χωρίζονται σε υστέρησης και δινορρευμάτων· οι απώλειες χαλκού είναι I²R στα τυλίγματα· η τριβή είναι μηχανική (slide 84)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-field-hysteresis",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The field magnets of a DC machine have no hysteresis loss because:",
+   "el": "Οι μαγνήτες πεδίου μιας μηχανής DC δεν έχουν απώλειες υστέρησης γιατί:"
+  },
+  "o": [
+   {
+    "en": "they are laminated",
+    "el": "είναι ελασματοποιημένοι"
+   },
+   {
+    "en": "they carry no current",
+    "el": "δεν διαρρέονται από ρεύμα"
+   },
+   {
+    "en": "they are always magnetized in the same direction",
+    "el": "μαγνητίζονται πάντα προς την ίδια φορά"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_hyst_lam",
+   "dc_hyst_lam",
+   null
+  ],
+  "x": {
+   "en": "Hysteresis loss comes from magnetizing the iron first one way then the other (the armature). The field is DC, always one direction: no hysteresis loss (slide 84).",
+   "el": "Η απώλεια υστέρησης προέρχεται από τη μαγνήτιση του σιδήρου πρώτα προς τη μία και μετά προς την άλλη φορά (τύμπανο). Το πεδίο είναι DC, πάντα μία φορά: καμία απώλεια υστέρησης (slide 84)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-thin-lam",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Thinner laminations in an armature core:",
+   "el": "Πιο λεπτά ελάσματα στον πυρήνα του τυμπάνου:"
+  },
+  "o": [
+   {
+    "en": "increase the eddy current losses",
+    "el": "αυξάνουν τις απώλειες δινορρευμάτων"
+   },
+   {
+    "en": "reduce the eddy current losses more",
+    "el": "μειώνουν περισσότερο τις απώλειες δινορρευμάτων"
+   },
+   {
+    "en": "reduce the copper losses",
+    "el": "μειώνουν τις απώλειες χαλκού"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_lam_thin",
+   null,
+   "dc_loss_kinds"
+  ],
+  "x": {
+   "en": "The thinner the laminations, the more effectively they reduce eddy current losses (slide 85).",
+   "el": "Όσο πιο λεπτά τα ελάσματα, τόσο πιο αποτελεσματικά μειώνουν τις απώλειες δινορρευμάτων (slide 85)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-lam-insulation",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The insulation between core laminations:",
+   "el": "Η μόνωση ανάμεσα στα ελάσματα του πυρήνα:"
+  },
+  "o": [
+   {
+    "en": "blocks the eddy currents but does not affect the magnetic circuit",
+    "el": "εμποδίζει τα δινορρεύματα αλλά δεν επηρεάζει το μαγνητικό κύκλωμα"
+   },
+   {
+    "en": "increases the flux density in the core",
+    "el": "αυξάνει την πυκνότητα ροής στον πυρήνα"
+   },
+   {
+    "en": "blocks the magnetic flux as well as the eddy currents",
+    "el": "εμποδίζει και τη μαγνητική ροή και τα δινορρεύματα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "lamination_flux",
+   "lamination_flux"
+  ],
+  "x": {
+   "en": "The insulation lies across the direction the eddy currents tend to flow, so it reduces them; it has no effect on the magnetic circuit (slide 85).",
+   "el": "Η μόνωση είναι εγκάρσια στη φορά που τείνουν να κυκλοφορούν τα δινορρεύματα, άρα τα μειώνει· δεν επηρεάζει το μαγνητικό κύκλωμα (slide 85)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-emery",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A rough commutator is polished with:",
+   "el": "Ένας τραχύς συλλέκτης γυαλίζεται με:"
+  },
+  "o": [
+   {
+    "en": "fine sandpaper (000 or finer), never emery paper",
+    "el": "λεπτό γυαλόχαρτο (000 ή λεπτότερο), ποτέ σμυριδόχαρτο"
+   },
+   {
+    "en": "emery paper, then compressed air",
+    "el": "σμυριδόχαρτο και μετά πεπιεσμένο αέρα"
+   },
+   {
+    "en": "a cloth with light oil",
+    "el": "πανί με ελαφρύ λάδι"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_emery",
+   "dc_grease"
+  ],
+  "x": {
+   "en": "Polish with fine sandpaper (000 or finer) and blow out with compressed air; never emery paper, it contains metallic particles (slide 86).",
+   "el": "Γυάλισμα με λεπτό γυαλόχαρτο (000 ή λεπτότερο) και καθάρισμα με πεπιεσμένο αέρα· ποτέ σμυριδόχαρτο, έχει μεταλλικά σωματίδια (slide 86)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-high-mica",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "'High mica' on a commutator means:",
+   "el": "«High mica» σε συλλέκτη σημαίνει:"
+  },
+  "o": [
+   {
+    "en": "too much mica between the segments, which shorts them",
+    "el": "πολλή μαρμαρυγία ανάμεσα στους τομείς, που τους βραχυκυκλώνει"
+   },
+   {
+    "en": "a commutator in perfect condition",
+    "el": "συλλέκτης σε άριστη κατάσταση"
+   },
+   {
+    "en": "the copper has worn below the mica, which insulates the brushes from the commutator",
+    "el": "ο χαλκός έχει φθαρεί κάτω από τη μαρμαρυγία, που μονώνει τις ψήκτρες από τον συλλέκτη"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_high_mica",
+   "dc_high_mica",
+   null
+  ],
+  "x": {
+   "en": "If the copper wears down below the mica, the mica insulates the brushes from the commutator (slide 86).",
+   "el": "Αν ο χαλκός φθαρεί κάτω από τη μαρμαρυγία, η μαρμαρυγία μονώνει τις ψήκτρες από τον συλλέκτη (slide 86)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-lubrication",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Most DC motors in today's aircraft:",
+   "el": "Οι περισσότεροι κινητήρες DC στα σημερινά αεροσκάφη:"
+  },
+  "o": [
+   {
+    "en": "must be oiled at every inspection",
+    "el": "πρέπει να λαδώνονται σε κάθε επιθεώρηση"
+   },
+   {
+    "en": "need no lubrication between overhauls",
+    "el": "δεν χρειάζονται λίπανση μεταξύ γενικών επισκευών"
+   },
+   {
+    "en": "need grease on the commutator",
+    "el": "χρειάζονται γράσο στον συλλέκτη"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_lube",
+   null,
+   "dc_grease"
+  ],
+  "x": {
+   "en": "Lubricate only if called for by the manufacturer; most aircraft motors require no lubrication between overhauls (slide 87).",
+   "el": "Λίπανση μόνο αν το ζητούν οι οδηγίες του κατασκευαστή· οι περισσότεροι κινητήρες αεροσκαφών δεν χρειάζονται λίπανση μεταξύ γενικών επισκευών (slide 87)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-fuse-ok",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A DC motor does not run and its fuse is not blown. The usual cause is:",
+   "el": "Ένας κινητήρας DC δεν λειτουργεί και η ασφάλειά του δεν έχει καεί. Η συνήθης αιτία είναι:"
+  },
+  "o": [
+   {
+    "en": "a short circuit",
+    "el": "βραχυκύκλωμα"
+   },
+   {
+    "en": "an open circuit",
+    "el": "ανοιχτό κύκλωμα"
+   },
+   {
+    "en": "an accidental ground",
+    "el": "τυχαία γείωση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_fuse_logic",
+   null,
+   "dc_fuse_logic"
+  ],
+  "x": {
+   "en": "If the fuse is not blown, failure to operate is usually due to an open circuit; a blown fuse usually means a ground or short (slide 88).",
+   "el": "Αν η ασφάλεια δεν έχει καεί, η μη λειτουργία οφείλεται συνήθως σε ανοιχτό κύκλωμα· καμένη ασφάλεια σημαίνει συνήθως γείωση ή βραχυκύκλωμα (slide 88)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-fuse-blown",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A motor circuit fuse is found blown. This usually indicates:",
+   "el": "Η ασφάλεια του κυκλώματος ενός κινητήρα βρίσκεται καμένη. Αυτό συνήθως δείχνει:"
+  },
+  "o": [
+   {
+    "en": "an open circuit in the field winding",
+    "el": "ανοιχτό κύκλωμα στο τύλιγμα πεδίου"
+   },
+   {
+    "en": "worn brushes",
+    "el": "φθαρμένες ψήκτρες"
+   },
+   {
+    "en": "an accidental ground or short circuit",
+    "el": "τυχαία γείωση ή βραχυκύκλωμα"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_fuse_logic",
+   "dc_fuse_logic",
+   null
+  ],
+  "x": {
+   "en": "A blown fuse usually indicates an accidental ground or short circuit (slide 88).",
+   "el": "Καμένη ασφάλεια δείχνει συνήθως τυχαία γείωση ή βραχυκύκλωμα (slide 88)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-chatter",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The relay that controls a DC motor chatters (opens and closes repeatedly). The usual cause is:",
+   "el": "Το ρελέ που ελέγχει έναν κινητήρα DC «κροταλίζει» (ανοίγει και κλείνει συνέχεια). Η συνήθης αιτία είναι:"
+  },
+  "o": [
+   {
+    "en": "a low battery",
+    "el": "χαμηλή (αποφορτισμένη) μπαταρία"
+   },
+   {
+    "en": "an open circuit in the motor",
+    "el": "ανοιχτό κύκλωμα στον κινητήρα"
+   },
+   {
+    "en": "a blown fuse",
+    "el": "καμένη ασφάλεια"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_chatter",
+   "dc_chatter"
+  ],
+  "x": {
+   "en": "The low battery closes the relay, the motor's heavy current drops the voltage below the hold-in level, the relay opens and the voltage recovers: chattering, which burns the contacts (slide 88).",
+   "el": "Η χαμηλή μπαταρία κλείνει το ρελέ, το μεγάλο ρεύμα του κινητήρα ρίχνει την τάση κάτω από το όριο συγκράτησης, το ρελέ ανοίγει και η τάση επανέρχεται: κροτάλισμα, που καίει τις επαφές (slide 88)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-sg-engaged",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Compared with a direct cranking starter, a starter-generator:",
+   "el": "Σε σύγκριση με έναν εκκινητή άμεσης περιστροφής (direct cranking), ένας starter-generator:"
+  },
+  "o": [
+   {
+    "en": "must be disengaged from the shaft after the start",
+    "el": "πρέπει να αποσυμπλέκεται από τον άξονα μετά την εκκίνηση"
+   },
+   {
+    "en": "is used mostly on APUs",
+    "el": "χρησιμοποιείται κυρίως σε APU"
+   },
+   {
+    "en": "stays permanently engaged with the engine through its drive gears",
+    "el": "μένει μόνιμα συνδεδεμένος με τον κινητήρα μέσω των γραναζιών του"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_sg_direct",
+   "dc_sg_direct",
+   null
+  ],
+  "x": {
+   "en": "The starter-generator is permanently engaged with the engine shaft; the direct cranking starter needs a way to disengage. Direct cranking is used mostly on small turbines such as APUs (slides 90–91).",
+   "el": "Ο starter-generator είναι μόνιμα συνδεδεμένος με τον άξονα του κινητήρα· ο direct cranking starter χρειάζεται τρόπο αποσύμπλεξης. Ο direct cranking χρησιμοποιείται κυρίως σε μικρούς στροβίλους όπως APU (slides 90–91)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-sg-basic",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Electrically, a starter-generator is basically:",
+   "el": "Ηλεκτρικά, ένας starter-generator είναι βασικά:"
+  },
+  "o": [
+   {
+    "en": "a shunt generator with an additional heavy series winding",
+    "el": "παράλληλη γεννήτρια με επιπλέον χοντρό τύλιγμα σειράς"
+   },
+   {
+    "en": "a series generator with an additional shunt winding for starting",
+    "el": "γεννήτρια σειράς με επιπλέον παράλληλο τύλιγμα για την εκκίνηση"
+   },
+   {
+    "en": "a differential compound generator",
+    "el": "διαφορικά σύνθετη γεννήτρια"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_sg_windings",
+   "dc_differential"
+  ],
+  "x": {
+   "en": "Basically a shunt generator with an additional heavy series winding, connected to give a strong field and high starting torque (slide 91).",
+   "el": "Βασικά παράλληλη γεννήτρια με επιπλέον χοντρό τύλιγμα σειράς, συνδεδεμένο για ισχυρό πεδίο και μεγάλη ροπή εκκίνησης (slide 91)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-c-field",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a starter-generator, the series C field is used:",
+   "el": "Σε έναν starter-generator, το πεδίο σειράς C χρησιμοποιείται:"
+  },
+  "o": [
+   {
+    "en": "only for generating",
+    "el": "μόνο για την παραγωγή ρεύματος"
+   },
+   {
+    "en": "only for starting",
+    "el": "μόνο για την εκκίνηση"
+   },
+   {
+    "en": "both for starting and for generating",
+    "el": "και στην εκκίνηση και στην παραγωγή"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_sg_windings",
+   null,
+   "dc_sg_windings"
+  ],
+  "x": {
+   "en": "Starting: C field, compensating and commutating windings. Generating: shunt, compensating and commutating. The C field is used only for starting (slides 92–93).",
+   "el": "Εκκίνηση: πεδίο C, αντιστάθμισης και μεταγωγής. Παραγωγή: παράλληλο, αντιστάθμισης και μεταγωγής. Το πεδίο C μόνο για εκκίνηση (slides 92–93)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-gen-windings",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "When the starter-generator works as a generator, it uses:",
+   "el": "Όταν ο starter-generator λειτουργεί ως γεννήτρια, χρησιμοποιεί:"
+  },
+  "o": [
+   {
+    "en": "the shunt, compensating and interpole windings",
+    "el": "το παράλληλο τύλιγμα, το τύλιγμα αντιστάθμισης και τους interpoles"
+   },
+   {
+    "en": "the C field, compensating and interpole windings",
+    "el": "το πεδίο C, το τύλιγμα αντιστάθμισης και τους interpoles"
+   },
+   {
+    "en": "the shunt field only",
+    "el": "μόνο το παράλληλο πεδίο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_sg_windings",
+   "dc_sg_comp"
+  ],
+  "x": {
+   "en": "As a generator: shunt, compensating and commutating (interpole) windings; the last two give almost sparkless commutation (slide 93).",
+   "el": "Ως γεννήτρια: παράλληλο, αντιστάθμισης και μεταγωγής (interpole)· τα δύο τελευταία δίνουν σχεδόν χωρίς σπινθήρες μεταγωγή (slide 93)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-start-power",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A starter-generator takes 1 500 A at 24 V at the peak of the start. The power is:",
+   "el": "Ένας starter-generator παίρνει 1 500 A στα 24 V στην κορυφή της εκκίνησης. Η ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "62.5 W",
+    "el": "62,5 W"
+   },
+   {
+    "en": "36 kW",
+    "el": "36 kW"
+   },
+   {
+    "en": "3.6 kW",
+    "el": "3,6 kW"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divided",
+   null,
+   "dc_kilo"
+  ],
+  "x": {
+   "en": "P = 24 × 1 500 = 36 000 W = 36 kW; the slide gives 24 V and 1 500 peak amperes (slide 92).",
+   "el": "P = 24 × 1 500 = 36 000 W = 36 kW· το slide δίνει 24 V και 1 500 A κορυφής (slide 92)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-undercurrent",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "During a start, the undercurrent relay opens and ends the start when the starter current falls below about:",
+   "el": "Κατά την εκκίνηση, το ρελέ υποεντάσεως (undercurrent) ανοίγει και τερματίζει την εκκίνηση όταν το ρεύμα του εκκινητή πέσει κάτω από περίπου:"
+  },
+  "o": [
+   {
+    "en": "1 500 A",
+    "el": "1 500 A"
+   },
+   {
+    "en": "20 A",
+    "el": "20 A"
+   },
+   {
+    "en": "200 A",
+    "el": "200 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_undercurrent",
+   "dc_undercurrent",
+   null
+  ],
+  "x": {
+   "en": "As the motor speeds up its current falls; below 200 A the undercurrent relay opens and the motor, ignition and battery cutout relays drop out (slide 97).",
+   "el": "Καθώς ο κινητήρας επιταχύνεται το ρεύμα πέφτει· κάτω από 200 A το ρελέ undercurrent ανοίγει και τα ρελέ κινητήρα, ανάφλεξης και αποσύνδεσης μπαταρίας απενεργοποιούνται (slide 97)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-battery-cutout",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "During the start sequence, the battery cutout relay:",
+   "el": "Κατά την ακολουθία εκκίνησης, το ρελέ αποσύνδεσης μπαταρίας (battery cutout):"
+  },
+  "o": [
+   {
+    "en": "connects the battery straight to the starter",
+    "el": "συνδέει την μπαταρία απευθείας στον εκκινητή"
+   },
+   {
+    "en": "disconnects the battery, so the heavy starter drain does not damage it",
+    "el": "αποσυνδέει την μπαταρία, ώστε το μεγάλο ρεύμα του εκκινητή να μην τη βλάψει"
+   },
+   {
+    "en": "feeds the ignition units",
+    "el": "τροφοδοτεί τις μονάδες ανάφλεξης"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_cutout",
+   null,
+   "dc_cutout"
+  ],
+  "x": {
+   "en": "Opening the battery circuit is necessary because the heavy drain of the starter motor would damage the battery (slide 96).",
+   "el": "Το άνοιγμα του κυκλώματος της μπαταρίας είναι απαραίτητο γιατί το μεγάλο ρεύμα του εκκινητή θα έβλαπτε την μπαταρία (slide 96)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L28-sg-advantage",
+  "lesson": "L28",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "One advantage of the starter-generator is:",
+   "el": "Ένα πλεονέκτημα του starter-generator είναι:"
+  },
+  "o": [
+   {
+    "en": "one unit does both jobs: less weight and fewer spare parts",
+    "el": "μία μονάδα κάνει και τις δύο δουλειές: λιγότερο βάρος και λιγότερα ανταλλακτικά"
+   },
+   {
+    "en": "it needs no external power to start the engine",
+    "el": "δεν χρειάζεται εξωτερική ισχύ για να εκκινήσει τον κινητήρα"
+   },
+   {
+    "en": "it needs no interpoles",
+    "el": "δεν χρειάζεται interpoles"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_sg_adv",
+   "dc_sg_comp"
+  ],
+  "x": {
+   "en": "One unit performs the functions of both starter and generator: lower weight, fewer spare parts, cheaper (slides 90–91).",
+   "el": "Μία μονάδα κάνει τη δουλειά και του εκκινητή και της γεννήτριας: λιγότερο βάρος, λιγότερα ανταλλακτικά, φθηνότερο (slides 90–91)."
+  },
+  "status": "new"
+ }
+]

@@ -1,0 +1,722 @@
+[
+ {
+  "id": "L26-series-field",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The field coils of a series-wound generator are made of:",
+   "el": "Τα πηνία πεδίου μιας γεννήτριας σειράς αποτελούνται από:"
+  },
+  "o": [
+   {
+    "en": "many turns of small wire, in parallel with the load",
+    "el": "πολλές σπείρες λεπτού σύρματος, παράλληλα με το φορτίο"
+   },
+   {
+    "en": "a few turns of large wire, in series with the load",
+    "el": "λίγες σπείρες χοντρού σύρματος, σε σειρά με το φορτίο"
+   },
+   {
+    "en": "many turns of large wire, in parallel with the armature",
+    "el": "πολλές σπείρες χοντρού σύρματος, παράλληλα με το τύμπανο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_series_shunt",
+   null,
+   "dc_series_shunt"
+  ],
+  "x": {
+   "en": "The series field carries the whole load current, so a few turns of large wire are enough; its strength depends on the current (slide 29).",
+   "el": "Το πεδίο σειράς διαρρέεται από όλο το ρεύμα του φορτίου, έτσι αρκούν λίγες σπείρες χοντρού σύρματος· η έντασή του εξαρτάται από το ρεύμα (slide 29)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-series-load",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The load on a series-wound generator increases. Its terminal voltage:",
+   "el": "Το φορτίο μιας γεννήτριας σειράς αυξάνεται. Η τάση στους ακροδέκτες της:"
+  },
+  "o": [
+   {
+    "en": "increases",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "decreases",
+    "el": "μειώνεται"
+   },
+   {
+    "en": "stays constant",
+    "el": "μένει σταθερή"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_series_load",
+   "dc_series_load"
+  ],
+  "x": {
+   "en": "More current through the field coils gives more induced emf and a higher terminal voltage (slides 29–30).",
+   "el": "Περισσότερο ρεύμα στα πηνία πεδίου δίνει μεγαλύτερη επαγόμενη ΗΕΔ και μεγαλύτερη τάση ακροδεκτών (slides 29–30)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-aircraft-type",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Aircraft DC generators have field windings connected:",
+   "el": "Οι γεννήτριες DC των αεροσκαφών έχουν τυλίγματα πεδίου συνδεδεμένα:"
+  },
+  "o": [
+   {
+    "en": "in series only",
+    "el": "μόνο σε σειρά"
+   },
+   {
+    "en": "in series or differential compound",
+    "el": "σε σειρά ή διαφορικά σύνθετα"
+   },
+   {
+    "en": "in shunt or compound",
+    "el": "παράλληλα (shunt) ή σύνθετα (compound)"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_series_aircraft",
+   "dc_series_aircraft",
+   null
+  ],
+  "x": {
+   "en": "Because of its poor regulation the series generator is never used on aircraft; aircraft generators are shunt or compound (slide 30).",
+   "el": "Λόγω της κακής ρύθμισης η γεννήτρια σειράς δεν χρησιμοποιείται ποτέ σε αεροσκάφη· οι γεννήτριες αεροσκαφών είναι shunt ή compound (slide 30)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-shunt-field",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The field of a shunt-wound generator gets its strength mainly from:",
+   "el": "Το πεδίο μιας παράλληλης (shunt) γεννήτριας παίρνει την έντασή του κυρίως από:"
+  },
+  "o": [
+   {
+    "en": "the full load current through a few heavy turns",
+    "el": "όλο το ρεύμα φορτίου μέσα από λίγες χοντρές σπείρες"
+   },
+   {
+    "en": "permanent magnets in the pole pieces",
+    "el": "μόνιμους μαγνήτες στους πόλους"
+   },
+   {
+    "en": "its large number of turns of small wire",
+    "el": "τον μεγάλο αριθμό σπειρών λεπτού σύρματος"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_series_shunt",
+   "dc_permanent",
+   null
+  ],
+  "x": {
+   "en": "Shunt field coils have many turns of small wire across the supply; the strength comes from the turns, not the current (slide 32).",
+   "el": "Τα πηνία του παράλληλου πεδίου έχουν πολλές σπείρες λεπτού σύρματος στα άκρα της τάσης· η ένταση έρχεται από τις σπείρες, όχι από το ρεύμα (slide 32)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-shunt-load",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The load on a shunt generator (no regulator) increases. The terminal voltage:",
+   "el": "Το φορτίο μιας παράλληλης γεννήτριας (χωρίς ρυθμιστή) αυξάνεται. Η τάση ακροδεκτών:"
+  },
+  "o": [
+   {
+    "en": "rises, because the field current rises",
+    "el": "ανεβαίνει, γιατί αυξάνεται το ρεύμα πεδίου"
+   },
+   {
+    "en": "falls, because of the larger IR drop in the armature and the weaker field",
+    "el": "πέφτει, λόγω της μεγαλύτερης πτώσης IR στο τύμπανο και του ασθενέστερου πεδίου"
+   },
+   {
+    "en": "stays exactly constant",
+    "el": "μένει ακριβώς σταθερή"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_shunt_load",
+   null,
+   "dc_shunt_load"
+  ],
+  "x": {
+   "en": "The armature current and its IR drop rise; the lower voltage also weakens the field, so the voltage drops further (slides 32–33).",
+   "el": "Το ρεύμα του τυμπάνου και η πτώση IR αυξάνονται· η χαμηλότερη τάση εξασθενεί και το πεδίο, οπότε η τάση πέφτει κι άλλο (slides 32–33)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-terminal-calc",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A shunt generator induces 30 V. Its armature resistance is 0.05 Ω and it delivers 40 A. The terminal voltage is:",
+   "el": "Μια παράλληλη γεννήτρια επάγει 30 V. Η αντίσταση του τυμπάνου είναι 0,05 Ω και δίνει 40 A. Η τάση ακροδεκτών είναι:"
+  },
+  "o": [
+   {
+    "en": "28 V",
+    "el": "28 V"
+   },
+   {
+    "en": "32 V",
+    "el": "32 V"
+   },
+   {
+    "en": "2 V",
+    "el": "2 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_drop_added",
+   "dc_drop_only"
+  ],
+  "x": {
+   "en": "IR drop = 40 × 0.05 = 2 V; terminal voltage = 30 − 2 = 28 V (slide 33).",
+   "el": "Πτώση IR = 40 × 0,05 = 2 V· τάση ακροδεκτών = 30 − 2 = 28 V (slide 33)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-induced-calc",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A generator gives 28.5 V at its terminals while delivering 50 A. Its armature resistance is 0.03 Ω. The induced voltage is:",
+   "el": "Μια γεννήτρια δίνει 28,5 V στους ακροδέκτες ενώ παρέχει 50 A. Η αντίσταση του τυμπάνου είναι 0,03 Ω. Η επαγόμενη τάση είναι:"
+  },
+  "o": [
+   {
+    "en": "30 V",
+    "el": "30 V"
+   },
+   {
+    "en": "27 V",
+    "el": "27 V"
+   },
+   {
+    "en": "1.5 V",
+    "el": "1,5 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_drop_sign",
+   "dc_drop_only"
+  ],
+  "x": {
+   "en": "IR drop = 50 × 0.03 = 1.5 V; induced = 28.5 + 1.5 = 30 V (slides 33–34).",
+   "el": "Πτώση IR = 50 × 0,03 = 1,5 V· επαγόμενη = 28,5 + 1,5 = 30 V (slides 33–34)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-shunt-rheostat",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The resistance of the rheostat in series with a shunt generator's field is increased. The generated voltage:",
+   "el": "Αυξάνεται η αντίσταση του ροοστάτη σε σειρά με το πεδίο μιας παράλληλης γεννήτριας. Η παραγόμενη τάση:"
+  },
+  "o": [
+   {
+    "en": "increases",
+    "el": "αυξάνεται"
+   },
+   {
+    "en": "does not change; only the current changes",
+    "el": "δεν αλλάζει· αλλάζει μόνο το ρεύμα"
+   },
+   {
+    "en": "decreases",
+    "el": "μειώνεται"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_rheostat_dir",
+   "dc_rheostat_dir",
+   null
+  ],
+  "x": {
+   "en": "More resistance reduces the field current, so the generated voltage is reduced (slide 34).",
+   "el": "Περισσότερη αντίσταση μειώνει το ρεύμα πεδίου, άρα μειώνεται και η παραγόμενη τάση (slide 34)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-flat",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A flat-compound generator has:",
+   "el": "Μια γεννήτρια flat compound έχει:"
+  },
+  "o": [
+   {
+    "en": "a full-load voltage higher than the no-load voltage",
+    "el": "τάση πλήρους φορτίου μεγαλύτερη από την τάση χωρίς φορτίο"
+   },
+   {
+    "en": "the same voltage at no load and at full load",
+    "el": "την ίδια τάση χωρίς φορτίο και σε πλήρες φορτίο"
+   },
+   {
+    "en": "a full-load voltage lower than the no-load voltage",
+    "el": "τάση πλήρους φορτίου μικρότερη από την τάση χωρίς φορτίο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_compound_degree",
+   null,
+   "dc_compound_degree"
+  ],
+  "x": {
+   "en": "Flat compound: no-load and full-load voltages are equal (slide 36).",
+   "el": "Flat compound: ίσες τάσεις χωρίς φορτίο και σε πλήρες φορτίο (slide 36)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-over",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A generator whose full-load voltage is higher than its no-load voltage is:",
+   "el": "Γεννήτρια με τάση πλήρους φορτίου μεγαλύτερη από την τάση χωρίς φορτίο είναι:"
+  },
+  "o": [
+   {
+    "en": "under-compound",
+    "el": "υπο-σύνθετη (under-compound)"
+   },
+   {
+    "en": "over-compound",
+    "el": "υπερ-σύνθετη (over-compound)"
+   },
+   {
+    "en": "differential compound",
+    "el": "διαφορικά σύνθετη"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_compound_degree",
+   null,
+   "dc_differential"
+  ],
+  "x": {
+   "en": "Over-compound: full-load voltage higher than no-load (slide 36). Compound generators are usually built over-compounded (slide 37).",
+   "el": "Over-compound: τάση πλήρους φορτίου μεγαλύτερη από την τάση χωρίς φορτίο (slide 36). Οι σύνθετες γεννήτριες συνήθως κατασκευάζονται over-compound (slide 37)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-cumulative",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a cumulative compound generator the series field:",
+   "el": "Σε μια αθροιστικά σύνθετη (cumulative compound) γεννήτρια το πεδίο σειράς:"
+  },
+  "o": [
+   {
+    "en": "opposes the shunt field",
+    "el": "αντιτίθεται στο παράλληλο πεδίο"
+   },
+   {
+    "en": "is disconnected at full load",
+    "el": "αποσυνδέεται σε πλήρες φορτίο"
+   },
+   {
+    "en": "aids the shunt field",
+    "el": "ενισχύει το παράλληλο πεδίο"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_differential",
+   "dc_differential",
+   null
+  ],
+  "x": {
+   "en": "Series field aiding the shunt field: cumulative; opposing it: differential (slide 37).",
+   "el": "Πεδίο σειράς που ενισχύει το παράλληλο: cumulative· που αντιτίθεται: differential (slide 37)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-diverter",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The diverter of a compound generator is:",
+   "el": "Ο diverter μιας σύνθετης γεννήτριας είναι:"
+  },
+  "o": [
+   {
+    "en": "a variable shunt across the series field, to set the degree of compounding",
+    "el": "ένα μεταβλητό shunt στα άκρα του πεδίου σειράς, για τον βαθμό της σύνθεσης"
+   },
+   {
+    "en": "a rheostat in series with the shunt field, to set the speed",
+    "el": "ένας ροοστάτης σε σειρά με το παράλληλο πεδίο, για την ταχύτητα"
+   },
+   {
+    "en": "an extra pole between the main poles",
+    "el": "ένας επιπλέον πόλος ανάμεσα στους κύριους πόλους"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_diverter",
+   "dc_interpole_mix"
+  ],
+  "x": {
+   "en": "Compound generators are built over-compounded; a variable shunt across the series field, the diverter, gives the required degree of compounding (slide 37).",
+   "el": "Οι σύνθετες γεννήτριες κατασκευάζονται over-compound· ένα μεταβλητό shunt στο πεδίο σειράς, ο diverter, δίνει τον βαθμό σύνθεσης που χρειάζεται (slide 37)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-welder",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Which generator is essentially a constant-current source, suited to arc welding?",
+   "el": "Ποια γεννήτρια είναι ουσιαστικά πηγή σταθερού ρεύματος, κατάλληλη για ηλεκτροσυγκόλληση τόξου;"
+  },
+  "o": [
+   {
+    "en": "the flat compound generator",
+    "el": "η flat compound γεννήτρια"
+   },
+   {
+    "en": "the shunt generator with a voltage regulator",
+    "el": "η παράλληλη γεννήτρια με ρυθμιστή τάσης"
+   },
+   {
+    "en": "the differential compound generator",
+    "el": "η διαφορικά σύνθετη γεννήτρια"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_compound_degree",
+   "dc_differential",
+   null
+  ],
+  "x": {
+   "en": "Differential generators give rated voltage at no load and the voltage drops materially as the current rises: constant current, ideal for arc welders (slide 37).",
+   "el": "Οι διαφορικές γεννήτριες δίνουν ονομαστική τάση χωρίς φορτίο και η τάση πέφτει πολύ καθώς ανεβαίνει το ρεύμα: σταθερό ρεύμα, ιδανικές για συγκόλληση τόξου (slide 37)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-arm-reaction",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Armature reaction is:",
+   "el": "Η αντίδραση τυμπάνου (armature reaction) είναι:"
+  },
+  "o": [
+   {
+    "en": "the distortion of the main field by the armature's own field, growing with load",
+    "el": "η παραμόρφωση του κύριου πεδίου από το πεδίο του τυμπάνου, που μεγαλώνει με το φορτίο"
+   },
+   {
+    "en": "the mechanical reaction of the armature on its bearings",
+    "el": "η μηχανική αντίδραση του τυμπάνου στα έδρανά του"
+   },
+   {
+    "en": "a distortion that is largest at no load",
+    "el": "μια παραμόρφωση που είναι μέγιστη χωρίς φορτίο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_arm_reaction",
+   "dc_arm_reaction"
+  ],
+  "x": {
+   "en": "The armature current sets up fields that bend the flux between the poles; since armature current rises with load, so does the distortion (slide 39).",
+   "el": "Το ρεύμα του τυμπάνου δημιουργεί πεδία που λυγίζουν τη ροή μεταξύ των πόλων· αφού το ρεύμα αυξάνεται με το φορτίο, αυξάνεται και η παραμόρφωση (slide 39)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-brush-shift",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "To correct armature reaction in a generator, the brushes are shifted:",
+   "el": "Για να διορθωθεί η αντίδραση τυμπάνου σε γεννήτρια, οι ψήκτρες μετακινούνται:"
+  },
+  "o": [
+   {
+    "en": "backward, against the direction of rotation",
+    "el": "προς τα πίσω, αντίθετα στη φορά περιστροφής"
+   },
+   {
+    "en": "forward, in the direction of rotation",
+    "el": "προς τα εμπρός, κατά τη φορά περιστροφής"
+   },
+   {
+    "en": "to the middle of the main poles",
+    "el": "στη μέση των κύριων πόλων"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_shift_dir",
+   null,
+   "dc_shift_dir"
+  ],
+  "x": {
+   "en": "The brushes are moved forward in the direction of rotation, to the new neutral plane (plane of commutation) (slide 40).",
+   "el": "Οι ψήκτρες μετακινούνται προς τα εμπρός κατά τη φορά περιστροφής, στο νέο ουδέτερο επίπεδο (επίπεδο μεταγωγής) (slide 40)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-compensating",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Compensating windings are:",
+   "el": "Τα τυλίγματα αντιστάθμισης (compensating windings) είναι:"
+  },
+  "o": [
+   {
+    "en": "coils in slots in the pole faces, in series with the armature",
+    "el": "πηνία σε αυλάκια στις επιφάνειες των πόλων, σε σειρά με το τύμπανο"
+   },
+   {
+    "en": "coils in parallel with the shunt field",
+    "el": "πηνία παράλληλα με το παράλληλο πεδίο"
+   },
+   {
+    "en": "small poles placed between the main poles",
+    "el": "μικροί πόλοι ανάμεσα στους κύριους πόλους"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_comp_series",
+   "dc_interpole_mix"
+  ],
+  "x": {
+   "en": "In series with the armature, their field varies with armature current and cancels the armature's field; the neutral plane stays put (slide 42).",
+   "el": "Σε σειρά με το τύμπανο, το πεδίο τους μεταβάλλεται με το ρεύμα του τυμπάνου και ακυρώνει το πεδίο του· το ουδέτερο επίπεδο μένει σταθερό (slide 42)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-interpole",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "An interpole of a DC generator has the same polarity as:",
+   "el": "Ένας βοηθητικός πόλος (interpole) γεννήτριας DC έχει την ίδια πολικότητα με:"
+  },
+  "o": [
+   {
+    "en": "the previous main pole in the direction of rotation",
+    "el": "τον προηγούμενο κύριο πόλο κατά τη φορά περιστροφής"
+   },
+   {
+    "en": "the next main pole in the direction of rotation",
+    "el": "τον επόμενο κύριο πόλο κατά τη φορά περιστροφής"
+   },
+   {
+    "en": "both main poles, alternately",
+    "el": "και τους δύο κύριους πόλους, εναλλάξ"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_interpole_pol",
+   null,
+   "dc_interpole_pol"
+  ],
+  "x": {
+   "en": "An interpole has the same polarity as the next main pole in the direction of rotation (slide 44).",
+   "el": "Ο interpole έχει την ίδια πολικότητα με τον επόμενο κύριο πόλο κατά τη φορά περιστροφής (slide 44)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-rating",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A generator is rated 100 A at 28 V. Its power output is:",
+   "el": "Μια γεννήτρια έχει ονομαστικά 100 A στα 28 V. Η ισχύς εξόδου της είναι:"
+  },
+  "o": [
+   {
+    "en": "3.57 W",
+    "el": "3,57 W"
+   },
+   {
+    "en": "128 W",
+    "el": "128 W"
+   },
+   {
+    "en": "2 800 W",
+    "el": "2 800 W"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "divided",
+   "dc_power_add",
+   null
+  ],
+  "x": {
+   "en": "Generators are rated by the current they can supply at rated voltage: P = 28 × 100 = 2 800 W (slide 45).",
+   "el": "Οι γεννήτριες χαρακτηρίζονται από το ρεύμα που δίνουν στην ονομαστική τάση: P = 28 × 100 = 2 800 W (slide 45)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-gen-speed",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "An engine cruises at 2 400 rpm and drives its generator at 1.5 times crankshaft speed. The generator speed is:",
+   "el": "Ένας κινητήρας ταξιδεύει στις 2 400 rpm και κινεί τη γεννήτρια με 1,5 φορές την ταχύτητα του στροφαλοφόρου. Η ταχύτητα της γεννήτριας είναι:"
+  },
+  "o": [
+   {
+    "en": "1 600 rpm",
+    "el": "1 600 rpm"
+   },
+   {
+    "en": "3 600 rpm",
+    "el": "3 600 rpm"
+   },
+   {
+    "en": "2 400 rpm",
+    "el": "2 400 rpm"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "multiplied",
+   null,
+   "dc_drive_ratio"
+  ],
+  "x": {
+   "en": "Generator speed = 2 400 × 1.5 = 3 600 rpm; the ratio is between 1⅛ and 1½ (slide 45).",
+   "el": "Ταχύτητα γεννήτριας = 2 400 × 1,5 = 3 600 rpm· ο λόγος είναι από 1⅛ έως 1½ (slide 45)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L26-terminal-b",
+  "lesson": "L26",
+  "topic": "3.12",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "On a large 24 V aircraft generator, terminal B is connected to:",
+   "el": "Σε μεγάλη γεννήτρια αεροσκάφους 24 V, ο ακροδέκτης B συνδέεται με:"
+  },
+  "o": [
+   {
+    "en": "the positive armature lead",
+    "el": "τον θετικό αγωγό του τυμπάνου"
+   },
+   {
+    "en": "the negative armature lead",
+    "el": "τον αρνητικό αγωγό του τυμπάνου"
+   },
+   {
+    "en": "the shunt field",
+    "el": "το παράλληλο πεδίο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "dc_terminals",
+   "dc_terminals"
+  ],
+  "x": {
+   "en": "B = positive armature lead, E = negative armature lead, A = shunt field (slide 46).",
+   "el": "B = θετικός αγωγός τυμπάνου, E = αρνητικός αγωγός τυμπάνου, A = παράλληλο πεδίο (slide 46)."
+  },
+  "status": "new"
+ }
+]
