@@ -1013,26 +1013,26 @@ window.M3_LESSONS = {
   {
    "id": "easa-preferred-values",
    "title": {
-    "en": "EASA 3.07: preferred values",
-    "el": "EASA 3.07: τιμές προτίμησης"
+    "en": "Preferred values of resistors",
+    "el": "Τιμές προτίμησης αντιστατών"
    },
    "topics": [
     "3.07"
    ],
    "deep": "deep/easa-preferred-values.md",
-   "kind": "easa"
+   "kind": "deep"
   },
   {
    "id": "easa-energy",
    "title": {
-    "en": "EASA 3.08: kinetic and potential energy",
-    "el": "EASA 3.08: κινητική και δυναμική ενέργεια"
+    "en": "Kinetic and potential energy",
+    "el": "Κινητική και δυναμική ενέργεια"
    },
    "topics": [
     "3.08"
    ],
    "deep": "deep/easa-energy.md",
-   "kind": "easa"
+   "kind": "deep"
   }
  ]
 };

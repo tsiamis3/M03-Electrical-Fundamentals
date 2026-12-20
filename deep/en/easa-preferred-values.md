@@ -1,4 +1,4 @@
-# EASA 3.07 — Preferred values
+# Preferred values
 
 The EASA syllabus (3.7 Resistance/resistor) asks for "Resistor colour code, values and tolerances, **preferred values**, wattage ratings". The notes have the heading but not the explanation. Test questions come only from the notes; this page is for the EASA exam.
 

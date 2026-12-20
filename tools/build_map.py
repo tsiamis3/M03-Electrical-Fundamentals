@@ -35,7 +35,7 @@ def main():
                              "t": {"en": en.get(n, el[n]), "el": el[n]}})
     # An extra touches several topics: put its village by the least crowded one, list it in the others.
     for x in L.get("extras", []):
-        if x.get("kind") == "easa":      # EASA items not in the notes: always next to their own topic
+        if False:  # (no separate EASA villages any more)      # EASA items not in the notes: always next to their own topic
             villages.append({"id": x["id"], "city": x["topics"][0], "also": x["topics"][1:], "extra": True, "kind": "easa",
                              "href": f"deep.html?id={x['id']}", "t": x["title"]})
             continue

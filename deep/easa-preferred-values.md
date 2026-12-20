@@ -1,4 +1,4 @@
-# EASA 3.07 — Τιμές προτίμησης (preferred values)
+# Τιμές προτίμησης (preferred values)
 
 Το syllabus της EASA (3.7 Resistance/resistor) ζητά «Resistor colour code, values and tolerances, **preferred values**, wattage ratings». Οι σημειώσεις έχουν τον τίτλο αλλά όχι την εξήγηση. Οι ερωτήσεις των τεστ βγαίνουν μόνο από τις σημειώσεις· αυτή η σελίδα είναι για την εξέταση της EASA.
 

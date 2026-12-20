@@ -173,6 +173,10 @@
   [
    "3.13",
    "3.18"
+  ],
+  [
+   "3.11",
+   "3.14"
   ]
  ],
  "tour": [
@@ -200,7 +204,7 @@
    "id": "3.01",
    "u": "A",
    "x": 150,
-   "y": 145,
+   "y": 210,
    "t": {
     "en": "Electron theory",
     "el": "Θεωρία ηλεκτρονίων"
@@ -235,13 +239,15 @@
    "a": {
     "en": "2 + 8 + 1: one loosely held valence electron. Yes, a good conductor.",
     "el": "2 + 8 + 1: ένα χαλαρά δεμένο ηλεκτρόνιο σθένους. Ναι, καλός αγωγός."
-   }
+   },
+   "isle": "E",
+   "up": false
   },
   {
    "id": "3.02",
    "u": "A",
-   "x": 345,
-   "y": 120,
+   "x": 330,
+   "y": 165,
    "t": {
     "en": "Static electricity",
     "el": "Στατικός ηλεκτρισμός"
@@ -280,13 +286,15 @@
    "a": {
     "en": "Polarization: the opposite charges in the paper come closer, so attraction beats repulsion.",
     "el": "Πόλωση: τα αντίθετα φορτία του χαρτιού έρχονται πιο κοντά, και η έλξη νικά την άπωση."
-   }
+   },
+   "isle": "E",
+   "up": false
   },
   {
    "id": "3.03",
    "u": "A",
-   "x": 215,
-   "y": 285,
+   "x": 230,
+   "y": 340,
    "t": {
     "en": "Terminology",
     "el": "Ορολογία"
@@ -325,12 +333,14 @@
    "a": {
     "en": "Voltage exists only between two points; both feet are at the same potential.",
     "el": "Τάση υπάρχει μόνο ανάμεσα σε δύο σημεία· και τα δύο πόδια είναι στο ίδιο δυναμικό."
-   }
+   },
+   "isle": "E",
+   "up": false
   },
   {
    "id": "3.04",
    "u": "A",
-   "x": 395,
+   "x": 430,
    "y": 300,
    "t": {
     "en": "Generation of electricity",
@@ -366,13 +376,15 @@
    "a": {
     "en": "Of chemical energy. As many electrons come back as leave.",
     "el": "Από χημική ενέργεια. Όσα ηλεκτρόνια φεύγουν τόσα επιστρέφουν."
-   }
+   },
+   "isle": "E",
+   "up": false
   },
   {
    "id": "3.05",
    "u": "B",
-   "x": 145,
-   "y": 545,
+   "x": 130,
+   "y": 500,
    "t": {
     "en": "DC sources",
     "el": "Πηγές DC"
@@ -411,13 +423,15 @@
    "a": {
     "en": "With no load you see the full emf; at the starter, the I·r drop inside eats the voltage.",
     "el": "Χωρίς φορτίο φαίνεται όλη η ΗΕΔ· στη μίζα η πτώση I·r στην εσωτερική αντίσταση τρώει την τάση."
-   }
+   },
+   "isle": "E",
+   "up": false
   },
   {
    "id": "3.06",
    "u": "B",
-   "x": 330,
-   "y": 520,
+   "x": 320,
+   "y": 480,
    "t": {
     "en": "DC circuits",
     "el": "Κυκλώματα DC"
@@ -456,13 +470,15 @@
    "a": {
     "en": "Each gets the full voltage, switches on its own, and a failed one does not switch off the others.",
     "el": "Ο καθένας παίρνει όλη την τάση, ανάβει μόνος του, και ένα χαλασμένο δεν σβήνει τα άλλα."
-   }
+   },
+   "isle": "E",
+   "up": false
   },
   {
    "id": "3.07",
    "u": "B",
-   "x": 205,
-   "y": 700,
+   "x": 210,
+   "y": 690,
    "t": {
     "en": "Resistance",
     "el": "Αντίσταση"
@@ -501,13 +517,15 @@
    "a": {
     "en": "Cold tungsten has about ten times less resistance: a huge current and I²R at the thinnest spot.",
     "el": "Το κρύο βολφράμιο έχει περίπου δέκα φορές μικρότερη R: τεράστιο ρεύμα και I²R στο πιο λεπτό σημείο."
-   }
+   },
+   "isle": "E",
+   "up": true
   },
   {
    "id": "3.08",
    "u": "B",
-   "x": 400,
-   "y": 695,
+   "x": 430,
+   "y": 660,
    "t": {
     "en": "Power",
     "el": "Ισχύς"
@@ -546,13 +564,15 @@
    "a": {
     "en": "No, a quarter: P = E²/R with the same R.",
     "el": "Όχι, το ένα τέταρτο: P = E²/R με ίδια R."
-   }
+   },
+   "isle": "E",
+   "up": true
   },
   {
    "id": "3.09",
    "u": "C",
-   "x": 565,
-   "y": 175,
+   "x": 600,
+   "y": 220,
    "t": {
     "en": "Capacitors",
     "el": "Πυκνωτές"
@@ -591,13 +611,15 @@
    "a": {
     "en": "On DC it charges and stops; on AC it charges and discharges all the time, so current always flows.",
     "el": "Στο DC φορτίζεται και σταματά· στο AC φορτίζει και εκφορτίζει συνεχώς, οπότε ρεύμα κυκλοφορεί πάντα."
-   }
+   },
+   "isle": "E",
+   "up": false
   },
   {
    "id": "3.10",
    "u": "C",
-   "x": 765,
-   "y": 130,
+   "x": 1060,
+   "y": 190,
    "t": {
     "en": "Magnetism",
     "el": "Μαγνητισμός"
@@ -636,13 +658,15 @@
    "a": {
     "en": "Insulated laminations cut the eddy-current loops, so less heat is lost.",
     "el": "Τα μονωμένα ελάσματα κόβουν τους βρόχους των δινορευμάτων, οπότε χάνεται λιγότερη θερμότητα."
-   }
+   },
+   "isle": "M",
+   "up": false
   },
   {
    "id": "3.11",
    "u": "C",
-   "x": 735,
-   "y": 320,
+   "x": 1010,
+   "y": 400,
    "t": {
     "en": "Induction and inductors",
     "el": "Επαγωγή και πηνία"
@@ -681,13 +705,15 @@
    "a": {
     "en": "Faraday: the emf depends on the rate of change of flux. No motion, no change, no emf.",
     "el": "Faraday: η ΗΕΔ εξαρτάται από τον ρυθμό μεταβολής της ροής. Χωρίς κίνηση δεν υπάρχει μεταβολή, άρα ούτε ΗΕΔ."
-   }
+   },
+   "isle": "M",
+   "up": false
   },
   {
    "id": "3.13",
    "u": "E",
-   "x": 1010,
-   "y": 150,
+   "x": 610,
+   "y": 430,
    "t": {
     "en": "AC theory",
     "el": "Θεωρία AC"
@@ -726,13 +752,15 @@
    "a": {
     "en": "About 163 V, which matters for the working voltage of capacitors.",
     "el": "Περίπου 163 V· γι' αυτό μετράει στην τάση λειτουργίας των πυκνωτών."
-   }
+   },
+   "isle": "E",
+   "up": false
   },
   {
    "id": "3.14",
    "u": "E",
-   "x": 1205,
-   "y": 240,
+   "x": 640,
+   "y": 610,
    "t": {
     "en": "R, L, C circuits",
     "el": "Κυκλώματα R, L, C"
@@ -771,13 +799,15 @@
    "a": {
     "en": "No: the voltages are 90° out of phase and add as vectors: √(66² + 88²) = 110.",
     "el": "Όχι· οι τάσεις είναι εκτός φάσης κατά 90° και αθροίζονται διανυσματικά: √(66² + 88²) = 110."
-   }
+   },
+   "isle": "E",
+   "up": false
   },
   {
    "id": "3.16",
    "u": "E",
-   "x": 1060,
-   "y": 345,
+   "x": 540,
+   "y": 790,
    "t": {
     "en": "Filters",
     "el": "Φίλτρα"
@@ -808,13 +838,15 @@
    "a": {
     "en": "The inductor holds back high frequencies on their way; the capacitor sends them to ground before the load.",
     "el": "Το πηνίο φρενάρει τις υψηλές συχνότητες στον δρόμο τους, ο πυκνωτής τις στέλνει στη γη πριν το φορτίο."
-   }
+   },
+   "isle": "E",
+   "up": true
   },
   {
    "id": "3.12",
    "u": "D",
-   "x": 690,
-   "y": 625,
+   "x": 1000,
+   "y": 620,
    "t": {
     "en": "DC machines",
     "el": "Μηχανές DC"
@@ -853,13 +885,15 @@
    "a": {
     "en": "No rotation, no counter emf: from 4 A to 280 A.",
     "el": "Χωρίς περιστροφή δεν υπάρχει counter EMF: από 4 A πάει σε 280 A."
-   }
+   },
+   "isle": "M",
+   "up": false
   },
   {
    "id": "3.15",
    "u": "F",
-   "x": 985,
-   "y": 600,
+   "x": 1230,
+   "y": 360,
    "t": {
     "en": "Transformers",
     "el": "Μετασχηματιστές"
@@ -898,13 +932,15 @@
    "a": {
     "en": "No change of flux, no induction and no back emf: a huge primary current.",
     "el": "Χωρίς μεταβολή ροής δεν υπάρχει επαγωγή ούτε back EMF: τεράστιο ρεύμα στο πρωτεύον."
-   }
+   },
+   "isle": "M",
+   "up": false
   },
   {
    "id": "3.17",
    "u": "F",
-   "x": 1170,
-   "y": 535,
+   "x": 1210,
+   "y": 580,
    "t": {
     "en": "AC generators",
     "el": "Γεννήτριες AC"
@@ -943,13 +979,15 @@
    "a": {
     "en": "The large load current comes from fixed windings, with no brushes.",
     "el": "Το μεγάλο ρεύμα φορτίου βγαίνει από σταθερά τυλίγματα, χωρίς ψήκτρες."
-   }
+   },
+   "isle": "M",
+   "up": false
   },
   {
    "id": "3.18",
    "u": "F",
-   "x": 1215,
-   "y": 705,
+   "x": 1200,
+   "y": 760,
    "t": {
     "en": "AC motors",
     "el": "Κινητήρες AC"
@@ -988,7 +1026,35 @@
    "a": {
     "en": "At synchronous speed the rotor cuts no flux: no induction, no current, no torque.",
     "el": "Στη σύγχρονη ταχύτητα ο δρομέας δεν θα έκοβε ροή: χωρίς επαγωγή, χωρίς ρεύμα, χωρίς ροπή."
-   }
+   },
+   "isle": "M",
+   "up": true
   }
- ]
+ ],
+ "islands": {
+  "E": {
+   "en": "Island of Electricity",
+   "el": "Νησί του Ηλεκτρισμού",
+   "c": "#f6dfa0",
+   "s": "#c8962a",
+   "cx": 420,
+   "cy": 450,
+   "rx": 395,
+   "ry": 395,
+   "nx": 60,
+   "ny": 95
+  },
+  "M": {
+   "en": "Island of Magnetism",
+   "el": "Νησί του Μαγνητισμού",
+   "c": "#d9c9f0",
+   "s": "#7a5aa6",
+   "cx": 1120,
+   "cy": 450,
+   "rx": 270,
+   "ry": 390,
+   "nx": 930,
+   "ny": 95
+  }
+ }
 }
