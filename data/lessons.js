@@ -695,9 +695,9 @@ window.M3_LESSONS = {
     "el": "Μετασχηματιστές: κατασκευή και λόγος σπειρών"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L29.md",
-   "deep": ""
+   "deep": "deep/L29.md"
   },
   {
    "id": "L30",
@@ -713,9 +713,9 @@ window.M3_LESSONS = {
     "el": "Απώλειες, τριφασικά, αυτομετασχηματιστής"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L30.md",
-   "deep": ""
+   "deep": "deep/L30.md"
   },
   {
    "id": "L31",
@@ -731,9 +731,9 @@ window.M3_LESSONS = {
     "el": "Γεννήτριες AC"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L31.md",
-   "deep": ""
+   "deep": "deep/L31.md"
   },
   {
    "id": "L32",
@@ -749,9 +749,9 @@ window.M3_LESSONS = {
     "el": "Κινητήρες AC"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L32.md",
-   "deep": ""
+   "deep": "deep/L32.md"
   },
   {
    "id": "L33",

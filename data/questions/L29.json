@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L29-dc",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A transformer is connected to a steady (pure) DC supply. The secondary voltage, once the current is steady, is:",
+   "el": "Μετασχηματιστής συνδέεται σε σταθερή (καθαρή) τάση DC. Η τάση του δευτερεύοντος, όταν το ρεύμα σταθεροποιηθεί, είναι:"
+  },
+  "o": [
+   {
+    "en": "zero",
+    "el": "μηδέν"
+   },
+   {
+    "en": "equal to the DC voltage × the turns ratio",
+    "el": "ίση με την τάση DC × τον λόγο σπειρών"
+   },
+   {
+    "en": "an AC voltage at 400 Hz",
+    "el": "εναλλασσόμενη τάση 400 Hz"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "induction_static",
+   "acm_dc_to_ac"
+  ],
+  "x": {
+   "en": "Only a varying voltage makes the varying field that mutual induction needs. Pulsating DC works, pure DC does not (slide 3).",
+   "el": "Μόνο μια μεταβαλλόμενη τάση δημιουργεί το μεταβαλλόμενο πεδίο που χρειάζεται η αμοιβαία επαγωγή. Παλμική DC δουλεύει, καθαρή DC όχι (slide 3)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-pulsating",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Which supply can a transformer NOT use?",
+   "el": "Ποια τροφοδοσία ΔΕΝ μπορεί να χρησιμοποιήσει ένας μετασχηματιστής;"
+  },
+  "o": [
+   {
+    "en": "alternating voltage",
+    "el": "εναλλασσόμενη τάση"
+   },
+   {
+    "en": "pulsating DC",
+    "el": "παλμική DC"
+   },
+   {
+    "en": "pure DC",
+    "el": "καθαρή DC"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "induction_static",
+   "acm_pulsating_no",
+   null
+  ],
+  "x": {
+   "en": "Slide 3: a transformer works on AC and on pulsating DC, but not on pure DC.",
+   "el": "Slide 3: ο μετασχηματιστής δουλεύει με AC και με παλμική DC, αλλά όχι με καθαρή DC."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-parts",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The job of the iron core of a transformer is to:",
+   "el": "Ο ρόλος του σιδερένιου πυρήνα ενός μετασχηματιστή είναι:"
+  },
+  "o": [
+   {
+    "en": "connect the primary electrically to the secondary",
+    "el": "να συνδέει ηλεκτρικά το πρωτεύον με το δευτερεύον"
+   },
+   {
+    "en": "give a low-reluctance path for the lines of force",
+    "el": "να δίνει δρόμο χαμηλής μαγνητικής αντίστασης στις δυναμικές γραμμές"
+   },
+   {
+    "en": "store the energy of the load",
+    "el": "να αποθηκεύει την ενέργεια του φορτίου"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_core_connects",
+   null,
+   "acm_core_stores"
+  ],
+  "x": {
+   "en": "Slide 4: the iron core provides a circuit of low reluctance for the magnetic lines of force. The windings are not electrically connected.",
+   "el": "Slide 4: ο σιδερένιος πυρήνας δίνει μαγνητικό κύκλωμα χαμηλής μαγνητικής αντίστασης (reluctance). Τα τυλίγματα δεν συνδέονται ηλεκτρικά."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-secondary",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The secondary winding receives its energy:",
+   "el": "Το δευτερεύον τύλιγμα παίρνει την ενέργειά του:"
+  },
+  "o": [
+   {
+    "en": "by induction from the primary",
+    "el": "με επαγωγή από το πρωτεύον"
+   },
+   {
+    "en": "directly from the source through the core",
+    "el": "απευθείας από την πηγή μέσω του πυρήνα"
+   },
+   {
+    "en": "from the load",
+    "el": "από το φορτίο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_core_connects",
+   "acm_load_source"
+  ],
+  "x": {
+   "en": "Slide 4: the primary receives energy from the source; the secondary receives it by induction from the primary.",
+   "el": "Slide 4: το πρωτεύον παίρνει ενέργεια από την πηγή· το δευτερεύον την παίρνει με επαγωγή από το πρωτεύον."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-vt-ct",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "How are the primaries of a voltage transformer and of a current transformer connected?",
+   "el": "Πώς συνδέονται τα πρωτεύοντα ενός μετασχηματιστή τάσης και ενός μετασχηματιστή ρεύματος;"
+  },
+  "o": [
+   {
+    "en": "both in parallel with the supply",
+    "el": "και τα δύο παράλληλα στην τροφοδοσία"
+   },
+   {
+    "en": "voltage transformer in series, current transformer in parallel",
+    "el": "τάσης σε σειρά, ρεύματος παράλληλα"
+   },
+   {
+    "en": "voltage transformer in parallel, current transformer in series",
+    "el": "τάσης παράλληλα, ρεύματος σε σειρά"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_ct_parallel",
+   "acm_vt_ct_swap",
+   null
+  ],
+  "x": {
+   "en": "Slide 5: voltage transformer primary in parallel across the supply; current transformer primary in series in the primary circuit.",
+   "el": "Slide 5: το πρωτεύον του μετασχηματιστή τάσης παράλληλα στην τάση τροφοδοσίας· του μετασχηματιστή ρεύματος σε σειρά στο κύκλωμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-ratio-def",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The turns ratio of a transformer is:",
+   "el": "Ο λόγος σπειρών ενός μετασχηματιστή είναι:"
+  },
+  "o": [
+   {
+    "en": "primary turns to secondary turns",
+    "el": "σπείρες πρωτεύοντος προς σπείρες δευτερεύοντος"
+   },
+   {
+    "en": "primary current to secondary voltage",
+    "el": "ρεύμα πρωτεύοντος προς τάση δευτερεύοντος"
+   },
+   {
+    "en": "total turns to core length",
+    "el": "συνολικές σπείρες προς μήκος πυρήνα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_ratio_mixed",
+   "acm_ratio_mixed"
+  ],
+  "x": {
+   "en": "Slide 6: the turns ratio is the number of turns in the primary to the number of turns in the secondary. It decides step-up or step-down.",
+   "el": "Slide 6: ο λόγος σπειρών είναι οι σπείρες του πρωτεύοντος προς τις σπείρες του δευτερεύοντος. Αυτός αποφασίζει αν ανυψώνει ή υποβιβάζει."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-stepdown-calc",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 100 % efficient transformer has a turns ratio of 10 : 1. With 200 V on the primary, the secondary voltage is:",
+   "el": "Μετασχηματιστής απόδοσης 100 % έχει λόγο σπειρών 10 : 1. Με 200 V στο πρωτεύον, η τάση του δευτερεύοντος είναι:"
+  },
+  "o": [
+   {
+    "en": "2 000 V",
+    "el": "2 000 V"
+   },
+   {
+    "en": "20 V",
+    "el": "20 V"
+   },
+   {
+    "en": "190 V",
+    "el": "190 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "divided",
+   null,
+   "acm_ratio_subtract"
+  ],
+  "x": {
+   "en": "10 : 1 is step-down: E<sub>S</sub> = 200 / 10 = 20 V (slide 6).",
+   "el": "10 : 1 σημαίνει υποβιβασμό: E<sub>S</sub> = 200 / 10 = 20 V (slide 6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-stepup-calc",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A transformer with a 1 : 4 turns ratio has 28 V on its primary. The secondary voltage (no losses) is:",
+   "el": "Μετασχηματιστής με λόγο σπειρών 1 : 4 έχει 28 V στο πρωτεύον. Η τάση του δευτερεύοντος (χωρίς απώλειες) είναι:"
+  },
+  "o": [
+   {
+    "en": "7 V",
+    "el": "7 V"
+   },
+   {
+    "en": "32 V",
+    "el": "32 V"
+   },
+   {
+    "en": "112 V",
+    "el": "112 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "multiplied",
+   "acm_ratio_add",
+   null
+  ],
+  "x": {
+   "en": "1 : 4 is step-up: E<sub>S</sub> = 28 × 4 = 112 V (slide 6: 10 V → 40 V).",
+   "el": "1 : 4 σημαίνει ανύψωση: E<sub>S</sub> = 28 × 4 = 112 V (slide 6: 10 V → 40 V)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-turns-calc",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A transformer has 500 primary turns and 2 000 secondary turns. With 115 V on the primary, the secondary gives (no losses):",
+   "el": "Μετασχηματιστής έχει 500 σπείρες στο πρωτεύον και 2 000 στο δευτερεύον. Με 115 V στο πρωτεύον, το δευτερεύον δίνει (χωρίς απώλειες):"
+  },
+  "o": [
+   {
+    "en": "460 V",
+    "el": "460 V"
+   },
+   {
+    "en": "28.75 V",
+    "el": "28,75 V"
+   },
+   {
+    "en": "230 V",
+    "el": "230 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "acm_ratio_half"
+  ],
+  "x": {
+   "en": "E<sub>S</sub> = 115 × 2 000 / 500 = 115 × 4 = 460 V: more secondary turns, more volts (slide 6).",
+   "el": "E<sub>S</sub> = 115 × 2 000 / 500 = 115 × 4 = 460 V: περισσότερες σπείρες στο δευτερεύον, περισσότερα volt (slide 6)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-ns-calc",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A transformer must give 28 V from 115 V. The primary has 460 turns. How many turns does the secondary need (no losses)?",
+   "el": "Ένας μετασχηματιστής πρέπει να δίνει 28 V από 115 V. Το πρωτεύον έχει 460 σπείρες. Πόσες σπείρες χρειάζεται το δευτερεύον (χωρίς απώλειες);"
+  },
+  "o": [
+   {
+    "en": "1 889",
+    "el": "1 889"
+   },
+   {
+    "en": "112",
+    "el": "112"
+   },
+   {
+    "en": "4",
+    "el": "4"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "inverted",
+   null,
+   "acm_ratio_only"
+  ],
+  "x": {
+   "en": "N<sub>S</sub> = N<sub>P</sub> × E<sub>S</sub> / E<sub>P</sub> = 460 × 28 / 115 = 112 turns.",
+   "el": "N<sub>S</sub> = N<sub>P</sub> × E<sub>S</sub> / E<sub>P</sub> = 460 × 28 / 115 = 112 σπείρες."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-centre-tap",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A secondary winding gives 24 V across its whole length. Between one end and its centre tap you get:",
+   "el": "Ένα δευτερεύον τύλιγμα δίνει 24 V σε όλο του το μήκος. Ανάμεσα σε ένα άκρο και τη μεσαία λήψη (centre tap) παίρνεις:"
+  },
+  "o": [
+   {
+    "en": "48 V",
+    "el": "48 V"
+   },
+   {
+    "en": "24 V",
+    "el": "24 V"
+   },
+   {
+    "en": "12 V",
+    "el": "12 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "divided",
+   "acm_tap_full",
+   null
+  ],
+  "x": {
+   "en": "Slide 8: a centre tap gives half the voltage of the whole winding: 24 / 2 = 12 V.",
+   "el": "Slide 8: η μεσαία λήψη δίνει τη μισή τάση του τυλίγματος: 24 / 2 = 12 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-multi-sec",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Why does a power transformer often have several secondary windings on one core?",
+   "el": "Γιατί ένας μετασχηματιστής ισχύος έχει συχνά πολλά δευτερεύοντα σε έναν πυρήνα;"
+  },
+  "o": [
+   {
+    "en": "to save the weight, space and cost of separate transformers",
+    "el": "για να γλιτώσει το βάρος, τον χώρο και το κόστος πολλών ανεξάρτητων μετασχηματιστών"
+   },
+   {
+    "en": "to raise the efficiency above 100 %",
+    "el": "για να ανεβάσει την απόδοση πάνω από 100 %"
+   },
+   {
+    "en": "so that it can work on pure DC",
+    "el": "για να δουλεύει με καθαρή DC"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "energy_created",
+   "induction_static"
+  ],
+  "x": {
+   "en": "Slide 8: each secondary supplies a different circuit with its own voltage, saving the weight, space and expense of separate transformers.",
+   "el": "Slide 8: κάθε δευτερεύον τροφοδοτεί άλλο κύκλωμα με τη δική του τάση, γλιτώνοντας βάρος, χώρο και κόστος πολλών ανεξάρτητων μετασχηματιστών."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-audio-rf",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An RF transformer differs from a power transformer because it has:",
+   "el": "Ένας μετασχηματιστής RF διαφέρει από έναν μετασχηματιστή ισχύος γιατί έχει:"
+  },
+  "o": [
+   {
+    "en": "a laminated iron core",
+    "el": "πυρήνα από σιδερένια ελάσματα"
+   },
+   {
+    "en": "an air core",
+    "el": "πυρήνα αέρα"
+   },
+   {
+    "en": "no secondary",
+    "el": "κανένα δευτερεύον"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_rf_iron",
+   null,
+   "acm_no_secondary"
+  ],
+  "x": {
+   "en": "Slide 9: RF transformers have an air core; their symbol is the same as an RF choke's. Audio transformers have one secondary and work at 20–20 000 cps.",
+   "el": "Slide 9: οι μετασχηματιστές RF έχουν πυρήνα αέρα· το σύμβολό τους είναι ίδιο με του πηνίου RF. Οι ακουστικοί έχουν ένα δευτερεύον και δουλεύουν στα 20–20 000 cps."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-auto",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An autotransformer:",
+   "el": "Ένας αυτομετασχηματιστής:"
+  },
+  "o": [
+   {
+    "en": "has two windings on separate cores",
+    "el": "έχει δύο τυλίγματα σε δύο διαφορετικούς πυρήνες"
+   },
+   {
+    "en": "uses part of one winding as primary and all or part of it as secondary",
+    "el": "χρησιμοποιεί μέρος ενός τυλίγματος ως πρωτεύον και όλο ή μέρος του ως δευτερεύον"
+   },
+   {
+    "en": "is used only in instrument circuits",
+    "el": "χρησιμοποιείται μόνο σε κυκλώματα οργάνων"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_auto_two",
+   null,
+   "acm_vt_ct_swap"
+  ],
+  "x": {
+   "en": "Slide 10: the autotransformer uses part of a winding as the primary and, for step-up or step-down, all or part of the same winding as the secondary.",
+   "el": "Slide 10: ο αυτομετασχηματιστής χρησιμοποιεί μέρος ενός τυλίγματος ως πρωτεύον και, ανάλογα με ανύψωση ή υποβιβασμό, όλο ή μέρος του ίδιου τυλίγματος ως δευτερεύον."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-coupling-calc",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The primary sets up 10 000 lines of force; 9 500 of them cut the secondary. The coefficient of coupling is:",
+   "el": "Το πρωτεύον δημιουργεί 10 000 δυναμικές γραμμές· οι 9 500 κόβουν το δευτερεύον. Ο συντελεστής σύζευξης είναι:"
+  },
+  "o": [
+   {
+    "en": "0.95",
+    "el": "0,95"
+   },
+   {
+    "en": "1.05",
+    "el": "1,05"
+   },
+   {
+    "en": "500",
+    "el": "500"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "acm_coupling_diff"
+  ],
+  "x": {
+   "en": "Coefficient of coupling = 9 500 / 10 000 = 0.95 (slide 11). It can never be more than 1.",
+   "el": "Συντελεστής σύζευξης = 9 500 / 10 000 = 0,95 (slide 11). Δεν μπορεί ποτέ να ξεπεράσει το 1."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-leakage",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The magnetic flux of the primary that does not cut the secondary is called:",
+   "el": "Η μαγνητική ροή του πρωτεύοντος που δεν κόβει το δευτερεύον λέγεται:"
+  },
+  "o": [
+   {
+    "en": "residual flux",
+    "el": "παραμένουσα ροή"
+   },
+   {
+    "en": "exciting flux",
+    "el": "ροή διέγερσης"
+   },
+   {
+    "en": "leakage flux",
+    "el": "ροή σκέδασης (leakage flux)"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_leak_residual",
+   "acm_leak_exciting",
+   null
+  ],
+  "x": {
+   "en": "Slide 11: the flux that leaks out of the magnetic circuit is the leakage flux; it is one reason no transformer is 100 % efficient.",
+   "el": "Slide 11: η ροή που «διαρρέει» έξω από το μαγνητικό κύκλωμα είναι η ροή σκέδασης· είναι ένας λόγος που κανένας μετασχηματιστής δεν έχει απόδοση 100 %."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-coupling-eff",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "A transformer has a coefficient of coupling of 0.9. This means that:",
+   "el": "Ένας μετασχηματιστής έχει συντελεστή σύζευξης 0,9. Αυτό σημαίνει ότι:"
+  },
+  "o": [
+   {
+    "en": "its output power is exactly 90 % of its input power",
+    "el": "η ισχύς εξόδου είναι ακριβώς το 90 % της ισχύος εισόδου"
+   },
+   {
+    "en": "90 % of the primary's lines of force cut the secondary",
+    "el": "το 90 % των δυναμικών γραμμών του πρωτεύοντος κόβει το δευτερεύον"
+   },
+   {
+    "en": "the secondary voltage is 90 % of the primary voltage",
+    "el": "η τάση του δευτερεύοντος είναι το 90 % της τάσης του πρωτεύοντος"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_coupling_eff",
+   null,
+   "acm_coupling_ratio"
+  ],
+  "x": {
+   "en": "The coefficient of coupling is the fraction of the primary flux that links the secondary (slide 11). Efficiency (output / input power) also depends on copper and core losses, so it is not the same number (see Corrections).",
+   "el": "Ο συντελεστής σύζευξης είναι το ποσοστό της ροής του πρωτεύοντος που περνά από το δευτερεύον (slide 11). Η απόδοση (ισχύς εξόδου / εισόδου) εξαρτάται και από τις απώλειες χαλκού και πυρήνα, άρα δεν είναι ο ίδιος αριθμός (βλ. Διορθώσεις)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-ct-open",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A current transformer stays in an operating system but is not used. Its secondary terminals must be:",
+   "el": "Ένας μετασχηματιστής ρεύματος μένει σε σύστημα που λειτουργεί, αλλά δεν χρησιμοποιείται. Οι ακροδέκτες του δευτερεύοντος πρέπει:"
+  },
+  "o": [
+   {
+    "en": "left open",
+    "el": "να μείνουν ανοιχτοί"
+   },
+   {
+    "en": "connected with a jumper",
+    "el": "να βραχυκυκλωθούν με βραχυκυκλωτήρα (jumper)"
+   },
+   {
+    "en": "connected to the generator neutral",
+    "el": "να συνδεθούν στον ουδέτερο της γεννήτριας"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_ct_open",
+   null,
+   "acm_ct_neutral"
+  ],
+  "x": {
+   "en": "Slide 12: never leave a current transformer's secondary open while the system runs: dangerously high voltage and overheating. Connect the output with a jumper.",
+   "el": "Slide 12: ποτέ ανοιχτό το δευτερεύον μετασχηματιστή ρεύματος όσο λειτουργεί το σύστημα: επικίνδυνα υψηλή τάση και υπερθέρμανση. Οι έξοδοι συνδέονται με jumper."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L29-ct-h1",
+  "lesson": "L29",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A ring-type current transformer is installed on a generator lead. Which way round?",
+   "el": "Ένας δακτυλιοειδής μετασχηματιστής ρεύματος τοποθετείται σε αγωγό γεννήτριας. Με ποια φορά;"
+  },
+  "o": [
+   {
+    "en": "H1 side toward the generator",
+    "el": "η πλευρά H1 προς τη γεννήτρια"
+   },
+   {
+    "en": "H1 side toward the load",
+    "el": "η πλευρά H1 προς το φορτίο"
+   },
+   {
+    "en": "either way: polarity does not matter",
+    "el": "όπως να 'ναι: η πολικότητα δεν παίζει ρόλο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_h1_load",
+   "acm_ct_polarity"
+  ],
+  "x": {
+   "en": "Slide 12: the sides are marked H1 and H2; install with H1 toward the generator for proper polarity. The power lead through the ring is the primary.",
+   "el": "Slide 12: οι πλευρές έχουν σήμανση H1 και H2· τοποθέτηση με το H1 προς τη γεννήτρια για σωστή πολικότητα. Ο αγωγός ισχύος μέσα από τον δακτύλιο είναι το πρωτεύον."
+  },
+  "status": "new"
+ }
+]
