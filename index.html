@@ -262,8 +262,8 @@ class MapPage {
     $('legend').innerHTML = `<span><i style="background:#ff5a36"></i>${this.ui('Covered', 'Καλύφθηκε')}</span>
       <span><i style="background:#fff"></i>${this.ui('Coming up', 'Έρχεται')}</span>
       ${next ? `<span><i class="n"></i>${this.ui('Next stop', 'Επόμενη στάση')}: ${next} ${esc(this.L(this.by[next].t))}</span>` : ''}
-      <span><i class="v"></i>${this.ui('Village: a going-deeper section of a lesson (not examined)', 'Χωριό: ενότητα «σε βάθος» από μάθημα (εκτός ύλης)')}</span>
-      <span><i class="x"></i>${this.ui('Village: a going-deeper topic page (not examined)', 'Χωριό: θεματική σελίδα σε βάθος (εκτός ύλης)')}</span>
+      <span><i class="v"></i>${this.ui('Going deeper: a section of a lesson\'s page (not examined)', 'Σε βάθος: ενότητα από τη σελίδα ενός μαθήματος (εκτός ύλης)')}</span>
+      <span><i class="x"></i>${this.ui('Going deeper: a page on one theme (not examined)', 'Σε βάθος: θεματική σελίδα (εκτός ύλης)')}</span>
       <span>${this.ui('Dotted road: one topic builds on the other', 'Διακεκομμένος δρόμος: το ένα κεφάλαιο χτίζει πάνω στο άλλο')}</span>`;
     if (this.sel) this.mark();
   }
@@ -358,8 +358,8 @@ class MapPage {
   }
   hint(on) {
     const h = $('hint');
-    if (on) h.textContent = this.phone() ? this.ui('Drag to move · pinch to zoom · tap a city', 'Σύρε για κίνηση · τσίμπημα για zoom · πάτα μια πόλη')
-                                         : this.ui('Drag to move · wheel to zoom · click a city', 'Σύρε για κίνηση · ροδέλα για zoom · κλικ σε πόλη');
+    if (on) h.textContent = this.phone() ? this.ui('Drag to move · pinch to zoom · tap a topic', 'Σύρε για κίνηση · τσίμπημα για zoom · πάτα ένα κεφάλαιο')
+                                         : this.ui('Drag to move · wheel to zoom · click a topic', 'Σύρε για κίνηση · ροδέλα για zoom · κλικ σε κεφάλαιο');
     h.classList.toggle('off', !on);
   }
   // Phones: bring the whole map box on screen (the site header sits above it).
@@ -406,9 +406,9 @@ class MapPage {
       <h3>${this.ui('Formulas', 'Τύποι')}</h3><div class="fbox">${esc(t.f)}</div>
       <h3>${this.ui('Think about it', 'Σκέψου')}</h3>
       <div class="qbox" id="qb"><div>${this.both(t.q)}</div><button class="btn alt" type="button" id="qa">${this.ui('Show the answer', 'Δείξε την απάντηση')}</button><div class="a">${this.both(t.a)}</div></div>
-      ${deep.length || also.length ? `<h3>${this.ui('Villages: going deeper (not examined)', 'Χωριά: σε βάθος (εκτός ύλης)')}</h3>
+      ${deep.length || also.length ? `<h3>${this.ui('Going deeper (not examined)', 'Σε βάθος (εκτός ύλης)')}</h3>
         <ul class="vlist">${deep.map(vli).join('')}</ul>
-        ${also.length ? `<p class="small mute" style="margin:8px 0 4px">${this.ui('Also connected, in a neighbouring city:', 'Συνδέονται επίσης, σε γειτονική πόλη:')}</p><ul class="vlist">${also.map(vli).join('')}</ul>` : ''}` : ''}
+        ${also.length ? `<p class="small mute" style="margin:8px 0 4px">${this.ui('Also connected, listed under another topic:', 'Συνδέονται επίσης, στη λίστα άλλου κεφαλαίου:')}</p><ul class="vlist">${also.map(vli).join('')}</ul>` : ''}` : ''}
       ${nq ? `<p style="margin-top:18px"><a class="btn" href="practice.html?topic=${id}">${this.ui('Practise', 'Εξάσκηση')}: ${nq} ${this.ui('questions', 'ερωτήσεις')}</a></p>` : ''}
       ${needs.length ? `<h3>${this.ui('Builds on', 'Χρειάζεται')}</h3><div class="chipbar">${needs.map(chip).join('')}</div>` : ''}
       ${leads.length ? `<h3>${this.ui('Leads to', 'Οδηγεί σε')}</h3><div class="chipbar">${leads.map(chip).join('')}</div>` : ''}`;
@@ -422,9 +422,9 @@ class MapPage {
     this.sel = {city: v.city, v: vid}; this.mark();
     if (this.phone() && $('panel').dataset.sheet === 'peek') this.sheet('half');
     $('pbody').innerHTML = `
-      <span class="tag" style="background:${v.kind === 'easa' ? '#3ecf6e' : v.extra ? '#f0c23b' : '#8fe3ff'}">${v.kind === 'easa' ? this.ui('EASA village · not in the notes', 'Χωριό EASA · όχι στις σημειώσεις') : this.ui('Village · not examined', 'Χωριό · εκτός ύλης')}</span>
+      <span class="tag" style="background:${v.kind === 'easa' ? '#3ecf6e' : v.extra ? '#f0c23b' : '#8fe3ff'}">${v.kind === 'easa' ? this.ui('Going deeper', 'Σε βάθος') : this.ui('Going deeper · not examined', 'Σε βάθος · εκτός ύλης')}</span>
       <h2>${this.both(v.t)}</h2>
-      <p class="kw">${this.ui('Near', 'Κοντά στην πόλη')} ${t.id} ${esc(this.L(t.t))}${l ? ` · ${this.ui('from the going-deeper page of lesson', 'από τη σελίδα «σε βάθος» του μαθήματος')} ${l.n}` : ''}</p>
+      <p class="kw">${this.ui('Topic', 'Κεφάλαιο')} ${t.id} ${esc(this.L(t.t))}${l ? ` · ${this.ui('from the going-deeper page of lesson', 'από τη σελίδα «σε βάθος» του μαθήματος')} ${l.n}` : ''}</p>
       <p>${v.kind === 'easa'
         ? this.ui('The EASA syllabus asks for this, but the course notes do not cover it. Our tests do not ask it (they come only from the notes); the EASA exam can.', 'Το syllabus της EASA το ζητά, αλλά οι σημειώσεις δεν το καλύπτουν. Τα δικά μας τεστ δεν το ρωτούν (βγαίνουν μόνο από τις σημειώσεις)· η εξέταση της EASA μπορεί.')
         : v.extra
@@ -445,8 +445,8 @@ class MapPage {
       <h2>${this.ui('Explore the course', 'Εξερεύνησε το μάθημα')}</h2>
       <div class="prog" aria-hidden="true"><b style="width:${Math.round(100 * doneN / all)}%"></b></div>
       <p class="small mute">${doneN} / ${all} ${this.ui('topics covered', 'κεφάλαια καλύφθηκαν')}</p>
-      <p>${this.ui('Every <b>city</b> is a topic of the syllabus (3.01–3.18), on six islands, one per unit. The small <b>villages</b> around a city are the going-deeper pages: the physics behind it, not needed for the exam.', 'Κάθε <b>πόλη</b> είναι ένα κεφάλαιο της ύλης (3.01–3.18), σε έξι νησιά, ένα για κάθε ενότητα. Τα μικρά <b>χωριά</b> γύρω της είναι οι σελίδες «σε βάθος»: η φυσική από πίσω, εκτός ύλης.')}</p>
-      <p>${this.ui('Click a city for its lessons, key ideas and practice, or a village to read on. <b>Tour</b> goes through the topics in teaching order; the arrow keys move back and forth.', 'Πάτα μια πόλη για τα μαθήματα, τις βασικές ιδέες και την εξάσκηση, ή ένα χωριό για να διαβάσεις. Η <b>Ξενάγηση</b> περνά τα κεφάλαια με τη σειρά της διδασκαλίας· τα βέλη πάνε μπρος-πίσω.')}</p>
+      <p>${this.ui('The map shows every topic of the syllabus (3.01–3.18) and how they connect. The small marks around a topic are its going-deeper pages: the physics behind it, not needed for the exam.', 'Ο χάρτης δείχνει όλα τα κεφάλαια της ύλης (3.01–3.18) και πώς συνδέονται. Τα μικρά σημάδια γύρω από κάθε κεφάλαιο είναι οι σελίδες «σε βάθος»: η φυσική από πίσω, εκτός ύλης.')}</p>
+      <p>${this.ui('Click a topic for its lessons, key ideas and practice, or a small mark to read on. <b>Tour</b> goes through the topics in teaching order; the arrow keys move back and forth.', 'Πάτα ένα κεφάλαιο για τα μαθήματα, τις βασικές ιδέες και την εξάσκηση, ή ένα μικρό σημάδι για να διαβάσεις. Η <b>Ξενάγηση</b> περνά τα κεφάλαια με τη σειρά της διδασκαλίας· τα βέλη πάνε μπρος-πίσω.')}</p>
       ${nextL ? `<h3>${this.ui('Next lesson', 'Επόμενο μάθημα')}</h3><ul class="lessons-list">${this.lessonLine(nextL)}</ul>` : ''}`;
     history.replaceState(null, '', location.pathname + location.search);
   }
