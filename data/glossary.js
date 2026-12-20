@@ -26,13 +26,21 @@ window.M3_GLOSSARY = {
      "L16",
      "L17",
      "L18",
-     "L19"
+     "L19",
+     "L20",
+     "L21",
+     "L22",
+     "L23",
+     "L24"
     ],
     "deep": [
      "L03",
      "L15",
      "L17",
      "L18",
+     "L20",
+     "L21",
+     "L22",
      "em-antennas",
      "em-skin",
      "em-tdr",
@@ -64,13 +72,19 @@ window.M3_GLOSSARY = {
      "L16",
      "L17",
      "L18",
-     "L19"
+     "L19",
+     "L20",
+     "L21",
+     "L23"
     ],
     "deep": [
      "L07",
      "L09",
      "L14",
      "L17",
+     "L20",
+     "L21",
+     "L23",
      "em-paschen",
      "em-skin",
      "em-tdr",
@@ -623,7 +637,8 @@ window.M3_GLOSSARY = {
      "L11",
      "L12",
      "L14",
-     "L15"
+     "L15",
+     "L20"
     ],
     "deep": [
      "L05",
@@ -632,6 +647,7 @@ window.M3_GLOSSARY = {
      "L11",
      "L15",
      "L18",
+     "L20",
      "em-emc",
      "em-paschen",
      "em-skin",
@@ -843,6 +859,7 @@ window.M3_GLOSSARY = {
      "L13"
     ],
     "deep": [
+     "L21",
      "easa-energy",
      "easa-preferred-values"
     ]
@@ -1122,7 +1139,11 @@ window.M3_GLOSSARY = {
      "L15",
      "L16",
      "L17",
-     "L18"
+     "L18",
+     "L20",
+     "L21",
+     "L22",
+     "L23"
     ],
     "deep": []
    }

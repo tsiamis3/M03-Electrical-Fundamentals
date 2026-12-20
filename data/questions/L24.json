@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L24-freq-8pole",
+  "lesson": "L24",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "An 8-pole aircraft generator turns at 6 000 rpm. Its frequency is:",
+   "el": "Γεννήτρια αεροσκάφους 8 πόλων γυρίζει με 6 000 rpm. Η συχνότητά της είναι:"
+  },
+  "o": [
+   {
+    "en": "800 Hz",
+    "el": "800 Hz"
+   },
+   {
+    "en": "400 Hz",
+    "el": "400 Hz"
+   },
+   {
+    "en": "100 Hz",
+    "el": "100 Hz"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "poles_not_pairs",
+   null,
+   "poles_not_pairs"
+  ],
+  "x": {
+   "en": "f = (P/2)(rpm/60) = 4 × 100 = 400 Hz (3.13 slide 8).",
+   "el": "f = (P/2)(rpm/60) = 4 × 100 = 400 Hz (Θεωρία AC, slide 8)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-period-50",
+  "lesson": "L24",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "The period of a 50 Hz supply is:",
+   "el": "Η περίοδος μιας τροφοδοσίας 50 Hz είναι:"
+  },
+  "o": [
+   {
+    "en": "2 ms",
+    "el": "2 ms"
+   },
+   {
+    "en": "50 ms",
+    "el": "50 ms"
+   },
+   {
+    "en": "20 ms",
+    "el": "20 ms"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "period_scale",
+   "period_freq_direct",
+   null
+  ],
+  "x": {
+   "en": "T = 1/f = 1/50 = 0.02 s = 20 ms (3.13 slide 9).",
+   "el": "T = 1/f = 1/50 = 0,02 s = 20 ms (Θεωρία AC, slide 9)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-peak-200",
+  "lesson": "L24",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 200 V AC supply has a peak voltage of about:",
+   "el": "Τροφοδοσία 200 V AC έχει τάση κορυφής περίπου:"
+  },
+  "o": [
+   {
+    "en": "141 V",
+    "el": "141 V"
+   },
+   {
+    "en": "400 V",
+    "el": "400 V"
+   },
+   {
+    "en": "283 V",
+    "el": "283 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "rms_peak_divide",
+   "pkpk_peak_mix",
+   null
+  ],
+  "x": {
+   "en": "Peak = 1.414 × 200 ≈ 283 V (3.13 slide 17).",
+   "el": "Κορυφή = 1,414 × 200 ≈ 283 V (Θεωρία AC, slide 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-pkpk-200",
+  "lesson": "L24",
+  "topic": "3.13",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The peak-to-peak voltage of a 200 V AC supply is about:",
+   "el": "Η τάση κορυφή-κορυφή μιας τροφοδοσίας 200 V AC είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "566 V",
+    "el": "566 V"
+   },
+   {
+    "en": "400 V",
+    "el": "400 V"
+   },
+   {
+    "en": "283 V",
+    "el": "283 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "pkpk_from_rms",
+   "pkpk_peak_mix"
+  ],
+  "x": {
+   "en": "Peak = 1.414 × 200 ≈ 282.8 V; peak-to-peak = 2 × 282.8 ≈ 566 V.",
+   "el": "Κορυφή = 1,414 × 200 ≈ 282,8 V· κορυφή-κορυφή = 2 × 282,8 ≈ 566 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-avg-150",
+  "lesson": "L24",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A sine wave has a peak of 150 V. Its average value is about:",
+   "el": "Ένα ημίτονο έχει κορυφή 150 V. Η μέση τιμή του είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "106 V",
+    "el": "106 V"
+   },
+   {
+    "en": "95.6 V",
+    "el": "95,6 V"
+   },
+   {
+    "en": "75 V",
+    "el": "75 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "rms_average_mix",
+   null,
+   "rms_average_mix"
+  ],
+  "x": {
+   "en": "Average = 0.637 × 150 ≈ 95.6 V (3.13 slide 18).",
+   "el": "Μέση = 0,637 × 150 ≈ 95,6 V (Θεωρία AC, slide 18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-rms-i",
+  "lesson": "L24",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A sinusoidal current has a peak of 10 A. An AC ammeter reads about:",
+   "el": "Ένα ημιτονοειδές ρεύμα έχει κορυφή 10 A. Ένα αμπερόμετρο AC δείχνει περίπου:"
+  },
+  "o": [
+   {
+    "en": "6.37 A",
+    "el": "6,37 A"
+   },
+   {
+    "en": "14.1 A",
+    "el": "14,1 A"
+   },
+   {
+    "en": "7.07 A",
+    "el": "7,07 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "rms_average_mix",
+   "rms_peak_divide",
+   null
+  ],
+  "x": {
+   "en": "Ammeters read RMS: 0.707 × 10 = 7.07 A (3.13 slides 16–17).",
+   "el": "Τα αμπερόμετρα δείχνουν RMS: 0,707 × 10 = 7,07 A (Θεωρία AC, slides 16–17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-avg-power",
+  "lesson": "L24",
+  "topic": "3.13",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In a resistor the peak voltage is 325 V and the peak current 2 A. The average power is:",
+   "el": "Σε αντιστάτη η τάση κορυφής είναι 325 V και το ρεύμα κορυφής 2 A. Η μέση ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "325 W",
+    "el": "325 W"
+   },
+   {
+    "en": "650 W",
+    "el": "650 W"
+   },
+   {
+    "en": "460 W",
+    "el": "460 W"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "avg_power_peak",
+   "avg_power_peak"
+  ],
+  "x": {
+   "en": "Peak power = 325 × 2 = 650 W; average = half of it = 325 W (3.13 slide 20).",
+   "el": "Ισχύς κορυφής = 325 × 2 = 650 W· μέση = το μισό = 325 W (Θεωρία AC, slide 20)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-heater",
+  "lesson": "L24",
+  "topic": "3.13",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 50 Ω heater is on 100 V AC. The power it uses is:",
+   "el": "Θερμαντήρας 50 Ω είναι στα 100 V AC. Η ισχύς που καταναλώνει είναι:"
+  },
+  "o": [
+   {
+    "en": "400 W",
+    "el": "400 W"
+   },
+   {
+    "en": "200 W",
+    "el": "200 W"
+   },
+   {
+    "en": "100 W",
+    "el": "100 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "rms_power",
+   null,
+   "avg_power_peak"
+  ],
+  "x": {
+   "en": "100 V is the RMS value, which heats like 100 V DC: P = 100² / 50 = 200 W (3.13 slides 16–17).",
+   "el": "Τα 100 V είναι η RMS τιμή, που θερμαίνει όπως 100 V DC: P = 100² / 50 = 200 W (Θεωρία AC, slides 16–17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-xl-400",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The reactance of a 10 mH coil at 400 Hz is about:",
+   "el": "Η αντίδραση πηνίου 10 mH στα 400 Hz είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "4 Ω",
+    "el": "4 Ω"
+   },
+   {
+    "en": "25 120 Ω",
+    "el": "25 120 Ω"
+   },
+   {
+    "en": "25.1 Ω",
+    "el": "25,1 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "xl_forgot_2pi",
+   "milli_forgot_h",
+   null
+  ],
+  "x": {
+   "en": "X_L = 2π f L = 6.28 × 400 × 0.01 ≈ 25.1 Ω (3.14 slide 9).",
+   "el": "X_L = 2π f L = 6,28 × 400 × 0,01 ≈ 25,1 Ω (Κυκλώματα R, C, L, slide 9)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-i-20-15",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 20 Ω resistor and an inductive reactance of 15 Ω are in series on 115 V. The current is:",
+   "el": "Αντιστάτης 20 Ω και επαγωγική αντίδραση 15 Ω σε σειρά στα 115 V. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "4.6 A",
+    "el": "4,6 A"
+   },
+   {
+    "en": "3.29 A",
+    "el": "3,29 A"
+   },
+   {
+    "en": "5.75 A",
+    "el": "5,75 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "z_added_direct",
+   "z_r_only"
+  ],
+  "x": {
+   "en": "Z = √(20² + 15²) = 25 Ω; I = 115 / 25 = 4.6 A.",
+   "el": "Z = √(20² + 15²) = 25 Ω· I = 115 / 25 = 4,6 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-vl-drop",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In the circuit above (20 Ω, X_L = 15 Ω, 4.6 A), the voltage across the coil is:",
+   "el": "Στο παραπάνω κύκλωμα (20 Ω, X_L = 15 Ω, 4,6 A), η τάση στο πηνίο είναι:"
+  },
+  "o": [
+   {
+    "en": "92 V",
+    "el": "92 V"
+   },
+   {
+    "en": "69 V",
+    "el": "69 V"
+   },
+   {
+    "en": "115 V",
+    "el": "115 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "drop_wrong_part",
+   null,
+   "kvl_broken"
+  ],
+  "x": {
+   "en": "E_XL = I × X_L = 4.6 × 15 = 69 V; E_R = 92 V; √(92² + 69²) = 115 V.",
+   "el": "E_XL = I × X_L = 4,6 × 15 = 69 V· E_R = 92 V· √(92² + 69²) = 115 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-i-rc-30-40",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 30 Ω resistor and a capacitive reactance of 40 Ω are in series on 200 V. The current is:",
+   "el": "Αντιστάτης 30 Ω και χωρητική αντίδραση 40 Ω σε σειρά στα 200 V. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "2.86 A",
+    "el": "2,86 A"
+   },
+   {
+    "en": "20 A",
+    "el": "20 A"
+   },
+   {
+    "en": "4 A",
+    "el": "4 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "z_added_direct",
+   "z_subtracted",
+   null
+  ],
+  "x": {
+   "en": "Z = √(30² + 40²) = 50 Ω; I = 200 / 50 = 4 A.",
+   "el": "Z = √(30² + 40²) = 50 Ω· I = 200 / 50 = 4 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-i-rlc",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "R = 12 Ω, X_L = 25 Ω and X_C = 9 Ω are in series on 115 V. The current is:",
+   "el": "R = 12 Ω, X_L = 25 Ω και X_C = 9 Ω σε σειρά στα 115 V. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "5.75 A",
+    "el": "5,75 A"
+   },
+   {
+    "en": "2.5 A",
+    "el": "2,5 A"
+   },
+   {
+    "en": "3.19 A",
+    "el": "3,19 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "z_added_direct",
+   "reactances_added"
+  ],
+  "x": {
+   "en": "X = 25 − 9 = 16 Ω; Z = √(12² + 16²) = 20 Ω; I = 115 / 20 = 5.75 A.",
+   "el": "X = 25 − 9 = 16 Ω· Z = √(12² + 16²) = 20 Ω· I = 115 / 20 = 5,75 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-par-3-4",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "In parallel, a resistor takes 3 A and a coil 4 A. The total current is:",
+   "el": "Σε παράλληλη σύνδεση, ένας αντιστάτης τραβά 3 A και ένα πηνίο 4 A. Το ολικό ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "7 A",
+    "el": "7 A"
+   },
+   {
+    "en": "5 A",
+    "el": "5 A"
+   },
+   {
+    "en": "1 A",
+    "el": "1 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "currents_add_direct",
+   null,
+   "currents_subtracted"
+  ],
+  "x": {
+   "en": "I_T = √(3² + 4²) = 5 A (3.14 slide 17).",
+   "el": "I_T = √(3² + 4²) = 5 A (Κυκλώματα R, C, L, slide 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-ic-400",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A 1 μF capacitor is on the 115 V, 400 Hz bus. Its current is about:",
+   "el": "Πυκνωτής 1 μF είναι στον ζυγό 115 V, 400 Hz. Το ρεύμα του είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.046 A",
+    "el": "0,046 A"
+   },
+   {
+    "en": "0.289 A",
+    "el": "0,289 A"
+   },
+   {
+    "en": "289 A",
+    "el": "289 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "xl_forgot_2pi",
+   null,
+   "uf_to_f"
+  ],
+  "x": {
+   "en": "X_C = 1 / (2π × 400 × 0.000 001) ≈ 398 Ω; I = 115 / 398 ≈ 0.289 A.",
+   "el": "X_C = 1 / (2π × 400 × 0,000 001) ≈ 398 Ω· I = 115 / 398 ≈ 0,289 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-f0",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "The resonant frequency of L = 2 mH and C = 50 nF is about:",
+   "el": "Η συχνότητα συντονισμού για L = 2 mH και C = 50 nF είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "15.9 kHz",
+    "el": "15,9 kHz"
+   },
+   {
+    "en": "100 kHz",
+    "el": "100 kHz"
+   },
+   {
+    "en": "1.59 GHz",
+    "el": "1,59 GHz"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "f0_forgot_2pi",
+   "f0_forgot_sqrt"
+  ],
+  "x": {
+   "en": "F_n = 1 / (2π √(0.002 × 0.000 000 05)) = 1 / (2π × 0.000 01) ≈ 15 900 Hz (3.14 slide 26).",
+   "el": "F_n = 1 / (2π √(0,002 × 0,000 000 05)) = 1 / (2π × 0,000 01) ≈ 15 900 Hz (Κυκλώματα R, C, L, slide 26)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-pf",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A load takes 10 A at 115 V; a wattmeter reads 920 W. The power factor is:",
+   "el": "Ένα φορτίο τραβά 10 A στα 115 V· το βαττόμετρο δείχνει 920 W. Ο συντελεστής ισχύος είναι:"
+  },
+  "o": [
+   {
+    "en": "125 %",
+    "el": "125 %"
+   },
+   {
+    "en": "20 %",
+    "el": "20 %"
+   },
+   {
+    "en": "80 %",
+    "el": "80 %"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "pf_inverted",
+   "pf_difference",
+   null
+  ],
+  "x": {
+   "en": "Apparent power = 115 × 10 = 1 150 VA; PF = 920 / 1 150 × 100 = 80 % (3.14 slide 35).",
+   "el": "Φαινόμενη ισχύς = 115 × 10 = 1 150 VA· PF = 920 / 1 150 × 100 = 80 % (Κυκλώματα R, C, L, slide 35)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-q-var",
+  "lesson": "L24",
+  "topic": "3.14",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "The same load (115 V, 10 A) has its current 36.9° behind the voltage (sin θ = 0.6). The reactive power is:",
+   "el": "Το ίδιο φορτίο (115 V, 10 A) έχει το ρεύμα 36,9° πίσω από την τάση (sin θ = 0,6). Η άεργη ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "690 VAR",
+    "el": "690 VAR"
+   },
+   {
+    "en": "920 VAR",
+    "el": "920 VAR"
+   },
+   {
+    "en": "1 150 VAR",
+    "el": "1 150 VAR"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "q_cos_sin",
+   "power_units_mix"
+  ],
+  "x": {
+   "en": "Q = V I sin θ = 115 × 10 × 0.6 = 690 VAR (3.14 slide 34).",
+   "el": "Q = V I sin θ = 115 × 10 × 0,6 = 690 VAR (Κυκλώματα R, C, L, slide 34)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L24-xc-filter",
+  "lesson": "L24",
+  "topic": "3.16",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 100 μF filter capacitor on a ripple of 800 Hz has a reactance of about:",
+   "el": "Πυκνωτής φίλτρου 100 μF σε κυμάτωση 800 Hz έχει αντίδραση περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.50 Ω",
+    "el": "0,50 Ω"
+   },
+   {
+    "en": "1.99 Ω",
+    "el": "1,99 Ω"
+   },
+   {
+    "en": "1 990 Ω",
+    "el": "1 990 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "xc_not_inverted",
+   null,
+   "uf_to_f"
+  ],
+  "x": {
+   "en": "X_C = 1 / (2π × 800 × 0.000 1) ≈ 1.99 Ω: a low-impedance path that bypasses the ripple (3.16 slide 4).",
+   "el": "X_C = 1 / (2π × 800 × 0,000 1) ≈ 1,99 Ω: δρόμος μικρής σύνθετης αντίστασης που παρακάμπτει την κυμάτωση (Φίλτρα, slide 4)."
+  },
+  "status": "new"
+ }
+]

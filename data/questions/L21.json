@@ -1,0 +1,650 @@
+[
+ {
+  "id": "L21-z-def",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The total opposition to current in an AC circuit is called:",
+   "el": "Η συνολική αντίθεση στο ρεύμα σε κύκλωμα AC λέγεται:"
+  },
+  "o": [
+   {
+    "en": "reactance",
+    "el": "αντίδραση"
+   },
+   {
+    "en": "impedance",
+    "el": "σύνθετη αντίσταση (impedance)"
+   },
+   {
+    "en": "resistance",
+    "el": "αντίσταση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "reactances_added",
+   null,
+   "z_r_only"
+  ],
+  "x": {
+   "en": "Slide 3: resistance, inductive and capacitive reactance together make the impedance Z, in ohms.",
+   "el": "Slide 3: η αντίσταση, η επαγωγική και η χωρητική αντίδραση μαζί κάνουν τη σύνθετη αντίσταση Z, σε ohm."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-lamp-ac",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "An 11 Ω lamp is connected to 110 V AC. The current is:",
+   "el": "Λάμπα 11 Ω συνδέεται σε 110 V AC. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "7.07 A, because AC is RMS",
+    "el": "7,07 A, γιατί το AC είναι RMS"
+   },
+   {
+    "en": "14.1 A, because AC uses the peak",
+    "el": "14,1 A, γιατί το AC χρησιμοποιεί την κορυφή"
+   },
+   {
+    "en": "10 A, the same as on 110 V DC",
+    "el": "10 A, όσο και σε 110 V DC"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "dc_ac_differ_r",
+   "dc_ac_differ_r",
+   null
+  ],
+  "x": {
+   "en": "Slide 5: with resistance only, Z = R: I = 110 / 11 = 10 A on DC and AC.",
+   "el": "Slide 5: με μόνο αντίσταση, Z = R: I = 110 / 11 = 10 A σε DC και AC."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-why-triangle",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Why can resistance and reactance not be added directly?",
+   "el": "Γιατί η αντίσταση και η αντίδραση δεν προστίθενται απευθείας;"
+  },
+  "o": [
+   {
+    "en": "They act at right angles to each other",
+    "el": "Δρουν κάθετα μεταξύ τους"
+   },
+   {
+    "en": "Reactance is measured in a different unit",
+    "el": "Η αντίδραση μετριέται σε άλλη μονάδα"
+   },
+   {
+    "en": "Reactance always cancels resistance",
+    "el": "Η αντίδραση πάντα εξουδετερώνει την αντίσταση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "z_added_direct",
+   "z_subtracted"
+  ],
+  "x": {
+   "en": "Slide 6: they are like two forces at right angles: a right triangle with Z as the hypotenuse. Both are in ohms.",
+   "el": "Slide 6: είναι σαν δύο δυνάμεις κάθετες: ορθογώνιο τρίγωνο με τη Z υποτείνουσα. Και οι δύο σε ohm."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-xl-slide9",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "The reactance of a 0.021 H coil at 60 Hz is about:",
+   "el": "Η αντίδραση πηνίου 0,021 H στα 60 Hz είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "1.3 Ω",
+    "el": "1,3 Ω"
+   },
+   {
+    "en": "0.13 Ω",
+    "el": "0,13 Ω"
+   },
+   {
+    "en": "8 Ω",
+    "el": "8 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "xl_forgot_2pi",
+   "xl_forgot_f",
+   null
+  ],
+  "x": {
+   "en": "X_L = 2π f L = 6.28 × 60 × 0.021 ≈ 7.9 ≈ 8 Ω (slide 9).",
+   "el": "X_L = 2π f L = 6,28 × 60 × 0,021 ≈ 7,9 ≈ 8 Ω (slide 9)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-z-rl",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 6 Ω resistance is in series with an inductive reactance of 8 Ω. The impedance is:",
+   "el": "Αντίσταση 6 Ω σε σειρά με επαγωγική αντίδραση 8 Ω. Η σύνθετη αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "2 Ω",
+    "el": "2 Ω"
+   },
+   {
+    "en": "14 Ω",
+    "el": "14 Ω"
+   },
+   {
+    "en": "10 Ω",
+    "el": "10 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "z_subtracted",
+   "z_added_direct",
+   null
+  ],
+  "x": {
+   "en": "Z = √(6² + 8²) = √100 = 10 Ω (slide 9).",
+   "el": "Z = √(6² + 8²) = √100 = 10 Ω (slide 9)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-i-rl",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The circuit of 6 Ω and X_L = 8 Ω in series is on 110 V. The current is:",
+   "el": "Το κύκλωμα 6 Ω και X_L = 8 Ω σε σειρά είναι στα 110 V. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "7.9 A",
+    "el": "7,9 A"
+   },
+   {
+    "en": "18.3 A",
+    "el": "18,3 A"
+   },
+   {
+    "en": "11 A",
+    "el": "11 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "z_added_direct",
+   "z_r_only",
+   null
+  ],
+  "x": {
+   "en": "Z = 10 Ω, I = E / Z = 110 / 10 = 11 A (slide 10).",
+   "el": "Z = 10 Ω, I = E / Z = 110 / 10 = 11 A (slide 10)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-drops-sum",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In slide 10 the drops are 66 V across the lamp and 88 V across the coil, with 110 V applied. Why do they add up to more than 110 V?",
+   "el": "Στο slide 10 οι πτώσεις είναι 66 V στη λάμπα και 88 V στο πηνίο, με 110 V εφαρμοσμένα. Γιατί το άθροισμά τους ξεπερνά τα 110 V;"
+  },
+  "o": [
+   {
+    "en": "The coil produces extra voltage of its own",
+    "el": "Το πηνίο παράγει δική του επιπλέον τάση"
+   },
+   {
+    "en": "Kirchhoff's voltage law does not hold on AC",
+    "el": "Ο νόμος τάσεων του Kirchhoff δεν ισχύει στο AC"
+   },
+   {
+    "en": "The two drops are out of phase and add as vectors",
+    "el": "Οι δύο πτώσεις είναι εκτός φάσης και αθροίζονται διανυσματικά"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "energy_created",
+   "kvl_broken",
+   null
+  ],
+  "x": {
+   "en": "Slide 11: √(66² + 88²) = 110 V. A voltmeter across both reads 110 V.",
+   "el": "Slide 11: √(66² + 88²) = 110 V. Ένα βολτόμετρο και στα δύο δείχνει 110 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-vector-30-40",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In a series RL circuit the resistor drops 30 V and the inductor 40 V. The applied voltage is:",
+   "el": "Σε σειρά RL ο αντιστάτης έχει πτώση 30 V και το πηνίο 40 V. Η εφαρμοσμένη τάση είναι:"
+  },
+  "o": [
+   {
+    "en": "50 V",
+    "el": "50 V"
+   },
+   {
+    "en": "70 V",
+    "el": "70 V"
+   },
+   {
+    "en": "10 V",
+    "el": "10 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "drops_add_direct",
+   "z_subtracted"
+  ],
+  "x": {
+   "en": "E = √(30² + 40²) = √2 500 = 50 V (slide 11).",
+   "el": "E = √(30² + 40²) = √2 500 = 50 V (slide 11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-xc-200u",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The reactance of a 200 μF capacitor at 60 Hz is about:",
+   "el": "Η αντίδραση πυκνωτή 200 μF στα 60 Hz είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.075 Ω",
+    "el": "0,075 Ω"
+   },
+   {
+    "en": "13 Ω",
+    "el": "13 Ω"
+   },
+   {
+    "en": "0.000 013 Ω",
+    "el": "0,000 013 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "xc_not_inverted",
+   null,
+   "xc_micro"
+  ],
+  "x": {
+   "en": "X_C = 1 / (2π f C) = 1 / (6.28 × 60 × 0.000 2) ≈ 13 Ω (slide 12).",
+   "el": "X_C = 1 / (2π f C) = 1 / (6,28 × 60 × 0,000 2) ≈ 13 Ω (slide 12)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-z-rc",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 10 Ω lamp is in series with a capacitive reactance of 13 Ω. The impedance is about:",
+   "el": "Λάμπα 10 Ω σε σειρά με χωρητική αντίδραση 13 Ω. Η σύνθετη αντίσταση είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "16.4 Ω",
+    "el": "16,4 Ω"
+   },
+   {
+    "en": "23 Ω",
+    "el": "23 Ω"
+   },
+   {
+    "en": "3 Ω",
+    "el": "3 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "z_added_direct",
+   "z_subtracted"
+  ],
+  "x": {
+   "en": "Z = √(10² + 13²) = √269 ≈ 16.4 Ω (slide 13). This is the impedance, not the reactance.",
+   "el": "Z = √(10² + 13²) = √269 ≈ 16,4 Ω (slide 13). Αυτή είναι η σύνθετη αντίσταση, όχι η αντίδραση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-er-rc",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In slide 13 the current is 6.7 A through the 10 Ω lamp and the 13 Ω capacitive reactance. The voltage across the lamp is:",
+   "el": "Στο slide 13 το ρεύμα είναι 6,7 A μέσα από τη λάμπα 10 Ω και τη χωρητική αντίδραση 13 Ω. Η τάση στη λάμπα είναι:"
+  },
+  "o": [
+   {
+    "en": "110 V",
+    "el": "110 V"
+   },
+   {
+    "en": "67 V",
+    "el": "67 V"
+   },
+   {
+    "en": "154 V",
+    "el": "154 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "z_r_only",
+   null,
+   "drops_add_direct"
+  ],
+  "x": {
+   "en": "E_R = I × R = 6.7 × 10 = 67 V. The capacitor takes 6.7 × 13 ≈ 87 V; the two add as vectors to about 110 V.",
+   "el": "E_R = I × R = 6,7 × 10 = 67 V. Ο πυκνωτής παίρνει 6,7 × 13 ≈ 87 V· οι δύο αθροίζονται διανυσματικά σε περίπου 110 V."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-rc-leads",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a series circuit of a lamp and a capacitor, the current:",
+   "el": "Σε κύκλωμα σειράς λάμπας και πυκνωτή, το ρεύμα:"
+  },
+  "o": [
+   {
+    "en": "lags the applied voltage",
+    "el": "καθυστερεί της εφαρμοσμένης τάσης"
+   },
+   {
+    "en": "leads the applied voltage",
+    "el": "προηγείται της εφαρμοσμένης τάσης"
+   },
+   {
+    "en": "is in phase with the applied voltage",
+    "el": "είναι σε φάση με την εφαρμοσμένη τάση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "ice_eli",
+   null,
+   "phase_resistive"
+  ],
+  "x": {
+   "en": "Slide 14: the current leads the voltage (ICE), so the drops do not add simply.",
+   "el": "Slide 14: το ρεύμα προηγείται της τάσης (ICE), γι' αυτό οι πτώσεις δεν αθροίζονται απλά."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-x-net",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a series circuit with both X_L and X_C, the net reactance is found by:",
+   "el": "Σε κύκλωμα σειράς με X_L και X_C, η συνολική αντίδραση βρίσκεται με:"
+  },
+  "o": [
+   {
+    "en": "subtracting the smaller from the larger",
+    "el": "αφαίρεση της μικρότερης από τη μεγαλύτερη"
+   },
+   {
+    "en": "adding them",
+    "el": "πρόσθεση"
+   },
+   {
+    "en": "Pythagoras, √(X_L² + X_C²)",
+    "el": "Πυθαγόρειο, √(X_L² + X_C²)"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "reactances_added",
+   "reactances_added"
+  ],
+  "x": {
+   "en": "Slide 8: their effects are exactly opposite: X = X_L − X_C or X_C − X_L.",
+   "el": "Slide 8: τα αποτελέσματά τους είναι ακριβώς αντίθετα: X = X_L − X_C ή X_C − X_L."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-z-rlc",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "R = 4 Ω, X_L = 10 Ω and X_C = 7 Ω are in series. The impedance is:",
+   "el": "R = 4 Ω, X_L = 10 Ω και X_C = 7 Ω σε σειρά. Η σύνθετη αντίσταση είναι:"
+  },
+  "o": [
+   {
+    "en": "21 Ω",
+    "el": "21 Ω"
+   },
+   {
+    "en": "17.5 Ω",
+    "el": "17,5 Ω"
+   },
+   {
+    "en": "5 Ω",
+    "el": "5 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "z_added_direct",
+   "reactances_added",
+   null
+  ],
+  "x": {
+   "en": "X = 10 − 7 = 3 Ω; Z = √(4² + 3²) = 5 Ω (slide 15).",
+   "el": "X = 10 − 7 = 3 Ω· Z = √(4² + 3²) = 5 Ω (slide 15)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-i-rlc",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "R = 8 Ω, X_L = 10 Ω and X_C = 4 Ω in series on 110 V. The current is:",
+   "el": "R = 8 Ω, X_L = 10 Ω και X_C = 4 Ω σε σειρά στα 110 V. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "11 A",
+    "el": "11 A"
+   },
+   {
+    "en": "5 A",
+    "el": "5 A"
+   },
+   {
+    "en": "6.8 A",
+    "el": "6,8 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "z_added_direct",
+   "reactances_added"
+  ],
+  "x": {
+   "en": "X = 10 − 4 = 6 Ω; Z = √(8² + 6²) = 10 Ω; I = 110 / 10 = 11 A.",
+   "el": "X = 10 − 4 = 6 Ω· Z = √(8² + 6²) = 10 Ω· I = 110 / 10 = 11 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-i-30-40",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 30 Ω resistor and a coil of X_L = 40 Ω in series are on 115 V. The current is:",
+   "el": "Αντιστάτης 30 Ω και πηνίο X_L = 40 Ω σε σειρά στα 115 V. Το ρεύμα είναι:"
+  },
+  "o": [
+   {
+    "en": "1.64 A",
+    "el": "1,64 A"
+   },
+   {
+    "en": "2.3 A",
+    "el": "2,3 A"
+   },
+   {
+    "en": "3.83 A",
+    "el": "3,83 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "z_added_direct",
+   null,
+   "z_r_only"
+  ],
+  "x": {
+   "en": "Z = √(30² + 40²) = 50 Ω; I = 115 / 50 = 2.3 A.",
+   "el": "Z = √(30² + 40²) = 50 Ω· I = 115 / 50 = 2,3 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-freq-double",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "The lamp (6 Ω) and coil (X_L = 8 Ω at 60 Hz) of slide 9 are put on 110 V at 120 Hz. The current is about:",
+   "el": "Η λάμπα (6 Ω) και το πηνίο (X_L = 8 Ω στα 60 Hz) του slide 9 μπαίνουν σε 110 V στα 120 Hz. Το ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "6.4 A",
+    "el": "6,4 A"
+   },
+   {
+    "en": "11 A",
+    "el": "11 A"
+   },
+   {
+    "en": "22 A",
+    "el": "22 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "xl_freq_trend",
+   "xl_freq_trend"
+  ],
+  "x": {
+   "en": "X_L doubles to 16 Ω; Z = √(6² + 16²) ≈ 17.1 Ω; I = 110 / 17.1 ≈ 6.4 A.",
+   "el": "Η X_L διπλασιάζεται σε 16 Ω· Z = √(6² + 16²) ≈ 17,1 Ω· I = 110 / 17,1 ≈ 6,4 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L21-dc-rl",
+  "lesson": "L21",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The same lamp (6 Ω) and ideal coil (0.021 H) are put on 110 V DC. The steady current is about:",
+   "el": "Η ίδια λάμπα (6 Ω) και το ιδανικό πηνίο (0,021 H) μπαίνουν σε 110 V DC. Το σταθερό ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "11 A",
+    "el": "11 A"
+   },
+   {
+    "en": "18.3 A",
+    "el": "18,3 A"
+   },
+   {
+    "en": "0 A",
+    "el": "0 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "dc_reactance",
+   null,
+   "dc_reactance"
+  ],
+  "x": {
+   "en": "On DC the reactances do not oppose current (3.13 slide 21): only the 6 Ω remains: 110 / 6 ≈ 18.3 A.",
+   "el": "Στο DC οι αντιδράσεις δεν αντιστέκονται (Θεωρία AC, slide 21): μένουν μόνο τα 6 Ω: 110 / 6 ≈ 18,3 A."
+  },
+  "status": "new"
+ }
+]

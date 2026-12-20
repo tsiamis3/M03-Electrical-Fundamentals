@@ -750,8 +750,8 @@
     "el": "Τα 115 V του αεροσκάφους είναι RMS. Πόση είναι η κορυφή;"
    },
    "a": {
-    "en": "About 163 V, which matters for the working voltage of capacitors.",
-    "el": "Περίπου 163 V· γι' αυτό μετράει στην τάση λειτουργίας των πυκνωτών."
+    "en": "About 163 V: peak = 1.414 × RMS = 1.414 × 115.",
+    "el": "Περίπου 163 V: κορυφή = 1,414 × RMS = 1,414 × 115."
    },
    "isle": "E",
    "up": false
@@ -779,16 +779,20 @@
      "el": "Σε σειρά οι πτώσεις δεν αθροίζονται απλά (66 V + 88 V → 110 V)."
     },
     {
-     "en": "Resonance when X_L = X_C.",
-     "el": "Συντονισμός όταν X_L = X_C."
+     "en": "In parallel the branch currents add as vectors.",
+     "el": "Στα παράλληλα τα ρεύματα των κλάδων αθροίζονται διανυσματικά."
     },
     {
-     "en": "Phase angle, power factor PF = cos φ.",
-     "el": "Γωνία φάσης, συντελεστής ισχύος PF = cos φ."
+     "en": "Resonance when X_L = X_C: series → low Z, parallel (tank) → high Z.",
+     "el": "Συντονισμός όταν X_L = X_C: σε σειρά → μικρή Z, παράλληλα (tank) → μεγάλη Z."
     },
     {
-     "en": "True (W), apparent (VA) and reactive (VAR) power.",
-     "el": "Πραγματική (W), φαινόμενη (VA), άεργη (VAR) ισχύς."
+     "en": "Power factor PF = true power / apparent power.",
+     "el": "Συντελεστής ισχύος PF = πραγματική ισχύς / φαινόμενη ισχύς."
+    },
+    {
+     "en": "True (W), apparent (VA) and reactive (VAR) power; Q = V I sin θ.",
+     "el": "Πραγματική (W), φαινόμενη (VA), άεργη (VAR) ισχύς· Q = V I sin θ."
     }
    ],
    "f": "Z = √(R² + (X_L − X_C)²) · f₀ = 1/(2π√LC) · W = VA × PF",

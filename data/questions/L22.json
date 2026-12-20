@@ -1,0 +1,722 @@
+[
+ {
+  "id": "L22-par-same",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a parallel AC circuit, which is the same for every branch?",
+   "el": "Σε παράλληλο κύκλωμα AC, τι είναι ίδιο για όλους τους κλάδους;"
+  },
+  "o": [
+   {
+    "en": "the voltage",
+    "el": "η τάση"
+   },
+   {
+    "en": "the current",
+    "el": "το ρεύμα"
+   },
+   {
+    "en": "the phase of the current",
+    "el": "η φάση του ρεύματος"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "par_voltage_split",
+   "phase_resistive"
+  ],
+  "x": {
+   "en": "Slide 16: the voltage across each branch equals the applied voltage; the branch currents add.",
+   "el": "Slide 16: η τάση σε κάθε κλάδο ισούται με την εφαρμοσμένη· τα ρεύματα των κλάδων αθροίζονται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-rl-it",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In parallel, I_R = 0.11 A and I_L = 0.058 4 A. The total current is about:",
+   "el": "Σε παράλληλη σύνδεση, I_R = 0,11 A και I_L = 0,058 4 A. Το ολικό ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.168 A",
+    "el": "0,168 A"
+   },
+   {
+    "en": "0.052 A",
+    "el": "0,052 A"
+   },
+   {
+    "en": "0.125 A",
+    "el": "0,125 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "currents_add_direct",
+   "currents_subtracted",
+   null
+  ],
+  "x": {
+   "en": "I_T = √(0.11² + 0.058 4²) ≈ 0.124 5 A (slide 17).",
+   "el": "I_T = √(0,11² + 0,058 4²) ≈ 0,124 5 A (slide 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-rl-lag",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a parallel RL circuit, the total current:",
+   "el": "Σε παράλληλο κύκλωμα RL, το ολικό ρεύμα:"
+  },
+  "o": [
+   {
+    "en": "lags the applied voltage",
+    "el": "καθυστερεί της εφαρμοσμένης τάσης"
+   },
+   {
+    "en": "leads the applied voltage",
+    "el": "προηγείται της εφαρμοσμένης τάσης"
+   },
+   {
+    "en": "is in phase with the applied voltage",
+    "el": "είναι σε φάση με την εφαρμοσμένη τάση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "par_rl_leads",
+   "phase_resistive"
+  ],
+  "x": {
+   "en": "Slide 17: it contains an inductive component, so it lags the voltage.",
+   "el": "Slide 17: περιέχει επαγωγική συνιστώσα, άρα καθυστερεί της τάσης."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-xc-2u",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The reactance of a 2 μF capacitor at 60 Hz is about:",
+   "el": "Η αντίδραση πυκνωτή 2 μF στα 60 Hz είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.000 75 Ω",
+    "el": "0,000 75 Ω"
+   },
+   {
+    "en": "8 333 Ω",
+    "el": "8 333 Ω"
+   },
+   {
+    "en": "1 327 Ω",
+    "el": "1 327 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "xc_not_inverted",
+   "xl_forgot_2pi",
+   null
+  ],
+  "x": {
+   "en": "X_C = 1 / (6.28 × 60 × 0.000 002) ≈ 1 327 Ω (slide 18).",
+   "el": "X_C = 1 / (6,28 × 60 × 0,000 002) ≈ 1 327 Ω (slide 18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-ic",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A capacitor of X_C = 1 327 Ω is on 110 V. Its current is about:",
+   "el": "Πυκνωτής με X_C = 1 327 Ω είναι στα 110 V. Το ρεύμα του είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.082 9 A",
+    "el": "0,082 9 A"
+   },
+   {
+    "en": "12.1 A",
+    "el": "12,1 A"
+   },
+   {
+    "en": "0.011 A",
+    "el": "0,011 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "inverted",
+   "par_voltage_split"
+  ],
+  "x": {
+   "en": "I_C = E / X_C = 110 / 1 327 ≈ 0.082 9 A (slide 19).",
+   "el": "I_C = E / X_C = 110 / 1 327 ≈ 0,082 9 A (slide 19)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-rc-it",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In parallel, I_C = 0.082 9 A and I_R = 0.011 A. The total current is about:",
+   "el": "Σε παράλληλη σύνδεση, I_C = 0,082 9 A και I_R = 0,011 A. Το ολικό ρεύμα είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "0.093 9 A",
+    "el": "0,093 9 A"
+   },
+   {
+    "en": "0.083 6 A",
+    "el": "0,083 6 A"
+   },
+   {
+    "en": "0.071 9 A",
+    "el": "0,071 9 A"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "currents_add_direct",
+   null,
+   "currents_subtracted"
+  ],
+  "x": {
+   "en": "I_T = √(0.082 9² + 0.011²) ≈ 0.083 6 A (slide 20).",
+   "el": "I_T = √(0,082 9² + 0,011²) ≈ 0,083 6 A (slide 20)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-rc-z",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A 2 μF capacitor (X_C ≈ 1 327 Ω) is in parallel with 10 000 Ω on 110 V, 60 Hz. The impedance is about:",
+   "el": "Πυκνωτής 2 μF (X_C ≈ 1 327 Ω) παράλληλα με 10 000 Ω στα 110 V, 60 Hz. Η σύνθετη αντίσταση είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "10 090 Ω",
+    "el": "10 090 Ω"
+   },
+   {
+    "en": "11 330 Ω",
+    "el": "11 330 Ω"
+   },
+   {
+    "en": "1 315 Ω",
+    "el": "1 315 Ω"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "par_z_series_formula",
+   "z_added_direct",
+   null
+  ],
+  "x": {
+   "en": "I_T ≈ 0.083 6 A, so Z = 110 / 0.083 6 ≈ 1 315 Ω (slide 19): smaller than either branch.",
+   "el": "I_T ≈ 0,083 6 A, άρα Z = 110 / 0,083 6 ≈ 1 315 Ω (slide 19): μικρότερη από κάθε κλάδο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-power-r",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a purely resistive AC circuit, the power curve is:",
+   "el": "Σε καθαρά ωμικό κύκλωμα AC, η καμπύλη της ισχύος είναι:"
+  },
+  "o": [
+   {
+    "en": "always positive: all the power is dissipated",
+    "el": "πάντα θετική: όλη η ισχύς καταναλώνεται"
+   },
+   {
+    "en": "positive and negative in equal parts",
+    "el": "θετική και αρνητική σε ίσα μέρη"
+   },
+   {
+    "en": "always zero",
+    "el": "πάντα μηδέν"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "reactive_dissipates",
+   "reactive_dissipates"
+  ],
+  "x": {
+   "en": "Slide 21: V and I are in phase, so V × I is never negative; no power returns to the source.",
+   "el": "Slide 21: η V και το I είναι σε φάση, άρα το V × I δεν είναι ποτέ αρνητικό· καμία ισχύς δεν γυρίζει στην πηγή."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-power-reactive",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "An ideal capacitor on AC:",
+   "el": "Ένας ιδανικός πυκνωτής σε AC:"
+  },
+  "o": [
+   {
+    "en": "dissipates power like a resistor",
+    "el": "καταναλώνει ισχύ όπως ένας αντιστάτης"
+   },
+   {
+    "en": "takes energy from the source and returns it, dissipating none",
+    "el": "παίρνει ενέργεια από την πηγή και την επιστρέφει, χωρίς να καταναλώνει"
+   },
+   {
+    "en": "draws no current",
+    "el": "δεν τραβά ρεύμα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "reactive_dissipates",
+   null,
+   "cap_blocks_ac"
+  ],
+  "x": {
+   "en": "Slide 21: in a reactive circuit power is alternately absorbed from and returned to the source.",
+   "el": "Slide 21: σε κύκλωμα με αντίδραση η ισχύς απορροφάται από την πηγή και επιστρέφει σε αυτήν εναλλάξ."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-resonance-def",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A series LC circuit is at resonance when:",
+   "el": "Ένα κύκλωμα LC σε σειρά είναι σε συντονισμό όταν:"
+  },
+  "o": [
+   {
+    "en": "X_L = X_C",
+    "el": "X_L = X_C"
+   },
+   {
+    "en": "X_L = R",
+    "el": "X_L = R"
+   },
+   {
+    "en": "the resistance is zero",
+    "el": "η αντίσταση είναι μηδέν"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "resonance_r_zero",
+   "resonance_r_zero"
+  ],
+  "x": {
+   "en": "Slides 25–26: at the resonant frequency the two reactances are equal and cancel, leaving only R.",
+   "el": "Slides 25–26: στη συχνότητα συντονισμού οι δύο αντιδράσεις είναι ίσες και αλληλοαναιρούνται· μένει μόνο η R."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-f0",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The resonant frequency of L = 10 mH and C = 10 μF is about:",
+   "el": "Η συχνότητα συντονισμού για L = 10 mH και C = 10 μF είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "3 162 Hz",
+    "el": "3 162 Hz"
+   },
+   {
+    "en": "503 Hz",
+    "el": "503 Hz"
+   },
+   {
+    "en": "1.59 MHz",
+    "el": "1,59 MHz"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "f0_forgot_2pi",
+   null,
+   "f0_forgot_sqrt"
+  ],
+  "x": {
+   "en": "F_n = 1 / (2π √(0.01 × 0.000 01)) = 1 / (6.28 × 0.000 316) ≈ 503 Hz (slide 26).",
+   "el": "F_n = 1 / (2π √(0,01 × 0,000 01)) = 1 / (6,28 × 0,000 316) ≈ 503 Hz (slide 26)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-freq-down",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The frequency applied to an LC circuit is decreased. Then:",
+   "el": "Η συχνότητα σε κύκλωμα LC μειώνεται. Τότε:"
+  },
+  "o": [
+   {
+    "en": "both X_L and X_C decrease",
+    "el": "και η X_L και η X_C μειώνονται"
+   },
+   {
+    "en": "X_L increases and X_C decreases",
+    "el": "η X_L αυξάνεται και η X_C μειώνεται"
+   },
+   {
+    "en": "X_L decreases and X_C increases",
+    "el": "η X_L μειώνεται και η X_C αυξάνεται"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "resonance_freq_trend",
+   "resonance_freq_trend",
+   null
+  ],
+  "x": {
+   "en": "Slide 25: X_L = 2πfL falls with f; X_C = 1/(2πfC) rises.",
+   "el": "Slide 25: η X_L = 2πfL πέφτει με τη f· η X_C = 1/(2πfC) ανεβαίνει."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-series-res",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "At series resonance with a small resistance:",
+   "el": "Σε συντονισμό σειράς με μικρή αντίσταση:"
+  },
+  "o": [
+   {
+    "en": "the current is very small",
+    "el": "το ρεύμα είναι πολύ μικρό"
+   },
+   {
+    "en": "the current can be very large, and the voltage across L or C can exceed the applied voltage",
+    "el": "το ρεύμα μπορεί να γίνει πολύ μεγάλο, και η τάση στο L ή στο C να ξεπεράσει την εφαρμοσμένη"
+   },
+   {
+    "en": "the impedance is infinite",
+    "el": "η σύνθετη αντίσταση είναι άπειρη"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "series_par_resonance",
+   null,
+   "series_par_resonance"
+  ],
+  "x": {
+   "en": "Slides 25 and 27: only R opposes the current; the drops across L and C are often higher than the applied voltage.",
+   "el": "Slides 25 και 27: μόνο η R αντιστέκεται· οι τάσεις στο L και στο C είναι συχνά μεγαλύτερες από την εφαρμοσμένη."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-tank",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A parallel LC circuit at resonance (tank circuit) has:",
+   "el": "Ένα παράλληλο κύκλωμα LC σε συντονισμό (tank circuit) έχει:"
+  },
+  "o": [
+   {
+    "en": "very low impedance",
+    "el": "πολύ μικρή σύνθετη αντίσταση"
+   },
+   {
+    "en": "impedance equal to X_L + X_C",
+    "el": "σύνθετη αντίσταση ίση με X_L + X_C"
+   },
+   {
+    "en": "very high impedance",
+    "el": "πολύ μεγάλη σύνθετη αντίσταση"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "series_par_resonance",
+   "reactances_added",
+   null
+  ],
+  "x": {
+   "en": "Slide 28: the coil and capacitor currents are 180° apart and cancel; the line current is very small, so Z is very high (antiresonant).",
+   "el": "Slide 28: τα ρεύματα πηνίου και πυκνωτή απέχουν 180° και αλληλοαναιρούνται· το ρεύμα γραμμής είναι πολύ μικρό, άρα η Z πολύ μεγάλη (αντισυντονισμός)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-pf-def",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The power factor of an AC circuit is:",
+   "el": "Ο συντελεστής ισχύος ενός κυκλώματος AC είναι:"
+  },
+  "o": [
+   {
+    "en": "true power − apparent power",
+    "el": "πραγματική ισχύς − φαινόμενη ισχύς"
+   },
+   {
+    "en": "true power ÷ apparent power",
+    "el": "πραγματική ισχύς ÷ φαινόμενη ισχύς"
+   },
+   {
+    "en": "apparent power ÷ true power",
+    "el": "φαινόμενη ισχύς ÷ πραγματική ισχύς"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "pf_difference",
+   null,
+   "pf_inverted"
+  ],
+  "x": {
+   "en": "Slides 32 and 35: PF is the ratio of true to apparent power, usually in percent.",
+   "el": "Slides 32 και 35: ο PF είναι ο λόγος πραγματικής προς φαινόμενη ισχύ, συνήθως σε ποσοστό."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-pf-motor",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 220 V motor takes 50 A; a wattmeter reads 9 350 W. The power factor is:",
+   "el": "Κινητήρας 220 V τραβά 50 A· το βαττόμετρο δείχνει 9 350 W. Ο συντελεστής ισχύος είναι:"
+  },
+  "o": [
+   {
+    "en": "85 %",
+    "el": "85 %"
+   },
+   {
+    "en": "118 %",
+    "el": "118 %"
+   },
+   {
+    "en": "15 %",
+    "el": "15 %"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "pf_inverted",
+   "pf_difference"
+  ],
+  "x": {
+   "en": "Apparent power = 220 × 50 = 11 000 VA; PF = 9 350 / 11 000 × 100 = 85 % (slide 35).",
+   "el": "Φαινόμενη ισχύς = 220 × 50 = 11 000 VA· PF = 9 350 / 11 000 × 100 = 85 % (slide 35)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-units",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The apparent power of an AC circuit is measured in:",
+   "el": "Η φαινόμενη ισχύς ενός κυκλώματος AC μετριέται σε:"
+  },
+  "o": [
+   {
+    "en": "watts (W)",
+    "el": "watt (W)"
+   },
+   {
+    "en": "volt-amperes reactive (VAR)",
+    "el": "άεργα volt-ampere (VAR)"
+   },
+   {
+    "en": "volt-amperes (VA)",
+    "el": "volt-ampere (VA)"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "power_units_mix",
+   "power_units_mix",
+   null
+  ],
+  "x": {
+   "en": "Slide 32: apparent power = effective volts × effective amperes, in volt-amperes. True power is in W, reactive in VAR.",
+   "el": "Slide 32: φαινόμενη ισχύς = ενεργά volt × ενεργά ampere, σε volt-ampere. Η πραγματική σε W, η άεργη σε VAR."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-pf-pure-l",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A purely inductive circuit (no resistance) has a phase shift and a power factor of:",
+   "el": "Ένα καθαρά επαγωγικό κύκλωμα (χωρίς αντίσταση) έχει διαφορά φάσης και συντελεστή ισχύος:"
+  },
+  "o": [
+   {
+    "en": "0° and 1",
+    "el": "0° και 1"
+   },
+   {
+    "en": "90° and 0",
+    "el": "90° και 0"
+   },
+   {
+    "en": "90° and 1",
+    "el": "90° και 1"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "pf_phase_trend",
+   null,
+   "pf_phase_trend"
+  ],
+  "x": {
+   "en": "Slide 30: the greater the phase shift, the lower the PF; a pure inductance shifts 90° and has PF 0.",
+   "el": "Slide 30: όσο μεγαλύτερη η διαφορά φάσης, τόσο μικρότερος ο PF· καθαρό πηνίο: 90° και PF 0."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-q-var",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A load takes 10 A at 115 V with the current 30° behind the voltage. The reactive power is:",
+   "el": "Ένα φορτίο τραβά 10 A στα 115 V με το ρεύμα 30° πίσω από την τάση. Η άεργη ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "575 VAR",
+    "el": "575 VAR"
+   },
+   {
+    "en": "996 VAR",
+    "el": "996 VAR"
+   },
+   {
+    "en": "1 150 VAR",
+    "el": "1 150 VAR"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "q_cos_sin",
+   "q_cos_sin"
+  ],
+  "x": {
+   "en": "Q = V I sin θ = 115 × 10 × 0.5 = 575 VAR (slide 34).",
+   "el": "Q = V I sin θ = 115 × 10 × 0,5 = 575 VAR (slide 34)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L22-true-power",
+  "lesson": "L22",
+  "topic": "3.14",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A load takes 20 A at 115 V with a power factor of 0.8. The true power is:",
+   "el": "Ένα φορτίο τραβά 20 A στα 115 V με συντελεστή ισχύος 0,8. Η πραγματική ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "2 300 W",
+    "el": "2 300 W"
+   },
+   {
+    "en": "1 840 W",
+    "el": "1 840 W"
+   },
+   {
+    "en": "2 875 W",
+    "el": "2 875 W"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "power_units_mix",
+   null,
+   "pf_divided"
+  ],
+  "x": {
+   "en": "Apparent power = 115 × 20 = 2 300 VA; true power = 2 300 × 0.8 = 1 840 W (slide 32).",
+   "el": "Φαινόμενη ισχύς = 115 × 20 = 2 300 VA· πραγματική = 2 300 × 0,8 = 1 840 W (slide 32)."
+  },
+  "status": "new"
+ }
+]

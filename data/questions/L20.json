@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L20-why-ac",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which is an advantage of AC on aircraft, according to the notes?",
+   "el": "Ποιο είναι πλεονέκτημα του AC στα αεροσκάφη, σύμφωνα με τις σημειώσεις;"
+  },
+  "o": [
+   {
+    "en": "AC devices, especially motors, are smaller and simpler",
+    "el": "Οι συσκευές AC, ειδικά οι κινητήρες, είναι μικρότερες και απλούστερες"
+   },
+   {
+    "en": "AC cannot be stepped up or down, so it is safer",
+    "el": "Το AC δεν ανεβαίνει ούτε κατεβαίνει, άρα είναι ασφαλέστερο"
+   },
+   {
+    "en": "Circuit breakers arc more on AC, so they trip faster",
+    "el": "Οι αυτόματοι διακόπτες κάνουν περισσότερο τόξο στο AC, άρα ανοίγουν γρηγορότερα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "ac_transformer",
+   "ac_breaker_arc"
+  ],
+  "x": {
+   "en": "Slide 3: space and weight are saved because AC devices, especially motors, are smaller and simpler; most need no brushes.",
+   "el": "Slide 3: κερδίζεται χώρος και βάρος γιατί οι συσκευές AC, ειδικά οι κινητήρες, είναι μικρότερες και απλούστερες· οι περισσότεροι δεν έχουν ψήκτρες."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-alternations",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "How many alternations are there in one complete cycle?",
+   "el": "Πόσες εναλλαγές έχει ένας πλήρης κύκλος;"
+  },
+  "o": [
+   {
+    "en": "four",
+    "el": "τέσσερις"
+   },
+   {
+    "en": "one",
+    "el": "μία"
+   },
+   {
+    "en": "two",
+    "el": "δύο"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "alternation_count",
+   "alternation_count",
+   null
+  ],
+  "x": {
+   "en": "Slide 6: a positive and a negative alternation, each half a cycle.",
+   "el": "Slide 6: μια θετική και μια αρνητική εναλλαγή, η καθεμία μισός κύκλος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-freq-4pole",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 4-pole generator turns at 1 800 rpm. The frequency is:",
+   "el": "Γεννήτρια 4 πόλων γυρίζει με 1 800 rpm. Η συχνότητα είναι:"
+  },
+  "o": [
+   {
+    "en": "30 Hz",
+    "el": "30 Hz"
+   },
+   {
+    "en": "120 Hz",
+    "el": "120 Hz"
+   },
+   {
+    "en": "60 Hz",
+    "el": "60 Hz"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "poles_not_pairs",
+   "poles_not_pairs",
+   null
+  ],
+  "x": {
+   "en": "f = (P/2)(rpm/60) = 2 × 30 = 60 Hz (slide 8).",
+   "el": "f = (P/2)(rpm/60) = 2 × 30 = 60 Hz (slide 8)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-rpm-400",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 6-pole generator must give 400 Hz. Its speed must be:",
+   "el": "Γεννήτρια 6 πόλων πρέπει να δίνει 400 Hz. Οι στροφές της πρέπει να είναι:"
+  },
+  "o": [
+   {
+    "en": "8 000 rpm",
+    "el": "8 000 rpm"
+   },
+   {
+    "en": "4 000 rpm",
+    "el": "4 000 rpm"
+   },
+   {
+    "en": "133 rpm",
+    "el": "133 rpm"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "poles_not_pairs",
+   "rpm_not_rps"
+  ],
+  "x": {
+   "en": "rpm = 60 × f / (P/2) = 60 × 400 / 3 = 8 000 rpm.",
+   "el": "rpm = 60 × f / (P/2) = 60 × 400 / 3 = 8 000 rpm."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-period-400",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "The period of a 400 Hz supply is:",
+   "el": "Η περίοδος μιας τροφοδοσίας 400 Hz είναι:"
+  },
+  "o": [
+   {
+    "en": "25 ms",
+    "el": "25 ms"
+   },
+   {
+    "en": "2.5 ms",
+    "el": "2,5 ms"
+   },
+   {
+    "en": "0.25 ms",
+    "el": "0,25 ms"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "period_scale",
+   null,
+   "period_scale"
+  ],
+  "x": {
+   "en": "T = 1/f = 1/400 = 0.0025 s = 2.5 ms (slide 9).",
+   "el": "T = 1/f = 1/400 = 0,0025 s = 2,5 ms (slide 9)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-period-trend",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The frequency of a sine wave is increased. Its period:",
+   "el": "Η συχνότητα ενός ημιτόνου αυξάνεται. Η περίοδός του:"
+  },
+  "o": [
+   {
+    "en": "becomes shorter",
+    "el": "μικραίνει"
+   },
+   {
+    "en": "becomes longer",
+    "el": "μεγαλώνει"
+   },
+   {
+    "en": "does not change",
+    "el": "δεν αλλάζει"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "period_freq_direct",
+   "period_freq_direct"
+  ],
+  "x": {
+   "en": "Slide 9: the period is inversely proportional to the frequency, T = 1/f.",
+   "el": "Slide 9: η περίοδος είναι αντιστρόφως ανάλογη της συχνότητας, T = 1/f."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-lead",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Voltage 1 starts to rise at 0° and voltage 2 at 90°. Which statement is correct?",
+   "el": "Η τάση 1 αρχίζει να ανεβαίνει στις 0° και η τάση 2 στις 90°. Ποιο είναι σωστό;"
+  },
+  "o": [
+   {
+    "en": "Voltage 1 lags voltage 2 by 90°",
+    "el": "Η τάση 1 καθυστερεί της τάσης 2 κατά 90°"
+   },
+   {
+    "en": "They are in phase",
+    "el": "Είναι σε φάση"
+   },
+   {
+    "en": "Voltage 1 leads voltage 2 by 90°",
+    "el": "Η τάση 1 προηγείται της τάσης 2 κατά 90°"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "lead_lag_swap",
+   "phase_180_in",
+   null
+  ],
+  "x": {
+   "en": "Slide 13: the source that begins its rise earlier leads; the other lags.",
+   "el": "Slide 13: η πηγή που αρχίζει να ανεβαίνει νωρίτερα προηγείται· η άλλη καθυστερεί."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-phase-180",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Two sine waves of the same frequency are 180° apart. They are:",
+   "el": "Δύο ημίτονα ίδιας συχνότητας απέχουν 180°. Είναι:"
+  },
+  "o": [
+   {
+    "en": "out of phase: the peaks come at the same time but in opposite directions",
+    "el": "εκτός φάσης: οι κορυφές έρχονται μαζί αλλά αντίθετα"
+   },
+   {
+    "en": "in phase, because the peaks come at the same time",
+    "el": "σε φάση, γιατί οι κορυφές έρχονται μαζί"
+   },
+   {
+    "en": "in phase, like waves 360° apart",
+    "el": "σε φάση, όπως τα κύματα που απέχουν 360°"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "phase_180_in",
+   "phase_180_in"
+  ],
+  "x": {
+   "en": "Slide 14: at 360° they are in phase; at 180° they are still out of phase, even though both reach their maximum and minimum at the same time.",
+   "el": "Slide 14: στις 360° είναι σε φάση· στις 180° είναι εκτός φάσης, παρότι φτάνουν μαζί στο μέγιστο και στο ελάχιστο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-rms-def",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The RMS (effective) value of an AC voltage is:",
+   "el": "Η RMS (ενεργός) τιμή μιας εναλλασσόμενης τάσης είναι:"
+  },
+  "o": [
+   {
+    "en": "the average of the instantaneous values over half a cycle",
+    "el": "ο μέσος όρος των στιγμιαίων τιμών σε μισό κύκλο"
+   },
+   {
+    "en": "the DC voltage that gives the same heating in a resistor",
+    "el": "η τάση DC που δίνει την ίδια θέρμανση σε αντιστάτη"
+   },
+   {
+    "en": "the largest instantaneous value",
+    "el": "η μεγαλύτερη στιγμιαία τιμή"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "rms_average_mix",
+   null,
+   "meter_reads_peak"
+  ],
+  "x": {
+   "en": "Slides 16–17: the effective value is a measure of the heating effect.",
+   "el": "Slides 16–17: η ενεργός τιμή είναι μέτρο του θερμικού αποτελέσματος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-peak-115",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "An aircraft AC bus is 115 V. Its peak voltage is about:",
+   "el": "Ένας ζυγός AC αεροσκάφους είναι 115 V. Η τάση κορυφής του είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "81 V",
+    "el": "81 V"
+   },
+   {
+    "en": "230 V",
+    "el": "230 V"
+   },
+   {
+    "en": "163 V",
+    "el": "163 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "rms_peak_divide",
+   "pkpk_peak_mix",
+   null
+  ],
+  "x": {
+   "en": "AC values are RMS unless stated: peak = 1.414 × 115 ≈ 163 V (slide 17).",
+   "el": "Οι τιμές AC είναι RMS εκτός αν λέγεται αλλιώς: κορυφή = 1,414 × 115 ≈ 163 V (slide 17)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-pkpk-115",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "The peak-to-peak value of the 115 V AC supply is about:",
+   "el": "Η τιμή κορυφή-κορυφή της τροφοδοσίας 115 V AC είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "325 V",
+    "el": "325 V"
+   },
+   {
+    "en": "230 V",
+    "el": "230 V"
+   },
+   {
+    "en": "163 V",
+    "el": "163 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "pkpk_from_rms",
+   "pkpk_peak_mix"
+  ],
+  "x": {
+   "en": "Peak = 1.414 × 115 ≈ 162.6 V; peak-to-peak = 2 × 162.6 ≈ 325 V (slide 18).",
+   "el": "Κορυφή = 1,414 × 115 ≈ 162,6 V· κορυφή-κορυφή = 2 × 162,6 ≈ 325 V (slide 18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-average",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A sine wave has a peak of 100 V. Its average value is:",
+   "el": "Ένα ημίτονο έχει κορυφή 100 V. Η μέση τιμή του είναι:"
+  },
+  "o": [
+   {
+    "en": "70.7 V",
+    "el": "70,7 V"
+   },
+   {
+    "en": "63.7 V",
+    "el": "63,7 V"
+   },
+   {
+    "en": "50 V",
+    "el": "50 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "rms_average_mix",
+   null,
+   "rms_average_mix"
+  ],
+  "x": {
+   "en": "Average = 0.637 × peak = 63.7 V (slide 18).",
+   "el": "Μέση = 0,637 × κορυφή = 63,7 V (slide 18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-rms-340",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "An oscilloscope shows a sine wave with a 340 V peak. A voltmeter on the same supply reads about:",
+   "el": "Ένας παλμογράφος δείχνει ημίτονο με κορυφή 340 V. Ένα βολτόμετρο στην ίδια τροφοδοσία δείχνει περίπου:"
+  },
+  "o": [
+   {
+    "en": "240 V",
+    "el": "240 V"
+   },
+   {
+    "en": "340 V",
+    "el": "340 V"
+   },
+   {
+    "en": "217 V",
+    "el": "217 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "meter_reads_peak",
+   "rms_average_mix"
+  ],
+  "x": {
+   "en": "Voltmeters read RMS: 0.707 × 340 ≈ 240 V (slides 17–18).",
+   "el": "Το βολτόμετρο δείχνει RMS: 0,707 × 340 ≈ 240 V (slides 17–18)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-avg-power",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In a resistor the peak voltage is 100 V and the peak current 2 A. The average power is:",
+   "el": "Σε αντιστάτη η τάση κορυφής είναι 100 V και το ρεύμα κορυφής 2 A. Η μέση ισχύς είναι:"
+  },
+  "o": [
+   {
+    "en": "200 W",
+    "el": "200 W"
+   },
+   {
+    "en": "100 W",
+    "el": "100 W"
+   },
+   {
+    "en": "0 W, because the average of a sine wave is zero",
+    "el": "0 W, γιατί ο μέσος όρος του ημιτόνου είναι μηδέν"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "avg_power_peak",
+   null,
+   "avg_power_peak"
+  ],
+  "x": {
+   "en": "Peak power = 100 × 2 = 200 W; in a resistive circuit the average power is half: 100 W (slide 20). The power curve is always positive.",
+   "el": "Ισχύς κορυφής = 100 × 2 = 200 W· σε ωμικό κύκλωμα η μέση ισχύς είναι η μισή: 100 W (slide 20). Η καμπύλη ισχύος είναι πάντα θετική."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-opposition-dc",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which opposes current on both DC and AC, regardless of frequency?",
+   "el": "Ποιο αντιστέκεται στο ρεύμα και στο DC και στο AC, ανεξάρτητα από τη συχνότητα;"
+  },
+  "o": [
+   {
+    "en": "inductive reactance",
+    "el": "η επαγωγική αντίδραση"
+   },
+   {
+    "en": "capacitive reactance",
+    "el": "η χωρητική αντίδραση"
+   },
+   {
+    "en": "resistance",
+    "el": "η αντίσταση"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "reactance_dc",
+   "reactance_dc",
+   null
+  ],
+  "x": {
+   "en": "Slide 21: resistance acts on AC as on DC; the reactances oppose current only on AC and also shift the phase.",
+   "el": "Slide 21: η αντίσταση δρα στο AC όπως στο DC· οι αντιδράσεις αντιστέκονται μόνο στο AC και επιπλέον μετατοπίζουν τη φάση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-sawtooth",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A ramp voltage whose rise and fall take different times, used for the horizontal sweep of a CRT, is a:",
+   "el": "Μια τάση ράμπας με διαφορετικό χρόνο ανόδου και καθόδου, που χρησιμοποιείται για την οριζόντια σάρωση του CRT, είναι:"
+  },
+  "o": [
+   {
+    "en": "square wave",
+    "el": "τετραγωνικό κύμα"
+   },
+   {
+    "en": "sawtooth wave",
+    "el": "πριονωτό κύμα"
+   },
+   {
+    "en": "sine wave",
+    "el": "ημίτονο"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "sawtooth_mix",
+   null,
+   "sawtooth_mix"
+  ],
+  "x": {
+   "en": "Slide 23: a triangular wave with unequal rise and fall times becomes a sawtooth.",
+   "el": "Slide 23: ένα τριγωνικό κύμα με άνισους χρόνους ανόδου και καθόδου γίνεται πριονωτό."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-pkpk-nonsine",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "For square and triangular waves the better amplitude measurement is:",
+   "el": "Για τετραγωνικά και τριγωνικά κύματα η καλύτερη μέτρηση πλάτους είναι:"
+  },
+  "o": [
+   {
+    "en": "peak-to-peak",
+    "el": "κορυφή-κορυφή"
+   },
+   {
+    "en": "peak from the zero axis",
+    "el": "κορυφή από τον άξονα του μηδενός"
+   },
+   {
+    "en": "average over half a cycle",
+    "el": "μέση τιμή σε μισό κύκλο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "pkpk_peak_mix",
+   "rms_average_mix"
+  ],
+  "x": {
+   "en": "Slide 22: their peaks can be unsymmetrical, so peak-to-peak is used.",
+   "el": "Slide 22: οι κορυφές τους μπορεί να είναι ασύμμετρες, γι' αυτό χρησιμοποιείται η κορυφή-κορυφή."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-symmetrical",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A three-phase system whose voltages have equal magnitude, the same frequency and equal phase displacement is called:",
+   "el": "Ένα τριφασικό σύστημα με τάσεις ίσου μέτρου, ίδιας συχνότητας και ίσης μετατόπισης φάσης λέγεται:"
+  },
+  "o": [
+   {
+    "en": "balanced",
+    "el": "ισορροπημένο"
+   },
+   {
+    "en": "symmetrical",
+    "el": "συμμετρικό"
+   },
+   {
+    "en": "single-phase",
+    "el": "μονοφασικό"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "sym_bal_mix",
+   null,
+   "sym_bal_mix"
+  ],
+  "x": {
+   "en": "Slide 24: symmetrical refers to the voltage waveforms; balanced refers to equal currents with zero phase sum and equal loading.",
+   "el": "Slide 24: το συμμετρικό αφορά τις κυματομορφές τάσης· το ισορροπημένο αφορά ίσα ρεύματα με μηδενικό άθροισμα και ίση φόρτιση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L20-120",
+  "lesson": "L20",
+  "topic": "3.13",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a three-phase supply, each phase lags the previous one by:",
+   "el": "Σε τριφασική τροφοδοσία, κάθε φάση καθυστερεί της προηγούμενης κατά:"
+  },
+  "o": [
+   {
+    "en": "90°",
+    "el": "90°"
+   },
+   {
+    "en": "180°",
+    "el": "180°"
+   },
+   {
+    "en": "120°",
+    "el": "120°"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "three_phase_angle",
+   "three_phase_angle",
+   null
+  ],
+  "x": {
+   "en": "Slide 25: green lags red by 120°, blue lags green by 120°.",
+   "el": "Slide 25: η πράσινη καθυστερεί της κόκκινης κατά 120°, η μπλε της πράσινης κατά 120°."
+  },
+  "status": "new"
+ }
+]

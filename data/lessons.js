@@ -531,9 +531,9 @@ window.M3_LESSONS = {
     "el": "Θεωρία AC και τιμές AC"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L20.md",
-   "deep": ""
+   "deep": "deep/L20.md"
   },
   {
    "id": "L21",
@@ -549,9 +549,9 @@ window.M3_LESSONS = {
     "el": "Σύνθετη αντίσταση, RLC σε σειρά"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L21.md",
-   "deep": ""
+   "deep": "deep/L21.md"
   },
   {
    "id": "L22",
@@ -567,9 +567,9 @@ window.M3_LESSONS = {
     "el": "Παράλληλα AC, συντονισμός, συντελεστής ισχύος"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L22.md",
-   "deep": ""
+   "deep": "deep/L22.md"
   },
   {
    "id": "L23",
@@ -585,9 +585,9 @@ window.M3_LESSONS = {
     "el": "Φίλτρα"
    },
    "kind": "lesson",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L23.md",
-   "deep": ""
+   "deep": "deep/L23.md"
   },
   {
    "id": "L24",
@@ -605,7 +605,7 @@ window.M3_LESSONS = {
     "el": "Ασκήσεις AC + τεστ 3"
    },
    "kind": "test",
-   "status": "planned",
+   "status": "published",
    "notes": "lessons/L24.md",
    "deep": ""
   },
