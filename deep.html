@@ -17,7 +17,7 @@
 <script src="data/lessons.js?v=170e36c1"></script>
 <script src="data/glossary.js?v=8bdbb987"></script>
 <script src="assets/sims.js?v=19c3f20d"></script>
-<script src="assets/core.js?v=f279e7c0"></script>
+<script src="assets/core.js?v=d2a06ce1"></script>
 <script>
 // "Going deeper" page: deep/Lxx.md, the physics behind a lesson, for the curious. Maths in $…$ / $$…$$ is drawn with KaTeX.
 class DeepPage {
@@ -82,6 +82,9 @@ class DeepPage {
     Glossary.link($('deep'));   // acronyms -> glossary links with pop-ups
     if (typeof Sims !== 'undefined') Sims.mount($('deep'));   // interactive figures (assets/sims.js)
     $('deep').querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => { this.tab = b.dataset.tab; this.load(); }));
+    // Numbered sections "## N. …" get ids s1, s2, … so the map's villages can link straight to them.
+    $('deep').querySelectorAll('h2').forEach(h => { const m = h.textContent.match(/^\s*(\d+)\./); if (m) h.id = 's' + m[1]; });
+    if (!this.jumped && location.hash) { this.jumped = true; const t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
   }
 }
 new DeepPage().init();

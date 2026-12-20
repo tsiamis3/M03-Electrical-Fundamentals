@@ -28,7 +28,7 @@
 </main>
 <script src="data/lessons.js?v=170e36c1"></script>
 <script src="data/bank.js?v=dc381a52"></script>
-<script src="assets/core.js?v=f279e7c0"></script>
+<script src="assets/core.js?v=d2a06ce1"></script>
 <script>
 // Practice builder: filter the bank by lesson, topic and difficulty, then run a quiz.
 class PracticePage {
@@ -71,6 +71,8 @@ class PracticePage {
     $('go').addEventListener('click', () => this.start());
     $('back').addEventListener('click', () => { $('run').hidden = true; $('builder').hidden = false; });
     const p = new URLSearchParams(location.search);
+    // ?topic=3.05 (from the map) pre-selects that topic.
+    if (p.get('topic')) document.querySelectorAll(`#builder .chip[data-k="topics"][data-v="${p.get('topic')}"]`).forEach(c => c.click());
     if (p.get('n')) { $('n').value = p.get('n'); this.start(); }
   }
 }
