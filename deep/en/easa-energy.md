@@ -1,4 +1,4 @@
-# EASA 3.08 — Kinetic and potential energy
+# Kinetic and potential energy
 
 The EASA syllabus (Module 3, 3.8 Power) asks for "Power, work and energy (**kinetic and potential**)". The course notes do not cover them; you met them in Module 2. Here is what you need. Test questions come only from the notes, so this page is so that the EASA exam does not catch you unprepared.
 
