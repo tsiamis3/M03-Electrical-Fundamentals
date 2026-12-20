@@ -15,11 +15,33 @@ main.map-page { max-width: 1400px; }
 .legend i { width: 14px; height: 14px; border-radius: 50%; display: inline-block; border: 2px solid #10223a; }
 .legend i.v { width: 10px; height: 10px; background: var(--arc); }
 .legend i.x { width: 10px; height: 10px; background: var(--hazard); border-radius: 2px; transform: rotate(45deg); }
-.map-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.map-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+  height: calc(100svh - 16px); min-height: 460px; scroll-margin-top: 8px; }
 @media (min-width: 1000px) { .map-grid { grid-template-columns: minmax(0, 1fr) 380px; height: min(78vh, 820px); min-height: 600px; } }
-.mapwrap { overflow: auto; background: radial-gradient(ellipse at 40% 40%, #2f78c8, #12305a 80%); touch-action: pan-x pan-y; }
-#map { display: block; width: 100%; min-width: 860px; height: auto; }
-@media (min-width: 1000px) { #map { height: 100%; min-width: 0; } }
+.mapwrap { position: relative; overflow: hidden; background: radial-gradient(ellipse at 40% 40%, #2f78c8, #12305a 80%); }
+/* The map handles its own drag, pinch and wheel; the page must not scroll or zoom underneath. */
+#map { display: block; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+#map.dragging { cursor: grabbing; }
+.zoomctl { position: absolute; right: 10px; top: 10px; display: flex; flex-direction: column; gap: 6px; z-index: 2; }
+.zoomctl button { width: 44px; height: 44px; border-radius: 22px; border: 2px solid #10223a; background: #ffffffe8; color: #10223a; font: 800 22px var(--body); cursor: pointer; }
+.hint { position: absolute; left: 10px; top: 10px; z-index: 2; margin: 0; padding: 4px 10px; border-radius: 12px; background: #10223acc; color: #fff; font-size: 13px; pointer-events: none; transition: opacity .6s; }
+.hint.off { opacity: 0; }
+.vhit { fill: transparent; }
+/* Phones and tablets: the panel is a bottom sheet over the map. */
+@media (max-width: 999px) {
+  main.map-page { padding: 0 8px; }
+  .mpanel { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; border-radius: 16px 16px 0 0; border-top: 4px solid var(--copper);
+    padding-top: 0; box-shadow: 0 -8px 24px #0008; transition: height .3s ease; overscroll-behavior: contain; }
+  .mpanel[data-sheet=peek] { height: 92px; overflow: hidden; }
+  .mpanel[data-sheet=half] { height: 46%; }
+  .mpanel[data-sheet=full] { height: 88%; }
+  .grip { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: center; width: calc(100% + 2 * clamp(16px, 3vw, 26px));
+    margin: 0 calc(-1 * clamp(16px, 3vw, 26px)) 4px; height: 34px; border: 0; background: var(--bench-2); cursor: pointer; }
+  .grip::before { content: ""; width: 46px; height: 5px; border-radius: 3px; background: var(--mute); }
+  .mpanel h2 { font-size: 24px; }
+  .legend { font-size: 13px; }
+}
+@media (min-width: 1000px) { .grip { display: none; } }
 .wave { fill: none; stroke: #ffffff2a; stroke-width: 2; }
 .land { stroke-width: 3; }
 .rname { font: italic 800 30px var(--display); fill: #10223a; opacity: .5; }
@@ -80,15 +102,17 @@ main.map-page { max-width: 1400px; }
     <button class="btn alt" id="next" type="button" aria-label="Next topic">▶</button>
     <button class="btn alt" id="all" type="button">Whole map</button>
   </div>
-  <p class="legend" id="legend"></p>
+  <details class="legend-box" id="legendBox"><summary class="small mute">Legend</summary><p class="legend" id="legend"></p></details>
   <div class="map-grid">
     <div class="mapwrap" id="wrap">
+      <div class="zoomctl"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div>
+      <p class="hint" id="hint"></p>
       <svg id="map" viewBox="0 0 1400 860" role="img" aria-label="Map of topics 3.01 to 3.18">
         <defs><linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
         <g id="waves"></g><g id="lands"></g><g id="roads"></g><g id="lanes"></g><g id="villages"></g><g id="cities"></g><g id="deco"></g>
       </svg>
     </div>
-    <aside class="mpanel" id="panel" aria-live="polite"></aside>
+    <aside class="mpanel" id="panel" data-sheet="half"><button class="grip" type="button" id="grip" aria-label="Show more or less"></button><div id="pbody" aria-live="polite"></div></aside>
   </div>
 </main>
 <footer>M03 Electrical Fundamentals, course site for aircraft maintenance students</footer>
@@ -157,7 +181,7 @@ class MapPage {
         lanes += `<line class="lane" x1="${t.x}" y1="${t.y}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`;
         const mark = v.extra ? `<rect class="vd" x="${(x - 5.5).toFixed(1)}" y="${(y - 5.5).toFixed(1)}" width="11" height="11" transform="rotate(45 ${x.toFixed(1)} ${y.toFixed(1)})"/>`
           : `<circle class="vd" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5.5"/>`;
-        dots += `<g class="vil${v.extra ? ' x' : ''}" data-v="${v.id}" data-city="${t.id}" tabindex="0" role="link" aria-label="${esc(name)}">${mark}
+        dots += `<g class="vil${v.extra ? ' x' : ''}" data-v="${v.id}" data-city="${t.id}" tabindex="0" role="link" aria-label="${esc(name)}"><circle class="vhit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13"/>${mark}
           <text class="vl" x="${lx.toFixed(1)}" y="${(y + 3).toFixed(1)}" text-anchor="${right ? 'start' : 'end'}">${esc(short)}</text></g>`;
       });
     });
@@ -201,26 +225,97 @@ class MapPage {
   dm(iso) { const [, m, d] = iso.split('-'); return `${+d}/${+m}`; }
 
   // ---------- camera ----------
+  // this.view = [x, y, w, h] in map units, always with the same shape as the map box on screen.
+  box() { const r = this.svg.getBoundingClientRect(); return [r.width || 1400, r.height || 860]; }
+  phone() { return matchMedia('(max-width: 999px)').matches; }
+  // Height of the map not covered by the bottom sheet (whole box on wide screens).
+  visibleH() { const [, H] = this.box(); if (!this.phone()) return H; const ph = $('panel').getBoundingClientRect().height; return Math.max(H * .35, H - ph); }
+  fit(cx, cy, w) {          // a view of width w centred on (cx, cy), shaped like the box, kept near the map
+    const [W, H] = this.box(), h = w * H / W;
+    w = Math.max(220, Math.min(w, 2400)); const hh = w * H / W;
+    const x = Math.max(-w * .4, Math.min(1400 - w * .6, cx - w / 2)), y = Math.max(-hh * .4, Math.min(860 - hh * .6, cy - hh / 2));
+    return [x, y, w, hh];
+  }
+  set(v) { this.view = v; this.svg.setAttribute('viewBox', v.map(n => n.toFixed(1)).join(' ')); this.fontScale(); }
   fly(to) {
     const from = this.view.slice(), t0 = performance.now(), dur = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 550;
+    cancelAnimationFrame(this.anim);
     const step = now => {
       const k = dur ? Math.min(1, (now - t0) / dur) : 1, e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
-      this.view = from.map((f, i) => f + (to[i] - f) * e);
-      this.svg.setAttribute('viewBox', this.view.map(v => v.toFixed(1)).join(' '));
-      this.fontScale();
-      if (k < 1) requestAnimationFrame(step);
+      this.set(from.map((f, i) => f + (to[i] - f) * e));
+      if (k < 1) this.anim = requestAnimationFrame(step);
     };
-    requestAnimationFrame(step);
+    this.anim = requestAnimationFrame(step);
   }
   // Village names stay about 13 px on screen at any zoom.
-  fontScale() { const px = this.svg.getBoundingClientRect().width || 1400; this.svg.style.setProperty('--vf', (13 * this.view[2] / px).toFixed(2) + 'px'); }
+  fontScale() { const [W] = this.box(); this.svg.style.setProperty('--vf', (13 * this.view[2] / W).toFixed(2) + 'px'); }
   zoomTo(t) {
-    const w = 700, h = w * 860 / 1400;
-    this.fly([Math.max(0, Math.min(1400 - w, t.x - w / 2)), Math.max(0, Math.min(860 - h, t.y - h / 2 + 10)), w, h]);
-    this.svg.classList.add('zoom');
-    const w0 = $('wrap'); w0.scrollLeft = (w0.scrollWidth - w0.clientWidth) / 2;   // phones: keep the city in sight
+    const [W, H] = this.box(), w = this.phone() ? Math.min(560, 1.15 * W) : 700, h = w * H / W;
+    // On a phone, put the city in the middle of the part the sheet leaves free.
+    const cy = t.y + h / 2 - (this.visibleH() / H) * h / 2;
+    this.fly(this.fit(t.x, cy, w));
   }
-  whole() { this.fly([0, 0, 1400, 860]); this.svg.classList.remove('zoom'); }
+  wholeView() { const [W, H] = this.box(), w = Math.max(1400, 860 * W / H); return this.fit(700, 430 + (this.phone() ? (H - this.visibleH()) / H * (w * H / W) / 2 : 0), w); }
+  whole() { this.fly(this.wholeView()); }
+  zoomBy(f, px, py) {        // zoom by factor f around screen point (px, py) relative to the box
+    const [W, H] = this.box(), [x, y, w, h] = this.view;
+    if (px == null) { px = W / 2; py = this.visibleH() / 2; }
+    const mx = x + px / W * w, my = y + py / H * h, nw = Math.max(220, Math.min(2400, w / f)), nh = nw * H / W;
+    this.set([mx - px / W * nw, my - py / H * nh, nw, nh]);
+  }
+  // Drag to pan, pinch or wheel to zoom. A press that moves less than 8 px is a tap (click goes through).
+  gestures() {
+    const svg = this.svg, pts = new Map();
+    let start = null, moved = false;
+    const rel = e => { const r = svg.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    svg.addEventListener('pointerdown', e => {
+      pts.set(e.pointerId, rel(e)); cancelAnimationFrame(this.anim);
+      start = {view: this.view.slice(), pts: new Map([...pts].map(([k, v]) => [k, v.slice()]))}; moved = false;
+      this.hint(false);
+    });
+    svg.addEventListener('pointermove', e => {
+      if (!pts.has(e.pointerId)) return;
+      pts.set(e.pointerId, rel(e));
+      const [W, H] = this.box(), [x0, y0, w0, h0] = start.view, P = [...pts.values()], S = [...pts.keys()].map(k => start.pts.get(k) || pts.get(k));
+      if (P.length === 1) {
+        const dx = P[0][0] - S[0][0], dy = P[0][1] - S[0][1];
+        if (!moved && Math.hypot(dx, dy) < 8) return;
+        if (!moved) { moved = true; svg.setPointerCapture(e.pointerId); svg.classList.add('dragging'); }
+        this.set([x0 - dx / W * w0, y0 - dy / H * h0, w0, h0]);
+      } else {
+        moved = true;
+        const d = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1]) || 1, mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+        const f = d(P[0], P[1]) / d(S[0], S[1]), m0 = mid(S[0], S[1]), m1 = mid(P[0], P[1]);
+        const nw = Math.max(220, Math.min(2400, w0 / f)), nh = nw * H / W;
+        const ax = x0 + m0[0] / W * w0, ay = y0 + m0[1] / H * h0;   // map point under the fingers at the start
+        this.set([ax - m1[0] / W * nw, ay - m1[1] / H * nh, nw, nh]);
+      }
+    });
+    const up = e => {
+      pts.delete(e.pointerId); svg.classList.remove('dragging');
+      start = {view: this.view.slice(), pts: new Map([...pts].map(([k, v]) => [k, v.slice()]))};
+    };
+    svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+    // Swallow the click that ends a drag, so panning never opens a city by accident.
+    svg.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+    svg.addEventListener('wheel', e => { e.preventDefault(); const [px, py] = rel(e); this.zoomBy(Math.exp(-e.deltaY * .0015), px, py); }, {passive: false});
+    svg.addEventListener('dblclick', e => { const [px, py] = rel(e); this.zoomBy(1.8, px, py); });
+    $('zin').addEventListener('click', () => this.zoomBy(1.5));
+    $('zout').addEventListener('click', () => this.zoomBy(1 / 1.5));
+  }
+  hint(on) {
+    const h = $('hint');
+    if (on) h.textContent = this.phone() ? this.ui('Drag to move · pinch to zoom · tap a city', 'Σύρε για κίνηση · τσίμπημα για zoom · πάτα μια πόλη')
+                                         : this.ui('Drag to move · wheel to zoom · click a city', 'Σύρε για κίνηση · ροδέλα για zoom · κλικ σε πόλη');
+    h.classList.toggle('off', !on);
+  }
+  // Phones: bring the whole map box on screen (the site header sits above it).
+  toMap() { const g = document.querySelector('.map-grid'), r = g.getBoundingClientRect(); if (Math.abs(r.top) > 40) g.scrollIntoView({block: 'start', behavior: 'smooth'}); }
+  // Bottom sheet on phones: peek → half → full.
+  sheet(state) {
+    const p = $('panel');
+    p.dataset.sheet = state || {peek: 'half', half: 'full', full: 'peek'}[p.dataset.sheet];
+  }
 
   // ---------- panel ----------
   mark() {
@@ -238,13 +333,14 @@ class MapPage {
   showCity(id, zoom) {
     const t = this.by[id], u = this.m.regions[t.u];
     this.sel = {city: id}; this.mark();
+    if (this.phone()) { if ($('panel').dataset.sheet === 'peek') this.sheet('half'); this.toMap(); }
     if (zoom) this.zoomTo(t);
     const ls = this.lessonsOf(id), vs = this.villagesOf(id), also = this.alsoOf(id);
     const needs = this.m.roads.filter(r => r[1] === id).map(r => r[0]), leads = this.m.roads.filter(r => r[0] === id).map(r => r[1]);
     const chip = x => `<button class="chip" type="button" data-go="${x}">${x} ${esc(this.L(this.by[x].t))}</button>`;
     const nq = this.bank.pick({topics: [id]}).length;
     const vli = v => `<li class="${v.extra ? 'x' : ''}"><a href="${v.href}">${this.both(v.t)}</a>${v.lesson ? ` <small class="mute">· L${+v.lesson.slice(1)}</small>` : ''}</li>`;
-    $('panel').innerHTML = `
+    $('pbody').innerHTML = `
       <span class="tag" style="background:${u.c}">${this.ui('Unit', 'Ενότητα')} ${t.u} · ${esc(this.L(u))}</span>
       <span class="tag" style="background:${this.done(id) ? '#ff5a36' : '#fff'};color:${this.done(id) ? '#fff' : '#10223a'}">${this.done(id) ? this.ui('Covered', 'Καλύφθηκε') : this.ui('Coming up', 'Έρχεται')}</span>
       <h2>${t.id} ${this.both(t.t)}</h2>
@@ -263,15 +359,15 @@ class MapPage {
       ${needs.length ? `<h3>${this.ui('Builds on', 'Χρειάζεται')}</h3><div class="chipbar">${needs.map(chip).join('')}</div>` : ''}
       ${leads.length ? `<h3>${this.ui('Leads to', 'Οδηγεί σε')}</h3><div class="chipbar">${leads.map(chip).join('')}</div>` : ''}`;
     $('qa').addEventListener('click', () => $('qb').classList.toggle('open'));
-    $('panel').querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { this.tourAt = this.m.tour.indexOf(b.dataset.go); this.showCity(b.dataset.go, true); }));
+    $('pbody').querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { this.tourAt = this.m.tour.indexOf(b.dataset.go); this.showCity(b.dataset.go, true); }));
     $('panel').scrollTop = 0;
     history.replaceState(null, '', '#' + id);
   }
   showVillage(vid) {
     const v = this.m.villages.find(x => x.id === vid), t = this.by[v.city], l = v.lesson && Site.lesson(v.lesson);
     this.sel = {city: v.city, v: vid}; this.mark();
-    if (!this.svg.classList.contains('zoom')) this.zoomTo(t);
-    $('panel').innerHTML = `
+    if (this.phone() && $('panel').dataset.sheet === 'peek') this.sheet('half');
+    $('pbody').innerHTML = `
       <span class="tag" style="background:${v.extra ? '#f0c23b' : '#8fe3ff'}">${this.ui('Village · not examined', 'Χωριό · εκτός ύλης')}</span>
       <h2>${this.both(v.t)}</h2>
       <p class="kw">${this.ui('Near', 'Κοντά στην πόλη')} ${t.id} ${esc(this.L(t.t))}${l ? ` · ${this.ui('from the going-deeper page of lesson', 'από τη σελίδα «σε βάθος» του μαθήματος')} ${l.n}` : ''}</p>
@@ -282,14 +378,14 @@ class MapPage {
         ${l ? `<a class="btn alt" href="lesson.html?id=${l.id}">${this.ui('Lesson', 'Μάθημα')} ${l.n}</a>` : ''}</p>
       ${v.also && v.also.length ? `<h3>${this.ui('Also connected to', 'Συνδέεται επίσης με')}</h3><div class="chipbar">${v.also.map(x => `<button class="chip" type="button" data-go="${x}">${x} ${esc(this.L(this.by[x].t))}</button>`).join('')}</div>` : ''}
       <p style="margin-top:18px"><button class="btn alt" type="button" data-go="${t.id}">← ${t.id} ${esc(this.L(t.t))}</button></p>`;
-    $('panel').querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => this.showCity(b.dataset.go, true)));
+    $('pbody').querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => this.showCity(b.dataset.go, true)));
     $('panel').scrollTop = 0;
   }
   intro() {
     this.sel = null; this.mark();
     const doneN = this.m.topics.filter(t => this.done(t.id)).length, all = this.m.topics.length;
     const nextL = Site.lessons().find(l => l.date >= this.today);
-    $('panel').innerHTML = `
+    $('pbody').innerHTML = `
       <h2>${this.ui('Explore the course', 'Εξερεύνησε το μάθημα')}</h2>
       <div class="prog" aria-hidden="true"><b style="width:${Math.round(100 * doneN / all)}%"></b></div>
       <p class="small mute">${doneN} / ${all} ${this.ui('topics covered', 'κεφάλαια καλύφθηκαν')}</p>
@@ -308,10 +404,17 @@ class MapPage {
   init() {
     Site.header('A map of the whole module: topics are cities, going-deeper pages are the villages around them.');
     this.drawStatic(); this.drawText();
+    if (this.phone()) $('panel').dataset.sheet = 'peek';
+    // Phones open on the part of the map we are working on (the next stop); "Whole map" shows everything.
+    const nx = this.by[this.m.tour.find(id => !this.done(id)) || '3.01'];
+    this.set(this.phone() ? this.fit(nx.x - 120, 430, 900) : this.wholeView()); this.gestures(); this.hint(true);
+    setTimeout(() => this.hint(false), 6000);
+    $('grip').addEventListener('click', () => this.sheet());
+    if (!this.phone()) $('legendBox').open = true;
     $('tour').addEventListener('click', () => this.step(1));
     $('next').addEventListener('click', () => this.step(1));
     $('prev').addEventListener('click', () => this.step(-1));
-    $('all').addEventListener('click', () => { this.whole(); this.intro(); this.tourAt = -1; });
+    $('all').addEventListener('click', () => { if (this.phone()) this.sheet('peek'); this.whole(); this.intro(); this.tourAt = -1; });
     document.addEventListener('keydown', e => {
       if (e.target.closest && e.target.closest('input,textarea')) return;
       if (e.key === 'ArrowRight') this.step(1);
@@ -325,7 +428,7 @@ class MapPage {
     };
     const h = location.hash.slice(1);
     document.addEventListener('langchange', relabel);
-    addEventListener('resize', () => this.fontScale()); this.fontScale();
+    let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { const [x, y, w] = this.view; this.set(this.fit(x + w / 2, y + this.view[3] / 2, w)); }, 120); });
     relabel();
     if (this.by[h]) { this.tourAt = this.m.tour.indexOf(h); this.showCity(h, true); }
   }
