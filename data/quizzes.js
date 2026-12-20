@@ -101,8 +101,8 @@ window.M3_QUIZZES = [
     id: 'XB',
     date: '2026-12-21',
     title: {en: 'Holiday test, part 2: Unit B (3.05–3.08)', el: 'Τεστ διακοπών, μέρος 2: Ενότητα Β (3.05–3.08)'},
-    about: {en: '56 new questions, mostly theory: batteries, DC circuits, resistance, power. Practice for Test 1.',
-            el: '56 νέες ερωτήσεις, κυρίως θεωρία: μπαταρίες, κυκλώματα DC, αντίσταση, ισχύς. Προετοιμασία για το Τεστ 1.'},
+    about: {en: '47 new questions, mostly theory: batteries, DC circuits, resistance, power. Practice for Test 1.',
+            el: '47 νέες ερωτήσεις, κυρίως θεωρία: μπαταρίες, κυκλώματα DC, αντίσταση, ισχύς. Προετοιμασία για το Τεστ 1.'},
     minutes: 70,
     ids: [
           "L12-h-sg-flat",
@@ -158,8 +158,8 @@ window.M3_QUIZZES = [
     id: 'XA',
     date: '2026-12-21',
     title: {en: 'Holiday test, part 1: Unit A (3.01–3.04)', el: 'Τεστ διακοπών, μέρος 1: Ενότητα Α (3.01–3.04)'},
-    about: {en: '41 new questions, mostly theory: atoms, static electricity, terminology, sources. Practice for Test 1.',
-            el: '41 νέες ερωτήσεις, κυρίως θεωρία: άτομα, στατικός ηλεκτρισμός, ορολογία, πηγές. Προετοιμασία για το Τεστ 1.'},
+    about: {en: '37 new questions, mostly theory: atoms, static electricity, terminology, sources. Practice for Test 1.',
+            el: '37 νέες ερωτήσεις, κυρίως θεωρία: άτομα, στατικός ηλεκτρισμός, ορολογία, πηγές. Προετοιμασία για το Τεστ 1.'},
     minutes: 50,
     ids: [
           "L12-h-valence-copper",
