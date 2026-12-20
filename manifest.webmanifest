@@ -4,7 +4,7 @@
   "description": "Map of the EASA Module 3 course: topics, lessons, going deeper and practice.",
   "start_url": "./",
   "scope": "./",
-  "display": "standalone",
+  "display": "browser",
   "background_color": "#0b1f3a",
   "theme_color": "#0b1f3a",
   "icons": [
