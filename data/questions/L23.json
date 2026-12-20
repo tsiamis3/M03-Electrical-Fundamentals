@@ -1,0 +1,686 @@
+[
+ {
+  "id": "L23-ideal",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An ideal filter:",
+   "el": "Ένα ιδανικό φίλτρο:"
+  },
+  "o": [
+   {
+    "en": "adds new frequencies to the signal",
+    "el": "προσθέτει νέες συχνότητες στο σήμα"
+   },
+   {
+    "en": "changes the relative amplitudes and phases of the frequencies already there",
+    "el": "αλλάζει τα σχετικά πλάτη και τις φάσεις των συχνοτήτων που ήδη υπάρχουν"
+   },
+   {
+    "en": "changes every frequency to the cut-off frequency",
+    "el": "μετατρέπει όλες τις συχνότητες στη συχνότητα αποκοπής"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "filter_adds_freq",
+   null,
+   "cutoff_mix"
+  ],
+  "x": {
+   "en": "Slide 3: ideally a filter does not add or change frequencies; it changes their relative amplitudes and/or phases.",
+   "el": "Slide 3: ιδανικά ένα φίλτρο δεν προσθέτει ούτε αλλάζει συχνότητες· αλλάζει τα σχετικά πλάτη ή/και τις φάσεις τους."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-c-parallel",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "To smooth a rectifier output, the filter capacitor is connected:",
+   "el": "Για να εξομαλυνθεί η έξοδος ανορθωτή, ο πυκνωτής φίλτρου συνδέεται:"
+  },
+  "o": [
+   {
+    "en": "in series with the load",
+    "el": "σε σειρά με το φορτίο"
+   },
+   {
+    "en": "in parallel with the load",
+    "el": "παράλληλα με το φορτίο"
+   },
+   {
+    "en": "in series with the AC input, before the rectifier",
+    "el": "σε σειρά με την είσοδο AC, πριν τον ανορθωτή"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "filter_c_series",
+   null,
+   "filter_c_series"
+  ],
+  "x": {
+   "en": "Slide 4: C1 is in parallel with the load R1; the ripple is bypassed to ground.",
+   "el": "Slide 4: ο C1 είναι παράλληλα με το φορτίο R1· η κυμάτωση παρακάμπτεται προς τη γη."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-c-impedance",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A filter capacitor is chosen to offer:",
+   "el": "Ο πυκνωτής φίλτρου επιλέγεται ώστε να έχει:"
+  },
+  "o": [
+   {
+    "en": "very high impedance to the ripple and very low impedance to DC",
+    "el": "πολύ μεγάλη σύνθετη αντίσταση στην κυμάτωση και πολύ μικρή στο DC"
+   },
+   {
+    "en": "the same impedance to the ripple and to DC",
+    "el": "την ίδια σύνθετη αντίσταση στην κυμάτωση και στο DC"
+   },
+   {
+    "en": "very low impedance to the ripple and very high impedance to DC",
+    "el": "πολύ μικρή σύνθετη αντίσταση στην κυμάτωση και πολύ μεγάλη στο DC"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "filter_c_imp_swap",
+   "filter_c_imp_swap",
+   null
+  ],
+  "x": {
+   "en": "Slide 4: low impedance to the ripple frequency, very high to the DC component.",
+   "el": "Slide 4: μικρή σύνθετη αντίσταση στη συχνότητα κυμάτωσης, πολύ μεγάλη στη συνιστώσα DC."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-c-action",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a capacitor filter, the capacitor:",
+   "el": "Σε φίλτρο πυκνωτή, ο πυκνωτής:"
+  },
+  "o": [
+   {
+    "en": "discharges when the rectifier output rises and charges when it falls",
+    "el": "εκφορτίζεται όταν η έξοδος του ανορθωτή ανεβαίνει και φορτίζεται όταν πέφτει"
+   },
+   {
+    "en": "stays fully charged all the time",
+    "el": "μένει συνεχώς πλήρως φορτισμένος"
+   },
+   {
+    "en": "charges when the rectifier output rises and discharges when it falls",
+    "el": "φορτίζεται όταν η έξοδος του ανορθωτή ανεβαίνει και εκφορτίζεται όταν πέφτει"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "filter_charge_swap",
+   "filter_charge_swap",
+   null
+  ],
+  "x": {
+   "en": "Slide 6: so the load voltage is kept fairly constant.",
+   "el": "Slide 6: έτσι η τάση στο φορτίο μένει σχεδόν σταθερή."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-l-series",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A smoothing inductor is connected:",
+   "el": "Ένα πηνίο εξομάλυνσης συνδέεται:"
+  },
+  "o": [
+   {
+    "en": "in series with the load",
+    "el": "σε σειρά με το φορτίο"
+   },
+   {
+    "en": "in parallel with the load",
+    "el": "παράλληλα με το φορτίο"
+   },
+   {
+    "en": "across the rectifier input",
+    "el": "στην είσοδο του ανορθωτή"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "filter_l_parallel",
+   "filter_l_parallel"
+  ],
+  "x": {
+   "en": "Slide 7: L1 is in series with the load R1.",
+   "el": "Slide 7: το L1 είναι σε σειρά με το φορτίο R1."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-l-drops",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In an inductor filter, the AC ripple voltage appears mostly:",
+   "el": "Σε φίλτρο πηνίου, η τάση κυμάτωσης AC εμφανίζεται κυρίως:"
+  },
+  "o": [
+   {
+    "en": "equally across both",
+    "el": "εξίσου και στα δύο"
+   },
+   {
+    "en": "across the load",
+    "el": "στο φορτίο"
+   },
+   {
+    "en": "across the inductor",
+    "el": "στο πηνίο"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "filter_l_imp_swap",
+   "filter_l_imp_swap",
+   null
+  ],
+  "x": {
+   "en": "Slide 8: high impedance to the ripple gives a large ripple drop across the inductor and a small one across the load; for DC it is the reverse.",
+   "el": "Slide 8: η μεγάλη σύνθετη αντίσταση στην κυμάτωση δίνει μεγάλη πτώση κυμάτωσης στο πηνίο και μικρή στο φορτίο· για το DC το αντίθετο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-choke",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The inductors in LC power-supply filters are usually:",
+   "el": "Τα πηνία στα φίλτρα LC τροφοδοτικών είναι συνήθως:"
+  },
+  "o": [
+   {
+    "en": "air-core coils of a few microhenries",
+    "el": "πηνία αέρα λίγων microhenry"
+   },
+   {
+    "en": "iron-core chokes of several henries",
+    "el": "πηνία σιδήρου (chokes) πολλών henry"
+   },
+   {
+    "en": "resistors of a few ohms",
+    "el": "αντιστάτες λίγων ohm"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "choke_small",
+   null,
+   "choke_small"
+  ],
+  "x": {
+   "en": "Slide 10: the ripple frequency is comparatively low, so large iron-core inductances (several henries), called chokes, are used.",
+   "el": "Slide 10: η συχνότητα κυμάτωσης είναι σχετικά χαμηλή, γι' αυτό χρησιμοποιούνται μεγάλα πηνία σιδήρου (πολλά henry), τα chokes."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-electrolytic",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Electrolytic capacitors are often used as filter capacitors because:",
+   "el": "Οι ηλεκτρολυτικοί πυκνωτές χρησιμοποιούνται συχνά ως πυκνωτές φίλτρου γιατί:"
+  },
+  "o": [
+   {
+    "en": "they have no polarity, so they can go either way",
+    "el": "δεν έχουν πολικότητα, άρα μπαίνουν όπως θέλουμε"
+   },
+   {
+    "en": "they block the DC component",
+    "el": "μπλοκάρουν τη συνιστώσα DC"
+   },
+   {
+    "en": "the voltage across them is DC; they must be connected with the correct polarity",
+    "el": "η τάση τους είναι DC· πρέπει να συνδέονται με τη σωστή πολικότητα"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "electrolytic_polarity",
+   "filter_c_imp_swap",
+   null
+  ],
+  "x": {
+   "en": "Slide 10: large capacitances are needed and the voltage across them is DC; always observe the polarity.",
+   "el": "Slide 10: χρειάζονται μεγάλες χωρητικότητες και η τάση τους είναι DC· πάντα προσέχουμε την πολικότητα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-cap-input",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a capacitor-input filter:",
+   "el": "Σε φίλτρο capacitor-input:"
+  },
+  "o": [
+   {
+    "en": "a choke precedes the filter capacitor",
+    "el": "ένα choke προηγείται του πυκνωτή φίλτρου"
+   },
+   {
+    "en": "the capacitor is in series with the load",
+    "el": "ο πυκνωτής είναι σε σειρά με το φορτίο"
+   },
+   {
+    "en": "the capacitor is connected directly across the rectifier output",
+    "el": "ο πυκνωτής συνδέεται απευθείας στην έξοδο του ανορθωτή"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "cap_choke_input",
+   "filter_c_series",
+   null
+  ],
+  "x": {
+   "en": "Slide 10: capacitor-input: the capacitor is directly across the rectifier; choke-input: a choke comes first.",
+   "el": "Slide 10: capacitor-input: ο πυκνωτής είναι απευθείας στην έξοδο του ανορθωτή· choke-input: πρώτα ένα choke."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-pi",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a π-type filter section:",
+   "el": "Σε τμήμα φίλτρου τύπου π:"
+  },
+  "o": [
+   {
+    "en": "two capacitors in parallel with the load and an inductor in series between them",
+    "el": "δύο πυκνωτές παράλληλα με το φορτίο και ένα πηνίο σε σειρά ανάμεσά τους"
+   },
+   {
+    "en": "two inductors in parallel with the load and a capacitor in series",
+    "el": "δύο πηνία παράλληλα με το φορτίο και ένας πυκνωτής σε σειρά"
+   },
+   {
+    "en": "one capacitor in series and one inductor in parallel",
+    "el": "ένας πυκνωτής σε σειρά και ένα πηνίο παράλληλα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "pi_shape",
+   "pi_shape"
+  ],
+  "x": {
+   "en": "Slides 9–10: in all the sections the inductances are in series and the capacitors in parallel with the load; π has a capacitor on each leg.",
+   "el": "Slides 9–10: σε όλα τα τμήματα τα πηνία είναι σε σειρά και οι πυκνωτές παράλληλα με το φορτίο· το π έχει έναν πυκνωτή σε κάθε «πόδι»."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-passive",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "LC filters are called passive because they:",
+   "el": "Τα φίλτρα LC λέγονται παθητικά γιατί:"
+  },
+  "o": [
+   {
+    "en": "only pass low frequencies",
+    "el": "περνούν μόνο χαμηλές συχνότητες"
+   },
+   {
+    "en": "do not depend on an external power source",
+    "el": "δεν εξαρτώνται από εξωτερική πηγή ενέργειας"
+   },
+   {
+    "en": "have no effect on the signal",
+    "el": "δεν επηρεάζουν το σήμα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "lp_hp_swap",
+   null,
+   "filter_adds_freq"
+  ],
+  "x": {
+   "en": "Slide 13: they do not depend on any external power source.",
+   "el": "Slide 13: δεν εξαρτώνται από καμία εξωτερική πηγή ενέργειας."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-lowpass-def",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A low-pass filter:",
+   "el": "Ένα χαμηλοπερατό φίλτρο:"
+  },
+  "o": [
+   {
+    "en": "passes frequencies above the cut-off and attenuates those below",
+    "el": "περνά τις συχνότητες πάνω από την αποκοπή και εξασθενεί όσες είναι κάτω"
+   },
+   {
+    "en": "passes frequencies below the cut-off and attenuates those above",
+    "el": "περνά τις συχνότητες κάτω από την αποκοπή και εξασθενεί όσες είναι πάνω"
+   },
+   {
+    "en": "passes only one narrow band",
+    "el": "περνά μόνο μια στενή ζώνη"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "lp_hp_swap",
+   null,
+   "bp_bs_swap"
+  ],
+  "x": {
+   "en": "Slide 14: low frequencies pass well; components above the cut-off frequency are stopped.",
+   "el": "Slide 14: οι χαμηλές συχνότητες περνούν· όσες είναι πάνω από τη συχνότητα αποκοπής κόβονται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-cap-earth",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A signal path with a capacitor from the line to earth makes a:",
+   "el": "Μια διαδρομή σήματος με πυκνωτή από τη γραμμή προς τη γη κάνει:"
+  },
+  "o": [
+   {
+    "en": "low-pass filter",
+    "el": "χαμηλοπερατό φίλτρο"
+   },
+   {
+    "en": "high-pass filter",
+    "el": "υψηλοπερατό φίλτρο"
+   },
+   {
+    "en": "band-pass filter",
+    "el": "ζωνοπερατό φίλτρο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "lc_role_swap",
+   "bp_bs_swap"
+  ],
+  "x": {
+   "en": "Slide 13: a capacitor to earth shorts out the high frequencies, so the low ones pass: low-pass.",
+   "el": "Slide 13: ο πυκνωτής προς τη γη βραχυκυκλώνει τις υψηλές συχνότητες, οπότε περνούν οι χαμηλές: χαμηλοπερατό."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-series-cap",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The signal passes through a series capacitor, or has a path to earth through an inductor. This is a:",
+   "el": "Το σήμα περνά μέσα από πυκνωτή σε σειρά ή έχει δρόμο προς τη γη μέσα από πηνίο. Αυτό είναι:"
+  },
+  "o": [
+   {
+    "en": "low-pass filter",
+    "el": "χαμηλοπερατό φίλτρο"
+   },
+   {
+    "en": "band-stop filter",
+    "el": "ζωνοφρακτικό φίλτρο"
+   },
+   {
+    "en": "high-pass filter",
+    "el": "υψηλοπερατό φίλτρο"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "lc_role_swap",
+   "bp_bs_swap",
+   null
+  ],
+  "x": {
+   "en": "Slide 13: less attenuation to high frequencies than to low ones: high-pass (also called low-cut, slide 15).",
+   "el": "Slide 13: μικρότερη εξασθένηση στις υψηλές συχνότητες: υψηλοπερατό (λέγεται και low-cut, slide 15)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-cutoff",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The cut-off frequency of a filter is:",
+   "el": "Η συχνότητα αποκοπής ενός φίλτρου είναι:"
+  },
+  "o": [
+   {
+    "en": "the frequency that divides the range passed from the range stopped",
+    "el": "η συχνότητα που χωρίζει τη ζώνη που περνά από τη ζώνη που κόβεται"
+   },
+   {
+    "en": "the highest frequency the components can stand",
+    "el": "η μεγαλύτερη συχνότητα που αντέχουν τα εξαρτήματα"
+   },
+   {
+    "en": "the ripple frequency of the rectifier",
+    "el": "η συχνότητα κυμάτωσης του ανορθωτή"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "cutoff_mix",
+   "cutoff_mix"
+  ],
+  "x": {
+   "en": "Slide 14: the cut-off frequency divides the frequencies passed from those stopped.",
+   "el": "Slide 14: η συχνότητα αποκοπής χωρίζει τις συχνότητες που περνούν από όσες κόβονται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-bandpass",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A band-pass filter is basically:",
+   "el": "Ένα ζωνοπερατό φίλτρο είναι βασικά:"
+  },
+  "o": [
+   {
+    "en": "two low-pass filters in parallel",
+    "el": "δύο χαμηλοπερατά παράλληλα"
+   },
+   {
+    "en": "a combination of a high-pass and a low-pass that singles out one range of frequencies",
+    "el": "συνδυασμός υψηλοπερατού και χαμηλοπερατού που ξεχωρίζει μια ζώνη συχνοτήτων"
+   },
+   {
+    "en": "a filter that removes one narrow range",
+    "el": "φίλτρο που αφαιρεί μια στενή ζώνη"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "lp_hp_swap",
+   null,
+   "bp_bs_swap"
+  ],
+  "x": {
+   "en": "Slide 16: it combines the properties of low-pass and high-pass to single out a range of frequencies.",
+   "el": "Slide 16: συνδυάζει τις ιδιότητες χαμηλοπερατού και υψηλοπερατού για να ξεχωρίσει μια ζώνη συχνοτήτων."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-notch",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A notch filter used in a PA system to prevent feedback is:",
+   "el": "Ένα φίλτρο notch που χρησιμοποιείται σε σύστημα PA για να αποτρέψει το feedback είναι:"
+  },
+  "o": [
+   {
+    "en": "a band-stop filter with a very narrow stop band",
+    "el": "ζωνοφρακτικό φίλτρο με πολύ στενή ζώνη αποκοπής"
+   },
+   {
+    "en": "a band-pass filter with a wide pass band",
+    "el": "ζωνοπερατό φίλτρο με πλατιά ζώνη διέλευσης"
+   },
+   {
+    "en": "a band-stop filter that removes all high frequencies",
+    "el": "ζωνοφρακτικό που αφαιρεί όλες τις υψηλές συχνότητες"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "bp_bs_swap",
+   "notch_wide"
+  ],
+  "x": {
+   "en": "Slides 17–18: a notch is a band-stop filter with a narrow stop band (high Q); it has little effect on the rest of the spectrum.",
+   "el": "Slides 17–18: το notch είναι ζωνοφρακτικό με στενή ζώνη αποκοπής (μεγάλο Q)· επηρεάζει ελάχιστα το υπόλοιπο φάσμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-xc-ripple",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 1 000 μF filter capacitor at a ripple frequency of 120 Hz has a reactance of about:",
+   "el": "Πυκνωτής φίλτρου 1 000 μF σε συχνότητα κυμάτωσης 120 Hz έχει αντίδραση περίπου:"
+  },
+  "o": [
+   {
+    "en": "1.33 Ω",
+    "el": "1,33 Ω"
+   },
+   {
+    "en": "0.75 Ω",
+    "el": "0,75 Ω"
+   },
+   {
+    "en": "1 330 Ω",
+    "el": "1 330 Ω"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "xc_not_inverted",
+   "uf_to_f"
+  ],
+  "x": {
+   "en": "X_C = 1 / (2π × 120 × 0.001) ≈ 1.33 Ω: a very easy path for the ripple. To DC the capacitor is an open circuit.",
+   "el": "X_C = 1 / (2π × 120 × 0,001) ≈ 1,33 Ω: πολύ εύκολος δρόμος για την κυμάτωση. Για το DC ο πυκνωτής είναι ανοιχτό κύκλωμα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L23-xl-choke",
+  "lesson": "L23",
+  "topic": "3.16",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 5 H choke at a ripple frequency of 120 Hz has a reactance of about:",
+   "el": "Ένα choke 5 H σε συχνότητα κυμάτωσης 120 Hz έχει αντίδραση περίπου:"
+  },
+  "o": [
+   {
+    "en": "600 Ω",
+    "el": "600 Ω"
+   },
+   {
+    "en": "3 770 Ω",
+    "el": "3 770 Ω"
+   },
+   {
+    "en": "0.000 27 Ω",
+    "el": "0,000 27 Ω"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "xl_forgot_2pi",
+   null,
+   "xc_not_inverted"
+  ],
+  "x": {
+   "en": "X_L = 2π × 120 × 5 ≈ 3 770 Ω: a high opposition to the ripple. To DC only its wire resistance remains.",
+   "el": "X_L = 2π × 120 × 5 ≈ 3 770 Ω: μεγάλη αντίθεση στην κυμάτωση. Για το DC μένει μόνο η αντίσταση του σύρματος."
+  },
+  "status": "new"
+ }
+]

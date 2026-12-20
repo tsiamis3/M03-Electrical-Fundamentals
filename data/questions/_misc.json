@@ -1638,5 +1638,285 @@
  "p_largest": {
   "en": "Total power is the sum of all the powers, in any connection.",
   "el": "Η ολική ισχύς είναι το άθροισμα όλων των ισχύων, σε κάθε συνδεσμολογία."
+ },
+ "ac_transformer": {
+  "en": "The big advantage of AC is that transformers can step it up or down; DC cannot be transformed.",
+  "el": "Το μεγάλο πλεονέκτημα του AC είναι ότι ο μετασχηματιστής το ανεβάζει ή το κατεβάζει· το DC δεν μετασχηματίζεται."
+ },
+ "ac_breaker_arc": {
+  "en": "It is the other way round: arcing at altitude is the problem on DC, not on AC.",
+  "el": "Ανάποδα: το τόξο σε ύψος είναι πρόβλημα στο DC, όχι στο AC."
+ },
+ "alternation_count": {
+  "en": "A cycle has two alternations, the positive and the negative, each half a cycle.",
+  "el": "Ένας κύκλος έχει δύο εναλλαγές, τη θετική και την αρνητική, η καθεμία μισός κύκλος."
+ },
+ "poles_not_pairs": {
+  "en": "Use the pairs of poles, P/2, not the number of poles P.",
+  "el": "Χρησιμοποίησε τα ζεύγη πόλων, P/2, όχι τον αριθμό πόλων P."
+ },
+ "rpm_not_rps": {
+  "en": "Divide rpm by 60 to get revolutions per second.",
+  "el": "Διαίρεσε τις rpm με 60 για να πάρεις στροφές ανά δευτερόλεπτο."
+ },
+ "period_freq_direct": {
+  "en": "T = 1/f: a higher frequency means a shorter period.",
+  "el": "T = 1/f: μεγαλύτερη συχνότητα σημαίνει μικρότερη περίοδο."
+ },
+ "period_scale": {
+  "en": "1/400 s = 0.0025 s = 2.5 ms. Check the power of ten.",
+  "el": "1/400 s = 0,0025 s = 2,5 ms. Έλεγξε τη δύναμη του δέκα."
+ },
+ "lead_lag_swap": {
+  "en": "The waveform that reaches its peak first leads; the later one lags.",
+  "el": "Η κυματομορφή που φτάνει πρώτη στο μέγιστο προηγείται· η επόμενη καθυστερεί."
+ },
+ "phase_180_in": {
+  "en": "180° apart the peaks come together but in opposite directions: out of phase. Only 0° or 360° is in phase.",
+  "el": "Στις 180° οι κορυφές έρχονται μαζί αλλά αντίθετα: εκτός φάσης. Σε φάση μόνο στις 0° ή 360°."
+ },
+ "rms_average_mix": {
+  "en": "RMS (0.707) is the heating value; average (0.637) is the mean over half a cycle. They are different.",
+  "el": "Η RMS (0,707) είναι η τιμή θέρμανσης· η μέση (0,637) είναι ο μέσος όρος σε μισό κύκλο. Διαφέρουν."
+ },
+ "rms_peak_divide": {
+  "en": "The peak is the largest value: peak = 1.414 × RMS, so it is larger than the RMS.",
+  "el": "Η κορυφή είναι η μεγαλύτερη τιμή: κορυφή = 1,414 × RMS, άρα μεγαλύτερη από την RMS."
+ },
+ "pkpk_peak_mix": {
+  "en": "Peak-to-peak goes from the positive to the negative peak: 2 × peak.",
+  "el": "Κορυφή-κορυφή είναι από τη θετική ως την αρνητική κορυφή: 2 × κορυφή."
+ },
+ "pkpk_from_rms": {
+  "en": "First go from RMS to peak (× 1.414), then double for peak-to-peak.",
+  "el": "Πρώτα από RMS σε κορυφή (× 1,414), μετά διπλασίασε για κορυφή-κορυφή."
+ },
+ "meter_reads_peak": {
+  "en": "AC voltmeters and ammeters read the effective (RMS) value.",
+  "el": "Τα βολτόμετρα και αμπερόμετρα AC δείχνουν την ενεργό (RMS) τιμή."
+ },
+ "avg_power_peak": {
+  "en": "In a resistive circuit the average power is half the peak power.",
+  "el": "Σε ωμικό κύκλωμα η μέση ισχύς είναι η μισή της ισχύος κορυφής."
+ },
+ "reactance_dc": {
+  "en": "Reactance exists only on AC; on DC only resistance opposes the current.",
+  "el": "Αντίδραση υπάρχει μόνο στο AC· στο DC το ρεύμα το περιορίζει μόνο η αντίσταση."
+ },
+ "square_one_sine": {
+  "en": "A single sine wave is a sine wave. A square wave needs the fundamental plus the odd harmonics (3f, 5f, 7f …); slide 23 is wrong here.",
+  "el": "Ένα μόνο ημίτονο είναι ημίτονο. Το τετραγωνικό χρειάζεται τη θεμελιώδη συν τις περιττές αρμονικές (3f, 5f, 7f …)· το slide 23 κάνει λάθος εδώ."
+ },
+ "sawtooth_mix": {
+  "en": "The ramp with unequal rise and fall is the sawtooth; it sweeps the CRT beam.",
+  "el": "Η ράμπα με άνιση άνοδο και κάθοδο είναι το πριονωτό· σαρώνει τη δέσμη του CRT."
+ },
+ "sym_bal_mix": {
+  "en": "Symmetrical is about the voltages (equal size, frequency, spacing); balanced is about the currents and the loads.",
+  "el": "Συμμετρικό αφορά τις τάσεις (ίδιο μέγεθος, συχνότητα, απόσταση)· ισορροπημένο αφορά τα ρεύματα και τα φορτία."
+ },
+ "three_phase_angle": {
+  "en": "Three phases share 360°: 120° apart.",
+  "el": "Τρεις φάσεις μοιράζουν τις 360°: 120° μεταξύ τους."
+ },
+ "z_added_direct": {
+  "en": "R and X act at right angles: use Z = √(R² + X²), do not add them.",
+  "el": "Η R και η X δρουν κάθετα: Z = √(R² + X²), δεν προστίθενται απλά."
+ },
+ "z_subtracted": {
+  "en": "Only the two reactances are subtracted (X_L − X_C). R and X combine by Pythagoras.",
+  "el": "Αφαιρούνται μόνο οι δύο αντιδράσεις (X_L − X_C). Η R και η X συνδυάζονται με Πυθαγόρειο."
+ },
+ "z_r_only": {
+  "en": "The current is set by the whole impedance Z, not by R alone.",
+  "el": "Το ρεύμα το ορίζει όλη η σύνθετη αντίσταση Z, όχι μόνο η R."
+ },
+ "xl_forgot_2pi": {
+  "en": "X_L = 2π f L: do not forget the 2π (6.28).",
+  "el": "X_L = 2π f L: μην ξεχνάς το 2π (6,28)."
+ },
+ "xl_forgot_f": {
+  "en": "X_L = 2π f L: the frequency is part of it.",
+  "el": "X_L = 2π f L: η συχνότητα είναι μέσα στον τύπο."
+ },
+ "xc_not_inverted": {
+  "en": "X_C = 1 / (2π f C): take the reciprocal.",
+  "el": "X_C = 1 / (2π f C): πάρε το αντίστροφο."
+ },
+ "xc_micro": {
+  "en": "Change μF to farads first: 200 μF = 0.000 2 F.",
+  "el": "Πρώτα μετάτρεψε τα μF σε farad: 200 μF = 0,000 2 F."
+ },
+ "drops_add_direct": {
+  "en": "Out-of-phase voltages add as vectors: √(E_R² + E_X²).",
+  "el": "Τάσεις εκτός φάσης αθροίζονται διανυσματικά: √(E_R² + E_X²)."
+ },
+ "kvl_broken": {
+  "en": "Kirchhoff still holds; the drops are out of phase, so their simple sum is larger than the source.",
+  "el": "Ο Kirchhoff ισχύει· οι πτώσεις είναι εκτός φάσης, γι' αυτό το απλό άθροισμα βγαίνει μεγαλύτερο."
+ },
+ "reactances_added": {
+  "en": "X_L and X_C have opposite effects: subtract them, X = X_L − X_C.",
+  "el": "Η X_L και η X_C έχουν αντίθετα αποτελέσματα: αφαιρούνται, X = X_L − X_C."
+ },
+ "dc_ac_differ_r": {
+  "en": "With resistance only, Z = R and AC behaves exactly like DC.",
+  "el": "Με μόνο αντίσταση, Z = R και το AC συμπεριφέρεται ακριβώς όπως το DC."
+ },
+ "xl_freq_trend": {
+  "en": "X_L = 2π f L grows with frequency, so Z grows and the current falls.",
+  "el": "Η X_L = 2π f L μεγαλώνει με τη συχνότητα, άρα η Z μεγαλώνει και το ρεύμα πέφτει."
+ },
+ "dc_reactance": {
+  "en": "On steady DC an ideal coil has no reactance: only the resistance limits the current.",
+  "el": "Σε σταθερό DC ένα ιδανικό πηνίο δεν έχει αντίδραση: το ρεύμα το περιορίζει μόνο η αντίσταση."
+ },
+ "par_voltage_split": {
+  "en": "In parallel every branch has the full applied voltage; it is the currents that add.",
+  "el": "Στα παράλληλα κάθε κλάδος έχει όλη την εφαρμοσμένη τάση· τα ρεύματα είναι που αθροίζονται."
+ },
+ "currents_add_direct": {
+  "en": "Out-of-phase branch currents add as vectors: √(I_R² + I_X²).",
+  "el": "Ρεύματα κλάδων εκτός φάσης αθροίζονται διανυσματικά: √(I_R² + I_X²)."
+ },
+ "currents_subtracted": {
+  "en": "The currents are at right angles: use Pythagoras, do not subtract.",
+  "el": "Τα ρεύματα είναι κάθετα: Πυθαγόρειο, όχι αφαίρεση."
+ },
+ "par_rl_leads": {
+  "en": "The inductive current lags the voltage, so the total current lags too (ELI).",
+  "el": "Το επαγωγικό ρεύμα καθυστερεί της τάσης, άρα και το ολικό καθυστερεί (ELI)."
+ },
+ "par_z_series_formula": {
+  "en": "That is the series formula. In parallel, Z = E / I_T, smaller than either branch.",
+  "el": "Αυτός είναι ο τύπος της σειράς. Στα παράλληλα Z = E / I_T, μικρότερη από κάθε κλάδο."
+ },
+ "reactive_dissipates": {
+  "en": "A pure inductance or capacitance dissipates no power: it takes energy and returns it to the source.",
+  "el": "Ένα καθαρό πηνίο ή πυκνωτής δεν καταναλώνει ισχύ: παίρνει ενέργεια και την επιστρέφει στην πηγή."
+ },
+ "resonance_r_zero": {
+  "en": "At resonance the reactances cancel each other; the resistance remains.",
+  "el": "Στον συντονισμό οι αντιδράσεις αλληλοαναιρούνται· η αντίσταση μένει."
+ },
+ "f0_forgot_2pi": {
+  "en": "F_n = 1 / (2π √LC): do not forget the 2π.",
+  "el": "F_n = 1 / (2π √LC): μην ξεχνάς το 2π."
+ },
+ "f0_forgot_sqrt": {
+  "en": "F_n = 1 / (2π √LC): take the square root of L × C.",
+  "el": "F_n = 1 / (2π √LC): πάρε τη ρίζα του L × C."
+ },
+ "resonance_freq_trend": {
+  "en": "Lower frequency: X_L = 2πfL falls, X_C = 1/(2πfC) rises.",
+  "el": "Μικρότερη συχνότητα: η X_L = 2πfL πέφτει, η X_C = 1/(2πfC) ανεβαίνει."
+ },
+ "series_par_resonance": {
+  "en": "Series resonance: very low Z, high current. Parallel (tank): very high Z, low line current.",
+  "el": "Συντονισμός σειράς: πολύ μικρή Z, μεγάλο ρεύμα. Παράλληλος (tank): πολύ μεγάλη Z, μικρό ρεύμα γραμμής."
+ },
+ "pf_difference": {
+  "en": "The power factor is a ratio, true / apparent, not a difference (slide 30 is wrong here).",
+  "el": "Ο συντελεστής ισχύος είναι λόγος, πραγματική / φαινόμενη, όχι διαφορά (το slide 30 κάνει λάθος εδώ)."
+ },
+ "pf_inverted": {
+  "en": "True power goes on top: PF = W / VA, never more than 1 (100 %).",
+  "el": "Η πραγματική ισχύς πάει πάνω: PF = W / VA, ποτέ πάνω από 1 (100 %)."
+ },
+ "power_units_mix": {
+  "en": "True power: W. Apparent power: VA. Reactive power: VAR.",
+  "el": "Πραγματική ισχύς: W. Φαινόμενη: VA. Άεργη: VAR."
+ },
+ "pf_phase_trend": {
+  "en": "The bigger the phase shift, the lower the power factor; 90° gives PF = 0.",
+  "el": "Όσο μεγαλύτερη η διαφορά φάσης, τόσο μικρότερος ο συντελεστής ισχύος· στις 90° PF = 0."
+ },
+ "q_cos_sin": {
+  "en": "Reactive power uses sin θ: Q = V I sin θ. True power uses the power factor.",
+  "el": "Η άεργη ισχύς θέλει sin θ: Q = V I sin θ. Η πραγματική θέλει τον συντελεστή ισχύος."
+ },
+ "pf_divided": {
+  "en": "True power = apparent power × PF: multiply, do not divide.",
+  "el": "Πραγματική ισχύς = φαινόμενη × PF: πολλαπλασιάζεις, δεν διαιρείς."
+ },
+ "filter_adds_freq": {
+  "en": "An ideal filter adds no new frequencies; it only changes the amplitudes and phases of those already there.",
+  "el": "Ένα ιδανικό φίλτρο δεν προσθέτει συχνότητες· αλλάζει μόνο τα πλάτη και τις φάσεις όσων υπάρχουν."
+ },
+ "filter_c_series": {
+  "en": "A smoothing capacitor goes in parallel with the load, so the ripple is bypassed to ground.",
+  "el": "Ο πυκνωτής εξομάλυνσης μπαίνει παράλληλα με το φορτίο, ώστε η κυμάτωση να φεύγει στη γη."
+ },
+ "filter_l_parallel": {
+  "en": "A smoothing inductor (choke) goes in series with the load, to block the ripple.",
+  "el": "Το πηνίο εξομάλυνσης (choke) μπαίνει σε σειρά με το φορτίο, για να μπλοκάρει την κυμάτωση."
+ },
+ "filter_c_imp_swap": {
+  "en": "The filter capacitor has low impedance to the ripple (AC) and very high impedance to DC.",
+  "el": "Ο πυκνωτής φίλτρου έχει μικρή σύνθετη αντίσταση στην κυμάτωση (AC) και πολύ μεγάλη στο DC."
+ },
+ "filter_l_imp_swap": {
+  "en": "The choke has high impedance to the ripple (AC) and low impedance to DC.",
+  "el": "Το choke έχει μεγάλη σύνθετη αντίσταση στην κυμάτωση (AC) και μικρή στο DC."
+ },
+ "filter_charge_swap": {
+  "en": "The capacitor charges when the rectifier voltage rises and discharges when it falls.",
+  "el": "Ο πυκνωτής φορτίζεται όταν η τάση του ανορθωτή ανεβαίνει και εκφορτίζεται όταν πέφτει."
+ },
+ "choke_small": {
+  "en": "Ripple frequencies are low, so chokes are iron-core coils of several henries.",
+  "el": "Οι συχνότητες κυμάτωσης είναι χαμηλές, γι' αυτό τα choke είναι πηνία σιδήρου πολλών henry."
+ },
+ "electrolytic_polarity": {
+  "en": "Filter capacitors are often electrolytic: they must be connected with the correct polarity.",
+  "el": "Οι πυκνωτές φίλτρου είναι συχνά ηλεκτρολυτικοί: συνδέονται με τη σωστή πολικότητα."
+ },
+ "cap_choke_input": {
+  "en": "Capacitor-input: the capacitor is right across the rectifier. Choke-input: a choke comes first.",
+  "el": "Capacitor-input: ο πυκνωτής είναι αμέσως στην έξοδο του ανορθωτή. Choke-input: πρώτα έρχεται ένα choke."
+ },
+ "pi_shape": {
+  "en": "A π section has a capacitor to earth on each side and the inductor in series between them.",
+  "el": "Το τμήμα π έχει έναν πυκνωτή προς τη γη σε κάθε πλευρά και το πηνίο σε σειρά ανάμεσα."
+ },
+ "lp_hp_swap": {
+  "en": "Low-pass: passes below the cut-off, stops above. High-pass: the reverse.",
+  "el": "Χαμηλοπερατό: περνά κάτω από τη συχνότητα αποκοπής, κόβει πάνω. Υψηλοπερατό: το αντίστροφο."
+ },
+ "lc_role_swap": {
+  "en": "An inductor blocks high frequencies; a capacitor passes them. Series L or C to earth → low-pass.",
+  "el": "Το πηνίο φρενάρει τις υψηλές συχνότητες· ο πυκνωτής τις περνά. L σε σειρά ή C προς γη → χαμηλοπερατό."
+ },
+ "passive_power": {
+  "en": "Passive filters need no external power source.",
+  "el": "Τα παθητικά φίλτρα δεν χρειάζονται εξωτερική πηγή ενέργειας."
+ },
+ "bp_bs_swap": {
+  "en": "Band-pass passes one band; band-stop (notch) removes one band.",
+  "el": "Το ζωνοπερατό περνά μία ζώνη· το ζωνοφρακτικό (notch) αφαιρεί μία ζώνη."
+ },
+ "notch_wide": {
+  "en": "A notch filter is a band-stop filter with a very narrow stop band.",
+  "el": "Το φίλτρο notch είναι ζωνοφρακτικό με πολύ στενή ζώνη αποκοπής."
+ },
+ "cutoff_mix": {
+  "en": "The cut-off frequency is the boundary between the frequencies passed and those stopped.",
+  "el": "Η συχνότητα αποκοπής είναι το όριο ανάμεσα στις συχνότητες που περνούν και σε αυτές που κόβονται."
+ },
+ "uf_to_f": {
+  "en": "Change μF to farads first: 1 μF = 0.000 001 F, so 1 000 μF = 0.001 F.",
+  "el": "Πρώτα μετάτρεψε τα μF σε farad: 1 μF = 0,000 001 F, άρα 1 000 μF = 0,001 F."
+ },
+ "rms_power": {
+  "en": "AC values are RMS, and RMS gives the same heating as DC: P = E² / R with the RMS value.",
+  "el": "Οι τιμές AC είναι RMS, και η RMS δίνει την ίδια θέρμανση με το DC: P = E² / R με την τιμή RMS."
+ },
+ "drop_wrong_part": {
+  "en": "Each drop is I times its own opposition: E_L = I × X_L, E_R = I × R.",
+  "el": "Κάθε πτώση είναι I επί τη δική της αντίθεση: E_L = I × X_L, E_R = I × R."
+ },
+ "milli_forgot_h": {
+  "en": "Change mH to henries first: 10 mH = 0.01 H.",
+  "el": "Πρώτα μετάτρεψε τα mH σε henry: 10 mH = 0,01 H."
  }
 }
