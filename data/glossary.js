@@ -842,7 +842,10 @@ window.M3_GLOSSARY = {
      "L11",
      "L13"
     ],
-    "deep": []
+    "deep": [
+     "easa-energy",
+     "easa-preferred-values"
+    ]
    }
   },
   {

@@ -91,6 +91,10 @@ main.map-page { max-width: none; margin: 0; padding: 0; height: 100vh; height: 1
 .vil { cursor: pointer; }
 .vil .vd { fill: var(--arc); stroke: #10223a; stroke-width: 1.5; }
 .vil.x .vd { fill: var(--hazard); }
+.vil.e .vd { fill: #3ecf6e; stroke: #10223a; stroke-width: 2; }
+.vil .ve { font: 800 11px var(--body); fill: #10223a; text-anchor: middle; pointer-events: none; }
+.legend i.e { width: 12px; height: 12px; background: #3ecf6e; border-radius: 3px; }
+.vlist li.e::marker { content: "E "; color: #3ecf6e; font-weight: 800; }
 .vil .vl { font: 600 var(--vf, 9px) var(--body); fill: #10223a; paint-order: stroke; stroke: #ffffffe0; stroke-width: 3px; stroke-linejoin: round; opacity: 0; pointer-events: none; transition: opacity .25s; }
 .vil:hover .vl, .vil:focus-visible .vl, .vil.sel .vl { opacity: 1; }
 .vil:hover .vd { stroke: #ff5a36; stroke-width: 2.5; }
@@ -149,9 +153,9 @@ main.map-page { max-width: none; margin: 0; padding: 0; height: 100vh; height: 1
     <aside class="mpanel" id="panel" data-sheet="half"><button class="grip" type="button" id="grip" aria-label="Show more or less"></button><div id="pbody" aria-live="polite"></div></aside>
   </div>
 </main>
-<script src="data/lessons.js?v=170e36c1"></script>
+<script src="data/lessons.js?v=b61ce642"></script>
 <script src="data/bank.js?v=67afcfef"></script>
-<script src="data/map.js?v=69f99793"></script>
+<script src="data/map.js?v=782100c4"></script>
 <script src="assets/core.js?v=30bae071"></script>
 <script>
 // Exploration map. Data: data/map.js (built by tools/build_map.py from data/map/topics.json + deep pages)
@@ -200,13 +204,26 @@ class MapPage {
     this.vpos = {};
     let lanes = '', dots = '';
     this.m.topics.forEach(t => {
-      const vs = this.villagesOf(t.id); if (!vs.length) return;
+      const all = this.villagesOf(t.id); if (!all.length) return;
+      all.filter(v => v.kind === 'easa').forEach((v, i) => {
+        // EASA village: a green flag just right of the city, below the ring of going-deeper villages
+        // label above the city → the space below is free; otherwise go to the right (the ring then stops short of it)
+        const up = ['3.07', '3.08', '3.18'].includes(t.id);
+        const x = up ? t.x + i * 24 : t.x + 54, y = up ? t.y + 50 : t.y + i * 24, name = this.L(v.t);
+        this.vpos[v.id] = [x, y];
+        lanes += `<line class="lane" x1="${t.x}" y1="${t.y}" x2="${x}" y2="${y}"/>`;
+        dots += `<g class="vil e" data-v="${v.id}" data-city="${t.id}" tabindex="0" role="link" aria-label="${esc(name)}"><circle class="vhit" cx="${x}" cy="${y}" r="14"/>
+          <rect class="vd" x="${x - 8}" y="${y - 8}" width="16" height="16" rx="3"/><text class="ve" x="${x}" y="${y + 4}">E</text>
+          <text class="vl" x="${x + 12}" y="${y + 4}" text-anchor="start">${esc(name)}</text></g>`;
+      });
+      const vs = all.filter(v => v.kind !== 'easa'); if (!vs.length) return;
       const ring1 = Math.min(vs.length, 7);
       vs.forEach((v, i) => {
         const inner = i < ring1, k = inner ? i : i - ring1, n = inner ? ring1 : vs.length - ring1;
         const r = inner ? 44 : 64;
         // spread over the upper ~250° (from 145° to 395°, i.e. avoiding the bottom where the label is)
-        const a0 = 150, a1 = 390, a = (a0 + (n === 1 ? (a1 - a0) / 2 : (a1 - a0) * k / (n - 1)) + (inner ? 0 : 12)) * Math.PI / 180;
+        const hasE = all.some(w => w.kind === 'easa') && !['3.07', '3.08', '3.18'].includes(t.id);
+        const a0 = 150, a1 = hasE ? 335 : 390, a = (a0 + (n === 1 ? (a1 - a0) / 2 : (a1 - a0) * k / (n - 1)) + (inner ? 0 : 12)) * Math.PI / 180;
         const x = t.x + Math.cos(a) * r, y = t.y + Math.sin(a) * r;
         this.vpos[v.id] = [x, y];
         const right = Math.cos(a) >= 0, lx = x + (right ? 9 : -9);
@@ -250,6 +267,7 @@ class MapPage {
     $('legend').innerHTML = `<span><i style="background:#ff5a36"></i>${this.ui('Covered', 'Καλύφθηκε')}</span>
       <span><i style="background:#fff"></i>${this.ui('Coming up', 'Έρχεται')}</span>
       ${next ? `<span><i class="n"></i>${this.ui('Next stop', 'Επόμενη στάση')}: ${next} ${esc(this.L(this.by[next].t))}</span>` : ''}
+      <span><i class="e"></i>${this.ui('EASA village: in the EASA syllabus, not in the course notes', 'Χωριό EASA: στο syllabus της EASA, όχι στις σημειώσεις')}</span>
       <span><i class="v"></i>${this.ui('Village: a going-deeper section of a lesson (not examined)', 'Χωριό: ενότητα «σε βάθος» από μάθημα (εκτός ύλης)')}</span>
       <span><i class="x"></i>${this.ui('Village: a going-deeper topic page (not examined)', 'Χωριό: θεματική σελίδα σε βάθος (εκτός ύλης)')}</span>
       <span>${this.ui('Dotted road: one topic builds on the other', 'Διακεκομμένος δρόμος: το ένα κεφάλαιο χτίζει πάνω στο άλλο')}</span>`;
@@ -380,7 +398,8 @@ class MapPage {
     const needs = this.m.roads.filter(r => r[1] === id).map(r => r[0]), leads = this.m.roads.filter(r => r[0] === id).map(r => r[1]);
     const chip = x => `<button class="chip" type="button" data-go="${x}">${x} ${esc(this.L(this.by[x].t))}</button>`;
     const nq = this.bank.pick({topics: [id]}).length;
-    const vli = v => `<li class="${v.extra ? 'x' : ''}"><a href="${v.href}">${this.both(v.t)}</a>${v.lesson ? ` <small class="mute">· L${+v.lesson.slice(1)}</small>` : ''}</li>`;
+    const easa = vs.filter(v => v.kind === 'easa'), deep = vs.filter(v => v.kind !== 'easa');
+    const vli = v => `<li class="${v.kind === 'easa' ? 'e' : v.extra ? 'x' : ''}"><a href="${v.href}">${this.both(v.t)}</a>${v.lesson ? ` <small class="mute">· L${+v.lesson.slice(1)}</small>` : ''}</li>`;
     $('pbody').innerHTML = `
       <span class="tag" style="background:${u.c}">${this.ui('Unit', 'Ενότητα')} ${t.u} · ${esc(this.L(u))}</span>
       <span class="tag" style="background:${this.done(id) ? '#ff5a36' : '#fff'};color:${this.done(id) ? '#fff' : '#10223a'}">${this.done(id) ? this.ui('Covered', 'Καλύφθηκε') : this.ui('Coming up', 'Έρχεται')}</span>
@@ -393,8 +412,10 @@ class MapPage {
       <h3>${this.ui('Formulas', 'Τύποι')}</h3><div class="fbox">${esc(t.f)}</div>
       <h3>${this.ui('Think about it', 'Σκέψου')}</h3>
       <div class="qbox" id="qb"><div>${this.both(t.q)}</div><button class="btn alt" type="button" id="qa">${this.ui('Show the answer', 'Δείξε την απάντηση')}</button><div class="a">${this.both(t.a)}</div></div>
-      ${vs.length || also.length ? `<h3>${this.ui('Villages: going deeper (not examined)', 'Χωριά: σε βάθος (εκτός ύλης)')}</h3>
-        <ul class="vlist">${vs.map(vli).join('')}</ul>
+      ${easa.length ? `<h3>${this.ui('EASA village: in the EASA syllabus, not in the notes', 'Χωριό EASA: στο syllabus της EASA, όχι στις σημειώσεις')}</h3>
+        <ul class="vlist">${easa.map(vli).join('')}</ul>` : ''}
+      ${deep.length || also.length ? `<h3>${this.ui('Villages: going deeper (not examined)', 'Χωριά: σε βάθος (εκτός ύλης)')}</h3>
+        <ul class="vlist">${deep.map(vli).join('')}</ul>
         ${also.length ? `<p class="small mute" style="margin:8px 0 4px">${this.ui('Also connected, in a neighbouring city:', 'Συνδέονται επίσης, σε γειτονική πόλη:')}</p><ul class="vlist">${also.map(vli).join('')}</ul>` : ''}` : ''}
       ${nq ? `<p style="margin-top:18px"><a class="btn" href="practice.html?topic=${id}">${this.ui('Practise', 'Εξάσκηση')}: ${nq} ${this.ui('questions', 'ερωτήσεις')}</a></p>` : ''}
       ${needs.length ? `<h3>${this.ui('Builds on', 'Χρειάζεται')}</h3><div class="chipbar">${needs.map(chip).join('')}</div>` : ''}
@@ -409,10 +430,12 @@ class MapPage {
     this.sel = {city: v.city, v: vid}; this.mark();
     if (this.phone() && $('panel').dataset.sheet === 'peek') this.sheet('half');
     $('pbody').innerHTML = `
-      <span class="tag" style="background:${v.extra ? '#f0c23b' : '#8fe3ff'}">${this.ui('Village · not examined', 'Χωριό · εκτός ύλης')}</span>
+      <span class="tag" style="background:${v.kind === 'easa' ? '#3ecf6e' : v.extra ? '#f0c23b' : '#8fe3ff'}">${v.kind === 'easa' ? this.ui('EASA village · not in the notes', 'Χωριό EASA · όχι στις σημειώσεις') : this.ui('Village · not examined', 'Χωριό · εκτός ύλης')}</span>
       <h2>${this.both(v.t)}</h2>
       <p class="kw">${this.ui('Near', 'Κοντά στην πόλη')} ${t.id} ${esc(this.L(t.t))}${l ? ` · ${this.ui('from the going-deeper page of lesson', 'από τη σελίδα «σε βάθος» του μαθήματος')} ${l.n}` : ''}</p>
-      <p>${v.extra
+      <p>${v.kind === 'easa'
+        ? this.ui('The EASA syllabus asks for this, but the course notes do not cover it. Our tests do not ask it (they come only from the notes); the EASA exam can.', 'Το syllabus της EASA το ζητά, αλλά οι σημειώσεις δεν το καλύπτουν. Τα δικά μας τεστ δεν το ρωτούν (βγαίνουν μόνο από τις σημειώσεις)· η εξέταση της EASA μπορεί.')
+        : v.extra
         ? this.ui('A stand-alone going-deeper page: the physics behind the course, for whoever wants more. It is not needed for the exam.', 'Αυτόνομη σελίδα σε βάθος: η φυσική πίσω από το μάθημα, για όποιον θέλει παραπάνω. Δεν χρειάζεται για την εξέταση.')
         : this.ui('One section of a lesson\'s going-deeper page: theory, a worked problem and its solution. It is not needed for the exam.', 'Μία ενότητα από τη σελίδα «σε βάθος» ενός μαθήματος: θεωρία, άσκηση και λύση. Δεν χρειάζεται για την εξέταση.')}</p>
       <p class="row"><a class="btn" href="${v.href}">${this.ui('Read it', 'Διάβασέ το')}</a>
