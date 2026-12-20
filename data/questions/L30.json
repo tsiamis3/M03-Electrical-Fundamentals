@@ -1,0 +1,722 @@
+[
+ {
+  "id": "L30-loss-kinds",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The losses of a transformer are:",
+   "el": "Οι απώλειες ενός μετασχηματιστή είναι:"
+  },
+  "o": [
+   {
+    "en": "copper losses and core (iron) losses",
+    "el": "απώλειες χαλκού και απώλειες πυρήνα (σιδήρου)"
+   },
+   {
+    "en": "friction and windage losses",
+    "el": "απώλειες τριβής και αερισμού"
+   },
+   {
+    "en": "only copper losses",
+    "el": "μόνο απώλειες χαλκού"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_moving_parts",
+   "acm_core_forgot"
+  ],
+  "x": {
+   "en": "Slide 13: no moving parts, so the losses are solely electrical: copper (I²R) and core (hysteresis and eddy currents).",
+   "el": "Slide 13: χωρίς κινούμενα μέρη, οι απώλειες είναι μόνο ηλεκτρικές: χαλκού (I²R) και πυρήνα (υστέρηση και δινορρεύματα)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-lamination",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The core of a transformer is made of thin sheets insulated with lacquer or oxide in order to reduce:",
+   "el": "Ο πυρήνας ενός μετασχηματιστή φτιάχνεται από λεπτά φύλλα μονωμένα με βερνίκι ή οξείδιο για να μειωθούν:"
+  },
+  "o": [
+   {
+    "en": "copper losses",
+    "el": "οι απώλειες χαλκού"
+   },
+   {
+    "en": "eddy-current losses",
+    "el": "οι απώλειες δινορρευμάτων"
+   },
+   {
+    "en": "the turns ratio",
+    "el": "ο λόγος σπειρών"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_copper_core",
+   null,
+   "acm_ratio_mixed"
+  ],
+  "x": {
+   "en": "Slide 13: laminations separated by lacquer or oxide cut the paths of the eddy currents.",
+   "el": "Slide 13: τα ελάσματα, μονωμένα μεταξύ τους με βερνίκι ή οξείδιο, κόβουν τους δρόμους των δινορρευμάτων."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-hysteresis",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Hysteresis loss in a transformer core comes from:",
+   "el": "Οι απώλειες υστέρησης στον πυρήνα μετασχηματιστή προέρχονται από:"
+  },
+  "o": [
+   {
+    "en": "the resistance of the windings",
+    "el": "την αντίσταση των τυλιγμάτων"
+   },
+   {
+    "en": "currents circulating in the core sheets",
+    "el": "ρεύματα που κυκλοφορούν στα φύλλα του πυρήνα"
+   },
+   {
+    "en": "reversing the magnetisation of the core every cycle",
+    "el": "την αναστροφή της μαγνήτισης του πυρήνα σε κάθε κύκλο"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_copper_core",
+   "acm_eddy_hyst",
+   null
+  ],
+  "x": {
+   "en": "Slide 13: hysteresis loss is the energy needed to reverse the magnetic domains of the core during each cycle.",
+   "el": "Slide 13: οι απώλειες υστέρησης είναι η ενέργεια για να αναστραφούν οι μαγνητικές περιοχές του πυρήνα σε κάθε κύκλο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-hf-core",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In high-frequency transformers, eddy-current losses are reduced with a core made of:",
+   "el": "Στους μετασχηματιστές υψηλής συχνότητας, οι απώλειες δινορρευμάτων μειώνονται με πυρήνα από:"
+  },
+  "o": [
+   {
+    "en": "solid copper",
+    "el": "συμπαγή χαλκό"
+   },
+   {
+    "en": "ceramic with tiny insulated metal particles (iron dust)",
+    "el": "κεραμικό με μικρά μονωμένα σωματίδια μετάλλου (σκόνη σιδήρου)"
+   },
+   {
+    "en": "one thick block of soft iron",
+    "el": "ένα χοντρό κομμάτι μαλακού σιδήρου"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "core_air",
+   null,
+   "acm_thick_core"
+  ],
+  "x": {
+   "en": "Slide 14: a ceramic core with a large proportion of tiny metal particles (iron dust, manganese zinc) insulates the particles from each other, like laminations.",
+   "el": "Slide 14: κεραμικός πυρήνας με πολλά μικρά σωματίδια μετάλλου (σκόνη σιδήρου, μαγγάνιο-ψευδάργυρος) τα μονώνει μεταξύ τους, σαν ελάσματα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-copper-load",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Which transformer losses grow with the load?",
+   "el": "Ποιες απώλειες του μετασχηματιστή μεγαλώνουν με το φορτίο;"
+  },
+  "o": [
+   {
+    "en": "copper losses",
+    "el": "οι απώλειες χαλκού"
+   },
+   {
+    "en": "core losses",
+    "el": "οι απώλειες πυρήνα"
+   },
+   {
+    "en": "neither: all losses are constant",
+    "el": "καμία: όλες είναι σταθερές"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_core_load",
+   "acm_losses_const"
+  ],
+  "x": {
+   "en": "Slides 15–16: copper (I²R) losses depend directly on the load current; core losses vary little between load and no load.",
+   "el": "Slides 15–16: οι απώλειες χαλκού (I²R) εξαρτώνται άμεσα από το ρεύμα φορτίου· οι απώλειες πυρήνα αλλάζουν λίγο με ή χωρίς φορτίο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-copper-double",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "The load current of a transformer doubles. Its copper (I²R) loss becomes about:",
+   "el": "Το ρεύμα φορτίου ενός μετασχηματιστή διπλασιάζεται. Οι απώλειες χαλκού (I²R) γίνονται περίπου:"
+  },
+  "o": [
+   {
+    "en": "2 times larger",
+    "el": "2 φορές μεγαλύτερες"
+   },
+   {
+    "en": "4 times larger",
+    "el": "4 φορές μεγαλύτερες"
+   },
+   {
+    "en": "unchanged",
+    "el": "ίδιες"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "power_linear",
+   null,
+   "acm_core_load"
+  ],
+  "x": {
+   "en": "Copper loss = I²R (slide 15): 2² = 4 times.",
+   "el": "Απώλειες χαλκού = I²R (slide 15): 2² = 4 φορές."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-efficiency-calc",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A power transformer takes 1 000 W with typical losses of 3 %. Its output is:",
+   "el": "Ένας μετασχηματιστής ισχύος παίρνει 1 000 W με τυπικές απώλειες 3 %. Η έξοδός του είναι:"
+  },
+  "o": [
+   {
+    "en": "1 030 W",
+    "el": "1 030 W"
+   },
+   {
+    "en": "30 W",
+    "el": "30 W"
+   },
+   {
+    "en": "970 W",
+    "el": "970 W"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "energy_created",
+   "acm_loss_output",
+   null
+  ],
+  "x": {
+   "en": "Slide 15: typical losses 3 %, efficiency about 97 %: 0.97 × 1 000 = 970 W.",
+   "el": "Slide 15: τυπικές απώλειες 3 %, απόδοση περίπου 97 %: 0,97 × 1 000 = 970 W."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-no-load",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "With the secondary open, the primary of a real transformer draws:",
+   "el": "Με ανοιχτό δευτερεύον, το πρωτεύον ενός πραγματικού μετασχηματιστή παίρνει:"
+  },
+  "o": [
+   {
+    "en": "no current at all",
+    "el": "καθόλου ρεύμα"
+   },
+   {
+    "en": "a small exciting current",
+    "el": "ένα μικρό ρεύμα διέγερσης"
+   },
+   {
+    "en": "its full-load current",
+    "el": "το ρεύμα πλήρους φορτίου"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_ideal_real",
+   null,
+   "acm_noload_full"
+  ],
+  "x": {
+   "en": "Slides 17–18: a small no-load current I₀ flows, limited by the back EMF; it supplies the core losses and sets up the flux.",
+   "el": "Slides 17–18: ρέει ένα μικρό ρεύμα χωρίς φορτίο I₀, που το περιορίζει η back EMF· καλύπτει τις απώλειες πυρήνα και δημιουργεί τη ροή."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-i0-parts",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The no-load primary current has two parts. They are:",
+   "el": "Το ρεύμα πρωτεύοντος χωρίς φορτίο έχει δύο συνιστώσες. Είναι:"
+  },
+  "o": [
+   {
+    "en": "an in-phase part for the core losses and a part that sets up the flux",
+    "el": "μια συμφασική για τις απώλειες πυρήνα και μια που δημιουργεί τη ροή"
+   },
+   {
+    "en": "a part for the copper losses of the secondary and a part for the load",
+    "el": "μια για τις απώλειες χαλκού του δευτερεύοντος και μια για το φορτίο"
+   },
+   {
+    "en": "a DC part and an AC part",
+    "el": "μια DC και μια AC"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_noload_full",
+   "acm_dc_to_ac"
+  ],
+  "x": {
+   "en": "Slide 18: an in-phase current supplying the core losses (eddy current and hysteresis) and a small current that sets up the magnetic flux.",
+   "el": "Slide 18: ένα συμφασικό ρεύμα που καλύπτει τις απώλειες πυρήνα (δινορρεύματα, υστέρηση) και ένα μικρό ρεύμα που δημιουργεί τη μαγνητική ροή."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-on-load",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A load is connected to the secondary. Why does the primary current rise?",
+   "el": "Συνδέεται φορτίο στο δευτερεύον. Γιατί ανεβαίνει το ρεύμα του πρωτεύοντος;"
+  },
+  "o": [
+   {
+    "en": "the secondary field opposes the primary field, so the back EMF of the primary falls",
+    "el": "το πεδίο του δευτερεύοντος αντιτίθεται στο πεδίο του πρωτεύοντος, άρα πέφτει η back EMF του πρωτεύοντος"
+   },
+   {
+    "en": "the secondary current flows back through the core into the primary",
+    "el": "το ρεύμα του δευτερεύοντος γυρίζει μέσω του πυρήνα στο πρωτεύον"
+   },
+   {
+    "en": "the supply voltage rises",
+    "el": "ανεβαίνει η τάση τροφοδοσίας"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_core_connects",
+   "acm_supply_rises"
+  ],
+  "x": {
+   "en": "Slides 19–20: Φ<sub>S</sub> opposes Φ<sub>P</sub>, the combined field is weaker, the back EMF falls and I<sub>P</sub> rises until the core field is restored.",
+   "el": "Slides 19–20: η Φ<sub>S</sub> αντιτίθεται στη Φ<sub>P</sub>, το συνολικό πεδίο εξασθενεί, η back EMF πέφτει και το I<sub>P</sub> ανεβαίνει ώσπου να επανέλθει το πεδίο του πυρήνα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-polarity",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Facing the low-voltage side of a power transformer, terminal H1 is:",
+   "el": "Κοιτώντας την πλευρά χαμηλής τάσης ενός μετασχηματιστή ισχύος, ο ακροδέκτης H1 είναι:"
+  },
+  "o": [
+   {
+    "en": "on the right",
+    "el": "δεξιά"
+   },
+   {
+    "en": "on the left",
+    "el": "αριστερά"
+   },
+   {
+    "en": "in the middle",
+    "el": "στη μέση"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_h1_right",
+   null,
+   "acm_h1_right"
+  ],
+  "x": {
+   "en": "Slide 22: facing the low-voltage bushing, H1 is always on the left and H2 on the right (H3 further right on three-phase units).",
+   "el": "Slide 22: κοιτώντας τον μονωτήρα χαμηλής τάσης, το H1 είναι πάντα αριστερά και το H2 δεξιά (H3 πιο δεξιά στους τριφασικούς)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-v-calc",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A transformer has 1 000 primary turns and 250 secondary turns, with 115 V on the primary. The secondary voltage is:",
+   "el": "Μετασχηματιστής έχει 1 000 σπείρες πρωτεύον και 250 δευτερεύον, με 115 V στο πρωτεύον. Η τάση του δευτερεύοντος είναι:"
+  },
+  "o": [
+   {
+    "en": "460 V",
+    "el": "460 V"
+   },
+   {
+    "en": "28.75 V",
+    "el": "28,75 V"
+   },
+   {
+    "en": "250 V",
+    "el": "250 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "inverted",
+   null,
+   "acm_ratio_mixed"
+  ],
+  "x": {
+   "en": "E<sub>2</sub> = E<sub>1</sub> × N<sub>2</sub> / N<sub>1</sub> = 115 × 250 / 1 000 = 28.75 V (slide 24).",
+   "el": "E<sub>2</sub> = E<sub>1</sub> × N<sub>2</sub> / N<sub>1</sub> = 115 × 250 / 1 000 = 28,75 V (slide 24)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-i-calc",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "In the same transformer (1 000 : 250 turns) the secondary load draws 8 A. The primary current is:",
+   "el": "Στον ίδιο μετασχηματιστή (1 000 : 250 σπείρες) το φορτίο του δευτερεύοντος παίρνει 8 A. Το ρεύμα του πρωτεύοντος είναι:"
+  },
+  "o": [
+   {
+    "en": "2 A",
+    "el": "2 A"
+   },
+   {
+    "en": "32 A",
+    "el": "32 A"
+   },
+   {
+    "en": "8 A",
+    "el": "8 A"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_current_same_way",
+   "acm_current_equal"
+  ],
+  "x": {
+   "en": "N<sub>S</sub> / N<sub>P</sub> = I<sub>P</sub> / I<sub>S</sub> → I<sub>P</sub> = 8 × 250 / 1 000 = 2 A. Voltage down 4 times, current up 4 times on the secondary (slide 24).",
+   "el": "N<sub>S</sub> / N<sub>P</sub> = I<sub>P</sub> / I<sub>S</sub> → I<sub>P</sub> = 8 × 250 / 1 000 = 2 A. Η τάση πέφτει 4 φορές, το ρεύμα του δευτερεύοντος είναι 4 φορές μεγαλύτερο (slide 24)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-transmission",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Power is transmitted over long distances at high voltage in order to:",
+   "el": "Η ισχύς μεταφέρεται σε μεγάλες αποστάσεις σε υψηλή τάση για να:"
+  },
+  "o": [
+   {
+    "en": "increase the power delivered beyond the source power",
+    "el": "αυξηθεί η ισχύς πάνω από την ισχύ της πηγής"
+   },
+   {
+    "en": "allow motors and lamps to run on high voltage",
+    "el": "λειτουργούν κινητήρες και λάμπες σε υψηλή τάση"
+   },
+   {
+    "en": "reduce the line loss",
+    "el": "μειωθούν οι απώλειες της γραμμής"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "energy_created",
+   "acm_use_hv",
+   null
+  ],
+  "x": {
+   "en": "Slide 25: the voltage is stepped up at the source to reduce line loss, and stepped down where it is used.",
+   "el": "Slide 25: η τάση ανυψώνεται στην πηγή για να μειωθούν οι απώλειες της γραμμής, και υποβιβάζεται εκεί που χρησιμοποιείται."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-star-line",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A star-connected secondary gives 115 V per phase. The voltage between two lines is about:",
+   "el": "Ένα δευτερεύον σε αστέρα δίνει 115 V ανά φάση. Η τάση ανάμεσα σε δύο γραμμές είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "115 V",
+    "el": "115 V"
+   },
+   {
+    "en": "199 V",
+    "el": "199 V"
+   },
+   {
+    "en": "4.9 V",
+    "el": "4,9 V"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_star_delta",
+   null,
+   "acm_cube_root"
+  ],
+  "x": {
+   "en": "Star: V<sub>line</sub> = 1.73 × V<sub>phase</sub> = 1.73 × 115 ≈ 199 V (3.17 slide 22). The cube root on 3.15 slide 27 is a misprint.",
+   "el": "Αστέρας: V<sub>γραμμής</sub> = 1,73 × V<sub>φάσης</sub> = 1,73 × 115 ≈ 199 V (Γεννήτριες AC, slide 22). Η κυβική ρίζα του slide 27 είναι λάθος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-kva-kw",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A kVA rating is:",
+   "el": "Η ονομαστική τιμή σε kVA είναι:"
+  },
+  "o": [
+   {
+    "en": "the apparent power: volts × amperes, without the power factor",
+    "el": "η φαινόμενη ισχύς: volt × ampere, χωρίς τον συντελεστή ισχύος"
+   },
+   {
+    "en": "the true power, including the power factor",
+    "el": "η πραγματική ισχύς, μαζί με τον συντελεστή ισχύος"
+   },
+   {
+    "en": "the reactive power only",
+    "el": "μόνο η άεργος ισχύς"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_kva_true",
+   "acm_kva_reactive"
+  ],
+  "x": {
+   "en": "Slide 28: kVA is the direct product of voltage and current; it does not take the PF into account, so it is the apparent power. kW = kVA × PF is the true (active) power. (Slides 27–28 swap the names: see Corrections.)",
+   "el": "Slide 28: τα kVA είναι το γινόμενο τάσης και ρεύματος· δεν λαμβάνουν υπόψη τον PF, άρα είναι η φαινόμενη ισχύς. kW = kVA × PF είναι η πραγματική (ενεργός) ισχύς. (Τα slides 27–28 μπερδεύουν τα ονόματα: βλ. Διορθώσεις.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-kw-calc",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A single-phase load takes 20 A at 115 V with a power factor of 0.8. The kVA and kW are:",
+   "el": "Μονοφασικό φορτίο παίρνει 20 A στα 115 V με συντελεστή ισχύος 0,8. Τα kVA και kW είναι:"
+  },
+  "o": [
+   {
+    "en": "1.84 kVA and 2.3 kW",
+    "el": "1,84 kVA και 2,3 kW"
+   },
+   {
+    "en": "2.3 kVA and 1.84 kW",
+    "el": "2,3 kVA και 1,84 kW"
+   },
+   {
+    "en": "2.3 kVA and 2.3 kW",
+    "el": "2,3 kVA και 2,3 kW"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_kva_true",
+   null,
+   "acm_pf_ignored"
+  ],
+  "x": {
+   "en": "kVA = 115 × 20 / 1 000 = 2.3 kVA; kW = 2.3 × 0.8 = 1.84 kW (slide 28).",
+   "el": "kVA = 115 × 20 / 1 000 = 2,3 kVA· kW = 2,3 × 0,8 = 1,84 kW (slide 28)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-kva3-calc",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 3,
+  "units": "SI",
+  "q": {
+   "en": "A three-phase transformer supplies 50 A per line at 200 V between lines. Its load in kVA is about:",
+   "el": "Τριφασικός μετασχηματιστής δίνει 50 A ανά γραμμή με 200 V ανάμεσα στις γραμμές. Το φορτίο του σε kVA είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "10 kVA",
+    "el": "10 kVA"
+   },
+   {
+    "en": "30 kVA",
+    "el": "30 kVA"
+   },
+   {
+    "en": "17.3 kVA",
+    "el": "17,3 kVA"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_three_forgot",
+   "acm_three_times",
+   null
+  ],
+  "x": {
+   "en": "Three-phase: kVA = 1.732 × V × I / 1 000 = 1.732 × 200 × 50 / 1 000 ≈ 17.3 kVA (slide 28, with line values).",
+   "el": "Τριφασικό: kVA = 1,732 × V × I / 1 000 = 1,732 × 200 × 50 / 1 000 ≈ 17,3 kVA (slide 28, με τιμές γραμμής)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-auto-iso",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The main disadvantage of an autotransformer is that it:",
+   "el": "Το κύριο μειονέκτημα του αυτομετασχηματιστή είναι ότι:"
+  },
+  "o": [
+   {
+    "en": "gives no electrical isolation between primary and secondary",
+    "el": "δεν δίνει ηλεκτρική απομόνωση ανάμεσα σε πρωτεύον και δευτερεύον"
+   },
+   {
+    "en": "is heavier than a two-winding transformer",
+    "el": "είναι βαρύτερος από μετασχηματιστή δύο τυλιγμάτων"
+   },
+   {
+    "en": "can only step voltage down",
+    "el": "μπορεί μόνο να υποβιβάζει τάση"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_auto_heavy",
+   "acm_auto_down"
+  ],
+  "x": {
+   "en": "Slide 29: smaller, lighter, cheaper, lower losses; but no isolation between primary and secondary. It can step up or down (slide 30).",
+   "el": "Slide 29: μικρότερος, ελαφρύτερος, φθηνότερος, λιγότερες απώλειες· αλλά χωρίς απομόνωση ανάμεσα σε πρωτεύον και δευτερεύον. Μπορεί να ανυψώνει ή να υποβιβάζει (slide 30)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L30-auto-calc",
+  "lesson": "L30",
+  "topic": "3.15",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "An autotransformer has 230 V across its whole winding of 1 000 turns. The load is connected across 500 turns. The load voltage is:",
+   "el": "Αυτομετασχηματιστής έχει 230 V σε όλο το τύλιγμα των 1 000 σπειρών. Το φορτίο συνδέεται σε 500 σπείρες. Η τάση του φορτίου είναι:"
+  },
+  "o": [
+   {
+    "en": "460 V",
+    "el": "460 V"
+   },
+   {
+    "en": "230 V",
+    "el": "230 V"
+   },
+   {
+    "en": "115 V",
+    "el": "115 V"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "inverted",
+   "acm_tap_full",
+   null
+  ],
+  "x": {
+   "en": "Step-down: source across the whole winding, load across a part. 230 × 500 / 1 000 = 115 V: the middle tap gives 50 % (slide 30).",
+   "el": "Υποβιβασμός: πηγή σε όλο το τύλιγμα, φορτίο σε τμήμα του. 230 × 500 / 1 000 = 115 V: η μεσαία λήψη δίνει 50 % (slide 30)."
+  },
+  "status": "new"
+ }
+]

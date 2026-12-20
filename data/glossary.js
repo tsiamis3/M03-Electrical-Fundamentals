@@ -32,7 +32,11 @@ window.M3_GLOSSARY = {
      "L22",
      "L23",
      "L24",
-     "L25"
+     "L25",
+     "L29",
+     "L30",
+     "L31",
+     "L32"
     ],
     "deep": [
      "L03",
@@ -43,6 +47,8 @@ window.M3_GLOSSARY = {
      "L21",
      "L22",
      "L25",
+     "L31",
+     "L32",
      "em-antennas",
      "em-skin",
      "em-tdr",
@@ -81,7 +87,10 @@ window.M3_GLOSSARY = {
      "L25",
      "L26",
      "L27",
-     "L28"
+     "L28",
+     "L29",
+     "L31",
+     "L32"
     ],
     "deep": [
      "L07",
@@ -95,6 +104,8 @@ window.M3_GLOSSARY = {
      "L26",
      "L27",
      "L28",
+     "L29",
+     "L31",
      "em-paschen",
      "em-skin",
      "em-tdr",
@@ -131,7 +142,9 @@ window.M3_GLOSSARY = {
      "L25",
      "L26",
      "L27",
-     "L28"
+     "L28",
+     "L30",
+     "L32"
     ],
     "deep": [
      "L03",
@@ -145,6 +158,7 @@ window.M3_GLOSSARY = {
      "L25",
      "L27",
      "L28",
+     "L29",
      "em-vectors",
      "maxwell"
     ]
@@ -183,7 +197,8 @@ window.M3_GLOSSARY = {
     ],
     "deep": [
      "L03",
-     "L17"
+     "L17",
+     "L29"
     ]
    }
   },
@@ -330,7 +345,8 @@ window.M3_GLOSSARY = {
     "lessons": [
      "L11",
      "L12",
-     "L13"
+     "L13",
+     "L32"
     ],
     "deep": []
    }
@@ -657,7 +673,8 @@ window.M3_GLOSSARY = {
      "L14",
      "L15",
      "L20",
-     "L28"
+     "L28",
+     "L31"
     ],
     "deep": [
      "L05",
@@ -878,10 +895,12 @@ window.M3_GLOSSARY = {
    "seen": {
     "lessons": [
      "L11",
-     "L13"
+     "L13",
+     "L32"
     ],
     "deep": [
      "L21",
+     "L32",
      "easa-energy",
      "easa-preferred-values"
     ]
@@ -1172,7 +1191,10 @@ window.M3_GLOSSARY = {
      "L25",
      "L26",
      "L27",
-     "L28"
+     "L28",
+     "L29",
+     "L30",
+     "L31"
     ],
     "deep": []
    }

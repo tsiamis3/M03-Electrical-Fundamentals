@@ -934,8 +934,8 @@
     "el": "Γιατί ένας μετασχηματιστής δεν δουλεύει με DC;"
    },
    "a": {
-    "en": "No change of flux, no induction and no back emf: a huge primary current.",
-    "el": "Χωρίς μεταβολή ροής δεν υπάρχει επαγωγή ούτε back EMF: τεράστιο ρεύμα στο πρωτεύον."
+    "en": "Only a changing current makes the changing flux that mutual induction needs: AC or pulsating DC works, pure DC does not.",
+    "el": "Μόνο ένα μεταβαλλόμενο ρεύμα δίνει τη μεταβαλλόμενη ροή που χρειάζεται η αμοιβαία επαγωγή: AC ή παλμική DC δουλεύει, καθαρή DC όχι."
    },
    "isle": "M",
    "up": false

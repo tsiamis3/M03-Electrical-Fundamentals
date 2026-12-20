@@ -1,0 +1,722 @@
+[
+ {
+  "id": "L32-sync-400",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "The synchronous speed of a 4-pole motor on 400 Hz is:",
+   "el": "Η σύγχρονη ταχύτητα κινητήρα 4 πόλων στα 400 Hz είναι:"
+  },
+  "o": [
+   {
+    "en": "12 000 rpm",
+    "el": "12 000 rpm"
+   },
+   {
+    "en": "6 000 rpm",
+    "el": "6 000 rpm"
+   },
+   {
+    "en": "1 600 rpm",
+    "el": "1 600 rpm"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_pairs_poles",
+   "acm_rpm_formula"
+  ],
+  "x": {
+   "en": "rpm = 120 × f / P = 120 × 400 / 4 = 12 000 rpm (slide 3).",
+   "el": "rpm = 120 × f / P = 120 × 400 / 4 = 12 000 rpm (slide 3)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-seven",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Compared with a 60 Hz motor with the same number of poles, a 400 Hz aircraft motor turns:",
+   "el": "Σε σχέση με κινητήρα 60 Hz με τους ίδιους πόλους, ένας κινητήρας αεροσκάφους 400 Hz γυρίζει:"
+  },
+  "o": [
+   {
+    "en": "at the same speed",
+    "el": "με την ίδια ταχύτητα"
+   },
+   {
+    "en": "about seven times slower",
+    "el": "περίπου επτά φορές πιο αργά"
+   },
+   {
+    "en": "about seven times faster",
+    "el": "περίπου επτά φορές πιο γρήγορα"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_freq_speed",
+   "acm_freq_speed",
+   null
+  ],
+  "x": {
+   "en": "Slide 4: speed ∝ frequency; 400 / 60 ≈ 6.7, \"about seven times\". So 400 Hz motors drive heavy loads through reduction gears.",
+   "el": "Slide 4: η ταχύτητα ∝ συχνότητα· 400 / 60 ≈ 6,7, «περίπου επτά φορές». Γι' αυτό οι κινητήρες 400 Hz κινούν βαριά φορτία μέσω μειωτήρων."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-uses",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "Which motor is typically used for a flux gate compass or a propeller synchronizer?",
+   "el": "Ποιος κινητήρας χρησιμοποιείται τυπικά σε flux gate compass ή σε σύστημα συγχρονισμού ελίκων;"
+  },
+  "o": [
+   {
+    "en": "three-phase synchronous",
+    "el": "τριφασικός σύγχρονος"
+   },
+   {
+    "en": "single-phase shaded pole",
+    "el": "μονοφασικός shaded pole"
+   },
+   {
+    "en": "AC series (universal)",
+    "el": "σειράς AC (universal)"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_shaded_use",
+   "acm_universal_use"
+  ],
+  "x": {
+   "en": "Slide 5: three-phase synchronous motors run at constant synchronous speed: flux gate compasses and propeller synchronizer systems.",
+   "el": "Slide 5: οι τριφασικοί σύγχρονοι κινητήρες τρέχουν σε σταθερή σύγχρονη ταχύτητα: flux gate compasses και συγχρονισμός ελίκων."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-poles-calc",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 60 Hz three-phase induction motor has a rated speed of 1 750 rpm. Its number of poles and synchronous speed are:",
+   "el": "Τριφασικός κινητήρας επαγωγής 60 Hz έχει ονομαστική ταχύτητα 1 750 rpm. Οι πόλοι και η σύγχρονη ταχύτητα είναι:"
+  },
+  "o": [
+   {
+    "en": "2 poles, 3 600 rpm",
+    "el": "2 πόλοι, 3 600 rpm"
+   },
+   {
+    "en": "4 poles, 1 800 rpm",
+    "el": "4 πόλοι, 1 800 rpm"
+   },
+   {
+    "en": "4 poles, 1 750 rpm",
+    "el": "4 πόλοι, 1 750 rpm"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_pairs_poles",
+   null,
+   "acm_rated_sync"
+  ],
+  "x": {
+   "en": "Slides 6–7: P = 120 × 60 / 1 750 ≈ 4.1 → 4 poles; synchronous speed = 7 200 / 4 = 1 800 rpm, slightly above the rated speed.",
+   "el": "Slides 6–7: P = 120 × 60 / 1 750 ≈ 4,1 → 4 πόλοι· σύγχρονη ταχύτητα = 7 200 / 4 = 1 800 rpm, λίγο πάνω από την ονομαστική."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-squirrel",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The rotor of a squirrel cage induction motor consists of:",
+   "el": "Ο δρομέας ενός κινητήρα επαγωγής κλωβού (squirrel cage) αποτελείται από:"
+  },
+  "o": [
+   {
+    "en": "a DC-fed winding with slip rings",
+    "el": "τύλιγμα με τροφοδοσία DC μέσω δακτυλίων"
+   },
+   {
+    "en": "an iron core with copper or aluminium bars joined by end rings",
+    "el": "σιδερένιο πυρήνα με ράβδους χαλκού ή αλουμινίου ενωμένες με ακραίους δακτυλίους"
+   },
+   {
+    "en": "a permanent magnet",
+    "el": "μόνιμο μαγνήτη"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_sync_rotor",
+   null,
+   "acm_sync_rotor"
+  ],
+  "x": {
+   "en": "Slide 7: longitudinal copper or aluminium bars embedded in the iron core, welded to a heavy ring at each end: the squirrel cage. No connection to the supply.",
+   "el": "Slide 7: διαμήκεις ράβδοι χαλκού ή αλουμινίου μέσα στον σιδερένιο πυρήνα, συγκολλημένες σε βαρύ δακτύλιο σε κάθε άκρο: ο κλωβός. Καμία σύνδεση με την τροφοδοσία."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-why-slip",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Why can an induction motor's rotor never turn at synchronous speed?",
+   "el": "Γιατί ο δρομέας κινητήρα επαγωγής δεν μπορεί ποτέ να γυρίσει με τη σύγχρονη ταχύτητα;"
+  },
+  "o": [
+   {
+    "en": "friction in the bearings always stops it",
+    "el": "η τριβή στα ρουλεμάν το εμποδίζει πάντα"
+   },
+   {
+    "en": "the frequency of the supply is too low",
+    "el": "η συχνότητα της τροφοδοσίας είναι πολύ χαμηλή"
+   },
+   {
+    "en": "the bars would cut no flux: no EMF, no current, no torque",
+    "el": "οι ράβδοι δεν θα έκοβαν ροή: χωρίς ΗΕΔ, χωρίς ρεύμα, χωρίς ροπή"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_slip_friction",
+   "acm_freq_speed",
+   null
+  ],
+  "x": {
+   "en": "Slide 9: at synchronous speed the rotor conductors are not cut by any lines of force; no EMF, no current, no torque, and the rotor slows down. There must always be slip.",
+   "el": "Slide 9: στη σύγχρονη ταχύτητα οι αγωγοί του δρομέα δεν κόβονται από δυναμικές γραμμές· καμία ΗΕΔ, κανένα ρεύμα, καμία ροπή, και ο δρομέας επιβραδύνει. Πάντα υπάρχει ολίσθηση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-slip-deck",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A rotor turns at 1 750 rpm; the synchronous speed is 1 800 rpm. The slip is:",
+   "el": "Ένας δρομέας γυρίζει στις 1 750 rpm· η σύγχρονη ταχύτητα είναι 1 800 rpm. Η ολίσθηση είναι:"
+  },
+  "o": [
+   {
+    "en": "2.78 %",
+    "el": "2,78 %"
+   },
+   {
+    "en": "2.86 %",
+    "el": "2,86 %"
+   },
+   {
+    "en": "50 %",
+    "el": "50 %"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_slip_rotor",
+   "acm_slip_rpm"
+  ],
+  "x": {
+   "en": "Slip = 50 / 1 800 = 2.78 % of the synchronous speed (slide 9).",
+   "el": "Ολίσθηση = 50 / 1 800 = 2,78 % της σύγχρονης ταχύτητας (slide 9)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-slip-calc",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 400 Hz, 4-pole induction motor runs at 11 400 rpm. Its slip is:",
+   "el": "Κινητήρας επαγωγής 400 Hz, 4 πόλων, γυρίζει στις 11 400 rpm. Η ολίσθηση είναι:"
+  },
+  "o": [
+   {
+    "en": "600 %",
+    "el": "600 %"
+   },
+   {
+    "en": "5 %",
+    "el": "5 %"
+   },
+   {
+    "en": "0.5 %",
+    "el": "0,5 %"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_slip_rpm",
+   null,
+   "acm_slip_scale"
+  ],
+  "x": {
+   "en": "Synchronous = 120 × 400 / 4 = 12 000 rpm; slip = (12 000 − 11 400) / 12 000 = 600 / 12 000 = 5 %.",
+   "el": "Σύγχρονη = 120 × 400 / 4 = 12 000 rpm· ολίσθηση = (12 000 − 11 400) / 12 000 = 600 / 12 000 = 5 %."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-single-start",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A single-phase induction motor with only its running winding, at rest, is switched on. It:",
+   "el": "Μονοφασικός κινητήρας επαγωγής με μόνο το τύλιγμα λειτουργίας, ακίνητος, τροφοδοτείται. Ο κινητήρας:"
+  },
+  "o": [
+   {
+    "en": "does not start, because the field only pulsates",
+    "el": "δεν ξεκινά, γιατί το πεδίο μόνο πάλλεται"
+   },
+   {
+    "en": "starts in the direction set by the supply polarity",
+    "el": "ξεκινά προς τη φορά που ορίζει η πολικότητα"
+   },
+   {
+    "en": "starts at half speed",
+    "el": "ξεκινά στη μισή ταχύτητα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_single_polarity",
+   "acm_single_half"
+  ],
+  "x": {
+   "en": "Slide 10: one winding gives a pulsating field; the turning forces are equal in each direction, so the rotor does not turn. Once started, it keeps turning that way.",
+   "el": "Slide 10: ένα τύλιγμα δίνει παλλόμενο πεδίο· οι ροπές είναι ίσες προς κάθε φορά, άρα ο δρομέας δεν γυρίζει. Αν ξεκινήσει, συνεχίζει προς εκείνη τη φορά."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-sync-principle",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a synchronous motor the rotor turns at exactly the speed of the rotating field because:",
+   "el": "Στον σύγχρονο κινητήρα ο δρομέας γυρίζει ακριβώς με την ταχύτητα του στρεφόμενου πεδίου γιατί:"
+  },
+  "o": [
+   {
+    "en": "currents are induced in its bars by slip",
+    "el": "επάγονται ρεύματα στις ράβδους του λόγω ολίσθησης"
+   },
+   {
+    "en": "its own DC (or permanent-magnet) field locks to the stator field",
+    "el": "το δικό του πεδίο DC (ή μόνιμου μαγνήτη) «κλειδώνει» με το πεδίο του στάτη"
+   },
+   {
+    "en": "its supply frequency is higher than the stator's",
+    "el": "η συχνότητα τροφοδοσίας του είναι μεγαλύτερη από του στάτη"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_sync_induction",
+   null,
+   "acm_freq_speed"
+  ],
+  "x": {
+   "en": "Slides 11–13: DC on the rotor makes a field that locks with the rotating stator field; the torque does not depend on induced rotor currents.",
+   "el": "Slides 11–13: η DC στον δρομέα δίνει πεδίο που κλειδώνει με το στρεφόμενο πεδίο του στάτη· η ροπή δεν εξαρτάται από επαγόμενα ρεύματα στον δρομέα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-pull-out",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A synchronous motor is loaded more and more. When the load is too large, the motor:",
+   "el": "Ένας σύγχρονος κινητήρας φορτίζεται όλο και περισσότερο. Όταν το φορτίο γίνει πολύ μεγάλο, ο κινητήρας:"
+  },
+  "o": [
+   {
+    "en": "keeps synchronous speed but draws less current",
+    "el": "κρατά τη σύγχρονη ταχύτητα αλλά παίρνει λιγότερο ρεύμα"
+   },
+   {
+    "en": "speeds up above synchronous speed",
+    "el": "επιταχύνει πάνω από τη σύγχρονη"
+   },
+   {
+    "en": "pulls out of synchronism",
+    "el": "χάνει τον συγχρονισμό"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_sync_current",
+   "acm_sync_faster",
+   null
+  ],
+  "x": {
+   "en": "Slide 12: under load the rotor falls momentarily behind, then keeps the same speed; if the load is too large it pulls out of synchronism: overloaded.",
+   "el": "Slide 12: με φορτίο ο δρομέας μένει στιγμιαία πίσω, μετά κρατά την ίδια ταχύτητα· αν το φορτίο είναι υπερβολικό, χάνει τον συγχρονισμό: υπερφόρτιση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-sync-start",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The most common way to start a synchronous motor is:",
+   "el": "Ο πιο συνηθισμένος τρόπος εκκίνησης σύγχρονου κινητήρα είναι:"
+  },
+  "o": [
+   {
+    "en": "a squirrel cage winding on the rotor, then DC is connected",
+    "el": "τύλιγμα κλωβού στον δρομέα, και μετά σύνδεση της DC"
+   },
+   {
+    "en": "a centrifugal switch on the starting winding",
+    "el": "φυγοκεντρικός διακόπτης στο τύλιγμα εκκίνησης"
+   },
+   {
+    "en": "it is self-starting: no method is needed",
+    "el": "είναι αυτοεκκινούμενος: δεν χρειάζεται τίποτα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_centrifugal_sync",
+   "acm_sync_self"
+  ],
+  "x": {
+   "en": "Slide 15: synchronous motors are not self-starting. The squirrel cage winding brings the rotor almost to synchronous speed; the DC is then connected and the rotor pulls into step. This is the more common method.",
+   "el": "Slide 15: οι σύγχρονοι κινητήρες δεν ξεκινούν μόνοι. Το τύλιγμα κλωβού φέρνει τον δρομέα σχεδόν στη σύγχρονη ταχύτητα· μετά συνδέεται η DC και ο δρομέας συγχρονίζεται. Αυτή είναι η συνηθέστερη μέθοδος."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-reverse-3ph",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "To reverse a three-phase induction motor:",
+   "el": "Για να αντιστραφεί η φορά τριφασικού κινητήρα επαγωγής:"
+  },
+  "o": [
+   {
+    "en": "reverse the polarity of all three leads",
+    "el": "αντιστρέφεις την πολικότητα και των τριών γραμμών"
+   },
+   {
+    "en": "swap any two of the three leads",
+    "el": "εναλλάσσεις οποιεσδήποτε δύο από τις τρεις γραμμές"
+   },
+   {
+    "en": "reverse the starting winding",
+    "el": "αντιστρέφεις το τύλιγμα εκκίνησης"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_reverse_all",
+   null,
+   "acm_reverse_single"
+  ],
+  "x": {
+   "en": "Slides 16, 19: reversing two of the leads reverses the rotating field. (A two-phase motor: reverse one phase; single-phase: reverse the starting winding.)",
+   "el": "Slides 16, 19: αλλάζοντας δύο γραμμές αντιστρέφεται το στρεφόμενο πεδίο. (Διφασικός: αντιστροφή μιας φάσης· μονοφασικός: αντιστροφή του τυλίγματος εκκίνησης.)"
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-pole-speed",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Switching more pairs of poles into a three-phase motor's winding (same frequency) makes it run:",
+   "el": "Αν μπουν περισσότερα ζεύγη πόλων στο τύλιγμα τριφασικού κινητήρα (ίδια συχνότητα), ο κινητήρας γυρίζει:"
+  },
+  "o": [
+   {
+    "en": "faster",
+    "el": "πιο γρήγορα"
+   },
+   {
+    "en": "slower",
+    "el": "πιο αργά"
+   },
+   {
+    "en": "in the opposite direction",
+    "el": "ανάποδα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_poles_speed",
+   null,
+   "acm_poles_dir"
+  ],
+  "x": {
+   "en": "Slide 16: reducing the pairs of poles increases the speed, increasing them reduces it (rpm = 120 f / P).",
+   "el": "Slide 16: λιγότερα ζεύγη πόλων αυξάνουν την ταχύτητα, περισσότερα τη μειώνουν (rpm = 120 f / P)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-open-phase",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "A three-phase motor loses one supply lead while running. According to the notes it:",
+   "el": "Ένας τριφασικός κινητήρας χάνει μια γραμμή τροφοδοσίας ενώ δουλεύει. Σύμφωνα με τις σημειώσεις:"
+  },
+  "o": [
+   {
+    "en": "stops at once",
+    "el": "σταματά αμέσως"
+   },
+   {
+    "en": "keeps running at about one-third of rated power, but would not start",
+    "el": "συνεχίζει με περίπου το ένα τρίτο της ονομαστικής ισχύος, αλλά δεν θα ξεκινούσε"
+   },
+   {
+    "en": "keeps running at full power",
+    "el": "συνεχίζει με πλήρη ισχύ"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_open_stop",
+   null,
+   "acm_open_full"
+  ],
+  "x": {
+   "en": "Slide 19: it continues to run but delivers only one-third of rated power; neither a three-phase nor a two-phase motor will start like this. Slide 32: it refuses to turn and growls.",
+   "el": "Slide 19: συνεχίζει να γυρίζει αλλά δίνει μόνο το ένα τρίτο της ονομαστικής ισχύος· ούτε τριφασικός ούτε διφασικός ξεκινά έτσι. Slide 32: δεν γυρίζει και «γρυλίζει»."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-shaded",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a shaded pole motor, the copper ring on part of each pole:",
+   "el": "Σε κινητήρα shaded pole, ο χάλκινος δακτύλιος σε μέρος κάθε πόλου:"
+  },
+  "o": [
+   {
+    "en": "makes the flux in the shaded part lag, giving a weak rotating field",
+    "el": "κάνει τη ροή στο σκιασμένο μέρος να καθυστερεί, δίνοντας ασθενές στρεφόμενο πεδίο"
+   },
+   {
+    "en": "carries the DC excitation",
+    "el": "φέρει τη διέγερση DC"
+   },
+   {
+    "en": "disconnects the winding at 25 % speed",
+    "el": "αποσυνδέει το τύλιγμα στο 25 % της ταχύτητας"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_sync_rotor",
+   "acm_centrifugal_sync"
+  ],
+  "x": {
+   "en": "Slides 22–24: by Lenz's law the induced ring current opposes flux changes in the shaded part, so its flux lags and sweeps across the pole: a very weak rotating field, low starting torque, small fans.",
+   "el": "Slides 22–24: κατά Lenz το ρεύμα του δακτυλίου αντιτίθεται στις μεταβολές της ροής στο σκιασμένο μέρος, που καθυστερεί και «σαρώνει» τον πόλο: πολύ ασθενές στρεφόμενο πεδίο, μικρή ροπή εκκίνησης, μικροί ανεμιστήρες."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-cap-start",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a capacitor start motor the phase shift for starting comes from:",
+   "el": "Στον κινητήρα με πυκνωτή εκκίνησης, η διαφορά φάσης για την εκκίνηση προέρχεται από:"
+  },
+  "o": [
+   {
+    "en": "a capacitor in series with the starting winding",
+    "el": "πυκνωτή σε σειρά με το τύλιγμα εκκίνησης"
+   },
+   {
+    "en": "a capacitor across the supply lines",
+    "el": "πυκνωτή παράλληλα στις γραμμές τροφοδοσίας"
+   },
+   {
+    "en": "the higher resistance of the starting winding",
+    "el": "τη μεγαλύτερη αντίσταση του τυλίγματος εκκίνησης"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_cap_parallel",
+   "acm_split_cap"
+  ],
+  "x": {
+   "en": "Slide 27: capacitors in series with the starting winding give the phase shift; the two windings have the same size and resistance. High resistance is the plain split-phase method (slide 25).",
+   "el": "Slide 27: πυκνωτές σε σειρά με το τύλιγμα εκκίνησης δίνουν τη διαφορά φάσης· τα δύο τυλίγματα έχουν ίδιο μέγεθος και αντίσταση. Η μεγάλη αντίσταση είναι η απλή μέθοδος split phase (slide 25)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-universal",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "An AC series (universal) motor:",
+   "el": "Ένας κινητήρας σειράς AC (universal):"
+  },
+  "o": [
+   {
+    "en": "is a synchronous motor with a DC rotor",
+    "el": "είναι σύγχρονος κινητήρας με δρομέα DC"
+   },
+   {
+    "en": "has brushes and a commutator and runs on AC or DC",
+    "el": "έχει ψήκτρες και συλλέκτη και δουλεύει σε AC ή DC"
+   },
+   {
+    "en": "is an induction motor with a squirrel cage",
+    "el": "είναι κινητήρας επαγωγής με κλωβό"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_sync_rotor",
+   null,
+   "acm_universal_cage"
+  ],
+  "x": {
+   "en": "Slides 28, 31: neither induction nor synchronous; like a DC series motor it has brushes and a commutator and runs on AC or DC. Fractional-hp versions are universal motors: drills, grinders, fans.",
+   "el": "Slides 28, 31: ούτε επαγωγής ούτε σύγχρονος· σαν τον κινητήρα σειράς DC έχει ψήκτρες και συλλέκτη και δουλεύει σε AC ή DC. Οι μικροί είναι οι universal: δράπανα, τροχοί, ανεμιστήρες."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-series-fix",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "A DC series motor is redesigned for AC. To cut the eddy-current losses:",
+   "el": "Ένας κινητήρας σειράς DC σχεδιάζεται ξανά για AC. Για να μειωθούν οι απώλειες δινορρευμάτων:"
+  },
+  "o": [
+   {
+    "en": "the field poles, frame and armature are laminated",
+    "el": "ελασματοποιούνται οι πόλοι, το πλαίσιο και το τύμπανο"
+   },
+   {
+    "en": "the field gets more turns",
+    "el": "το πεδίο παίρνει περισσότερες σπείρες"
+   },
+   {
+    "en": "the frequency is raised to 400 Hz",
+    "el": "η συχνότητα ανεβαίνει στα 400 Hz"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_more_turns",
+   "acm_higher_f"
+  ],
+  "x": {
+   "en": "Slide 29: laminate the field poles, frame and armature (eddy currents); silicon-steel laminations (hysteresis); few turns and low frequency, often 25 Hz, keep the field reactance low.",
+   "el": "Slide 29: ελάσματα σε πόλους, πλαίσιο και τύμπανο (δινορρεύματα)· ελάσματα πυριτιούχου χάλυβα (υστέρηση)· λίγες σπείρες και χαμηλή συχνότητα, συχνά 25 Hz, για μικρή επαγωγική αντίσταση πεδίου."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L32-sound",
+  "lesson": "L32",
+  "topic": "3.18",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "A running AC motor \"grunts\". This usually means it is:",
+   "el": "Ένας κινητήρας AC σε λειτουργία «μουγκρίζει» (grunt). Αυτό συνήθως σημαίνει ότι:"
+  },
+  "o": [
+   {
+    "en": "running normally",
+    "el": "λειτουργεί κανονικά"
+   },
+   {
+    "en": "missing a phase",
+    "el": "του λείπει μια φάση"
+   },
+   {
+    "en": "overloaded",
+    "el": "είναι υπερφορτωμένος"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_hum_normal",
+   "acm_growl",
+   null
+  ],
+  "x": {
+   "en": "Slide 32: an even hum is normal; a grunt means overload; a three-phase motor with one lead off refuses to turn and growls; knocking means a loose coil, misalignment or worn bearings.",
+   "el": "Slide 32: ομαλό βουητό είναι φυσιολογικό· «grunt» σημαίνει υπερφόρτωση· τριφασικός με μια γραμμή ανοιχτή δεν γυρίζει και «γρυλίζει» (growl)· χτύπος σημαίνει χαλαρό πηνίο, κακή ευθυγράμμιση ή φθαρμένα ρουλεμάν."
+  },
+  "status": "new"
+ }
+]

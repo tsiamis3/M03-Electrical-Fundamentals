@@ -2214,5 +2214,429 @@
  "dc_sg_adv": {
   "en": "The starter-generator still needs a 24 V high-current source to start; its gain is one unit instead of two.",
   "el": "Ο starter-generator χρειάζεται και πάλι πηγή 24 V μεγάλου ρεύματος για την εκκίνηση· το κέρδος του είναι μία μονάδα αντί για δύο."
+ },
+ "acm_dc_to_ac": {
+  "en": "A transformer does not turn DC into AC: with steady DC there is no change of flux, so nothing is induced.",
+  "el": "Ο μετασχηματιστής δεν μετατρέπει DC σε AC: με σταθερή DC δεν μεταβάλλεται η ροή, άρα δεν επάγεται τίποτα."
+ },
+ "acm_pulsating_no": {
+  "en": "Pulsating DC still varies, so it can drive a transformer. Only pure, steady DC cannot.",
+  "el": "Η παλμική DC μεταβάλλεται, άρα μπορεί να οδηγήσει μετασχηματιστή. Μόνο η καθαρή, σταθερή DC δεν μπορεί."
+ },
+ "acm_core_connects": {
+  "en": "Primary and secondary are not electrically connected: energy passes only through the magnetic field.",
+  "el": "Πρωτεύον και δευτερεύον δεν συνδέονται ηλεκτρικά: η ενέργεια περνά μόνο μέσω του μαγνητικού πεδίου."
+ },
+ "acm_core_stores": {
+  "en": "The core guides the flux (low reluctance); it is not an energy store for the load.",
+  "el": "Ο πυρήνας οδηγεί τη ροή (χαμηλή reluctance)· δεν αποθηκεύει ενέργεια για το φορτίο."
+ },
+ "acm_load_source": {
+  "en": "Energy flows from the source to the primary, then by induction to the secondary and on to the load.",
+  "el": "Η ενέργεια πάει από την πηγή στο πρωτεύον, με επαγωγή στο δευτερεύον και από εκεί στο φορτίο."
+ },
+ "acm_ct_parallel": {
+  "en": "A current transformer measures current, so its primary is in series with the line.",
+  "el": "Ο μετασχηματιστής ρεύματος μετρά ρεύμα, άρα το πρωτεύον του είναι σε σειρά με τη γραμμή."
+ },
+ "acm_vt_ct_swap": {
+  "en": "Voltage transformer: primary across (parallel) the supply. Current transformer: primary in series, for instruments.",
+  "el": "Μετασχηματιστής τάσης: πρωτεύον παράλληλα στην τροφοδοσία. Ρεύματος: πρωτεύον σε σειρά, για όργανα."
+ },
+ "acm_ratio_mixed": {
+  "en": "The turns ratio compares turns with turns: primary turns : secondary turns.",
+  "el": "Ο λόγος σπειρών συγκρίνει σπείρες με σπείρες: σπείρες πρωτεύοντος : σπείρες δευτερεύοντος."
+ },
+ "acm_ratio_subtract": {
+  "en": "The turns ratio multiplies or divides the voltage; it never subtracts from it.",
+  "el": "Ο λόγος σπειρών πολλαπλασιάζει ή διαιρεί την τάση· δεν αφαιρεί."
+ },
+ "acm_ratio_add": {
+  "en": "The turns ratio multiplies or divides the voltage; it never adds to it.",
+  "el": "Ο λόγος σπειρών πολλαπλασιάζει ή διαιρεί την τάση· δεν προσθέτει."
+ },
+ "acm_ratio_half": {
+  "en": "Use the actual turns: E_S = E_P × N_S / N_P.",
+  "el": "Χρησιμοποίησε τις πραγματικές σπείρες: E_S = E_P × N_S / N_P."
+ },
+ "acm_ratio_only": {
+  "en": "That is the turns ratio itself, not a number of turns. Multiply it out: N_S = N_P × E_S / E_P.",
+  "el": "Αυτός είναι ο λόγος, όχι αριθμός σπειρών. Κάνε τον πολλαπλασιασμό: N_S = N_P × E_S / E_P."
+ },
+ "acm_tap_full": {
+  "en": "A centre tap is at the midpoint: it gives half the winding voltage.",
+  "el": "Η μεσαία λήψη είναι στη μέση: δίνει τη μισή τάση του τυλίγματος."
+ },
+ "acm_rf_iron": {
+  "en": "At radio frequencies the transformer has an air core, not an iron one.",
+  "el": "Στις ραδιοσυχνότητες ο μετασχηματιστής έχει πυρήνα αέρα, όχι σιδήρου."
+ },
+ "acm_no_secondary": {
+  "en": "Every transformer has a secondary; the autotransformer shares one winding for both.",
+  "el": "Κάθε μετασχηματιστής έχει δευτερεύον· ο αυτομετασχηματιστής μοιράζεται ένα τύλιγμα και για τα δύο."
+ },
+ "acm_auto_two": {
+  "en": "An autotransformer has only one winding; parts of it act as primary and secondary.",
+  "el": "Ο αυτομετασχηματιστής έχει ένα μόνο τύλιγμα· τμήματά του δρουν ως πρωτεύον και δευτερεύον."
+ },
+ "acm_coupling_diff": {
+  "en": "The coefficient of coupling is a ratio (lines that link / lines produced), never above 1.",
+  "el": "Ο συντελεστής σύζευξης είναι λόγος (γραμμές που συνδέονται / γραμμές που παράγονται), ποτέ πάνω από 1."
+ },
+ "acm_leak_residual": {
+  "en": "Residual flux is what stays in iron after magnetising; flux that misses the secondary is leakage flux.",
+  "el": "Παραμένουσα ροή είναι αυτή που μένει στον σίδηρο· η ροή που δεν φτάνει στο δευτερεύον είναι ροή σκέδασης."
+ },
+ "acm_leak_exciting": {
+  "en": "The exciting current makes the flux; the part of the flux that misses the secondary is the leakage flux.",
+  "el": "Το ρεύμα διέγερσης δημιουργεί τη ροή· το μέρος της που δεν περνά από το δευτερεύον είναι η ροή σκέδασης."
+ },
+ "acm_coupling_eff": {
+  "en": "Coupling is about flux; efficiency is output power / input power and also counts copper and core losses.",
+  "el": "Η σύζευξη αφορά τη ροή· η απόδοση είναι ισχύς εξόδου / εισόδου και μετρά και τις απώλειες χαλκού και πυρήνα."
+ },
+ "acm_coupling_ratio": {
+  "en": "The secondary voltage is set by the turns ratio, not by the coefficient of coupling.",
+  "el": "Την τάση του δευτερεύοντος την ορίζει ο λόγος σπειρών, όχι ο συντελεστής σύζευξης."
+ },
+ "acm_ct_open": {
+  "en": "An open current-transformer secondary can produce dangerously high voltage and overheat: jumper it.",
+  "el": "Ανοιχτό δευτερεύον μετασχηματιστή ρεύματος δίνει επικίνδυνα υψηλή τάση και υπερθερμαίνεται: βραχυκύκλωσέ το με jumper."
+ },
+ "acm_ct_neutral": {
+  "en": "An unused current transformer's output terminals are jumpered together, not tied to the neutral.",
+  "el": "Οι έξοδοι ενός αχρησιμοποίητου μετασχηματιστή ρεύματος βραχυκυκλώνονται μεταξύ τους, όχι στον ουδέτερο."
+ },
+ "acm_h1_load": {
+  "en": "Current transformers go with the H1 side toward the generator.",
+  "el": "Οι μετασχηματιστές ρεύματος μπαίνουν με την πλευρά H1 προς τη γεννήτρια."
+ },
+ "acm_ct_polarity": {
+  "en": "Polarity matters: H1 toward the generator, or the protection circuits get the wrong phase.",
+  "el": "Η πολικότητα μετράει: H1 προς τη γεννήτρια, αλλιώς τα κυκλώματα προστασίας παίρνουν λάθος φάση."
+ },
+ "acm_moving_parts": {
+  "en": "A transformer has no moving parts: no friction or windage, only electrical losses.",
+  "el": "Ο μετασχηματιστής δεν έχει κινούμενα μέρη: ούτε τριβές ούτε αερισμός, μόνο ηλεκτρικές απώλειες."
+ },
+ "acm_core_forgot": {
+  "en": "Don't forget the core: hysteresis and eddy currents are losses too.",
+  "el": "Μην ξεχνάς τον πυρήνα: η υστέρηση και τα δινορρεύματα είναι κι αυτά απώλειες."
+ },
+ "acm_copper_core": {
+  "en": "Copper loss is I²R in the windings; laminations act on the core.",
+  "el": "Οι απώλειες χαλκού είναι I²R στα τυλίγματα· τα ελάσματα αφορούν τον πυρήνα."
+ },
+ "acm_eddy_hyst": {
+  "en": "Circulating currents are eddy currents; hysteresis is the energy to reverse the magnetisation.",
+  "el": "Τα κυκλοφορούντα ρεύματα είναι δινορρεύματα· υστέρηση είναι η ενέργεια αναστροφής της μαγνήτισης."
+ },
+ "acm_thick_core": {
+  "en": "A solid block is the worst case: one big path for eddy currents.",
+  "el": "Ένα συμπαγές κομμάτι είναι το χειρότερο: ένας μεγάλος δρόμος για δινορρεύματα."
+ },
+ "acm_core_load": {
+  "en": "Core losses vary little with load; copper (I²R) losses grow with the load current.",
+  "el": "Οι απώλειες πυρήνα αλλάζουν λίγο με το φορτίο· οι απώλειες χαλκού (I²R) μεγαλώνουν με το ρεύμα."
+ },
+ "acm_losses_const": {
+  "en": "Copper losses depend directly on the load: more current, more I²R.",
+  "el": "Οι απώλειες χαλκού εξαρτώνται άμεσα από το φορτίο: περισσότερο ρεύμα, περισσότερο I²R."
+ },
+ "acm_loss_output": {
+  "en": "3 % is the loss; the output is the other 97 %.",
+  "el": "Το 3 % είναι η απώλεια· η έξοδος είναι το υπόλοιπο 97 %."
+ },
+ "acm_ideal_real": {
+  "en": "Only an ideal, lossless transformer would take no current at no load. A real one takes a small exciting current.",
+  "el": "Μόνο ένας ιδανικός μετασχηματιστής δεν θα έπαιρνε ρεύμα χωρίς φορτίο. Ο πραγματικός παίρνει ένα μικρό ρεύμα διέγερσης."
+ },
+ "acm_noload_full": {
+  "en": "With no load the primary current is very small compared with the full-load current.",
+  "el": "Χωρίς φορτίο το ρεύμα του πρωτεύοντος είναι πολύ μικρό σε σχέση με το ρεύμα πλήρους φορτίου."
+ },
+ "acm_supply_rises": {
+  "en": "The supply voltage stays the same; the primary current rises because the back EMF falls.",
+  "el": "Η τάση τροφοδοσίας μένει ίδια· το ρεύμα του πρωτεύοντος ανεβαίνει γιατί πέφτει η back EMF."
+ },
+ "acm_h1_right": {
+  "en": "Facing the low-voltage side, H1 is always on the left.",
+  "el": "Κοιτώντας την πλευρά χαμηλής τάσης, το H1 είναι πάντα αριστερά."
+ },
+ "acm_current_same_way": {
+  "en": "Current goes the opposite way to voltage: voltage up → current down by the same ratio.",
+  "el": "Το ρεύμα πάει αντίθετα από την τάση: τάση πάνω → ρεύμα κάτω με τον ίδιο λόγο."
+ },
+ "acm_current_equal": {
+  "en": "Primary and secondary currents differ by the turns ratio (inversely).",
+  "el": "Τα ρεύματα πρωτεύοντος και δευτερεύοντος διαφέρουν κατά τον λόγο σπειρών (αντίστροφα)."
+ },
+ "acm_use_hv": {
+  "en": "High voltage is not used by the loads: it is stepped down again where the power is used.",
+  "el": "Τα φορτία δεν δουλεύουν σε υψηλή τάση: υποβιβάζεται ξανά εκεί που χρησιμοποιείται η ισχύς."
+ },
+ "acm_star_delta": {
+  "en": "In a star the line voltage is 1.73 × the phase voltage; equal voltages belong to the delta.",
+  "el": "Στον αστέρα η τάση γραμμής είναι 1,73 × η τάση φάσης· ίσες τάσεις έχει το τρίγωνο."
+ },
+ "acm_cube_root": {
+  "en": "The cube root on 3.15 slide 27 is a misprint: V_line = 1.73 × V_phase in a star.",
+  "el": "Η κυβική ρίζα του slide 27 (Μετασχηματιστές) είναι λάθος: V_γραμμής = 1,73 × V_φάσης στον αστέρα."
+ },
+ "acm_kva_true": {
+  "en": "kVA is apparent power (V × I); true power in kW includes the power factor: kW = kVA × PF.",
+  "el": "Τα kVA είναι φαινόμενη ισχύς (V × I)· η πραγματική σε kW περιέχει τον PF: kW = kVA × PF."
+ },
+ "acm_kva_reactive": {
+  "en": "Reactive power is in kVAR. kVA is the apparent power.",
+  "el": "Η άεργος ισχύς μετριέται σε kVAR. Τα kVA είναι φαινόμενη ισχύς."
+ },
+ "acm_pf_ignored": {
+  "en": "kW takes the power factor into account: kW = kVA × PF.",
+  "el": "Τα kW λαμβάνουν υπόψη τον συντελεστή ισχύος: kW = kVA × PF."
+ },
+ "acm_three_forgot": {
+  "en": "For three-phase multiply by 1.732: kVA = 1.732 × V × I / 1 000.",
+  "el": "Στο τριφασικό πολλαπλασίασε με 1,732: kVA = 1,732 × V × I / 1 000."
+ },
+ "acm_three_times": {
+  "en": "The three-phase factor is 1.732 (with line values), not 3.",
+  "el": "Ο τριφασικός συντελεστής είναι 1,732 (με τιμές γραμμής), όχι 3."
+ },
+ "acm_auto_heavy": {
+  "en": "Sharing one winding makes the autotransformer smaller and lighter, not heavier.",
+  "el": "Το κοινό τύλιγμα κάνει τον αυτομετασχηματιστή μικρότερο και ελαφρύτερο, όχι βαρύτερο."
+ },
+ "acm_auto_down": {
+  "en": "An autotransformer can step up or down: the source and load taps decide (slide 30).",
+  "el": "Ο αυτομετασχηματιστής μπορεί να ανυψώνει ή να υποβιβάζει: το αποφασίζουν οι λήψεις πηγής και φορτίου (slide 30)."
+ },
+ "acm_commutator_ac": {
+  "en": "The commutator belongs to the DC generator; an alternator uses slip rings.",
+  "el": "Ο συλλέκτης είναι της γεννήτριας DC· ο εναλλακτήρας έχει δακτυλίους ολίσθησης."
+ },
+ "acm_rectifier_alt": {
+  "en": "An alternator delivers AC through slip rings; a rectifier is added only when DC is wanted.",
+  "el": "Ο εναλλακτήρας δίνει AC μέσω δακτυλίων· ανορθωτής μπαίνει μόνο όταν θέλουμε DC."
+ },
+ "acm_pm_excite": {
+  "en": "Not this type: it has no permanent magnet and starts from residual magnetism or the battery.",
+  "el": "Όχι αυτός ο τύπος: δεν έχει μόνιμο μαγνήτη, ξεκινά από παραμένοντα μαγνητισμό ή την μπαταρία."
+ },
+ "acm_slipring_source": {
+  "en": "Slip rings only carry current; they are not a source of voltage.",
+  "el": "Οι δακτύλιοι μόνο μεταφέρουν ρεύμα· δεν είναι πηγή τάσης."
+ },
+ "acm_single_common": {
+  "en": "Aircraft alternators are almost always three-phase.",
+  "el": "Οι εναλλακτήρες αεροσκαφών είναι σχεδόν πάντα τριφασικοί."
+ },
+ "acm_rev_armature": {
+  "en": "That is the revolving-armature type: low power only, generally not used.",
+  "el": "Αυτός είναι ο τύπος περιστρεφόμενου τυμπάνου: μόνο μικρής ισχύος, γενικά δεν χρησιμοποιείται."
+ },
+ "acm_both_rotate": {
+  "en": "Only one part turns: in aircraft alternators the field rotates and the armature (stator) is fixed.",
+  "el": "Μόνο ένα μέρος γυρίζει: στους εναλλακτήρες αεροσκαφών το πεδίο περιστρέφεται, το τύμπανο (στάτης) μένει σταθερό."
+ },
+ "acm_field_big": {
+  "en": "The field current is small; the big current is the load current, so that is the one kept off slip rings.",
+  "el": "Το ρεύμα πεδίου είναι μικρό· μεγάλο είναι το ρεύμα φορτίου, γι' αυτό κρατιέται μακριά από δακτυλίους."
+ },
+ "acm_lag_strengthen": {
+  "en": "Lagging loads weaken (demagnetise) the alternator field.",
+  "el": "Τα επαγωγικά φορτία εξασθενούν (απομαγνητίζουν) το πεδίο του εναλλακτήρα."
+ },
+ "acm_lag_none": {
+  "en": "Lagging power-factor loads demagnetise the field: the regulator must raise the field current.",
+  "el": "Τα φορτία με καθυστερούντα PF απομαγνητίζουν το πεδίο: ο ρυθμιστής πρέπει να αυξήσει το ρεύμα πεδίου."
+ },
+ "acm_pf_divide": {
+  "en": "True power is smaller than the kVA: multiply by the PF, don't divide.",
+  "el": "Η πραγματική ισχύς είναι μικρότερη από τα kVA: πολλαπλασίασε με τον PF, μη διαιρείς."
+ },
+ "acm_poles_speed": {
+  "en": "More poles give more cycles per turn, so fewer rpm are needed for the same frequency.",
+  "el": "Περισσότεροι πόλοι δίνουν περισσότερους κύκλους ανά στροφή, άρα λιγότερες στροφές για την ίδια συχνότητα."
+ },
+ "acm_one_pole": {
+  "en": "A cycle needs a north AND a south pole to pass: a pair of poles.",
+  "el": "Ένας κύκλος θέλει να περάσει βόρειος ΚΑΙ νότιος πόλος: ένα ζεύγος."
+ },
+ "acm_turn_cycle": {
+  "en": "One turn gives one cycle only on a two-pole machine; with P poles it gives P/2 cycles.",
+  "el": "Μία στροφή δίνει έναν κύκλο μόνο σε διπολική μηχανή· με P πόλους δίνει P/2 κύκλους."
+ },
+ "acm_pairs_poles": {
+  "en": "The formula uses the number of poles P with 120: f = P × N / 120 (or pairs × N / 60).",
+  "el": "Ο τύπος θέλει τον αριθμό των πόλων P με το 120: f = P × N / 120 (ή ζεύγη × N / 60)."
+ },
+ "acm_f_minutes": {
+  "en": "Divide by 120: rpm are per minute, the result is in cycles per second (Hz).",
+  "el": "Διαίρεσε με 120: οι rpm είναι ανά λεπτό, το αποτέλεσμα σε κύκλους ανά δευτερόλεπτο (Hz)."
+ },
+ "acm_slide11_two": {
+  "en": "The slide's working uses 2 instead of 12: use the real number of poles.",
+  "el": "Το slide βάζει 2 αντί για 12: χρησιμοποίησε τον πραγματικό αριθμό πόλων."
+ },
+ "acm_parallel_coils": {
+  "en": "The coils are in series, so their voltages add.",
+  "el": "Τα πηνία είναι σε σειρά, άρα οι τάσεις τους προστίθενται."
+ },
+ "acm_cancel": {
+  "en": "The coils are connected so that the voltages are in phase and add, not cancel.",
+  "el": "Τα πηνία συνδέονται ώστε οι τάσεις να είναι σε φάση και να προστίθενται, όχι να αλληλοεξουδετερώνονται."
+ },
+ "acm_two_120": {
+  "en": "120° is three-phase; two-phase is 90°.",
+  "el": "Οι 120° είναι του τριφασικού· το διφασικό έχει 90°."
+ },
+ "acm_two_180": {
+  "en": "180° would just be one phase reversed; two-phase windings are 90° apart.",
+  "el": "Οι 180° θα ήταν απλώς μια ανεστραμμένη φάση· τα διφασικά τυλίγματα απέχουν 90°."
+ },
+ "acm_star_delta_i": {
+  "en": "Star: line current = phase current. Delta: line current = 1.73 × phase current.",
+  "el": "Αστέρας: ρεύμα γραμμής = ρεύμα φάσης. Τρίγωνο: ρεύμα γραμμής = 1,73 × ρεύμα φάσης."
+ },
+ "acm_third": {
+  "en": "Nothing is divided by three: in a star the line and phase currents are the same.",
+  "el": "Τίποτα δεν διαιρείται με το τρία: στον αστέρα ρεύμα γραμμής και φάσης είναι ίδια."
+ },
+ "acm_aru_dcgen": {
+  "en": "The alternator rectifier unit has no separate DC generator: the battery starts it, then it is self-excited.",
+  "el": "Η μονάδα εναλλακτήρα-ανορθωτή δεν έχει ξεχωριστή γεννήτρια DC: ξεκινά με την μπαταρία, μετά αυτοδιεγείρεται."
+ },
+ "acm_no_drive": {
+  "en": "A generator always needs mechanical drive; the starter generator saves the separate starter.",
+  "el": "Μια γεννήτρια χρειάζεται πάντα μηχανική κίνηση· το starter generator γλιτώνει τον ξεχωριστό εκκινητή."
+ },
+ "acm_csd_claim": {
+  "en": "The notes give weight saving as the advantage, not frequency.",
+  "el": "Οι σημειώσεις δίνουν ως πλεονέκτημα την εξοικονόμηση βάρους, όχι τη συχνότητα."
+ },
+ "acm_speed_reg": {
+  "en": "Speed sets the frequency; the voltage is regulated through the exciter field.",
+  "el": "Η ταχύτητα ορίζει τη συχνότητα· η τάση ρυθμίζεται μέσω του πεδίου του exciter."
+ },
+ "acm_poles_reg": {
+  "en": "The number of poles is fixed by construction; it is not a fault or an adjustment.",
+  "el": "Ο αριθμός των πόλων ορίζεται από την κατασκευή· δεν είναι βλάβη ούτε ρύθμιση."
+ },
+ "acm_rpm_formula": {
+  "en": "rpm = 120 × f / P: multiply by 120, divide by the poles.",
+  "el": "rpm = 120 × f / P: πολλαπλασίασε με 120, διαίρεσε με τους πόλους."
+ },
+ "acm_freq_speed": {
+  "en": "Motor speed is proportional to the supply frequency: higher frequency, higher speed.",
+  "el": "Η ταχύτητα του κινητήρα είναι ανάλογη της συχνότητας: μεγαλύτερη συχνότητα, μεγαλύτερη ταχύτητα."
+ },
+ "acm_shaded_use": {
+  "en": "Shaded pole motors are weak: small fans. Constant-speed instruments use synchronous motors.",
+  "el": "Οι κινητήρες shaded pole είναι αδύναμοι: μικροί ανεμιστήρες. Τα όργανα σταθερής ταχύτητας θέλουν σύγχρονους."
+ },
+ "acm_universal_use": {
+  "en": "Universal motors drive tools and fans; their speed is not constant.",
+  "el": "Οι universal κινούν εργαλεία και ανεμιστήρες· η ταχύτητά τους δεν είναι σταθερή."
+ },
+ "acm_rated_sync": {
+  "en": "The rated speed is slightly LESS than the synchronous speed: 120 × f / P.",
+  "el": "Η ονομαστική ταχύτητα είναι λίγο ΜΙΚΡΟΤΕΡΗ από τη σύγχρονη: 120 × f / P."
+ },
+ "acm_sync_rotor": {
+  "en": "DC rotor windings and permanent magnets belong to synchronous motors.",
+  "el": "Τύλιγμα DC ή μόνιμος μαγνήτης στον δρομέα: αυτά είναι του σύγχρονου κινητήρα."
+ },
+ "acm_slip_friction": {
+  "en": "The reason is electrical: at synchronous speed nothing is induced in the rotor.",
+  "el": "Ο λόγος είναι ηλεκτρικός: στη σύγχρονη ταχύτητα δεν επάγεται τίποτα στον δρομέα."
+ },
+ "acm_slip_rotor": {
+  "en": "Slip is a percentage of the SYNCHRONOUS speed, not of the rotor speed.",
+  "el": "Η ολίσθηση είναι ποσοστό της ΣΥΓΧΡΟΝΗΣ ταχύτητας, όχι της ταχύτητας του δρομέα."
+ },
+ "acm_slip_rpm": {
+  "en": "Divide the difference by the synchronous speed to get a percentage.",
+  "el": "Διαίρεσε τη διαφορά με τη σύγχρονη ταχύτητα για να βγει ποσοστό."
+ },
+ "acm_slip_scale": {
+  "en": "600 / 12 000 = 0.05 = 5 %: check the decimal point.",
+  "el": "600 / 12 000 = 0,05 = 5 %: πρόσεξε την υποδιαστολή."
+ },
+ "acm_single_polarity": {
+  "en": "A single winding gives a pulsating field with equal torque both ways: no start.",
+  "el": "Ένα τύλιγμα δίνει παλλόμενο πεδίο με ίση ροπή προς τις δύο φορές: δεν ξεκινά."
+ },
+ "acm_single_half": {
+  "en": "With no rotating field there is no starting torque at all.",
+  "el": "Χωρίς στρεφόμενο πεδίο δεν υπάρχει καθόλου ροπή εκκίνησης."
+ },
+ "acm_sync_induction": {
+  "en": "Induced rotor currents and slip belong to the induction motor; the synchronous rotor has its own field.",
+  "el": "Τα επαγόμενα ρεύματα και η ολίσθηση είναι του κινητήρα επαγωγής· ο σύγχρονος δρομέας έχει δικό του πεδίο."
+ },
+ "acm_sync_current": {
+  "en": "More load cannot be carried for free: beyond a limit the rotor drops out of step.",
+  "el": "Το μεγαλύτερο φορτίο δεν κουβαλιέται δωρεάν: πέρα από ένα όριο ο δρομέας χάνει τον συγχρονισμό."
+ },
+ "acm_sync_faster": {
+  "en": "A load slows the rotor (it falls behind the field); it never runs faster than synchronous.",
+  "el": "Το φορτίο κάνει τον δρομέα να μένει πίσω· ποτέ δεν τρέχει πιο γρήγορα από τη σύγχρονη."
+ },
+ "acm_centrifugal_sync": {
+  "en": "The centrifugal switch belongs to split-phase and capacitor start motors.",
+  "el": "Ο φυγοκεντρικός διακόπτης είναι των κινητήρων split phase και capacitor start."
+ },
+ "acm_sync_self": {
+  "en": "Synchronous motors are NOT self-starting: the heavy rotor cannot lock on from rest.",
+  "el": "Οι σύγχρονοι κινητήρες ΔΕΝ ξεκινούν μόνοι: ο βαρύς δρομέας δεν κλειδώνει από ακινησία."
+ },
+ "acm_reverse_all": {
+  "en": "Reversing all three changes nothing on AC; swap two leads to reverse the field.",
+  "el": "Η αντιστροφή και των τριών δεν αλλάζει τίποτα στο AC· άλλαξε δύο γραμμές για να αντιστραφεί το πεδίο."
+ },
+ "acm_reverse_single": {
+  "en": "The starting winding is the single-phase motor's method; three-phase motors swap two leads.",
+  "el": "Το τύλιγμα εκκίνησης είναι μέθοδος του μονοφασικού· ο τριφασικός αλλάζει δύο γραμμές."
+ },
+ "acm_poles_dir": {
+  "en": "The number of poles changes the speed, not the direction.",
+  "el": "Ο αριθμός των πόλων αλλάζει την ταχύτητα, όχι τη φορά."
+ },
+ "acm_open_stop": {
+  "en": "The notes say it keeps running, at about one-third power; it just would not start.",
+  "el": "Οι σημειώσεις λένε ότι συνεχίζει, με περίπου το ένα τρίτο της ισχύος· απλώς δεν θα ξεκινούσε."
+ },
+ "acm_open_full": {
+  "en": "With one lead lost it delivers only about one-third of rated power.",
+  "el": "Με μια γραμμή λιγότερη δίνει μόνο περίπου το ένα τρίτο της ονομαστικής ισχύος."
+ },
+ "acm_cap_parallel": {
+  "en": "The starting capacitor is in series with the starting winding.",
+  "el": "Ο πυκνωτής εκκίνησης είναι σε σειρά με το τύλιγμα εκκίνησης."
+ },
+ "acm_split_cap": {
+  "en": "High starting-winding resistance is the plain split-phase motor; the capacitor start uses a series capacitor.",
+  "el": "Η μεγάλη αντίσταση είναι του απλού split phase· ο capacitor start βάζει πυκνωτή σε σειρά."
+ },
+ "acm_universal_cage": {
+  "en": "The universal motor has a wound armature with brushes and commutator, not a cage.",
+  "el": "Ο universal έχει τύμπανο με τύλιγμα, ψήκτρες και συλλέκτη, όχι κλωβό."
+ },
+ "acm_more_turns": {
+  "en": "More turns raise the reactance; the AC series motor uses few field turns.",
+  "el": "Περισσότερες σπείρες ανεβάζουν την επαγωγική αντίσταση· ο κινητήρας σειράς AC έχει λίγες σπείρες πεδίου."
+ },
+ "acm_higher_f": {
+  "en": "Higher frequency makes losses and reactance worse; large AC series motors use low frequency (25 Hz).",
+  "el": "Μεγαλύτερη συχνότητα χειροτερεύει απώλειες και αντίσταση· οι μεγάλοι κινητήρες σειράς AC θέλουν χαμηλή συχνότητα (25 Hz)."
+ },
+ "acm_hum_normal": {
+  "en": "An even hum is normal; a grunt is a sign of overload.",
+  "el": "Το ομαλό βουητό είναι φυσιολογικό· το «grunt» δείχνει υπερφόρτωση."
+ },
+ "acm_growl": {
+  "en": "A three-phase motor with a lead off growls (and refuses to turn); grunting means overload.",
+  "el": "Τριφασικός με ανοιχτή γραμμή «γρυλίζει» (και δεν γυρίζει)· το «grunt» σημαίνει υπερφόρτωση."
  }
 }

@@ -1,0 +1,722 @@
+[
+ {
+  "id": "L31-sliprings",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The main difference between an alternator and a DC generator is that the alternator is connected to the external circuit by:",
+   "el": "Η κύρια διαφορά εναλλακτήρα και γεννήτριας DC είναι ότι ο εναλλακτήρας συνδέεται στο εξωτερικό κύκλωμα με:"
+  },
+  "o": [
+   {
+    "en": "a commutator",
+    "el": "συλλέκτη (commutator)"
+   },
+   {
+    "en": "slip rings",
+    "el": "δακτυλίους ολίσθησης (slip rings)"
+   },
+   {
+    "en": "a rectifier bridge",
+    "el": "ανορθωτή γέφυρας"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_commutator_ac",
+   null,
+   "acm_rectifier_alt"
+  ],
+  "x": {
+   "en": "Slide 4: an alternator uses slip rings, a DC generator a commutator.",
+   "el": "Slide 4: ο εναλλακτήρας χρησιμοποιεί δακτυλίους ολίσθησης, η γεννήτρια DC συλλέκτη."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-excitation",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "An alternator excited by transformation and rectification from its own AC output depends, for its initial voltage build-up, on:",
+   "el": "Ένας εναλλακτήρας που διεγείρεται με μετασχηματισμό και ανόρθωση από τη δική του έξοδο AC στηρίζεται, για το αρχικό χτίσιμο τάσης, σε:"
+  },
+  "o": [
+   {
+    "en": "residual magnetism",
+    "el": "παραμένοντα μαγνητισμό"
+   },
+   {
+    "en": "a permanent-magnet rotor",
+    "el": "δρομέα μόνιμου μαγνήτη"
+   },
+   {
+    "en": "the slip-ring voltage",
+    "el": "την τάση των δακτυλίων"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_pm_excite",
+   "acm_slipring_source"
+  ],
+  "x": {
+   "en": "Slide 5: this method depends on residual magnetism for the initial AC voltage build-up; then the field is supplied with rectified voltage from the alternator.",
+   "el": "Slide 5: η μέθοδος αυτή στηρίζεται στον παραμένοντα μαγνητισμό για το αρχικό χτίσιμο τάσης· μετά το πεδίο τροφοδοτείται με ανορθωμένη τάση από τον εναλλακτήρα."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-phases-common",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In aircraft electrical systems the most common alternator is:",
+   "el": "Στα ηλεκτρικά συστήματα αεροσκαφών ο πιο συνηθισμένος εναλλακτήρας είναι:"
+  },
+  "o": [
+   {
+    "en": "single-phase",
+    "el": "μονοφασικός"
+   },
+   {
+    "en": "two-phase",
+    "el": "διφασικός"
+   },
+   {
+    "en": "three-phase",
+    "el": "τριφασικός"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_single_common",
+   "acm_single_common",
+   null
+  ],
+  "x": {
+   "en": "Slides 6 and 17: the three-phase alternator is by far the most common in aircraft.",
+   "el": "Slides 6 και 17: ο τριφασικός εναλλακτήρας είναι με διαφορά ο πιο συνηθισμένος στα αεροσκάφη."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-revolving-field",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a revolving-field alternator:",
+   "el": "Σε εναλλακτήρα περιστρεφόμενου πεδίου:"
+  },
+  "o": [
+   {
+    "en": "the armature is the stator and the field winding is the rotor",
+    "el": "το τύμπανο είναι ο στάτης και το τύλιγμα πεδίου ο δρομέας"
+   },
+   {
+    "en": "the armature rotates inside a stationary field",
+    "el": "το τύμπανο περιστρέφεται μέσα σε σταθερό πεδίο"
+   },
+   {
+    "en": "both armature and field rotate",
+    "el": "περιστρέφονται και το τύμπανο και το πεδίο"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_rev_armature",
+   "acm_both_rotate"
+  ],
+  "x": {
+   "en": "Slide 8: stationary armature winding (stator), rotating field winding (rotor).",
+   "el": "Slide 8: σταθερό τύλιγμα τυμπάνου (στάτης), περιστρεφόμενο τύλιγμα πεδίου (δρομέας)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-why-field",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "Why are high-voltage alternators of the stationary-armature, rotating-field type?",
+   "el": "Γιατί οι εναλλακτήρες υψηλής τάσης είναι τύπου σταθερού τυμπάνου, περιστρεφόμενου πεδίου;"
+  },
+  "o": [
+   {
+    "en": "because the field current is larger than the load current",
+    "el": "γιατί το ρεύμα πεδίου είναι μεγαλύτερο από το ρεύμα φορτίου"
+   },
+   {
+    "en": "so that the load current needs no slip rings, which wear and arc over",
+    "el": "ώστε το ρεύμα φορτίου να μη χρειάζεται δακτυλίους, που φθείρονται και κάνουν τόξα"
+   },
+   {
+    "en": "because a rotating armature cannot produce AC",
+    "el": "γιατί περιστρεφόμενο τύμπανο δεν μπορεί να δώσει AC"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_field_big",
+   null,
+   "acm_rev_armature"
+  ],
+  "x": {
+   "en": "Slide 8: slip rings have a short life and arc-over is a hazard; the field takes only a small current, so its slip rings are adequate, and the fixed armature can have large, well-insulated conductors.",
+   "el": "Slide 8: οι δακτύλιοι έχουν μικρή ζωή και τα τόξα είναι διαρκής κίνδυνος· το πεδίο παίρνει μικρό ρεύμα, άρα αρκούν οι δακτύλιοί του, και το σταθερό τύμπανο έχει χοντρούς, καλά μονωμένους αγωγούς."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-lagging",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "A lagging power-factor load on an alternator tends to:",
+   "el": "Ένα φορτίο με επαγωγικό (καθυστερούντα) συντελεστή ισχύος σε εναλλακτήρα τείνει να:"
+  },
+  "o": [
+   {
+    "en": "strengthen the field, so the voltage rises",
+    "el": "ενισχύει το πεδίο, άρα ανεβαίνει η τάση"
+   },
+   {
+    "en": "have no effect on the field",
+    "el": "μην επηρεάζει το πεδίο"
+   },
+   {
+    "en": "demagnetise the field, so more DC field current is needed",
+    "el": "απομαγνητίζει το πεδίο, άρα χρειάζεται περισσότερο ρεύμα πεδίου DC"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_lag_strengthen",
+   "acm_lag_none",
+   null
+  ],
+  "x": {
+   "en": "Slide 9: lagging PF loads tend to demagnetise the field; the terminal voltage is kept only by increasing the DC field current. That is why alternators are rated in kVA and PF.",
+   "el": "Slide 9: τα φορτία με καθυστερούντα PF τείνουν να απομαγνητίζουν το πεδίο· η τάση διατηρείται μόνο αυξάνοντας το ρεύμα πεδίου DC. Γι' αυτό οι εναλλακτήρες χαρακτηρίζονται σε kVA και PF."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-rating-kw",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A generator is rated 40 kVA, 208 V, 400 Hz, three-phase, 75 % power factor. Its true power output at full rating is:",
+   "el": "Γεννήτρια με ονομαστικά 40 kVA, 208 V, 400 Hz, τριφασική, συντελεστή ισχύος 75 %. Η πραγματική ισχύς στην ονομαστική λειτουργία είναι:"
+  },
+  "o": [
+   {
+    "en": "30 kW",
+    "el": "30 kW"
+   },
+   {
+    "en": "40 kW",
+    "el": "40 kW"
+   },
+   {
+    "en": "53.3 kW",
+    "el": "53,3 kW"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_pf_ignored",
+   "acm_pf_divide"
+  ],
+  "x": {
+   "en": "True power = kVA × PF = 40 × 0.75 = 30 kW (slide 9; kW = kVA × PF, Lesson 30).",
+   "el": "Πραγματική ισχύς = kVA × PF = 40 × 0,75 = 30 kW (slide 9· kW = kVA × PF, Μάθημα 30)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-freq-factors",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "For the same frequency, an alternator with more pairs of poles turns:",
+   "el": "Για την ίδια συχνότητα, εναλλακτήρας με περισσότερα ζεύγη πόλων γυρίζει:"
+  },
+  "o": [
+   {
+    "en": "faster",
+    "el": "πιο γρήγορα"
+   },
+   {
+    "en": "slower",
+    "el": "πιο αργά"
+   },
+   {
+    "en": "at the same speed",
+    "el": "με την ίδια ταχύτητα"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_poles_speed",
+   null,
+   "acm_poles_speed"
+  ],
+  "x": {
+   "en": "Slide 10: for a given frequency, the greater the number of pole pairs, the lower the speed; a two-pole machine turns twice as fast as a four-pole one.",
+   "el": "Slide 10: για δεδομένη συχνότητα, όσο περισσότερα ζεύγη πόλων τόσο μικρότερη ταχύτητα· η διπολική γυρίζει διπλάσια από την τετραπολική."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-cycle",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "One complete cycle is induced in a stator winding each time:",
+   "el": "Ένας πλήρης κύκλος επάγεται σε ένα τύλιγμα του στάτη κάθε φορά που:"
+  },
+  "o": [
+   {
+    "en": "one pole passes it",
+    "el": "περνά από μπροστά του ένας πόλος"
+   },
+   {
+    "en": "the rotor makes a full turn, whatever the poles",
+    "el": "ο δρομέας κάνει μια πλήρη στροφή, όσοι κι αν είναι οι πόλοι"
+   },
+   {
+    "en": "a north and a south pole have passed it",
+    "el": "περάσουν από μπροστά του ένας βόρειος και ένας νότιος πόλος"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_one_pole",
+   "acm_turn_cycle",
+   null
+  ],
+  "x": {
+   "en": "Slide 10: when two adjacent rotor poles (a north and a south) have passed a winding, the voltage has gone through one complete cycle.",
+   "el": "Slide 10: όταν δύο γειτονικοί πόλοι του δρομέα (ένας βόρειος και ένας νότιος) περάσουν από ένα τύλιγμα, η τάση κάνει έναν πλήρη κύκλο."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-f-calc",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 1,
+  "units": "SI",
+  "q": {
+   "en": "A 6-pole alternator turns at 8 000 rpm. Its frequency is:",
+   "el": "Εναλλακτήρας 6 πόλων γυρίζει στις 8 000 rpm. Η συχνότητά του είναι:"
+  },
+  "o": [
+   {
+    "en": "400 Hz",
+    "el": "400 Hz"
+   },
+   {
+    "en": "800 Hz",
+    "el": "800 Hz"
+   },
+   {
+    "en": "24 000 Hz",
+    "el": "24 000 Hz"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_pairs_poles",
+   "acm_f_minutes"
+  ],
+  "x": {
+   "en": "f = P × N / 120 = 6 × 8 000 / 120 = 400 Hz (slides 11, 26).",
+   "el": "f = P × N / 120 = 6 × 8 000 / 120 = 400 Hz (slides 11, 26)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-rpm-calc",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "At what speed must a 4-pole alternator turn to give 400 Hz?",
+   "el": "Με ποια ταχύτητα πρέπει να γυρίζει εναλλακτήρας 4 πόλων για να δώσει 400 Hz;"
+  },
+  "o": [
+   {
+    "en": "6 000 rpm",
+    "el": "6 000 rpm"
+   },
+   {
+    "en": "12 000 rpm",
+    "el": "12 000 rpm"
+   },
+   {
+    "en": "100 rpm",
+    "el": "100 rpm"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_pairs_poles",
+   null,
+   "acm_f_minutes"
+  ],
+  "x": {
+   "en": "N = 120 × f / P = 120 × 400 / 4 = 12 000 rpm (from f = P × N / 120, slide 11).",
+   "el": "N = 120 × f / P = 120 × 400 / 4 = 12 000 rpm (από f = P × N / 120, slide 11)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-f-12pole",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 12-pole alternator turns at 4 000 rpm. Its frequency is:",
+   "el": "Εναλλακτήρας 12 πόλων γυρίζει στις 4 000 rpm. Η συχνότητά του είναι:"
+  },
+  "o": [
+   {
+    "en": "66.7 Hz",
+    "el": "66,7 Hz"
+   },
+   {
+    "en": "24 000 cycles per minute",
+    "el": "24 000 κύκλοι ανά λεπτό"
+   },
+   {
+    "en": "400 Hz",
+    "el": "400 Hz"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_slide11_two",
+   "acm_f_minutes",
+   null
+  ],
+  "x": {
+   "en": "f = 12 × 4 000 / 120 = 400 Hz, in cycles per SECOND. The slide's working shows \"2 × 4 000\" and says \"cycles per minute\": both are misprints.",
+   "el": "f = 12 × 4 000 / 120 = 400 Hz, κύκλοι ανά ΔΕΥΤΕΡΟΛΕΠΤΟ. Το slide γράφει «2 × 4 000» και «κύκλοι ανά λεπτό»: και τα δύο είναι λάθη."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-single-series",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A 4-pole single-phase alternator has four stator coils connected series-adding, each giving 30 V. The output is:",
+   "el": "Μονοφασικός εναλλακτήρας 4 πόλων έχει τέσσερα πηνία στάτη σε σειρά προσθετικά, το καθένα με 30 V. Η έξοδος είναι:"
+  },
+  "o": [
+   {
+    "en": "120 V",
+    "el": "120 V"
+   },
+   {
+    "en": "30 V",
+    "el": "30 V"
+   },
+   {
+    "en": "0 V",
+    "el": "0 V"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_parallel_coils",
+   "acm_cancel"
+  ],
+  "x": {
+   "en": "Slide 15: all four coil groups in series, so the voltages add: 4 × 30 = 120 V. Adjacent coils are reversed so that the voltages are in phase.",
+   "el": "Slide 15: και οι τέσσερις ομάδες σε σειρά, άρα οι τάσεις προστίθενται: 4 × 30 = 120 V. Τα γειτονικά πηνία συνδέονται ανάποδα ώστε οι τάσεις να είναι σε φάση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-two-phase",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "In a two-phase alternator the two voltages are:",
+   "el": "Σε διφασικό εναλλακτήρα οι δύο τάσεις απέχουν:"
+  },
+  "o": [
+   {
+    "en": "120° apart",
+    "el": "120°"
+   },
+   {
+    "en": "90° apart",
+    "el": "90°"
+   },
+   {
+    "en": "180° apart",
+    "el": "180°"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_two_120",
+   null,
+   "acm_two_180"
+  ],
+  "x": {
+   "en": "Slide 16: the two windings are spaced so that their voltages are 90° out of phase: when one is cut by maximum flux, the other is cut by none.",
+   "el": "Slide 16: τα δύο τυλίγματα απέχουν έτσι ώστε οι τάσεις τους να διαφέρουν 90°: όταν το ένα κόβεται από μέγιστη ροή, το άλλο δεν κόβεται καθόλου."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-wye-current",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "In a wye (star) connected stator, the line current is:",
+   "el": "Σε στάτη συνδεδεμένο σε αστέρα, το ρεύμα γραμμής είναι:"
+  },
+  "o": [
+   {
+    "en": "1.73 × the phase current",
+    "el": "1,73 × το ρεύμα φάσης"
+   },
+   {
+    "en": "equal to the phase current",
+    "el": "ίσο με το ρεύμα φάσης"
+   },
+   {
+    "en": "one third of the phase current",
+    "el": "το ένα τρίτο του ρεύματος φάσης"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_star_delta_i",
+   null,
+   "acm_third"
+  ],
+  "x": {
+   "en": "Slide 22: there is only one path for current in a line wire and its phase, so line current = phase current; the line voltage is 1.73 × the phase voltage.",
+   "el": "Slide 22: υπάρχει ένας μόνο δρόμος για το ρεύμα σε γραμμή και φάση, άρα ρεύμα γραμμής = ρεύμα φάσης· η τάση γραμμής είναι 1,73 × η τάση φάσης."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-delta-calc",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "SI",
+  "q": {
+   "en": "A delta-connected alternator carries 20 A in each phase (balanced). The line current is about:",
+   "el": "Εναλλακτήρας σε τρίγωνο έχει 20 A σε κάθε φάση (συμμετρικά). Το ρεύμα γραμμής είναι περίπου:"
+  },
+  "o": [
+   {
+    "en": "20 A",
+    "el": "20 A"
+   },
+   {
+    "en": "11.6 A",
+    "el": "11,6 A"
+   },
+   {
+    "en": "34.6 A",
+    "el": "34,6 A"
+   }
+  ],
+  "a": 2,
+  "tags": [
+   "acm_star_delta_i",
+   "inverted",
+   null
+  ],
+  "x": {
+   "en": "Slide 23: in a delta the line current = 1.73 × phase current = 1.73 × 20 ≈ 34.6 A.",
+   "el": "Slide 23: στο τρίγωνο ρεύμα γραμμής = 1,73 × ρεύμα φάσης = 1,73 × 20 ≈ 34,6 A."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-aru",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "The alternator rectifier unit of a light aircraft gets its excitation for starting from:",
+   "el": "Η μονάδα εναλλακτήρα-ανορθωτή ενός ελαφρού αεροσκάφους παίρνει τη διέγερση για την εκκίνηση από:"
+  },
+  "o": [
+   {
+    "en": "the battery",
+    "el": "την μπαταρία"
+   },
+   {
+    "en": "a permanent magnet",
+    "el": "έναν μόνιμο μαγνήτη"
+   },
+   {
+    "en": "a separate DC generator on the shaft",
+    "el": "ξεχωριστή γεννήτρια DC στον άξονα"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_pm_excite",
+   "acm_aru_dcgen"
+  ],
+  "x": {
+   "en": "Slide 18: self-excited, but with no permanent magnet: starting excitation from the battery, then it excites itself. Output 26–29 V DC, 125 A (slide 19).",
+   "el": "Slide 18: αυτοδιεγειρόμενη, χωρίς μόνιμο μαγνήτη: η διέγερση εκκίνησης από την μπαταρία, μετά διεγείρεται μόνη της. Έξοδος 26–29 V DC, 125 A (slide 19)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-starter-gen",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 1,
+  "units": "—",
+  "q": {
+   "en": "The main advantage of a starter generator is:",
+   "el": "Το κύριο πλεονέκτημα ενός starter generator είναι:"
+  },
+  "o": [
+   {
+    "en": "it saves the weight of a separate starter",
+    "el": "γλιτώνει το βάρος ξεχωριστού εκκινητή"
+   },
+   {
+    "en": "it needs no engine drive",
+    "el": "δεν χρειάζεται κίνηση από τον κινητήρα"
+   },
+   {
+    "en": "it produces 400 Hz without a constant speed drive",
+    "el": "δίνει 400 Hz χωρίς CSD"
+   }
+  ],
+  "a": 0,
+  "tags": [
+   null,
+   "acm_no_drive",
+   "acm_csd_claim"
+  ],
+  "x": {
+   "en": "Slide 20: it is a starter during the engine start and a generator afterwards, so a separate starter, used only for starting, is eliminated.",
+   "el": "Slide 20: είναι εκκινητής κατά την εκκίνηση και γεννήτρια μετά, οπότε δεν χρειάζεται ξεχωριστός εκκινητής που χρησιμοποιείται μόνο στην εκκίνηση."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-brushless-reg",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 3,
+  "units": "—",
+  "q": {
+   "en": "In the brushless generator of slides 24–27, the output voltage is regulated by varying:",
+   "el": "Στη γεννήτρια χωρίς ψήκτρες των slides 24–27, η τάση εξόδου ρυθμίζεται μεταβάλλοντας:"
+  },
+  "o": [
+   {
+    "en": "the speed of the rotor",
+    "el": "την ταχύτητα του δρομέα"
+   },
+   {
+    "en": "the strength of the AC exciter's stationary field",
+    "el": "την ένταση του σταθερού πεδίου του AC exciter"
+   },
+   {
+    "en": "the number of poles",
+    "el": "τον αριθμό των πόλων"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_speed_reg",
+   null,
+   "acm_poles_reg"
+  ],
+  "x": {
+   "en": "Slide 26: voltage regulation is accomplished by varying the strength of the AC exciter stationary fields; the regulator gets its power from the pilot exciter (slide 25).",
+   "el": "Slide 26: η ρύθμιση τάσης γίνεται μεταβάλλοντας την ένταση των σταθερών πεδίων του AC exciter· ο ρυθμιστής τροφοδοτείται από τον pilot exciter (slide 25)."
+  },
+  "status": "new"
+ },
+ {
+  "id": "L31-flash",
+  "lesson": "L31",
+  "topic": "3.17",
+  "d": 2,
+  "units": "—",
+  "q": {
+   "en": "An alternator fails to build up voltage. The voltmeter, wiring, brushes and drive are good. The likely cause and cure are:",
+   "el": "Ένας εναλλακτήρας δεν χτίζει τάση. Βολτόμετρο, καλωδίωση, ψήκτρες και κίνηση είναι εντάξει. Η πιθανή αιτία και η λύση είναι:"
+  },
+  "o": [
+   {
+    "en": "too many poles: change the rotor",
+    "el": "πάρα πολλοί πόλοι: αλλαγή δρομέα"
+   },
+   {
+    "en": "loss of residual magnetism in the exciter: flash the field",
+    "el": "απώλεια παραμένοντος μαγνητισμού στον exciter: flashing του πεδίου"
+   },
+   {
+    "en": "a lagging load: add a capacitor",
+    "el": "επαγωγικό φορτίο: προσθήκη πυκνωτή"
+   }
+  ],
+  "a": 1,
+  "tags": [
+   "acm_poles_reg",
+   null,
+   "acm_lag_none"
+  ],
+  "x": {
+   "en": "Slide 30: the exciter may have lost its residual magnetism; restore it by flashing the field per the manufacturer's instructions. If still no voltage, replace the alternator.",
+   "el": "Slide 30: ο exciter μπορεί να έχασε τον παραμένοντα μαγνητισμό· αποκαθίσταται με flashing του πεδίου κατά τις οδηγίες του κατασκευαστή. Αν πάλι δεν υπάρχει τάση, αλλαγή εναλλακτήρα."
+  },
+  "status": "new"
+ }
+]
