@@ -14,7 +14,7 @@
 <main>
   <section class="panel" id="list"><h2>Class quizzes</h2><div id="quizzes"></div></section>
   <section class="panel" id="run" hidden>
-    <div class="row"><h2 style="margin:0" id="qtitle"></h2><span class="spacer"></span><button class="btn alt" id="reveal" aria-pressed="false"></button><a class="btn alt" href="quizzes.html">All quizzes</a></div>
+    <div class="row"><h2 style="margin:0" id="qtitle"></h2><span class="spacer"></span><a class="btn alt" href="quizzes.html">All quizzes</a></div>
     <p class="mute" id="qabout"></p>
     <div id="quiz"></div>
   </section>
@@ -22,9 +22,9 @@
 <script src="data/lessons.js?v=aa8ff30a"></script>
 <script src="data/bank.js?v=af60aacd"></script>
 <script src="data/quizzes.js?v=793dec95"></script>
-<script src="assets/core.js?v=0c1778fb"></script>
+<script src="assets/core.js?v=30bae071"></script>
 <script>
-// Class quizzes: fixed sets of questions from the bank (data/quizzes.js), answered all at once, then checked.
+// Class quizzes: fixed sets of questions from the bank (data/quizzes.js). Each answer is marked at once, with the explanation.
 class QuizzesPage {
   constructor() {
     this.bank = new Bank(window.M3_BANK);
@@ -46,13 +46,9 @@ class QuizzesPage {
   }
   run(z) {
     $('list').hidden = true; $('run').hidden = false;
-    const show = () => { $('qtitle').innerHTML = Lang.t(z.title); $('qabout').innerHTML = `${Lang.t(z.about)} Answer every question, then press <b>Check answers</b>.`; };
-    const quiz = new Quiz($('quiz'), this.questions(z), {mode: 'test', key: 'quiz-' + z.id, bank: this.bank});
-    const btn = $('reveal');
-    const label = () => { btn.innerHTML = Lang.t(quiz.revealed ? {en: 'Hide answers', el: 'Κρύψε τις απαντήσεις'} : {en: 'Show answers', el: 'Δείξε τις απαντήσεις'}); };
-    btn.addEventListener('click', () => { quiz.reveal(!quiz.revealed); btn.setAttribute('aria-pressed', String(quiz.revealed)); label(); });
-    show(); label(); document.addEventListener('langchange', () => { show(); label(); });
-    quiz.render();
+    const show = () => { $('qtitle').innerHTML = Lang.t(z.title); $('qabout').innerHTML = `${Lang.t(z.about)} ${Lang.t({en: 'Pick an answer: you see at once whether it is right and why.', el: 'Διάλεξε απάντηση: βλέπεις αμέσως αν είναι σωστή και γιατί.'})}`; };
+    show(); document.addEventListener('langchange', show);
+    new Quiz($('quiz'), this.questions(z), {mode: 'practice', key: 'quiz-' + z.id, bank: this.bank}).render();
   }
   init() {
     Site.header('The quizzes we do in class. Take them again at home to revise.');
