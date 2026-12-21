@@ -74,7 +74,7 @@ main.map-page { max-width: none; margin: 0; padding: 0; height: 100vh; height: 1
 @media (min-width: 1000px) { .grip { display: none; } }
 .wave { fill: none; stroke: #ffffff2a; stroke-width: 2; }
 .land { stroke-width: 3; }
-.rname { font: italic 800 30px var(--display); fill: #10223a; opacity: .5; }
+.rname { font: 900 44px var(--display); letter-spacing: .5px; paint-order: stroke; stroke: #ffffffe6; stroke-width: 7px; stroke-linejoin: round; }
 .road { fill: none; stroke: #7a5a3a; stroke-width: 3; stroke-dasharray: 2 7; stroke-linecap: round; opacity: .75; }
 .road.hot { stroke: #ff5a36; opacity: 1; stroke-width: 4; }
 .bridge .deck { fill: none; stroke: #8a5a2b; stroke-width: 11; stroke-linecap: round; opacity: .9; }
@@ -159,7 +159,7 @@ main.map-page { max-width: none; margin: 0; padding: 0; height: 100vh; height: 1
 </main>
 <script src="data/lessons.js?v=aa8ff30a"></script>
 <script src="data/bank.js?v=af60aacd"></script>
-<script src="data/map.js?v=b66ae50c"></script>
+<script src="data/map.js?v=7ecc91d3"></script>
 <script src="assets/core.js?v=30bae071"></script>
 <script>
 // Exploration map. Data: data/map.js (built by tools/build_map.py from data/map/topics.json + deep pages)
@@ -238,7 +238,7 @@ class MapPage {
     });
   }
   drawText() {
-    $('lands').innerHTML = this.blobs.map(([k, u, d]) => `<path d="${d}" fill="#ffffff44" transform="translate(0 10)"/><path class="land" d="${d}" fill="${u.c}" stroke="${u.s}"/><path d="${d}" fill="url(#sh)"/><text class="rname" x="${u.nx}" y="${u.ny}">${esc(this.L(u))}</text>`).join('');
+    $('lands').innerHTML = this.blobs.map(([k, u, d]) => `<path d="${d}" fill="#ffffff44" transform="translate(0 10)"/><path class="land" d="${d}" fill="${u.c}" stroke="${u.s}"/><path d="${d}" fill="url(#sh)"/><text class="rname" x="${u.nx}" y="${u.ny}" fill="${u.lc || '#10223a'}">${esc(this.L(u))}</text>`).join('');
     $('cities').innerHTML = this.m.topics.map(t => {
       const ly = t.up ? -34 : 42;
       return `<g class="city ${this.done(t.id) ? 'done' : 'todo'}" data-id="${t.id}" tabindex="0" role="button" aria-label="${t.id} ${esc(this.L(t.t))}">
