@@ -221,10 +221,9 @@ class MapPage {
       g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
     });
     // "We are here": a flag by the first topic in teaching order that is not done yet.
-    const next = this.m.tour.find(id => !this.done(id)), brk = (window.M3_LESSONS.breaks || []).find(b => b.to >= this.today && b.label !== 'No lessons');
+    const next = this.m.tour.find(id => !this.done(id));
     let deco = '';
     if (next) { const t = this.by[next]; deco += `<circle class="pulse" cx="${t.x}" cy="${t.y}" r="30"/>`; }
-    if (brk) deco += `<text class="here" x="760" y="845">${this.ui('Winter break', 'Χειμερινό διάλειμμα')}: ${this.dm(brk.from)} – ${this.dm(brk.to)}</text>`;
     deco += `<g transform="translate(1360 820)"><circle r="40" fill="#ffffff22" stroke="#fff" stroke-width="2"/><path fill="#fff" opacity=".85" d="M0 -36 L8 0 L0 36 L-8 0Z"/><path d="M-36 0 L0 -6 L36 0 L0 6Z" fill="#ffffff88"/></g>`;
     $('deco').innerHTML = deco;
     $('legend').innerHTML = `<span><i style="background:#ff5a36"></i>${this.ui('Covered', 'Καλύφθηκε')}</span>
