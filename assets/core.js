@@ -149,13 +149,12 @@ class Quiz {
       return {...q, order, answer: null};
     });
     this.checked = false;
-    this.revealed = false;   // "Show answers": every correct option and explanation, without marking the paper
     document.addEventListener('langchange', () => this.render());
   }
   letter(i) { return 'abcd'[i]; }
   render() {
     if (!this.qs.length) { this.el.innerHTML = '<p class="mute">No questions here yet.</p>'; return; }
-    const show = q => this.revealed || (this.mode === 'practice' ? q.answer !== null : this.checked);
+    const show = q => this.mode === 'practice' ? q.answer !== null : this.checked;
     this.el.innerHTML = this.qs.map((q, n) => {
       const opts = q.order.map((oi, k) => {
         let cls = 'opt';
@@ -178,10 +177,8 @@ class Quiz {
     const r = this.el.querySelector('[data-retry]');
     if (r) r.addEventListener('click', () => { this.qs.forEach(q => { q.answer = null; q.order = shuffle(q.order); }); this.checked = false; this.render(); });
   }
-  reveal(on) { this.revealed = on; this.render(); }
   choose(n, oi) {
     const q = this.qs[n];
-    if (this.revealed) return;
     if (this.mode === 'practice' ? q.answer !== null : this.checked) return;
     q.answer = oi;
     this.render();
@@ -189,8 +186,6 @@ class Quiz {
   }
   footer() {
     const done = this.qs.filter(q => q.answer !== null).length, ok = this.qs.filter(q => q.answer === q.a).length;
-    if (this.revealed)
-      return `<div class="row" style="margin-top:12px"><span class="mute">${Lang.t({en: 'Answers shown. Hide them to take the quiz.', el: 'Εμφανίζονται οι απαντήσεις. Κρύψε τες για να λύσεις το κουίζ.'})}</span></div>`;
     if (this.mode === 'test' && !this.checked)
       return `<div class="row" style="margin-top:12px"><span class="mute">${done} of ${this.qs.length} answered</span><span class="spacer"></span><button class="btn" data-check>Check answers</button></div>`;
     const finished = this.mode === 'test' ? this.checked : done === this.qs.length;
