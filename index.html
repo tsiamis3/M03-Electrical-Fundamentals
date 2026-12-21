@@ -75,11 +75,9 @@ main.map-page { max-width: none; margin: 0; padding: 0; height: 100vh; height: 1
 .wave { fill: none; stroke: #ffffff2a; stroke-width: 2; }
 .land { stroke-width: 3; }
 .rname { font: 900 44px var(--display); letter-spacing: .5px; paint-order: stroke; stroke: #ffffffe6; stroke-width: 7px; stroke-linejoin: round; }
-.road { fill: none; stroke: #7a5a3a; stroke-width: 3; stroke-dasharray: 2 7; stroke-linecap: round; opacity: .75; }
-.road.hot { stroke: #ff5a36; opacity: 1; stroke-width: 4; }
-.bridge .deck { fill: none; stroke: #8a5a2b; stroke-width: 11; stroke-linecap: round; opacity: .9; }
-.bridge .planks { fill: none; stroke: #e7c38f; stroke-width: 7; stroke-dasharray: 2 4; }
-.bridge.hot .deck { stroke: #ff5a36; }
+.road path { fill: none; stroke: #5a3d22; stroke-width: 3.5; stroke-dasharray: 2 8; stroke-linecap: round; opacity: .8; }
+.road path.arr { stroke-dasharray: none; stroke-width: 3; stroke-linejoin: round; opacity: .9; }
+.road.hot path { stroke: #ff5a36; opacity: 1; stroke-width: 4.5; }
 .dname { font: italic 700 15px var(--display); fill: #10223a; opacity: .45; pointer-events: none; }
 .lane { stroke: #10223a; stroke-width: 1.2; stroke-dasharray: 2 3; opacity: .45; }
 .city { cursor: pointer; }
@@ -197,45 +195,15 @@ class MapPage {
     };
     this.blobs = Object.entries(this.m.islands).map(([k, u], i) => [k, u, blob(u, i + 3)]);
     const by = this.by;
-    $('roads').innerHTML = this.m.roads.map(([a, b]) => {
-      const p = by[a], q = by[b], mx = (p.x + q.x) / 2 + (q.y - p.y) * .15, my = (p.y + q.y) / 2 - (q.x - p.x) * .15;
-      const d = `M${p.x} ${p.y} Q${mx} ${my} ${q.x} ${q.y}`;
-      // a road between the two islands is a bridge: a link between electricity and magnetism
-      return p.isle === q.isle ? `<path class="road" data-a="${a}" data-b="${b}" d="${d}"/>`
-        : `<g class="bridge" data-a="${a}" data-b="${b}"><path class="deck" d="${d}"/><path class="planks" d="${d}"/></g>`;
+    // One line through the topics in the order we teach them (data: tour).
+    const tour = this.m.tour;
+    $('roads').innerHTML = tour.slice(1).map((b, i) => {
+      const a = tour[i], p = by[a], q = by[b], mx = (p.x + q.x) / 2 + (q.y - p.y) * .12, my = (p.y + q.y) / 2 - (q.x - p.x) * .12;
+      // a small arrow halfway along the curve shows the direction of the course
+      const hx = .25 * p.x + .5 * mx + .25 * q.x, hy = .25 * p.y + .5 * my + .25 * q.y, ang = Math.atan2(q.y - p.y, q.x - p.x) * 180 / Math.PI;
+      return `<g class="road" data-a="${a}" data-b="${b}"><path d="M${p.x} ${p.y} Q${mx.toFixed(1)} ${my.toFixed(1)} ${q.x} ${q.y}"/>` +
+        `<path class="arr" d="M-6 -5 L5 0 L-6 5" transform="translate(${hx.toFixed(1)} ${hy.toFixed(1)}) rotate(${ang.toFixed(1)})"/></g>`;
     }).join('');
-    this.placeVillages();
-  }
-  // Villages sit on one or two rings around their city, leaving the space below free for the city's name.
-  placeVillages() {
-    this.vpos = {};
-    let lanes = '', dots = '';
-    this.m.topics.forEach(t => {
-      const all = this.villagesOf(t.id); if (!all.length) return;
-      const vs = all;
-      const ring1 = Math.min(vs.length, 7);
-      vs.forEach((v, i) => {
-        const inner = i < ring1, k = inner ? i : i - ring1, n = inner ? ring1 : vs.length - ring1;
-        const r = inner ? 44 : 64;
-        // spread over the upper ~250° (from 145° to 395°, i.e. avoiding the bottom where the label is)
-        const a0 = 150, a1 = 390, a = (a0 + (n === 1 ? (a1 - a0) / 2 : (a1 - a0) * k / (n - 1)) + (inner ? 0 : 12)) * Math.PI / 180;
-        const x = t.x + Math.cos(a) * r, y = t.y + Math.sin(a) * r;
-        this.vpos[v.id] = [x, y];
-        const right = Math.cos(a) >= 0, lx = x + (right ? 9 : -9);
-        const name = this.L(v.t), short = name.length > 48 ? name.slice(0, 46) + '…' : name;
-        lanes += `<line class="lane" x1="${t.x}" y1="${t.y}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`;
-        const mark = v.extra ? `<rect class="vd" x="${(x - 5.5).toFixed(1)}" y="${(y - 5.5).toFixed(1)}" width="11" height="11" transform="rotate(45 ${x.toFixed(1)} ${y.toFixed(1)})"/>`
-          : `<circle class="vd" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5.5"/>`;
-        dots += `<g class="vil${v.extra ? ' x' : ''}" data-v="${v.id}" data-city="${t.id}" tabindex="0" role="link" aria-label="${esc(name)}"><circle class="vhit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="13"/>${mark}
-          <text class="vl" x="${lx.toFixed(1)}" y="${(y + 3).toFixed(1)}" text-anchor="${right ? 'start' : 'end'}">${esc(short)}</text></g>`;
-      });
-    });
-    $('lanes').innerHTML = lanes; $('villages').innerHTML = dots;
-    $('villages').querySelectorAll('.vil').forEach(g => {
-      const go = () => this.showVillage(g.dataset.v);
-      g.addEventListener('click', go);
-      g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
-    });
   }
   drawText() {
     $('lands').innerHTML = this.blobs.map(([k, u, d]) => `<path d="${d}" fill="#ffffff44" transform="translate(0 10)"/><path class="land" d="${d}" fill="${u.c}" stroke="${u.s}"/><path d="${d}" fill="url(#sh)"/><text class="rname" x="${u.nx}" y="${u.ny}" fill="${u.lc || '#10223a'}">${esc(this.L(u))}</text>`).join('');
@@ -262,9 +230,7 @@ class MapPage {
     $('legend').innerHTML = `<span><i style="background:#ff5a36"></i>${this.ui('Covered', 'Καλύφθηκε')}</span>
       <span><i style="background:#fff"></i>${this.ui('Coming up', 'Έρχεται')}</span>
       ${next ? `<span><i class="n"></i>${this.ui('Next stop', 'Επόμενη στάση')}: ${next} ${esc(this.L(this.by[next].t))}</span>` : ''}
-      <span><i class="v"></i>${this.ui('Going deeper: a section of a lesson\'s page (not examined)', 'Σε βάθος: ενότητα από τη σελίδα ενός μαθήματος (εκτός ύλης)')}</span>
-      <span><i class="x"></i>${this.ui('Going deeper: a page on one theme (not examined)', 'Σε βάθος: θεματική σελίδα (εκτός ύλης)')}</span>
-      <span>${this.ui('Dotted road: one topic builds on the other', 'Διακεκομμένος δρόμος: το ένα κεφάλαιο χτίζει πάνω στο άλλο')}</span>`;
+      <span>${this.ui('Dotted line: the order of our lessons', 'Διακεκομμένη γραμμή: η σειρά των μαθημάτων μας')}</span>`;
     if (this.sel) this.mark();
   }
   dm(iso) { const [, m, d] = iso.split('-'); return `${+d}/${+m}`; }
@@ -375,7 +341,7 @@ class MapPage {
     const id = this.sel && this.sel.city, vid = this.sel && this.sel.v;
     document.querySelectorAll('.city').forEach(c => c.classList.toggle('sel', c.dataset.id === id));
     document.querySelectorAll('.vil').forEach(c => { c.classList.toggle('near', c.dataset.city === id); c.classList.toggle('sel', c.dataset.v === vid); });
-    document.querySelectorAll('.road, .bridge').forEach(r => r.classList.toggle('hot', r.dataset.a === id || r.dataset.b === id));
+    document.querySelectorAll('.road').forEach(r => r.classList.toggle('hot', r.dataset.a === id || r.dataset.b === id));
   }
   both(o) { return Lang.t(o); }
   lessonLine(l) {
@@ -445,8 +411,8 @@ class MapPage {
       <h2>${this.ui('Explore the course', 'Εξερεύνησε το μάθημα')}</h2>
       <div class="prog" aria-hidden="true"><b style="width:${Math.round(100 * doneN / all)}%"></b></div>
       <p class="small mute">${doneN} / ${all} ${this.ui('topics covered', 'κεφάλαια καλύφθηκαν')}</p>
-      <p>${this.ui('The map shows every topic of the syllabus (3.01–3.18) and how they connect. The small marks around a topic are its going-deeper pages: the physics behind it, not needed for the exam.', 'Ο χάρτης δείχνει όλα τα κεφάλαια της ύλης (3.01–3.18) και πώς συνδέονται. Τα μικρά σημάδια γύρω από κάθε κεφάλαιο είναι οι σελίδες «σε βάθος»: η φυσική από πίσω, εκτός ύλης.')}</p>
-      <p>${this.ui('Click a topic for its lessons, key ideas and practice, or a small mark to read on. <b>Tour</b> goes through the topics in teaching order; the arrow keys move back and forth.', 'Πάτα ένα κεφάλαιο για τα μαθήματα, τις βασικές ιδέες και την εξάσκηση, ή ένα μικρό σημάδι για να διαβάσεις. Η <b>Ξενάγηση</b> περνά τα κεφάλαια με τη σειρά της διδασκαλίας· τα βέλη πάνε μπρος-πίσω.')}</p>
+      <p>${this.ui('The map shows every topic of the syllabus (3.01–3.18). The dotted line joins them in the order we teach them.', 'Ο χάρτης δείχνει όλα τα κεφάλαια της ύλης (3.01–3.18). Η διακεκομμένη γραμμή τα ενώνει με τη σειρά που τα διδάσκουμε.')}</p>
+      <p>${this.ui('Click a topic for its lessons, key ideas, practice and going-deeper pages. <b>Tour</b> goes through the topics in teaching order; the arrow keys move back and forth.', 'Πάτα ένα κεφάλαιο για τα μαθήματα, τις βασικές ιδέες, την εξάσκηση και τις σελίδες «σε βάθος». Η <b>Ξενάγηση</b> περνά τα κεφάλαια με τη σειρά της διδασκαλίας· τα βέλη πάνε μπρος-πίσω.')}</p>
       ${nextL ? `<h3>${this.ui('Next lesson', 'Επόμενο μάθημα')}</h3><ul class="lessons-list">${this.lessonLine(nextL)}</ul>` : ''}`;
     history.replaceState(null, '', location.pathname + location.search);
   }
@@ -483,7 +449,7 @@ class MapPage {
     const relabel = () => {
       $('tour').textContent = this.ui('Tour ▶', 'Ξενάγηση ▶'); $('all').textContent = this.ui('Whole map', 'Όλος ο χάρτης');
       $('classic').innerHTML = this.ui('Classic site ↗', 'Κλασικό site ↗');
-      this.drawText(); this.placeVillages(); this.mark();
+      this.drawText(); this.mark();
       if (this.sel && this.sel.v) this.showVillage(this.sel.v); else if (this.sel) this.showCity(this.sel.city, false); else this.intro();
     };
     const h = location.hash.slice(1);
