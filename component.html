@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<meta name="theme-color" content="#0b1f3a">
+<title>Component · M03</title>
+<link rel="stylesheet" href="assets/lab.css?v=9b07f688">
+</head>
+<body>
+<main id="page"></main>
+<script src="data/lessons.js?v=85ecf24e"></script>
+<script src="data/components.js?v=a670cf20"></script>
+<script src="assets/core.js?v=9e90194b"></script>
+<script>
+// One component: component.html?id=relay. All the content comes from data/components/*.md.
+const T = {
+  how: {en: 'How it works', el: 'Πώς δουλεύει'}, spot: {en: 'How to recognise it', el: 'Πώς το αναγνωρίζεις'},
+  use: {en: 'Where you find it', el: 'Πού το συναντάς'}, care: {en: 'Watch out', el: 'Τι προσέχεις'},
+  num: {en: 'Key facts', el: 'Με μια ματιά'}, figs: {en: 'More pictures', el: 'Περισσότερες εικόνες'},
+  notes: {en: 'From the notes', el: 'Από τις σημειώσεις'}, photo: {en: 'Photo', el: 'Φωτογραφία'},
+  fun: {en: 'Extra, not in the notes', el: 'Έξτρα, εκτός σημειώσεων'}, more: {en: 'Learn more', el: 'Μάθε περισσότερα'},
+  rel: {en: 'Related components', el: 'Σχετικά εξαρτήματα'}, all: {en: 'All components', el: 'Όλα τα εξαρτήματα'},
+  ext: {en: 'Outside links go further than the course.', el: 'Τα εξωτερικά links προχωρούν πέρα από το μάθημα.'}
+};
+class ComponentPage {
+  constructor() { this.c = Components.get(new URLSearchParams(location.search).get('id')); }
+  figure(m, small) {
+    const cap = m.cap ? Lang.t(m.cap) : '';
+    const credit = m.file ? `${Lang.t(T.photo)}: ${esc(m.by)}, ${esc(m.lic)}, <a href="${Components.commons(m)}" target="_blank" rel="noopener">Wikimedia Commons</a>` : Lang.t(T.notes);
+    const alt = m.cap ? m.cap.en : `${this.c.name.en}${m.img ? ', figure from the notes' : ''}`;
+    return `<figure class="comp-fig${small ? ' small' : ''}"><div class="pic">${Components.img(m, alt, 960)}</div>
+      <figcaption>${cap ? cap + '<br>' : ''}${credit}</figcaption></figure>`;
+  }
+  links() {
+    const c = this.c, li = [];
+    c.lessons.forEach(id => { const l = Site.lesson(id); if (l && l.status === 'published') li.push(`<a href="lesson.html?id=${id}">Lesson ${l.n}: ${esc(l.title.en)}</a>`); });
+    const w = (lang, t, label) => `<a href="https://${lang}.wikipedia.org/wiki/${encodeURIComponent(t.replace(/ /g, '_'))}" target="_blank" rel="noopener">${label}: ${esc(t)}</a>`;
+    if (c.elwiki) li.push(w('el', c.elwiki, 'Βικιπαίδεια'));
+    li.push(w('en', c.wiki, 'Wikipedia'));
+    return li.map(x => `<li>${x}</li>`).join('');
+  }
+  render() {
+    const c = this.c, g = Components.data().groups.find(x => x.id === c.g);
+    const same = Components.data().items, i = same.indexOf(c);
+    const nav = (x, arrow) => x ? `<a class="btn alt" href="${Components.href(x)}">${arrow === '‹' ? '‹ ' : ''}${esc(Lang.get() === 'el' ? x.name.el : x.name.en)}${arrow === '›' ? ' ›' : ''}</a>` : '';
+    const fact = k => `<div class="${k}"><dt>${Lang.t(T[k])}</dt><dd>${Lang.t(c[k])}</dd></div>`;
+    document.title = `${Lang.get() === 'el' ? c.name.el : c.name.en} · M03`;
+    $('page').innerHTML = `
+      <p class="small"><a href="components.html">${Lang.t(T.all)}</a> › <a href="components.html#${g.id}">${esc(Lang.get() === 'el' ? g.title.el : g.title.en)}</a></p>
+      <section class="panel comp-top">
+        <div class="c-head"><h2>${Lang.t(c.name)}</h2><p class="lead">${Lang.t(c.what)}</p></div>
+        <div class="c-pic">${this.figure(c.media[0])}</div>
+        <dl class="comp-facts c-facts">${['how', 'spot', 'use', 'care'].map(fact).join('')}</dl>
+        <div class="c-num"><h3>${Lang.t(T.num)}</h3><table class="comp-num"><tbody>${c.num.map(n =>
+          `<tr><td>${Lang.t(n.k)}</td><td>${Lang.t(n.v)}</td></tr>`).join('')}</tbody></table></div>
+      </section>
+      ${c.media.length > 1 ? `<section class="panel"><h2>${Lang.t(T.figs)}</h2><div class="comp-figs">${c.media.slice(1).map(m => this.figure(m, true)).join('')}</div></section>` : ''}
+      <section class="panel"><h2>${Lang.t(T.fun)}</h2><p>${Lang.t(c.fun)}</p></section>
+      <section class="panel"><h2>${Lang.t(T.more)}</h2><ul class="comp-links">${this.links()}</ul><p class="mute small">${Lang.t(T.ext)}</p></section>
+      ${c.rel.length ? `<section class="panel"><h2>${Lang.t(T.rel)}</h2><div class="comp-grid">${c.rel.map(r => Components.card(Components.get(r))).join('')}</div></section>` : ''}
+      <nav class="row">${nav(same[i - 1], '‹')}<span class="spacer"></span>${nav(same[i + 1], '›')}</nav>`;
+  }
+  init() {
+    Site.header('What it looks like, what it is and what it does.');
+    if (!this.c) { $('page').innerHTML = '<section class="panel"><h2>Component not found</h2><p>Look for it in the <a href="components.html">catalogue</a>.</p></section>'; return; }
+    document.addEventListener('langchange', () => this.render());
+    this.render();
+  }
+}
+new ComponentPage().init();
+</script>
+</body>
+</html>

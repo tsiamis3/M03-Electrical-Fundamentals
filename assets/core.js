@@ -9,6 +9,7 @@ const SITE = {
     {label: 'Map', href: 'index.html'},
     {label: 'Home', href: 'today.html'},
     {label: 'Lessons', href: 'lessons.html'},
+    {label: 'Components', href: 'components.html'},
     {label: 'Practice', href: 'practice.html'},
     {label: 'Quizzes', href: 'quizzes.html'},
     {label: 'Formulas', href: 'formulas.html'},
@@ -212,6 +213,24 @@ class Quiz {
 // Glossary.link(el) turns every acronym inside el into a link to glossary.html#KEY.
 // Hover (mouse), keyboard focus or a long press (touch) opens a small pop-up with what it stands for
 // and a link to the glossary entry. A short tap or a click goes straight to the glossary.
+// Catalogue of components (data/components.js): shared by components.html, component.html and the lesson pages.
+class Components {
+  static data() { return window.M3_COMPONENTS || {groups: [], items: []}; }
+  static get(id) { return this.data().items.find(c => c.id === id); }
+  static inLesson(id) { return this.data().items.filter(c => c.lessons.includes(id)); }
+  static href(c) { return `component.html?id=${encodeURIComponent(c.id)}`; }
+  static commons(m) { return `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(m.file.replace(/ /g, '_'))}`; }
+  // Photos come from Wikimedia Commons in the size we ask for; figures of the notes are local files.
+  static src(m, width) { return m.img || `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(m.file.replace(/ /g, '_'))}?width=${width}`; }
+  static img(m, alt, width) {
+    return `<img src="${esc(this.src(m, width))}" alt="${esc(alt)}" loading="lazy" onerror="this.closest('.pic').classList.add('nopic');this.remove()">`;
+  }
+  static card(c) {
+    return `<a class="comp-card" href="${this.href(c)}"><span class="pic">${this.img(c.media[0], '', 330)}</span>
+      <span class="txt"><b>${Lang.t(c.name)}</b><span class="mute small">${Lang.t(c.what)}</span></span></a>`;
+  }
+}
+
 class Glossary {
   static SKIP = 'a, code, pre, h1, .formula, .katex, .katex-display, script, style, button, svg, .sim-box';
   static LONG_PRESS_MS = 450;
