@@ -126,6 +126,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Zncells.png",
+     "dir": "7/7a",
      "by": "Mcy jerry",
      "lic": "CC BY 2.5"
     },
@@ -198,6 +199,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Alkali battery 5.jpg",
+     "dir": "2/21",
      "by": "Aney",
      "lic": "CC BY-SA 3.0"
     }
@@ -267,6 +269,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Silver oxide batteries.jpg",
+     "dir": "9/93",
      "by": "Lukas A, CZE",
      "lic": "Public domain"
     }
@@ -326,6 +329,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Battery-lithium-cr2032.jpg",
+     "dir": "4/4d",
      "by": "Krzysztof Woźnica",
      "lic": "Public domain"
     }
@@ -395,6 +399,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Photo-CarBattery.jpg",
+     "dir": "e/ee",
      "by": "Shaddack",
      "lic": "Public domain",
      "cap": {
@@ -483,6 +488,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "12V VRLA Gel Battery.jpg",
+     "dir": "1/17",
      "by": "Paxtonphan",
      "lic": "CC BY-SA 4.0"
     }
@@ -552,6 +558,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Battery-20NKBN-25.jpg",
+     "dir": "8/88",
      "by": "Vivan755",
      "lic": "CC BY-SA 4.0",
      "cap": {
@@ -561,6 +568,7 @@ window.M3_COMPONENTS = {
     },
     {
      "file": "NiCd battery top.jpg",
+     "dir": "1/1c",
      "by": "Ransu",
      "lic": "Public domain",
      "cap": {
@@ -638,6 +646,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Eneloop 6420.jpg",
+     "dir": "e/ef",
      "by": "Ashley Pomeroy",
      "lic": "CC BY-SA 4.0"
     }
@@ -714,6 +723,7 @@ window.M3_COMPONENTS = {
     },
     {
      "file": "Li ion laptop battery.jpg",
+     "dir": "1/1a",
      "by": "Kristoferb",
      "lic": "CC BY-SA 3.0",
      "cap": {
@@ -788,6 +798,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Hydrometer (PSF).png",
+     "dir": "1/18",
      "by": "Pearson Scott Foresman",
      "lic": "Public domain"
     },
@@ -861,11 +872,13 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Thermocouple K (2).jpg",
+     "dir": "4/49",
      "by": "Harke",
      "lic": "Public domain"
     },
     {
      "file": "Thermocouple0002.jpg",
+     "dir": "e/ee",
      "by": "see the file page",
      "lic": "CC BY-SA 3.0",
      "cap": {
@@ -939,6 +952,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Solar cell.png",
+     "dir": "9/90",
      "by": "Unknown author",
      "lic": "Public domain"
     }
@@ -997,6 +1011,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "2007-07-24 Piezoelectric buzzer.jpg",
+     "dir": "d/d3",
      "by": "Gophi",
      "lic": "CC BY-SA 3.0",
      "cap": {
@@ -1060,6 +1075,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Carbon Composition Resistor 4K7.png",
+     "dir": "8/8d",
      "by": "YoktoBit",
      "lic": "CC BY-SA 4.0"
     },
@@ -1123,6 +1139,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Metal film resistor.jpg",
+     "dir": "e/e4",
      "by": "Haragayato, hidro",
      "lic": "CC BY-SA 3.0"
     }
@@ -1183,6 +1200,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "BPR56 5W wirewound resistors.jpg",
+     "dir": "c/cb",
      "by": "Retired electrician",
      "lic": "CC0"
     }
@@ -1253,6 +1271,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Vintage Rheostat Variable Resistor Bar 12.jpg",
+     "dir": "1/16",
      "by": "Anglianimports",
      "lic": "CC0"
     },
@@ -1325,6 +1344,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Potentiometer.jpg",
+     "dir": "b/b5",
      "by": "Iainf",
      "lic": "CC BY 2.5"
     },
@@ -1397,6 +1417,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "NTC bead.jpg",
+     "dir": "3/3b",
      "by": "Ansgar Hellwig",
      "lic": "CC BY-SA 2.0 de"
     }
@@ -1469,6 +1490,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Photoresistor with orange background-7536.jpg",
+     "dir": "2/2e",
      "by": "Raimond Spekking",
      "lic": "CC BY-SA 4.0"
     },
@@ -1532,6 +1554,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Varistor S14K385 photo.jpg",
+     "dir": "b/bd",
      "by": "Michael Schmid",
      "lic": "CC BY-SA 3.0"
     }
@@ -1648,6 +1671,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Unmounted strain gauge.jpg",
+     "dir": "0/0a",
      "by": "Pleriche",
      "lic": "CC BY-SA 4.0"
     }
@@ -1707,6 +1731,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Electronic-Component-Ceramic-Capacitor.jpg",
+     "dir": "8/87",
      "by": "Evan-Amos",
      "lic": "Public domain"
     }
@@ -1776,6 +1801,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Silver mica capacitors.jpg",
+     "dir": "f/fd",
      "by": "Mataresephotos",
      "lic": "CC BY 3.0"
     }
@@ -1835,6 +1861,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Electrolytic capacitors-P1090328.JPG",
+     "dir": "f/f6",
      "by": "Elcap",
      "lic": "CC0"
     }
@@ -1905,6 +1932,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Tantal-P1100196c.jpg",
+     "dir": "3/34",
      "by": "Elcap, Jens Both",
      "lic": "CC BY-SA 3.0"
     }
@@ -1963,6 +1991,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Wiki-Folkos-P1090317-1.jpg",
+     "dir": "f/ff",
      "by": "Elcap, Jens Both",
      "lic": "CC BY-SA 3.0"
     }
@@ -2032,6 +2061,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "IPRS HC24XX capacitors.jpg",
+     "dir": "2/23",
      "by": "Mister rf",
      "lic": "CC BY-SA 4.0"
     }
@@ -2090,6 +2120,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Variable Capacitor.jpg",
+     "dir": "6/6c",
      "by": "Ulfbastel",
      "lic": "CC BY-SA 3.0"
     },
@@ -2152,6 +2183,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "КВК-2 керамический подстроечный конденсатор, Псков 1982 (03).jpg",
+     "dir": "2/21",
      "by": "155LA3",
      "lic": "CC BY 4.0"
     }
@@ -2210,6 +2242,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Varicap Diodes.jpg",
+     "dir": "b/be",
      "by": "Globe Collector",
      "lic": "CC BY-SA 3.0"
     }
@@ -2269,6 +2302,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Horseshoe magnet metal shavings.jpg",
+     "dir": "b/b1",
      "by": "Maciej J. Mrowinski",
      "lic": "CC BY-SA 4.0"
     }
@@ -2339,6 +2373,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Electromagnet-with-9V-battery.jpg",
+     "dir": "c/c5",
      "by": "MikeRun",
      "lic": "CC BY-SA 4.0"
     }
@@ -2400,6 +2435,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Solenoid coil of a pneumatic valve.jpg",
+     "dir": "5/51",
      "by": "Sarah Adrita",
      "lic": "CC BY-SA 4.0",
      "cap": {
@@ -2465,6 +2501,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed-3045.jpg",
+     "dir": "3/38",
      "by": "Raimond Spekking",
      "lic": "CC BY-SA 4.0",
      "cap": {
@@ -2529,6 +2566,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Magnetkompass in einer Cessna C172 1262.JPG",
+     "dir": "0/0e",
      "by": "Bin im Garten",
      "lic": "CC BY-SA 3.0",
      "cap": {
@@ -2592,6 +2630,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Electronic component inductors.jpg",
+     "dir": "a/a1",
      "by": "Miguel",
      "lic": "CC BY-SA 3.0"
     },
@@ -2667,6 +2706,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Common mode choke 2A with 20mH inductance.jpg",
+     "dir": "9/9e",
      "by": "Holger Urban",
      "lic": "CC BY-SA 4.0"
     },
@@ -2729,6 +2769,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Toroidal inductor.jpg",
+     "dir": "9/95",
      "by": "Peripitus",
      "lic": "CC BY-SA 4.0"
     }
@@ -2924,6 +2965,7 @@ window.M3_COMPONENTS = {
     },
     {
      "file": "Hilofilter.agr.jpg",
+     "dir": "7/73",
      "by": "Arnold Reinhold",
      "lic": "CC BY 2.5",
      "cap": {
@@ -3158,6 +3200,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Philips N4422 without background.png",
+     "dir": "3/36",
      "by": "Raimond Spekking",
      "lic": "CC BY-SA 4.0"
     },
@@ -3232,6 +3275,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Line level audio transformers.jpg",
+     "dir": "e/e7",
      "by": "Binksternet",
      "lic": "CC BY-SA 3.0"
     }
@@ -3291,6 +3335,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "IF transformer.JPG",
+     "dir": "9/97",
      "by": "Chetvorno",
      "lic": "CC0",
      "cap": {
@@ -3355,6 +3400,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Variable autotransformer 0-220 V, 4 A, 880 VA-1095.jpg",
+     "dir": "d/db",
      "by": "Raimond Spekking",
      "lic": "CC BY-SA 4.0",
      "cap": {
@@ -3430,6 +3476,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Stromwandler-f-50A.JPG",
+     "dir": "a/a1",
      "by": "emeko",
      "lic": "Public domain"
     },
@@ -3492,6 +3539,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Leistungstrafo Wicklungen.jpg",
+     "dir": "3/3c",
      "by": "Faruku",
      "lic": "Public domain",
      "cap": {
@@ -3650,6 +3698,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Dc armature.jpg",
+     "dir": "5/5d",
      "by": "Lucas Richardson",
      "lic": "Public domain"
     },
@@ -3723,6 +3772,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Universal motor commutator.jpg",
+     "dir": "f/f1",
      "by": "Ulfbastel, Chetvorno",
      "lic": "Public domain"
     },
@@ -3797,6 +3847,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Carbon brushes.jpg",
+     "dir": "b/be",
      "by": "Stan Zurek",
      "lic": "CC BY-SA 3.0"
     },
@@ -3859,6 +3910,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Universalmotor 3.JPG",
+     "dir": "c/cc",
      "by": "Marrrci",
      "lic": "CC BY-SA 3.0",
      "cap": {
@@ -3922,6 +3974,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "DC motor with interpole and main field winding as well as commutator.png",
+     "dir": "b/b1",
      "by": "Oliver Wallscheid",
      "lic": "CC BY 4.0"
     },
@@ -4203,6 +4256,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Motor disassembeled.JPG",
+     "dir": "d/df",
      "by": "Jfer91",
      "lic": "CC BY-SA 3.0",
      "cap": {
@@ -4366,6 +4420,7 @@ window.M3_COMPONENTS = {
     },
     {
      "file": "Murray Alternator with Belt-Driven Exciter.jpg",
+     "dir": "2/2d",
      "by": "Unknown author",
      "lic": "Public domain",
      "cap": {
@@ -4442,6 +4497,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Sliprings annotated.jpg",
+     "dir": "1/1d",
      "by": "Wtshymanski",
      "lic": "CC BY-SA 3.0"
     },
@@ -4655,6 +4711,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Constant Speed Drive for Boeing 727, Sundstrand Corporation - Museum of Science and Industry (Chicago) - DSC06323.JPG",
+     "dir": "7/7c",
      "by": "Daderot",
      "lic": "CC0",
      "cap": {
@@ -4718,6 +4775,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Silniki by Zureks.jpg",
+     "dir": "3/3a",
      "by": "Zureks",
      "lic": "CC BY-SA 3.0"
     },
@@ -4780,6 +4838,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Wirnik by Zureks.jpg",
+     "dir": "f/fc",
      "by": "Zureks",
      "lic": "CC BY-SA 3.0"
     },
@@ -4841,6 +4900,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Shaded pole motor.jpg",
+     "dir": "a/a5",
      "by": "Meggar",
      "lic": "CC BY-SA 3.0"
     },
@@ -4903,6 +4963,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Condensatormotor 35W.jpg",
+     "dir": "4/47",
      "by": "PieterJanR",
      "lic": "CC0",
      "cap": {
@@ -4969,6 +5030,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Motor-Start-Capacitor.jpg",
+     "dir": "2/28",
      "by": "Elcap",
      "lic": "CC0"
     }
@@ -5028,6 +5090,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Single phase low power synchronous clock motor with removed cover.jpg",
+     "dir": "0/04",
      "by": "Temdor",
      "lic": "CC BY-SA 4.0",
      "cap": {
@@ -5094,6 +5157,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Universalmotor 3.JPG",
+     "dir": "c/cc",
      "by": "Marrrci",
      "lic": "CC BY-SA 3.0"
     }
@@ -5153,6 +5217,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Stranded lamp wire.jpg",
+     "dir": "7/74",
      "by": "Scott Ehardt",
      "lic": "Public domain"
     },
@@ -5226,6 +5291,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Busbar in an LT panel.png",
+     "dir": "1/10",
      "by": "Goldflakes",
      "lic": "CC BY-SA 4.0"
     }
@@ -5285,6 +5351,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Switches-electrical.agr.jpg",
+     "dir": "3/3a",
      "by": "Arnold Reinhold",
      "lic": "CC BY-SA 3.0"
     }
@@ -5355,6 +5422,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Tektronixoscilloscope442backfuse-ccbysawikipedia.jpg",
+     "dir": "b/be",
      "by": "DeltaFalcon",
      "lic": "CC BY-SA 3.0"
     }
@@ -5415,6 +5483,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Jtecul.jpg",
+     "dir": "f/fd",
      "by": "see the file page",
      "lic": "CC BY-SA 3.0",
      "cap": {
@@ -5543,6 +5612,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Brueckengleichrichter IMGP5380.jpg",
+     "dir": "b/b1",
      "by": "Smial",
      "lic": "CC BY-SA 2.0 de",
      "cap": {
@@ -5625,6 +5695,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "YX360TRF(Sanwa).JPG",
+     "dir": "d/db",
      "by": "KZang",
      "lic": "CC BY-SA 3.0"
     },
@@ -5702,6 +5773,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "Clampmeter Fluke 337.jpg",
+     "dir": "5/5c",
      "by": "Harke",
      "lic": "Public domain"
     }
@@ -5761,6 +5833,7 @@ window.M3_COMPONENTS = {
    "media": [
     {
      "file": "A moving coil galvanometer. Wellcome M0016397.jpg",
+     "dir": "7/70",
      "by": "Wellcome Collection",
      "lic": "CC BY 4.0"
     }

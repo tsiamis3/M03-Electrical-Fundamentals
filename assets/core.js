@@ -220,10 +220,24 @@ class Components {
   static inLesson(id) { return this.data().items.filter(c => c.lessons.includes(id)); }
   static href(c) { return `component.html?id=${encodeURIComponent(c.id)}`; }
   static commons(m) { return `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(m.file.replace(/ /g, '_'))}`; }
-  // Photos come from Wikimedia Commons in the size we ask for; figures of the notes are local files.
-  static src(m, width) { return m.img || `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(m.file.replace(/ /g, '_'))}?width=${width}`; }
+  // Photos come straight from the thumbnail server of Wikimedia Commons; figures of the notes are local files.
+  // urls() = the addresses to try, in order: the size we want, smaller ones (small originals have no big thumbnail), the original.
+  static urls(m, width) {
+    if (m.img) return [m.img];
+    const f = encodeURIComponent(m.file.replace(/ /g, '_')), base = 'https://upload.wikimedia.org/wikipedia/commons/';
+    const sizes = [960, 500, 330].filter(w => w <= width);
+    return [...sizes.map(w => `${base}thumb/${m.dir}/${f}/${w}px-${f}`), `${base}${m.dir}/${f}`];
+  }
   static img(m, alt, width) {
-    return `<img src="${esc(this.src(m, width))}" alt="${esc(alt)}" loading="lazy" onerror="this.closest('.pic').classList.add('nopic');this.remove()">`;
+    const u = this.urls(m, width);
+    return `<img src="${esc(u[0])}" data-next="${esc(u.slice(1).join(' '))}" alt="${esc(alt)}" loading="lazy" onerror="Components.retry(this)">`;
+  }
+  // A photo failed: wait a moment, then try the next address. When none is left, show the placeholder.
+  static retry(img) {
+    const next = (img.dataset.next || '').split(' ').filter(Boolean);
+    if (!next.length) { img.closest('.pic').classList.add('nopic'); img.remove(); return; }
+    img.dataset.next = next.slice(1).join(' ');
+    setTimeout(() => { img.src = next[0]; }, 400 + Math.random() * 800);
   }
   static card(c) {
     return `<a class="comp-card" href="${this.href(c)}"><span class="pic">${this.img(c.media[0], '', 330)}</span>

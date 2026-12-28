@@ -20,6 +20,7 @@ One Markdown file per group, in the order of the file names. Format:
 Photos are not copied into the repo: the page loads them from Wikimedia Commons and credits the author.
 The first photo or diagram of a component is also its picture in the catalogue.
 """
+import hashlib
 import json
 import pathlib
 
@@ -47,7 +48,9 @@ class ComponentsBuilder:
                 self.errors.append(f"missing figure assets/img/{parts[0]}")
             m, cap = {"img": f"assets/img/{parts[0]}"}, parts[1:]
         else:
-            m, cap = {"file": parts[0], "by": parts[1], "lic": parts[2]}, parts[3:]
+            # Commons stores a file in a folder named after the MD5 of its name: h/hh
+            h = hashlib.md5(parts[0].replace(" ", "_").encode("utf-8")).hexdigest()
+            m, cap = {"file": parts[0], "dir": f"{h[0]}/{h[:2]}", "by": parts[1], "lic": parts[2]}, parts[3:]
         if cap:
             m["cap"] = self.pair(cap[0])
         return m
