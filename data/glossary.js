@@ -55,6 +55,7 @@ window.M3_GLOSSARY = {
      "em-antennas",
      "em-skin",
      "em-tdr",
+     "em-thomson",
      "em-vector-maxwell",
      "em-vectors",
      "maxwell"
@@ -115,6 +116,7 @@ window.M3_GLOSSARY = {
      "em-paschen",
      "em-skin",
      "em-tdr",
+     "em-thomson",
      "em-vector-maxwell",
      "maxwell"
     ]
@@ -228,7 +230,8 @@ window.M3_GLOSSARY = {
     ],
     "deep": [
      "L07",
-     "L14"
+     "L14",
+     "em-thomson"
     ]
    }
   },
@@ -247,7 +250,8 @@ window.M3_GLOSSARY = {
     ],
     "deep": [
      "L08",
-     "L09"
+     "L09",
+     "em-thomson"
     ]
    }
   },
@@ -701,7 +705,8 @@ window.M3_GLOSSARY = {
      "em-emc",
      "em-paschen",
      "em-skin",
-     "em-tdr"
+     "em-tdr",
+     "em-thomson"
     ]
    }
   },

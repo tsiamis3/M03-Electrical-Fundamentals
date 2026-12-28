@@ -998,6 +998,20 @@ window.M3_LESSONS = {
    "kind": "deep"
   },
   {
+   "id": "em-thomson",
+   "title": {
+    "en": "Thomson's principle: current and minimum heat",
+    "el": "Η αρχή του Thomson: το ρεύμα και η ελάχιστη θερμότητα"
+   },
+   "topics": [
+    "3.06",
+    "3.07",
+    "3.08"
+   ],
+   "deep": "deep/em-thomson.md",
+   "kind": "deep"
+  },
+  {
    "id": "em-laplace",
    "title": {
     "en": "Solving Laplace's equation with Python",
