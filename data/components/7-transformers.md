@@ -1,8 +1,10 @@
 # tra | Transformers | Μετασχηματιστές
+words: transformer; μετασχηματιστ*
 Two coils that share a magnetic field. They change AC voltage with no moving parts, and they do not work on steady DC. || Δύο πηνία που μοιράζονται ένα μαγνητικό πεδίο. Αλλάζουν την τάση του AC χωρίς κινούμενα μέρη, και δεν δουλεύουν σε σταθερό DC.
 
 ## power-transformer | Power transformer | Μετασχηματιστής ισχύος
 lesson: L29, L30
+words: power transformer; voltage transformer; iron-core transformer
 photo: Philips N4422 without background.png ; Raimond Spekking ; CC BY-SA 4.0
 diagram: l29/core-windings.png
 wiki: Transformer
@@ -19,6 +21,7 @@ rel: autotransformer, three-phase-transformer, inductor
 
 ## audio-transformer | Audio transformer | Μετασχηματιστής ακουστικών συχνοτήτων
 lesson: L29
+words: audio transformer
 photo: Line level audio transformers.jpg ; Binksternet ; CC BY-SA 3.0
 wiki: Transformer types
 what: A small transformer for sound signals. || Μικρός μετασχηματιστής για ηχητικά σήματα.
@@ -32,6 +35,7 @@ rel: power-transformer, rf-transformer
 
 ## rf-transformer | RF transformer | Μετασχηματιστής ραδιοσυχνοτήτων (RF)
 lesson: L29
+words: RF transformer
 photo: IF transformer.JPG ; Chetvorno ; CC0 ; From a radio, with its metal can removed || Από ραδιόφωνο, χωρίς το μεταλλικό του κουτί
 wiki: Transformer types
 what: A transformer for radio frequencies, with an air core in the notes. || Μετασχηματιστής για ραδιοσυχνότητες, με πυρήνα αέρα στις σημειώσεις.
@@ -45,6 +49,7 @@ rel: audio-transformer, variable-cap
 
 ## autotransformer | Autotransformer | Αυτομετασχηματιστής
 lesson: L30, L29
+words: autotransformer; αυτομετασχηματιστ*
 photo: Variable autotransformer 0-220 V, 4 A, 880 VA-1095.jpg ; Raimond Spekking ; CC BY-SA 4.0 ; A variable autotransformer (variac) || Μεταβλητός αυτομετασχηματιστής (variac)
 diagram: l30/autotransformer.png
 wiki: Autotransformer
@@ -60,6 +65,7 @@ rel: power-transformer
 
 ## current-transformer | Current transformer (CT) | Μετασχηματιστής ρεύματος (CT)
 lesson: L29
+words: current transformer; μετασχηματιστ* ρεύματος; CT
 photo: Stromwandler-f-50A.JPG ; emeko ; Public domain
 diagram: l29/vt-ct.png
 wiki: Current transformer
@@ -74,6 +80,7 @@ rel: clamp-meter, toroid
 
 ## three-phase-transformer | Three-phase transformer | Τριφασικός μετασχηματιστής
 lesson: L30
+words: three-phase transformer; τριφασικ* μετασχηματιστ*
 photo: Leistungstrafo Wicklungen.jpg ; Faruku ; Public domain ; Windings of a large power transformer || Τυλίγματα μεγάλου μετασχηματιστή ισχύος
 diagram: l30/star-delta.png
 wiki: Three-phase electric power

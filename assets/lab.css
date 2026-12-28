@@ -305,3 +305,6 @@ details.answers[open] > summary { margin-bottom: 0.6em; }
 .comp-top > div, .comp-figs > * { min-width: 0; }
 .comp-num td:last-child { max-width: 55%; }
 #page .btn { white-space: normal; max-width: 48%; }
+.notebook a.comp-ref { text-decoration: underline; text-decoration-color: var(--copper); text-decoration-thickness: 2px; cursor: pointer; }
+.abbr-tip .pic { height: 110px; padding: 5px; margin-bottom: 8px; }
+.abbr-tip b .alt { display: block; font-weight: 400; }

@@ -1,8 +1,10 @@
 # bat | Batteries and cells | Μπαταρίες και στοιχεία
+words: battery; batteries; μπαταρί*; μπαταρι*
 Chemistry pushes the electrons. Primary cells are used once, secondary cells can be recharged. || Η χημεία σπρώχνει τα ηλεκτρόνια. Τα πρωτογενή στοιχεία χρησιμοποιούνται μία φορά, τα δευτερογενή επαναφορτίζονται.
 
 ## dry-cell | Dry cell (zinc–carbon) | Ξηρό στοιχείο (ψευδαργύρου–άνθρακα)
 lesson: L05
+words: dry cell; carbon-zinc; zinc-carbon
 photo: Zncells.png ; Mcy jerry ; CC BY 2.5
 diagram: l05/dry-cell.png
 wiki: Zinc–carbon battery
@@ -18,6 +20,7 @@ rel: alkaline, lithium-primary
 
 ## alkaline | Alkaline cell | Αλκαλικό στοιχείο
 lesson: L05
+words: alkaline cell; alkaline battery; alkaline batteries; L05=Alkaline
 photo: Alkali battery 5.jpg ; Aney ; CC BY-SA 3.0
 wiki: Alkaline battery
 what: The ordinary AA or AAA battery: zinc and manganese dioxide (Zn/MnO₂) in an alkaline electrolyte. || Η συνηθισμένη μπαταρία AA ή AAA: ψευδάργυρος και διοξείδιο του μαγγανίου (Zn/MnO₂) σε αλκαλικό ηλεκτρολύτη.
@@ -32,6 +35,7 @@ rel: dry-cell, nimh
 
 ## silver-oxide | Silver-oxide cell | Στοιχείο οξειδίου του αργύρου
 lesson: L05
+words: silver-oxide; silver oxide cell
 photo: Silver oxide batteries.jpg ; Lukas A, CZE ; Public domain
 wiki: Silver oxide battery
 what: A small button cell that keeps its voltage almost constant until it is empty. || Ένα μικρό στοιχείο-κουμπί που κρατά την τάση του σχεδόν σταθερή μέχρι να αδειάσει.
@@ -45,6 +49,7 @@ rel: lithium-primary, alkaline
 
 ## lithium-primary | Lithium cell (primary) | Στοιχείο λιθίου (πρωτογενές)
 lesson: L05
+words: lithium cell; L05=lithium
 photo: Battery-lithium-cr2032.jpg ; Krzysztof Woźnica ; Public domain
 wiki: Lithium metal battery
 what: A single-use cell with lithium metal as its negative electrode. It is not a rechargeable lithium-ion battery. || Στοιχείο μίας χρήσης με μεταλλικό λίθιο για αρνητικό ηλεκτρόδιο. Δεν είναι η επαναφορτιζόμενη ιόντων λιθίου.
@@ -59,6 +64,7 @@ rel: li-ion, silver-oxide
 
 ## lead-acid | Lead-acid battery | Μπαταρία μολύβδου–οξέος
 lesson: L05
+words: lead-acid battery; lead-acid batteries; lead-acid cell; lead-acid; μπαταρί* μολύβδου*
 photo: Photo-CarBattery.jpg ; Shaddack ; Public domain ; A car battery: same chemistry as the aircraft one || Μπαταρία αυτοκινήτου: ίδια χημεία με του αεροσκάφους
 diagram: l05/lead-acid-cell.png
 wiki: Lead–acid battery
@@ -76,6 +82,8 @@ rel: sla, nicad, hydrometer
 
 ## sla | Sealed lead-acid battery (SLA) | Σφραγισμένη μπαταρία μολύβδου–οξέος (SLA)
 lesson: L06
+words: sealed lead-acid
+abbr: SLA
 photo: 12V VRLA Gel Battery.jpg ; Paxtonphan ; CC BY-SA 4.0
 wiki: VRLA battery
 what: A lead-acid battery with its acid held in glass mat or gel, so it never needs water. || Μπαταρία μολύβδου–οξέος με το οξύ δεσμευμένο σε υαλοβάμβακα ή τζελ, οπότε δεν θέλει ποτέ νερό.
@@ -90,6 +98,8 @@ rel: lead-acid, nicad
 
 ## nicad | Nickel–cadmium battery (NiCad) | Μπαταρία νικελίου–καδμίου (NiCad)
 lesson: L06
+words: NiCad battery; NiCad batteries; NiCad cell; nickel-cadmium; νικελίου-καδμίου
+abbr: NiCad
 photo: Battery-20NKBN-25.jpg ; Vivan755 ; CC BY-SA 4.0 ; An aircraft NiCad with its cells visible || NiCad αεροσκάφους με ορατά τα στοιχεία της
 photo: NiCd battery top.jpg ; Ransu ; Public domain ; From above: cells joined by metal links || Από πάνω: στοιχεία ενωμένα με μεταλλικές γέφυρες
 diagram: l06/nicad-operation.png
@@ -106,6 +116,8 @@ rel: lead-acid, nimh, li-ion
 
 ## nimh | Nickel–metal hydride battery (NiMH) | Μπαταρία νικελίου–υδριδίου μετάλλου (NiMH)
 lesson: L06
+words: nickel-metal hydride
+abbr: NiMH
 photo: Eneloop 6420.jpg ; Ashley Pomeroy ; CC BY-SA 4.0
 wiki: Nickel–metal hydride battery
 what: The usual rechargeable AA: like a NiCad, but with an alloy that stores hydrogen instead of cadmium. || Η συνηθισμένη επαναφορτιζόμενη AA: σαν NiCad, αλλά με κράμα που αποθηκεύει υδρογόνο αντί για κάδμιο.
@@ -120,6 +132,8 @@ rel: nicad, alkaline
 
 ## li-ion | Lithium-ion battery | Μπαταρία ιόντων λιθίου
 lesson: L06
+words: lithium-ion batter*; lithium-ion cell; ιόντων λιθίου
+abbr: Li-ion
 diagram: l06/b787-battery.jpg ; Boeing 787 lithium-ion battery || Μπαταρία ιόντων λιθίου του Boeing 787
 photo: Li ion laptop battery.jpg ; Kristoferb ; CC BY-SA 3.0 ; A laptop battery || Μπαταρία laptop
 wiki: Lithium-ion battery
@@ -136,6 +150,7 @@ rel: nicad, lithium-primary
 
 ## hydrometer | Battery hydrometer | Πυκνόμετρο μπαταρίας
 lesson: L05
+words: hydrometer; πυκνόμετρ*; αραιόμετρ*
 photo: Hydrometer (PSF).png ; Pearson Scott Foresman ; Public domain
 diagram: l05/hydrometer.png
 wiki: Hydrometer

@@ -239,6 +239,69 @@ class Components {
     img.dataset.next = next.slice(1).join(' ');
     setTimeout(() => { img.src = next[0]; }, 400 + Math.random() * 800);
   }
+  // ---- Links in the text: the first mention of a component in every section of a page ----
+  // Words come from the "words:" lines of data/components/*.md. "-" and space are the same, * = any ending.
+  static rule(word) {
+    const p = word.replace(/[.+?^${}()|[\]\\/]/g, '\\$&').replace(/[-–\s]/g, '[-–\\s]').replace(/\*/g, '\\p{L}*');
+    return word.endsWith('*') ? p : p + 's?';
+  }
+  static rules(page) {
+    const all = [...this.data().items, ...this.data().groups.filter(g => g.words)], out = [];
+    for (const x of all) for (const w of x.words || []) {
+      const only = w.match(/^(L\d\d)=(.+)$/);
+      if (only && only[1] !== page) continue;
+      const word = only ? only[2] : w;
+      const exact = only ? word.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&') : null;
+      out.push({x, word, src: exact || this.rule(word), test: new RegExp(`^(?:${exact || this.rule(word)})$`, only ? 'u' : 'iu')});
+    }
+    return out.sort((a, b) => b.word.length - a.word.length);
+  }
+  // An old browser that cannot run the search just shows the page without these links.
+  static link(root, page) { try { this.addLinks(root, page); } catch (e) { console.warn('component links:', e); } }
+  static addLinks(root, page) {
+    const rules = this.rules(page);
+    if (!root || !rules.length) return;
+    const rx = new RegExp(`(?<![\\p{L}\\p{N}])(?:${rules.map(r => r.src).join('|')})(?![\\p{L}\\p{N}])`, 'giu');
+    // Sections start at every h2. Inside a section the headings come last: prefer the link in the text.
+    const sections = [{text: [], head: []}];
+    const walk = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1 ? (n.matches(Glossary.SKIP) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT) : NodeFilter.FILTER_ACCEPT
+    });
+    while (walk.nextNode()) {
+      const n = walk.currentNode;
+      if (n.nodeType === 1) { if (n.tagName === 'H2') sections.push({text: [], head: []}); continue; }
+      sections[sections.length - 1][n.parentElement.closest('h2, h3') ? 'head' : 'text'].push(n);
+    }
+    for (const s of sections) {
+      const done = new Set();
+      for (const node of [...s.text, ...s.head]) {
+        const t = node.nodeValue, frag = document.createDocumentFragment();
+        let last = 0;
+        for (const m of t.matchAll(rx)) {
+          const r = rules.find(q => q.test.test(m[0]));
+          if (!r || done.has(r.x.id)) continue;
+          done.add(r.x.id);
+          const a = document.createElement('a');
+          a.className = 'abbr comp-ref';
+          a.href = r.x.title ? `components.html#${r.x.id}` : this.href(r.x);
+          a.dataset.comp = r.x.id;
+          a.textContent = m[0];
+          frag.append(t.slice(last, m.index), a);
+          last = m.index + m[0].length;
+        }
+        if (last) { frag.append(t.slice(last)); node.replaceWith(frag); }
+      }
+    }
+    Glossary.listen(root);
+  }
+  // Content of the pop-up of a link.
+  static tipHTML(id) {
+    const c = this.get(id), g = !c && this.data().groups.find(x => x.id === id);
+    if (g) return `<b>${Lang.t(g.title)}</b><span class="el">${Lang.t(g.intro)}</span><a href="components.html#${g.id}">${Lang.t({en: 'See all the types →', el: 'Δες όλα τα είδη →'})}</a>`;
+    if (!c) return '';
+    return `<span class="pic">${this.img(c.media[0], '', 330)}</span><b>${Lang.t(c.name)}</b><span class="el">${Lang.t(c.what)}</span>` +
+      `<a href="${this.href(c)}">${Lang.t({en: 'More about it →', el: 'Περισσότερα →'})}</a>`;
+  }
   static card(c) {
     return `<a class="comp-card" href="${this.href(c)}"><span class="pic">${this.img(c.media[0], '', 330)}</span>
       <span class="txt"><b>${Lang.t(c.name)}</b><span class="mute small">${Lang.t(c.what)}</span></span></a>`;
@@ -319,12 +382,14 @@ class Glossary {
     return this._tip;
   }
   static show(a) {
-    const t = this.index().get(a.textContent) || this.terms().find(x => x.key === a.dataset.key);
-    if (!t) return;
+    const comp = a.dataset.comp;
+    const t = comp ? null : this.index().get(a.textContent) || this.terms().find(x => x.key === a.dataset.key);
+    if (!t && !comp) return;
+    const same = t && Components.data().items.find(c => c.abbr === t.key);   // an acronym that is also a component
     clearTimeout(this._hideTimer);
     const d = this.tip();
-    d.innerHTML = `<b>${esc(t.key)}</b> ${esc(t.full)}<span class="el">${esc(t.el)}</span>` +
-      `<a href="${this.href(t)}">More in the glossary →</a>`;
+    d.innerHTML = comp ? Components.tipHTML(comp) : `<b>${esc(t.key)}</b> ${esc(t.full)}<span class="el">${esc(t.el)}</span>` +
+      `<a href="${this.href(t)}">More in the glossary →</a>` + (same ? `<br><a href="${Components.href(same)}">See the component →</a>` : '');
     d.hidden = false;
     a.setAttribute('aria-describedby', 'abbr-tip');
     // Above the word if there is room, else below; kept inside the screen.

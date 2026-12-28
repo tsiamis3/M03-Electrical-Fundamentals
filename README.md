@@ -11,7 +11,7 @@
 | `lesson.html?id=L01` | Σελίδα σημειώσεων (`lessons/L01.md`) και οι ασκήσεις του μαθήματος |
 | `practice.html` | Φίλτρα ανά ενότητα (A–F), μάθημα, topic και δυσκολία, και quiz |
 | `formulas.html`, `units.html`, `sims.html` | Τυπολόγιο, μονάδες με μετατροπέα, προσομοιώσεις |
-| `components.html`, `component.html?id=relay` | Κατάλογος εξαρτημάτων (`data/components/*.md`, ένα αρχείο ανά κατηγορία) και μία σελίδα για το καθένα: φωτογραφία, τι είναι, πώς δουλεύει, πώς το αναγνωρίζεις, πού το βρίσκεις, τι προσέχεις, links. Μετά από αλλαγή: `python tools/build_components.py` και `python tools/build_bank.py`. Οι φωτογραφίες φορτώνουν από το Wikimedia Commons, με αναφορά στον δημιουργό. Κάθε μάθημα δείχνει αυτόματα τα εξαρτήματά του |
+| `components.html`, `component.html?id=relay` | Κατάλογος εξαρτημάτων (`data/components/*.md`, ένα αρχείο ανά κατηγορία) και μία σελίδα για το καθένα: φωτογραφία, τι είναι, πώς δουλεύει, πώς το αναγνωρίζεις, πού το βρίσκεις, τι προσέχεις, links. Μετά από αλλαγή: `python tools/build_components.py` και `python tools/build_bank.py`. Οι φωτογραφίες φορτώνουν από το Wikimedia Commons, με αναφορά στον δημιουργό. Κάθε μάθημα δείχνει αυτόματα τα εξαρτήματά του. Στα μαθήματα και στα going deeper η πρώτη αναφορά κάθε εξαρτήματος ανά ενότητα γίνεται link με pop-up, από τις λέξεις στη γραμμή `words:` |
 | `glossary.html` | Όλα τα αρκτικόλεξα (`data/glossary.json`), με αναζήτηση και ομάδες. Στις σημειώσεις και στα going deeper κάθε αρκτικόλεξο γίνεται link εδώ, με pop-up (hover, focus ή παρατεταμένο πάτημα) που λέει τι σημαίνει |
 | `deep.html?id=L02` | «Going deeper»: η φυσική πίσω από το μάθημα (`deep/Lxx.md`), με εξισώσεις KaTeX |
 | `review.html` | Για τον καθηγητή: approve / fix / retire ανά ερώτηση (δεν υπάρχει link στο μενού) |

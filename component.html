@@ -8,13 +8,13 @@
 <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
 <meta name="theme-color" content="#0b1f3a">
 <title>Component · M03</title>
-<link rel="stylesheet" href="assets/lab.css?v=9b07f688">
+<link rel="stylesheet" href="assets/lab.css?v=b18d4e76">
 </head>
 <body>
 <main id="page"></main>
 <script src="data/lessons.js?v=85ecf24e"></script>
-<script src="data/components.js?v=98de1b26"></script>
-<script src="assets/core.js?v=de08b594"></script>
+<script src="data/components.js?v=aaaf1165"></script>
+<script src="assets/core.js?v=4e92a19b"></script>
 <script>
 // One component: component.html?id=relay. All the content comes from data/components/*.md.
 const T = {
@@ -24,6 +24,7 @@ const T = {
   notes: {en: 'From the notes', el: 'Από τις σημειώσεις'}, photo: {en: 'Photo', el: 'Φωτογραφία'},
   fun: {en: 'Extra, not in the notes', el: 'Έξτρα, εκτός σημειώσεων'}, more: {en: 'Learn more', el: 'Μάθε περισσότερα'},
   rel: {en: 'Related components', el: 'Σχετικά εξαρτήματα'}, all: {en: 'All components', el: 'Όλα τα εξαρτήματα'},
+  seen: {en: 'Mentioned in', el: 'Αναφέρεται'},
   ext: {en: 'Outside links go further than the course.', el: 'Τα εξωτερικά links προχωρούν πέρα από το μάθημα.'}
 };
 class ComponentPage {
@@ -43,6 +44,16 @@ class ComponentPage {
     li.push(w('en', c.wiki, 'Wikipedia'));
     return li.map(x => `<li>${x}</li>`).join('');
   }
+  // Every other page that mentions it, like in the glossary.
+  seen() {
+    const s = this.c.seen, ex = (window.M3_LESSONS || {}).extras || [];
+    const open = id => { const l = Site.lesson(id); return !l || l.status === 'published'; };
+    const ls = s.lessons.filter(id => open(id) && !this.c.lessons.includes(id)).map(id => `<a class="chip" href="lesson.html?id=${id}">Lesson ${Site.lesson(id).n}</a>`);
+    const ds = s.deep.filter(open).map(id => { const x = ex.find(e => e.id === id), l = Site.lesson(id);
+      const name = x ? (Lang.get() === 'el' ? x.title.el : x.title.en) : l ? `Lesson ${l.n} (deeper)` : id;
+      return `<a class="chip" href="deep.html?id=${id}">${esc(name)}</a>`; });
+    return ls.length + ds.length ? `<h3>${Lang.t(T.seen)}</h3><p class="chips">${ls.concat(ds).join('')}</p>` : '';
+  }
   render() {
     const c = this.c, g = Components.data().groups.find(x => x.id === c.g);
     const same = Components.data().items, i = same.indexOf(c);
@@ -60,7 +71,7 @@ class ComponentPage {
       </section>
       ${c.media.length > 1 ? `<section class="panel"><h2>${Lang.t(T.figs)}</h2><div class="comp-figs">${c.media.slice(1).map(m => this.figure(m, true)).join('')}</div></section>` : ''}
       <section class="panel"><h2>${Lang.t(T.fun)}</h2><p>${Lang.t(c.fun)}</p></section>
-      <section class="panel"><h2>${Lang.t(T.more)}</h2><ul class="comp-links">${this.links()}</ul><p class="mute small">${Lang.t(T.ext)}</p></section>
+      <section class="panel"><h2>${Lang.t(T.more)}</h2><ul class="comp-links">${this.links()}</ul><p class="mute small">${Lang.t(T.ext)}</p>${this.seen()}</section>
       ${c.rel.length ? `<section class="panel"><h2>${Lang.t(T.rel)}</h2><div class="comp-grid">${c.rel.map(r => Components.card(Components.get(r))).join('')}</div></section>` : ''}
       <nav class="row">${nav(same[i - 1], '‹')}<span class="spacer"></span>${nav(same[i + 1], '›')}</nav>`;
   }

@@ -1,8 +1,10 @@
 # fil | Filters | Φίλτρα
+words: filter; φίλτρ*
 Circuits of capacitors and inductors that let some frequencies through and stop others. || Κυκλώματα από πυκνωτές και πηνία που αφήνουν κάποιες συχνότητες και κόβουν άλλες.
 
 ## capacitor-filter | Capacitor filter | Φίλτρο πυκνωτή
 lesson: L23
+words: capacitor filter; capacitor-input
 diagram: l23/cap-filter.png
 diagram: l23/cap-waves.png ; Rectifier output (dotted) and the smoothed voltage || Έξοδος ανορθωτή (διακεκομμένη) και η εξομαλυμένη τάση
 wiki: Capacitor-input filter
@@ -17,6 +19,7 @@ rel: electrolytic-cap, lc-filter, rectifier
 
 ## lc-filter | LC filter sections (L, T, π) | Φίλτρα LC (L, T, π)
 lesson: L23
+words: LC filter; LC filters; π filter; T-filter
 diagram: l23/lc-sections.png
 wiki: Electronic filter
 elwiki: Ηλεκτρονικό φίλτρο
@@ -32,6 +35,7 @@ rel: choke, capacitor-filter
 
 ## low-pass | Low-pass filter | Χαμηλοπερατό φίλτρο
 lesson: L23
+words: low-pass filter; low-pass; χαμηλοπερατ*; βαθυπερατ*
 diagram: l23/low-pass.png
 photo: Hilofilter.agr.jpg ; Arnold Reinhold ; CC BY 2.5 ; A real filter that separates low and high frequencies || Πραγματικό φίλτρο που χωρίζει χαμηλές και υψηλές συχνότητες
 wiki: Low-pass filter
@@ -46,6 +50,7 @@ rel: high-pass, band-pass
 
 ## high-pass | High-pass filter | Υψιπερατό φίλτρο
 lesson: L23
+words: high-pass filter; high-pass; υψιπερατ*
 diagram: l23/high-pass.png
 wiki: High-pass filter
 what: Lets high frequencies through and cuts the low ones, DC included. || Αφήνει τις υψηλές συχνότητες και κόβει τις χαμηλές, μαζί και το DC.
@@ -59,6 +64,7 @@ rel: low-pass, band-stop
 
 ## band-pass | Band-pass filter | Ζωνοπερατό φίλτρο
 lesson: L23
+words: band-pass filter; band-pass; ζωνοπερατ*
 diagram: l23/band-pass.png
 wiki: Band-pass filter
 what: Lets one band of frequencies through and stops everything below and above it. || Αφήνει μία ζώνη συχνοτήτων και κόβει ό,τι είναι κάτω και πάνω από αυτήν.
@@ -72,6 +78,7 @@ rel: band-stop, variable-cap
 
 ## band-stop | Band-stop (notch) filter | Ζωνοφρακτικό φίλτρο (notch)
 lesson: L23
+words: band-stop filter; band-stop; notch filter; notch; band-reject; ζωνοφρακτικ*
 diagram: l23/band-stop.png
 wiki: Band-stop filter
 what: Stops one band of frequencies and lets all the others through. || Κόβει μία ζώνη συχνοτήτων και αφήνει όλες τις άλλες.

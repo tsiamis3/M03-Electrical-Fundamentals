@@ -3,6 +3,7 @@ The same machine makes electricity when you turn it, and turns when you feed it.
 
 ## dc-generator | DC generator | Γεννήτρια DC
 lesson: L25, L26
+words: DC generator; γεννήτρι* DC; γεννητρι* DC
 diagram: l25/parts.jpg ; An aircraft DC generator taken apart || Γεννήτρια DC αεροσκάφους σε κομμάτια
 diagram: l25/dc-steps.png ; One turn of the loop, step by step || Μία στροφή του πλαισίου, βήμα βήμα
 wiki: Dynamo
@@ -19,6 +20,7 @@ rel: dc-motor, commutator, voltage-regulator
 
 ## armature | Armature | Τύμπανο (οπλισμός)
 lesson: L25
+words: armature
 photo: Dc armature.jpg ; Lucas Richardson ; Public domain
 diagram: l25/drum.jpg
 wiki: Armature (electrical)
@@ -34,6 +36,7 @@ rel: commutator, brushes, field-coils
 
 ## commutator | Commutator | Συλλέκτης
 lesson: L25
+words: commutator; συλλέκτ*
 photo: Universal motor commutator.jpg ; Ulfbastel, Chetvorno ; Public domain
 diagram: l25/commutator.jpg
 wiki: Commutator (electric)
@@ -49,6 +52,7 @@ rel: brushes, slip-rings, mica-cap
 
 ## brushes | Carbon brushes | Ψήκτρες (καρβουνάκια)
 lesson: L25, L27
+words: carbon brush; carbon brushes; brush; brushes; ψήκτρ*; ψηκτρ*; καρβουνάκι*
 photo: Carbon brushes.jpg ; Stan Zurek ; CC BY-SA 3.0
 diagram: l27/brushes.jpg
 wiki: Brush (electric)
@@ -63,6 +67,7 @@ rel: commutator, slip-rings
 
 ## field-coils | Field frame, poles and field coils | Ζύγωμα, πόλοι και πηνία διέγερσης
 lesson: L25
+words: field coil; field winding; pole piece; field frame; pole shoe
 photo: Universalmotor 3.JPG ; Marrrci ; CC BY-SA 3.0 ; The large coils are the field coils || Τα μεγάλα πηνία είναι τα πηνία διέγερσης
 wiki: Field coil
 what: The fixed part that makes the magnetic field of the machine. || Το σταθερό μέρος που φτιάχνει το μαγνητικό πεδίο της μηχανής.
@@ -76,6 +81,7 @@ rel: electromagnet, interpoles
 
 ## interpoles | Interpoles and compensating windings | Βοηθητικοί πόλοι και τυλίγματα αντιστάθμισης
 lesson: L26
+words: interpole; compensating winding
 photo: DC motor with interpole and main field winding as well as commutator.png ; Oliver Wallscheid ; CC BY 4.0
 diagram: l26/compensating.jpg
 wiki: Compensation winding
@@ -90,6 +96,7 @@ rel: brushes, field-coils
 
 ## series-wound | Series-wound machine | Μηχανή με διέγερση σειράς
 lesson: L26, L27
+words: series-wound generator; series-wound; series motor; series generator; κινητήρ* σειράς
 diagram: l27/series-motor.png ; As a motor || Ως κινητήρας
 diagram: l26/series.png ; As a generator || Ως γεννήτρια
 wiki: Universal motor
@@ -105,6 +112,7 @@ rel: shunt-wound, compound-wound, universal-motor
 
 ## shunt-wound | Shunt-wound machine | Μηχανή με παράλληλη διέγερση
 lesson: L26, L27
+words: shunt-wound generator; shunt-wound; shunt motor; shunt generator
 diagram: l27/shunt-motor.png ; As a motor || Ως κινητήρας
 diagram: l26/shunt.png ; As a generator || Ως γεννήτρια
 wiki: Brushed DC electric motor
@@ -119,6 +127,7 @@ rel: series-wound, compound-wound, voltage-regulator
 
 ## compound-wound | Compound-wound machine | Μηχανή με σύνθετη διέγερση
 lesson: L26, L27
+words: compound-wound generator; compound-wound; compound motor; compound generator
 diagram: l26/compound.png ; As a generator || Ως γεννήτρια
 diagram: l27/speed-load.png ; Motor speed against load for the three types || Στροφές κινητήρα με το φορτίο για τους τρεις τύπους
 wiki: Brushed DC electric motor
@@ -133,6 +142,7 @@ rel: series-wound, shunt-wound
 
 ## dc-motor | DC motor | Κινητήρας DC
 lesson: L27
+words: DC motor; κινητήρ* DC
 photo: Motor disassembeled.JPG ; Jfer91 ; CC BY-SA 3.0 ; A small DC motor taken apart || Μικρός κινητήρας DC σε κομμάτια
 diagram: l27/construction.jpg
 wiki: DC motor
@@ -148,6 +158,7 @@ rel: dc-generator, series-wound, shunt-wound
 
 ## starter-generator | Starter-generator | Εκκινητής-γεννήτρια (starter-generator)
 lesson: L28, L31
+words: starter-generator; starter generator
 diagram: l28/starter-gen.jpg
 diagram: l28/sg-windings.png ; Its windings || Τα τυλίγματά της
 wiki: Starter (engine)

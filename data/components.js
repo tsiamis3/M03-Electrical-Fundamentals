@@ -7,6 +7,12 @@ window.M3_COMPONENTS = {
     "en": "Batteries and cells",
     "el": "Μπαταρίες και στοιχεία"
    },
+   "words": [
+    "battery",
+    "batteries",
+    "μπαταρί*",
+    "μπαταρι*"
+   ],
    "intro": {
     "en": "Chemistry pushes the electrons. Primary cells are used once, secondary cells can be recharged.",
     "el": "Η χημεία σπρώχνει τα ηλεκτρόνια. Τα πρωτογενή στοιχεία χρησιμοποιούνται μία φορά, τα δευτερογενή επαναφορτίζονται."
@@ -29,6 +35,11 @@ window.M3_COMPONENTS = {
     "en": "Resistors",
     "el": "Αντιστάτες"
    },
+   "words": [
+    "resistor",
+    "αντιστάτ*",
+    "αντιστατών"
+   ],
    "intro": {
     "en": "They limit current and turn the energy into heat. Some are fixed, some you adjust, some change by themselves.",
     "el": "Περιορίζουν το ρεύμα και κάνουν την ενέργεια θερμότητα. Άλλοι είναι σταθεροί, άλλους τους ρυθμίζεις, κι άλλοι αλλάζουν μόνοι τους."
@@ -40,6 +51,10 @@ window.M3_COMPONENTS = {
     "en": "Capacitors",
     "el": "Πυκνωτές"
    },
+   "words": [
+    "capacitor",
+    "πυκνωτ*"
+   ],
    "intro": {
     "en": "Two conductors with an insulator between them. They store charge, block DC and let AC through. They are named after the insulator.",
     "el": "Δύο αγωγοί με έναν μονωτή ανάμεσα. Αποθηκεύουν φορτίο, κόβουν το DC και αφήνουν το AC. Παίρνουν το όνομά τους από τον μονωτή."
@@ -62,6 +77,10 @@ window.M3_COMPONENTS = {
     "en": "Filters",
     "el": "Φίλτρα"
    },
+   "words": [
+    "filter",
+    "φίλτρ*"
+   ],
    "intro": {
     "en": "Circuits of capacitors and inductors that let some frequencies through and stop others.",
     "el": "Κυκλώματα από πυκνωτές και πηνία που αφήνουν κάποιες συχνότητες και κόβουν άλλες."
@@ -73,6 +92,10 @@ window.M3_COMPONENTS = {
     "en": "Transformers",
     "el": "Μετασχηματιστές"
    },
+   "words": [
+    "transformer",
+    "μετασχηματιστ*"
+   ],
    "intro": {
     "en": "Two coils that share a magnetic field. They change AC voltage with no moving parts, and they do not work on steady DC.",
     "el": "Δύο πηνία που μοιράζονται ένα μαγνητικό πεδίο. Αλλάζουν την τάση του AC χωρίς κινούμενα μέρη, και δεν δουλεύουν σε σταθερό DC."
@@ -160,6 +183,11 @@ window.M3_COMPONENTS = {
     "alkaline",
     "lithium-primary"
    ],
+   "words": [
+    "dry cell",
+    "carbon-zinc",
+    "zinc-carbon"
+   ],
    "wiki": "Zinc–carbon battery",
    "what": {
     "en": "The simplest and cheapest battery: a zinc can filled with paste, with a carbon rod in the middle.",
@@ -184,6 +212,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The can is both the container and the fuel: the battery eats its own case.",
     "el": "Το κουτάκι είναι και δοχείο και καύσιμο: η μπαταρία τρώει το ίδιο της το περίβλημα."
+   },
+   "seen": {
+    "lessons": [
+     "L05",
+     "L12"
+    ],
+    "deep": [
+     "L05"
+    ]
    }
   },
   {
@@ -230,6 +267,12 @@ window.M3_COMPONENTS = {
     "dry-cell",
     "nimh"
    ],
+   "words": [
+    "alkaline cell",
+    "alkaline battery",
+    "alkaline batteries",
+    "L05=Alkaline"
+   ],
    "wiki": "Alkaline battery",
    "what": {
     "en": "The ordinary AA or AAA battery: zinc and manganese dioxide (Zn/MnO₂) in an alkaline electrolyte.",
@@ -254,6 +297,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "A rectangular 9 V battery is really six small 1.5 V cells in series.",
     "el": "Η ορθογώνια μπαταρία 9 V είναι στην πραγματικότητα έξι μικρά στοιχεία 1,5 V σε σειρά."
+   },
+   "seen": {
+    "lessons": [
+     "L04",
+     "L05",
+     "L06",
+     "L12"
+    ],
+    "deep": []
    }
   },
   {
@@ -290,6 +342,10 @@ window.M3_COMPONENTS = {
     "lithium-primary",
     "alkaline"
    ],
+   "words": [
+    "silver-oxide",
+    "silver oxide cell"
+   ],
    "wiki": "Silver oxide battery",
    "what": {
     "en": "A small button cell that keeps its voltage almost constant until it is empty.",
@@ -314,6 +370,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "It contains real silver, which can be recovered when used cells are recycled.",
     "el": "Περιέχει πραγματικό ασήμι, που μπορεί να ανακτηθεί όταν ανακυκλώνονται τα άδεια στοιχεία."
+   },
+   "seen": {
+    "lessons": [
+     "L05"
+    ],
+    "deep": []
    }
   },
   {
@@ -360,6 +422,10 @@ window.M3_COMPONENTS = {
     "li-ion",
     "silver-oxide"
    ],
+   "words": [
+    "lithium cell",
+    "L05=lithium"
+   ],
    "wiki": "Lithium metal battery",
    "what": {
     "en": "A single-use cell with lithium metal as its negative electrode. It is not a rechargeable lithium-ion battery.",
@@ -384,6 +450,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The code is the size: CR2032 is 20 mm across and 3.2 mm thick.",
     "el": "Ο κωδικός είναι οι διαστάσεις: CR2032 σημαίνει διάμετρος 20 mm και πάχος 3,2 mm."
+   },
+   "seen": {
+    "lessons": [
+     "L05"
+    ],
+    "deep": [
+     "L05"
+    ]
    }
   },
   {
@@ -448,6 +522,13 @@ window.M3_COMPONENTS = {
     "nicad",
     "hydrometer"
    ],
+   "words": [
+    "lead-acid battery",
+    "lead-acid batteries",
+    "lead-acid cell",
+    "lead-acid",
+    "μπαταρί* μολύβδου*"
+   ],
    "wiki": "Lead–acid battery",
    "elwiki": "Μπαταρία μολύβδου-οξέος",
    "what": {
@@ -473,6 +554,20 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Gaston Planté built the first one in 1859. It was the first battery that could be recharged.",
     "el": "Την πρώτη την έφτιαξε ο Gaston Planté το 1859. Ήταν η πρώτη μπαταρία που μπορούσε να επαναφορτιστεί."
+   },
+   "seen": {
+    "lessons": [
+     "L04",
+     "L05",
+     "L06",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L05",
+     "L06",
+     "L11"
+    ]
    }
   },
   {
@@ -519,6 +614,10 @@ window.M3_COMPONENTS = {
     "lead-acid",
     "nicad"
    ],
+   "words": [
+    "sealed lead-acid"
+   ],
+   "abbr": "SLA",
    "wiki": "VRLA battery",
    "what": {
     "en": "A lead-acid battery with its acid held in glass mat or gel, so it never needs water.",
@@ -543,6 +642,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "\"Sealed\" is not completely true: a safety valve opens if the pressure rises. That is the V in its other name, VRLA.",
     "el": "Το «σφραγισμένη» δεν είναι απόλυτο: μια βαλβίδα ανοίγει αν ανέβει η πίεση. Είναι το V στο άλλο της όνομα, VRLA."
+   },
+   "seen": {
+    "lessons": [
+     "L06",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L06"
+    ]
    }
   },
   {
@@ -607,6 +716,14 @@ window.M3_COMPONENTS = {
     "nimh",
     "li-ion"
    ],
+   "words": [
+    "NiCad battery",
+    "NiCad batteries",
+    "NiCad cell",
+    "nickel-cadmium",
+    "νικελίου-καδμίου"
+   ],
+   "abbr": "NiCad",
    "wiki": "Nickel–cadmium battery",
    "what": {
     "en": "A tough rechargeable battery with an alkaline electrolyte, potassium hydroxide (KOH).",
@@ -631,6 +748,19 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Cadmium is toxic, so these batteries are collected separately and never go in the bin.",
     "el": "Το κάδμιο είναι τοξικό, οπότε αυτές οι μπαταρίες συλλέγονται χωριστά και δεν πάνε ποτέ στα σκουπίδια."
+   },
+   "seen": {
+    "lessons": [
+     "L04",
+     "L05",
+     "L06",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L05",
+     "L06"
+    ]
    }
   },
   {
@@ -677,6 +807,10 @@ window.M3_COMPONENTS = {
     "nicad",
     "alkaline"
    ],
+   "words": [
+    "nickel-metal hydride"
+   ],
+   "abbr": "NiMH",
    "wiki": "Nickel–metal hydride battery",
    "what": {
     "en": "The usual rechargeable AA: like a NiCad, but with an alloy that stores hydrogen instead of cadmium.",
@@ -701,6 +835,17 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Many hybrid cars have used large NiMH packs.",
     "el": "Πολλά υβριδικά αυτοκίνητα χρησιμοποίησαν μεγάλα πακέτα NiMH."
+   },
+   "seen": {
+    "lessons": [
+     "L05",
+     "L06",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L06"
+    ]
    }
   },
   {
@@ -758,6 +903,12 @@ window.M3_COMPONENTS = {
     "nicad",
     "lithium-primary"
    ],
+   "words": [
+    "lithium-ion batter*",
+    "lithium-ion cell",
+    "ιόντων λιθίου"
+   ],
+   "abbr": "Li-ion",
    "wiki": "Lithium-ion battery",
    "elwiki": "Μπαταρία ιόντων λιθίου",
    "what": {
@@ -783,6 +934,19 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "In 2013 the whole 787 fleet was grounded after battery failures. It flew again with a stronger, vented battery box.",
     "el": "Το 2013 καθηλώθηκε όλος ο στόλος των 787 μετά από βλάβες στις μπαταρίες. Ξαναπέταξε με ενισχυμένο κουτί που εξαερώνεται έξω."
+   },
+   "seen": {
+    "lessons": [
+     "L04",
+     "L05",
+     "L06",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L05",
+     "L06"
+    ]
    }
   },
   {
@@ -831,6 +995,11 @@ window.M3_COMPONENTS = {
    "rel": [
     "lead-acid"
    ],
+   "words": [
+    "hydrometer",
+    "πυκνόμετρ*",
+    "αραιόμετρ*"
+   ],
    "wiki": "Hydrometer",
    "elwiki": "Αραιόμετρο",
    "what": {
@@ -856,6 +1025,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The same instrument, with another scale, measures alcohol in spirits and sugar in grape must.",
     "el": "Το ίδιο όργανο, με άλλη κλίμακα, μετρά το αλκοόλ στα ποτά και τα σάκχαρα στον μούστο."
+   },
+   "seen": {
+    "lessons": [
+     "L05",
+     "L12"
+    ],
+    "deep": [
+     "L05",
+     "L06"
+    ]
    }
   },
   {
@@ -912,6 +1091,12 @@ window.M3_COMPONENTS = {
    "rel": [
     "thermistor"
    ],
+   "words": [
+    "thermocouple",
+    "θερμοζεύγ*",
+    "θερμοζευγ*",
+    "θερμοστοιχεί*"
+   ],
    "wiki": "Thermocouple",
    "what": {
     "en": "Two wires of different metals joined at one end. It measures temperature.",
@@ -936,6 +1121,18 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The Voyager probes, launched in 1977, are powered by hundreds of thermocouples heated by plutonium.",
     "el": "Τα Voyager, που εκτοξεύτηκαν το 1977, τροφοδοτούνται από εκατοντάδες θερμοζεύγη που ζεσταίνονται με πλουτώνιο."
+   },
+   "seen": {
+    "lessons": [
+     "L04",
+     "L06",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L04",
+     "L06"
+    ]
    }
   },
   {
@@ -972,6 +1169,13 @@ window.M3_COMPONENTS = {
    "rel": [
     "ldr"
    ],
+   "words": [
+    "solar cell",
+    "photovoltaic cell",
+    "solar (photovoltaic) cell",
+    "ηλιακ* κυψέλ*",
+    "φωτοβολταϊκ*"
+   ],
    "wiki": "Solar cell",
    "what": {
     "en": "A thin slice of silicon that turns light directly into electricity.",
@@ -996,6 +1200,17 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Solar Impulse 2 flew around the world in stages in 2015–2016 on solar power alone.",
     "el": "Το Solar Impulse 2 έκανε τον γύρο του κόσμου, σε στάδια, το 2015–2016 μόνο με ηλιακή ενέργεια."
+   },
+   "seen": {
+    "lessons": [
+     "L04",
+     "L06",
+     "L12"
+    ],
+    "deep": [
+     "L04",
+     "L06"
+    ]
    }
   },
   {
@@ -1035,6 +1250,11 @@ window.M3_COMPONENTS = {
    "rel": [
     "strain-gauge"
    ],
+   "words": [
+    "piezoelectric",
+    "piezoelectricity",
+    "πιεζοηλεκτρ*"
+   ],
    "wiki": "Piezoelectricity",
    "elwiki": "Πιεζοηλεκτρισμός",
    "what": {
@@ -1060,6 +1280,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The click of a gas lighter is a small hammer hitting a piezo crystal: thousands of volts from your thumb.",
     "el": "Το «κλικ» του αναπτήρα κουζίνας είναι ένα σφυράκι που χτυπά πιεζοηλεκτρικό κρύσταλλο: χιλιάδες volt από τον αντίχειρά σου."
+   },
+   "seen": {
+    "lessons": [
+     "L04",
+     "L12"
+    ],
+    "deep": [
+     "L04"
+    ]
    }
   },
   {
@@ -1099,6 +1328,9 @@ window.M3_COMPONENTS = {
     "film-resistor",
     "wirewound"
    ],
+   "words": [
+    "carbon composition"
+   ],
    "wiki": "Resistor",
    "elwiki": "Αντιστάτης",
    "what": {
@@ -1124,6 +1356,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "It survives short, violent pulses well, because the whole body absorbs the energy and not just a thin film.",
     "el": "Αντέχει καλά σύντομους δυνατούς παλμούς, γιατί την ενέργεια την απορροφά όλο το σώμα και όχι ένα λεπτό στρώμα."
+   },
+   "seen": {
+    "lessons": [
+     "L10"
+    ],
+    "deep": []
    }
   },
   {
@@ -1160,6 +1398,12 @@ window.M3_COMPONENTS = {
     "carbon-composition",
     "wirewound"
    ],
+   "words": [
+    "film resistor",
+    "metal film",
+    "carbon film",
+    "L10=Film"
+   ],
    "wiki": "Resistor",
    "elwiki": "Αντιστάτης",
    "what": {
@@ -1185,6 +1429,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "To set the exact value, a spiral groove is cut in the film, so the current goes round and round the rod.",
     "el": "Για να βγει η ακριβής τιμή, χαράζεται στο φιλμ μια σπειροειδής αυλακιά, οπότε το ρεύμα κάνει γύρους στη ράβδο."
+   },
+   "seen": {
+    "lessons": [
+     "L10"
+    ],
+    "deep": []
    }
   },
   {
@@ -1231,6 +1481,11 @@ window.M3_COMPONENTS = {
     "rheostat",
     "film-resistor"
    ],
+   "words": [
+    "wire-wound",
+    "wirewound",
+    "συρμάτιν*"
+   ],
    "wiki": "Resistor",
    "elwiki": "Αντιστάτης",
    "what": {
@@ -1256,6 +1511,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The glowing wires of a toaster work in exactly the same way.",
     "el": "Τα πυρωμένα σύρματα της φρυγανιέρας δουλεύουν ακριβώς με τον ίδιο τρόπο."
+   },
+   "seen": {
+    "lessons": [
+     "L10",
+     "L12"
+    ],
+    "deep": [
+     "maxwell"
+    ]
    }
   },
   {
@@ -1304,6 +1568,10 @@ window.M3_COMPONENTS = {
    "rel": [
     "potentiometer"
    ],
+   "words": [
+    "rheostat",
+    "ροοστάτ*"
+   ],
    "wiki": "Potentiometer",
    "elwiki": "Ποτενσιόμετρο",
    "what": {
@@ -1329,6 +1597,20 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The name is Greek: ρέω (flow) and ίστημι (make stand).",
     "el": "Το όνομα είναι ελληνικό: ρέω και ίστημι, αυτός που σταματά ή ρυθμίζει τη ροή."
+   },
+   "seen": {
+    "lessons": [
+     "L10",
+     "L12",
+     "L13",
+     "L26",
+     "L27",
+     "L32",
+     "L34"
+    ],
+    "deep": [
+     "L26"
+    ]
    }
   },
   {
@@ -1377,6 +1659,10 @@ window.M3_COMPONENTS = {
    "rel": [
     "rheostat"
    ],
+   "words": [
+    "potentiometer",
+    "ποτενσιόμετρ*"
+   ],
    "wiki": "Potentiometer",
    "elwiki": "Ποτενσιόμετρο",
    "what": {
@@ -1402,6 +1688,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Volume knobs are deliberately not linear, because the ear does not respond linearly to loudness.",
     "el": "Τα κουμπιά έντασης σκόπιμα δεν είναι γραμμικά, γιατί το αυτί δεν αντιδρά γραμμικά στην ένταση."
+   },
+   "seen": {
+    "lessons": [
+     "L10",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L10"
+    ]
    }
   },
   {
@@ -1449,6 +1745,10 @@ window.M3_COMPONENTS = {
     "ldr",
     "vdr"
    ],
+   "words": [
+    "thermistor",
+    "θερμίστορ"
+   ],
    "wiki": "Thermistor",
    "elwiki": "Θερμίστορ",
    "what": {
@@ -1474,6 +1774,19 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Digital fever thermometers usually have one in the tip.",
     "el": "Τα ψηφιακά θερμόμετρα πυρετού έχουν συνήθως ένα στη μύτη τους."
+   },
+   "seen": {
+    "lessons": [
+     "L10",
+     "L12",
+     "L13",
+     "L31"
+    ],
+    "deep": [
+     "L01",
+     "L02",
+     "L10"
+    ]
    }
   },
   {
@@ -1514,6 +1827,15 @@ window.M3_COMPONENTS = {
     "solar-cell",
     "thermistor"
    ],
+   "words": [
+    "photoconductive cell",
+    "photocell",
+    "light-dependent resistor",
+    "photoresistor",
+    "φωτοαντίστασ*",
+    "φωτοαντιστάσ*"
+   ],
+   "abbr": "LDR",
    "wiki": "Photoresistor",
    "elwiki": "Φωτοαντίσταση",
    "what": {
@@ -1539,6 +1861,18 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The zig-zag makes the path between the two electrodes short and very wide.",
     "el": "Το ζιγκ-ζαγκ κάνει τη διαδρομή ανάμεσα στα δύο ηλεκτρόδια κοντή και πολύ πλατιά."
+   },
+   "seen": {
+    "lessons": [
+     "L04",
+     "L06",
+     "L10",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L06"
+    ]
    }
   },
   {
@@ -1574,6 +1908,12 @@ window.M3_COMPONENTS = {
    "rel": [
     "thermistor"
    ],
+   "words": [
+    "varistor",
+    "voltage-dependent resistor",
+    "βαρίστορ"
+   ],
+   "abbr": "VDR",
    "wiki": "Varistor",
    "what": {
     "en": "A resistor that protects against voltage spikes: it conducts only when the voltage gets too high.",
@@ -1598,6 +1938,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "There is probably one in your surge-protected power strip.",
     "el": "Πιθανότατα υπάρχει ένα στο πολύπριζο ασφαλείας σου."
+   },
+   "seen": {
+    "lessons": [
+     "L10"
+    ],
+    "deep": [
+     "L10"
+    ]
    }
   },
   {
@@ -1631,6 +1979,10 @@ window.M3_COMPONENTS = {
     "strain-gauge",
     "galvanometer"
    ],
+   "words": [
+    "Wheatstone bridge",
+    "γέφυρ* Wheatstone"
+   ],
    "wiki": "Wheatstone bridge",
    "elwiki": "Γέφυρα Ουΐτστοουν",
    "what": {
@@ -1656,6 +2008,17 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Samuel Christie invented it in 1833. Wheatstone made it famous ten years later.",
     "el": "Την επινόησε ο Samuel Christie το 1833. Ο Wheatstone την έκανε γνωστή δέκα χρόνια μετά."
+   },
+   "seen": {
+    "lessons": [
+     "L10",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L10",
+     "em-thomson"
+    ]
    }
   },
   {
@@ -1692,6 +2055,9 @@ window.M3_COMPONENTS = {
     "wheatstone",
     "piezo"
    ],
+   "words": [
+    "strain gauge"
+   ],
    "wiki": "Strain gauge",
    "what": {
     "en": "A thin foil zig-zag glued on a part. It shows how much the part stretches.",
@@ -1716,6 +2082,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Digital bathroom scales weigh you with strain gauges.",
     "el": "Οι ψηφιακές ζυγαριές μπάνιου σε ζυγίζουν με τέτοιους αισθητήρες."
+   },
+   "seen": {
+    "lessons": [
+     "L10"
+    ],
+    "deep": [
+     "L10"
+    ]
    }
   },
   {
@@ -1762,6 +2136,11 @@ window.M3_COMPONENTS = {
     "mica-cap",
     "film-cap"
    ],
+   "words": [
+    "ceramic capacitor",
+    "L14=Ceramic",
+    "κεραμικ* πυκνωτ*"
+   ],
    "wiki": "Ceramic capacitor",
    "what": {
     "en": "A small, cheap capacitor with a ceramic disc as insulator.",
@@ -1786,6 +2165,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "A smartphone contains hundreds of them, many smaller than a grain of rice.",
     "el": "Ένα κινητό έχει εκατοντάδες, πολλούς μικρότερους από κόκκο ρυζιού."
+   },
+   "seen": {
+    "lessons": [
+     "L14"
+    ],
+    "deep": [
+     "L14"
+    ]
    }
   },
   {
@@ -1822,6 +2209,10 @@ window.M3_COMPONENTS = {
     "ceramic-cap",
     "commutator"
    ],
+   "words": [
+    "mica capacitor",
+    "L14=Mica"
+   ],
    "wiki": "Silver mica capacitor",
    "what": {
     "en": "A very stable capacitor with thin sheets of mica, a natural mineral, between metal plates.",
@@ -1846,6 +2237,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The same mineral insulates the copper segments of a commutator.",
     "el": "Το ίδιο ορυκτό μονώνει τα χάλκινα τμήματα του συλλέκτη."
+   },
+   "seen": {
+    "lessons": [
+     "L14"
+    ],
+    "deep": []
    }
   },
   {
@@ -1893,6 +2290,13 @@ window.M3_COMPONENTS = {
     "capacitor-filter",
     "motor-capacitor"
    ],
+   "words": [
+    "electrolytic capacitor",
+    "electrolytics",
+    "L14=Electrolytic",
+    "L23=electrolytic",
+    "ηλεκτρολυτικ* πυκνωτ*"
+   ],
    "wiki": "Electrolytic capacitor",
    "what": {
     "en": "The large-value capacitor: a can with a + and a − side.",
@@ -1917,6 +2321,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The cross on top of the can is a planned weak spot: it opens to let the pressure out instead of exploding.",
     "el": "Ο σταυρός πάνω στο κουτάκι είναι σκόπιμα αδύναμο σημείο: ανοίγει για να φύγει η πίεση αντί να εκραγεί."
+   },
+   "seen": {
+    "lessons": [
+     "L14",
+     "L23"
+    ],
+    "deep": [
+     "L32"
+    ]
    }
   },
   {
@@ -1952,6 +2365,12 @@ window.M3_COMPONENTS = {
    "rel": [
     "electrolytic-cap"
    ],
+   "words": [
+    "tantalum capacitor",
+    "L14=Tantalum",
+    "L14=tantalum",
+    "πυκνωτ* τανταλίου"
+   ],
    "wiki": "Tantalum capacitor",
    "what": {
     "en": "A smaller, steadier relative of the electrolytic, made with tantalum.",
@@ -1976,6 +2395,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The metal is named after Tantalus of Greek myth: it stands in acid and cannot absorb it.",
     "el": "Το μέταλλο πήρε το όνομά του από τον Τάνταλο: στέκεται μέσα στο οξύ και δεν μπορεί να το απορροφήσει."
+   },
+   "seen": {
+    "lessons": [
+     "L14"
+    ],
+    "deep": []
    }
   },
   {
@@ -2022,6 +2447,10 @@ window.M3_COMPONENTS = {
     "ceramic-cap",
     "oil-cap"
    ],
+   "words": [
+    "polyester film",
+    "film capacitor"
+   ],
    "wiki": "Film capacitor",
    "what": {
     "en": "A reliable general-purpose capacitor with a thin plastic film as insulator.",
@@ -2046,6 +2475,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Many types heal themselves: a spark evaporates the metal around the fault and the capacitor carries on.",
     "el": "Πολλοί τύποι αυτοθεραπεύονται: ο σπινθήρας εξατμίζει το μέταλλο γύρω από τη βλάβη και ο πυκνωτής συνεχίζει."
+   },
+   "seen": {
+    "lessons": [
+     "L14"
+    ],
+    "deep": []
    }
   },
   {
@@ -2081,6 +2516,11 @@ window.M3_COMPONENTS = {
    "rel": [
     "film-cap"
    ],
+   "words": [
+    "oil capacitor",
+    "oil-paper",
+    "L14=Oil / oil-paper"
+   ],
    "wiki": "Capacitor types",
    "what": {
     "en": "A capacitor for high voltage, with paper soaked in oil as insulator.",
@@ -2105,6 +2545,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The ancestor of them all is the Leyden jar of 1745–46: a glass jar with a conductor inside and outside.",
     "el": "Ο πρόγονος όλων είναι η φιάλη του Λέιντεν του 1745–46: ένα γυάλινο βάζο με αγωγό μέσα και έξω."
+   },
+   "seen": {
+    "lessons": [
+     "L14"
+    ],
+    "deep": []
    }
   },
   {
@@ -2144,6 +2590,12 @@ window.M3_COMPONENTS = {
     "trimmer-cap",
     "varactor"
    ],
+   "words": [
+    "variable capacitor",
+    "tuning capacitor",
+    "L14=Variable",
+    "μεταβλητ* πυκνωτ*"
+   ],
    "wiki": "Variable capacitor",
    "what": {
     "en": "A capacitor you adjust by hand: the tuning knob of an old radio.",
@@ -2168,6 +2620,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "It is the best component for seeing the formula at work: you can watch the plate area change.",
     "el": "Είναι το καλύτερο εξάρτημα για να δεις τον τύπο ζωντανά: βλέπεις την επιφάνεια να αλλάζει."
+   },
+   "seen": {
+    "lessons": [
+     "L14"
+    ],
+    "deep": [
+     "L14"
+    ]
    }
   },
   {
@@ -2203,6 +2663,10 @@ window.M3_COMPONENTS = {
    "rel": [
     "variable-cap"
    ],
+   "words": [
+    "trimmer",
+    "trimmer capacitor"
+   ],
    "wiki": "Trimmer (electronics)",
    "what": {
     "en": "A tiny variable capacitor that is set once with a screwdriver and then left alone.",
@@ -2227,6 +2691,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Technicians often lock the setting with a drop of paint.",
     "el": "Οι τεχνικοί συχνά κλειδώνουν τη ρύθμιση με μια σταγόνα βερνίκι."
+   },
+   "seen": {
+    "lessons": [
+     "L14"
+    ],
+    "deep": []
    }
   },
   {
@@ -2263,6 +2733,10 @@ window.M3_COMPONENTS = {
     "variable-cap",
     "rectifier"
    ],
+   "words": [
+    "varactor",
+    "varicap"
+   ],
    "wiki": "Varicap",
    "what": {
     "en": "A diode used as a capacitor that is adjusted by a voltage instead of a knob.",
@@ -2287,6 +2761,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "It replaced the big tuning capacitor: \"seek\" on many car radios is a changing voltage on a varactor.",
     "el": "Αντικατέστησε τον μεγάλο πυκνωτή συντονισμού: το «seek» σε πολλά ραδιόφωνα αυτοκινήτου είναι μια τάση που αλλάζει σε varicap."
+   },
+   "seen": {
+    "lessons": [
+     "L14"
+    ],
+    "deep": []
    }
   },
   {
@@ -2333,6 +2813,13 @@ window.M3_COMPONENTS = {
     "electromagnet",
     "compass"
    ],
+   "words": [
+    "permanent magnet",
+    "bar magnet",
+    "horseshoe magnet",
+    "μόνιμ* μαγνήτ*",
+    "μόνιμ* μαγνητ*"
+   ],
    "wiki": "Magnet",
    "elwiki": "Μαγνήτης",
    "what": {
@@ -2358,6 +2845,22 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Cut it in half and you get two complete magnets, each with its own N and S.",
     "el": "Αν τον κόψεις στη μέση, παίρνεις δύο ολόκληρους μαγνήτες, με δικό τους N και S ο καθένας."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L16",
+     "L17",
+     "L25",
+     "L27",
+     "L31",
+     "L32"
+    ],
+    "deep": [
+     "L16",
+     "L31",
+     "em-hysteresis"
+    ]
    }
   },
   {
@@ -2395,6 +2898,10 @@ window.M3_COMPONENTS = {
     "relay",
     "field-coils"
    ],
+   "words": [
+    "electromagnet",
+    "ηλεκτρομαγνήτ*"
+   ],
    "wiki": "Electromagnet",
    "elwiki": "Ηλεκτρομαγνήτης",
    "what": {
@@ -2420,6 +2927,21 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "You can make one like the photo with a nail, wire and a battery. Do not leave it connected: it gets hot.",
     "el": "Φτιάχνεις έναν σαν της φωτογραφίας με καρφί, σύρμα και μπαταρία. Μην τον αφήσεις συνδεδεμένο: ζεσταίνεται."
+   },
+   "seen": {
+    "lessons": [
+     "L01",
+     "L12",
+     "L16",
+     "L17",
+     "L18",
+     "L25",
+     "L27"
+    ],
+    "deep": [
+     "L26",
+     "maxwell"
+    ]
    }
   },
   {
@@ -2460,6 +2982,10 @@ window.M3_COMPONENTS = {
     "relay",
     "electromagnet"
    ],
+   "words": [
+    "solenoid",
+    "σωληνοειδ*"
+   ],
    "wiki": "Solenoid (engineering)",
    "elwiki": "Σωληνοειδές",
    "what": {
@@ -2485,6 +3011,17 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The name is Greek: σωλήν and είδος, \"pipe-shaped\".",
     "el": "Το όνομα είναι ελληνικό: σωλήν και είδος, «σαν σωλήνας»."
+   },
+   "seen": {
+    "lessons": [
+     "L01",
+     "L12",
+     "L17"
+    ],
+    "deep": [
+     "em-vector-maxwell",
+     "em-vectors"
+    ]
    }
   },
   {
@@ -2526,6 +3063,10 @@ window.M3_COMPONENTS = {
     "solenoid",
     "switch"
    ],
+   "words": [
+    "relay",
+    "ρελέ"
+   ],
    "wiki": "Relay",
    "elwiki": "Ηλεκτρονόμος",
    "what": {
@@ -2551,6 +3092,25 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "In 1947 engineers taped a real moth, found in a relay, into their computer's logbook as a \"bug\".",
     "el": "Το 1947 μηχανικοί κόλλησαν στο ημερολόγιο του υπολογιστή τους μια πραγματική νυχτοπεταλούδα που βρήκαν σε ρελέ, ως «bug»."
+   },
+   "seen": {
+    "lessons": [
+     "L01",
+     "L06",
+     "L12",
+     "L16",
+     "L17",
+     "L19",
+     "L28",
+     "L32",
+     "L34"
+    ],
+    "deep": [
+     "L10",
+     "L18",
+     "L28",
+     "maxwell"
+    ]
    }
   },
   {
@@ -2590,6 +3150,12 @@ window.M3_COMPONENTS = {
    "rel": [
     "permanent-magnet"
    ],
+   "words": [
+    "compass",
+    "magnetic compass",
+    "compasses",
+    "πυξίδ*"
+   ],
    "wiki": "Compass",
    "elwiki": "Πυξίδα",
    "what": {
@@ -2615,6 +3181,19 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The Earth's magnetic poles move, so runways are sometimes renumbered.",
     "el": "Οι μαγνητικοί πόλοι της Γης μετακινούνται, γι' αυτό οι διάδρομοι αλλάζουν μερικές φορές αριθμό."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L16",
+     "L17",
+     "L32"
+    ],
+    "deep": [
+     "L16",
+     "L17",
+     "maxwell"
+    ]
    }
   },
   {
@@ -2665,6 +3244,13 @@ window.M3_COMPONENTS = {
     "toroid",
     "power-transformer"
    ],
+   "words": [
+    "inductor",
+    "πηνίο",
+    "πηνίου",
+    "πηνία",
+    "πηνίων"
+   ],
    "wiki": "Inductor",
    "elwiki": "Πηνίο",
    "what": {
@@ -2690,6 +3276,37 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "It is the electrical twin of a heavy flywheel: hard to start, hard to stop.",
     "el": "Είναι το ηλεκτρικό αντίστοιχο ενός βαριού σφονδύλου: δύσκολα ξεκινά, δύσκολα σταματά."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L15",
+     "L18",
+     "L19",
+     "L21",
+     "L22",
+     "L23",
+     "L24",
+     "L32"
+    ],
+    "deep": [
+     "L04",
+     "L07",
+     "L10",
+     "L17",
+     "L18",
+     "L21",
+     "L22",
+     "L25",
+     "L26",
+     "L27",
+     "L28",
+     "L29",
+     "L32",
+     "em-skin",
+     "em-thomson",
+     "maxwell"
+    ]
    }
   },
   {
@@ -2730,6 +3347,10 @@ window.M3_COMPONENTS = {
     "inductor",
     "lc-filter"
    ],
+   "words": [
+    "choke",
+    "στραγγαλιστικ*"
+   ],
    "wiki": "Choke (electronics)",
    "what": {
     "en": "An inductor with one job: let DC through and hold AC back.",
@@ -2754,6 +3375,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The lump on many laptop and monitor cables is a choke: a ring of ferrite around the cable.",
     "el": "Το εξόγκωμα σε πολλά καλώδια laptop και οθόνης είναι choke: ένας δακτύλιος φερρίτη γύρω από το καλώδιο."
+   },
+   "seen": {
+    "lessons": [
+     "L18",
+     "L23",
+     "L29"
+    ],
+    "deep": [
+     "L23"
+    ]
    }
   },
   {
@@ -2790,6 +3421,12 @@ window.M3_COMPONENTS = {
     "inductor",
     "current-transformer"
    ],
+   "words": [
+    "toroid",
+    "toroidal",
+    "τοροειδ*",
+    "τοροειδή*"
+   ],
    "wiki": "Toroidal inductors and transformers",
    "what": {
     "en": "An inductor wound on a ring.",
@@ -2814,6 +3451,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Faraday discovered induction in 1831 with two coils on an iron ring like this.",
     "el": "Ο Faraday ανακάλυψε την επαγωγή το 1831 με δύο πηνία πάνω σε έναν τέτοιον σιδερένιο δακτύλιο."
+   },
+   "seen": {
+    "lessons": [
+     "L18"
+    ],
+    "deep": []
    }
   },
   {
@@ -2855,6 +3498,10 @@ window.M3_COMPONENTS = {
     "lc-filter",
     "rectifier"
    ],
+   "words": [
+    "capacitor filter",
+    "capacitor-input"
+   ],
    "wiki": "Capacitor-input filter",
    "what": {
     "en": "One capacitor across the load that smooths the bumpy output of a rectifier.",
@@ -2879,6 +3526,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "That is why the light of some chargers stays on for a moment after you unplug them.",
     "el": "Γι' αυτό το λαμπάκι σε κάποιους φορτιστές μένει λίγο αναμμένο αφού τους βγάλεις από την πρίζα."
+   },
+   "seen": {
+    "lessons": [
+     "L23"
+    ],
+    "deep": [
+     "L23"
+    ]
    }
   },
   {
@@ -2922,6 +3577,12 @@ window.M3_COMPONENTS = {
     "choke",
     "capacitor-filter"
    ],
+   "words": [
+    "LC filter",
+    "LC filters",
+    "π filter",
+    "T-filter"
+   ],
    "wiki": "Electronic filter",
    "elwiki": "Ηλεκτρονικό φίλτρο",
    "what": {
@@ -2947,6 +3608,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Each stage cleans what the previous one left, like a second rinse.",
     "el": "Κάθε βαθμίδα καθαρίζει ό,τι άφησε η προηγούμενη, σαν δεύτερο ξέβγαλμα."
+   },
+   "seen": {
+    "lessons": [
+     "L23"
+    ],
+    "deep": [
+     "L23"
+    ]
    }
   },
   {
@@ -2990,6 +3659,12 @@ window.M3_COMPONENTS = {
     "high-pass",
     "band-pass"
    ],
+   "words": [
+    "low-pass filter",
+    "low-pass",
+    "χαμηλοπερατ*",
+    "βαθυπερατ*"
+   ],
    "wiki": "Low-pass filter",
    "what": {
     "en": "Lets low frequencies through and cuts the high ones.",
@@ -3014,6 +3689,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The party next door sounds like \"boom boom\" because the wall is a low-pass filter for sound.",
     "el": "Το πάρτι του γείτονα ακούγεται «μπουμ μπουμ» γιατί ο τοίχος είναι χαμηλοπερατό φίλτρο για τον ήχο."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L23",
+     "L24"
+    ],
+    "deep": [
+     "L23"
+    ]
    }
   },
   {
@@ -3047,6 +3732,11 @@ window.M3_COMPONENTS = {
     "low-pass",
     "band-stop"
    ],
+   "words": [
+    "high-pass filter",
+    "high-pass",
+    "υψιπερατ*"
+   ],
    "wiki": "High-pass filter",
    "what": {
     "en": "Lets high frequencies through and cuts the low ones, DC included.",
@@ -3071,6 +3761,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The \"low cut\" switch on a microphone is there to reduce wind and footsteps.",
     "el": "Ο διακόπτης «low cut» στα μικρόφωνα υπάρχει για να μειώνει αέρα και βήματα."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L23",
+     "L24"
+    ],
+    "deep": [
+     "L23"
+    ]
    }
   },
   {
@@ -3104,6 +3804,11 @@ window.M3_COMPONENTS = {
     "band-stop",
     "variable-cap"
    ],
+   "words": [
+    "band-pass filter",
+    "band-pass",
+    "ζωνοπερατ*"
+   ],
    "wiki": "Band-pass filter",
    "what": {
     "en": "Lets one band of frequencies through and stops everything below and above it.",
@@ -3128,6 +3833,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "When you tune an old radio you are moving a band-pass filter.",
     "el": "Όταν αλλάζεις σταθμό σε ένα παλιό ραδιόφωνο, μετακινείς ένα ζωνοπερατό φίλτρο."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L23",
+     "L24"
+    ],
+    "deep": [
+     "L23"
+    ]
    }
   },
   {
@@ -3160,6 +3875,14 @@ window.M3_COMPONENTS = {
    "rel": [
     "band-pass"
    ],
+   "words": [
+    "band-stop filter",
+    "band-stop",
+    "notch filter",
+    "notch",
+    "band-reject",
+    "ζωνοφρακτικ*"
+   ],
    "wiki": "Band-stop filter",
    "what": {
     "en": "Stops one band of frequencies and lets all the others through.",
@@ -3184,6 +3907,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "During the 2010 World Cup some broadcasters used filters like this against the drone of the vuvuzelas.",
     "el": "Στο Μουντιάλ του 2010 κάποια κανάλια χρησιμοποίησαν τέτοια φίλτρα για τον βόμβο από τις βουβουζέλες."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L23",
+     "L24"
+    ],
+    "deep": [
+     "L23"
+    ]
    }
   },
   {
@@ -3235,6 +3968,11 @@ window.M3_COMPONENTS = {
     "three-phase-transformer",
     "inductor"
    ],
+   "words": [
+    "power transformer",
+    "voltage transformer",
+    "iron-core transformer"
+   ],
    "wiki": "Transformer",
    "elwiki": "Μετασχηματιστής",
    "what": {
@@ -3260,6 +3998,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The hum is the core itself: magnetism stretches the steel a little, twice in every cycle.",
     "el": "Ο βόμβος είναι ο ίδιος ο πυρήνας: ο μαγνητισμός τεντώνει λίγο τον χάλυβα, δύο φορές σε κάθε κύκλο."
+   },
+   "seen": {
+    "lessons": [
+     "L29",
+     "L30",
+     "L33"
+    ],
+    "deep": []
    }
   },
   {
@@ -3296,6 +4042,9 @@ window.M3_COMPONENTS = {
     "power-transformer",
     "rf-transformer"
    ],
+   "words": [
+    "audio transformer"
+   ],
    "wiki": "Transformer types",
    "what": {
     "en": "A small transformer for sound signals.",
@@ -3320,6 +4069,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Musicians use one in a \"DI box\" to get rid of hum on stage.",
     "el": "Οι μουσικοί τον έχουν στο «DI box» για να γλιτώνουν τον βόμβο στη σκηνή."
+   },
+   "seen": {
+    "lessons": [
+     "L29"
+    ],
+    "deep": []
    }
   },
   {
@@ -3360,6 +4115,9 @@ window.M3_COMPONENTS = {
     "audio-transformer",
     "variable-cap"
    ],
+   "words": [
+    "RF transformer"
+   ],
    "wiki": "Transformer types",
    "what": {
     "en": "A transformer for radio frequencies, with an air core in the notes.",
@@ -3384,6 +4142,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Wireless phone charging works the same way: one coil in the pad, the other in the phone.",
     "el": "Η ασύρματη φόρτιση κινητού δουλεύει με τον ίδιο τρόπο: ένα πηνίο στη βάση, το άλλο στο κινητό."
+   },
+   "seen": {
+    "lessons": [
+     "L29"
+    ],
+    "deep": []
    }
   },
   {
@@ -3437,6 +4201,10 @@ window.M3_COMPONENTS = {
    "rel": [
     "power-transformer"
    ],
+   "words": [
+    "autotransformer",
+    "αυτομετασχηματιστ*"
+   ],
    "wiki": "Autotransformer",
    "what": {
     "en": "A transformer with only one winding: part of it serves both input and output.",
@@ -3461,6 +4229,18 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "\"Auto\" does not mean automatic. It is the Greek αυτός: the single winding does the job by itself.",
     "el": "Το «αυτο-» δεν σημαίνει αυτόματος: το ένα τύλιγμα κάνει μόνο του τη δουλειά."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L29",
+     "L30",
+     "L33",
+     "L34"
+    ],
+    "deep": [
+     "L30"
+    ]
    }
   },
   {
@@ -3500,6 +4280,11 @@ window.M3_COMPONENTS = {
     "clamp-meter",
     "toroid"
    ],
+   "words": [
+    "current transformer",
+    "μετασχηματιστ* ρεύματος",
+    "CT"
+   ],
    "wiki": "Current transformer",
    "what": {
     "en": "A ring around a power cable that measures its current without cutting it.",
@@ -3524,6 +4309,17 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The jaws of an AC clamp meter are a current transformer that opens.",
     "el": "Η δαγκάνα της αμπεροτσιμπίδας AC είναι μετασχηματιστής ρεύματος που ανοίγει."
+   },
+   "seen": {
+    "lessons": [
+     "L15",
+     "L29",
+     "L31",
+     "L34"
+    ],
+    "deep": [
+     "L29"
+    ]
    }
   },
   {
@@ -3577,6 +4373,10 @@ window.M3_COMPONENTS = {
     "power-transformer",
     "alternator"
    ],
+   "words": [
+    "three-phase transformer",
+    "τριφασικ* μετασχηματιστ*"
+   ],
    "wiki": "Three-phase electric power",
    "elwiki": "Τριφασικό σύστημα",
    "what": {
@@ -3602,6 +4402,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The one that feeds your neighbourhood gives 400 V between phases, which is 230 V to neutral: 400 / 1.73 ≈ 230.",
     "el": "Αυτός που τροφοδοτεί τη γειτονιά σου δίνει 400 V μεταξύ φάσεων, δηλαδή 230 V προς τον ουδέτερο: 400 / 1,73 ≈ 230."
+   },
+   "seen": {
+    "lessons": [
+     "L30"
+    ],
+    "deep": []
    }
   },
   {
@@ -3658,6 +4464,11 @@ window.M3_COMPONENTS = {
     "commutator",
     "voltage-regulator"
    ],
+   "words": [
+    "DC generator",
+    "γεννήτρι* DC",
+    "γεννητρι* DC"
+   ],
    "wiki": "Dynamo",
    "elwiki": "Ηλεκτρική γεννήτρια",
    "what": {
@@ -3683,6 +4494,22 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Give it current instead of rotation and it becomes a motor. That is the idea of the starter-generator.",
     "el": "Δώσ' της ρεύμα αντί για περιστροφή και γίνεται κινητήρας. Αυτή είναι η ιδέα του starter-generator."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L25",
+     "L26",
+     "L27",
+     "L28",
+     "L31",
+     "L33",
+     "L34"
+    ],
+    "deep": [
+     "L25",
+     "L26"
+    ]
    }
   },
   {
@@ -3733,6 +4560,9 @@ window.M3_COMPONENTS = {
     "brushes",
     "field-coils"
    ],
+   "words": [
+    "armature"
+   ],
    "wiki": "Armature (electrical)",
    "what": {
     "en": "The rotating part of a DC machine, where the voltage (or the torque) is made.",
@@ -3757,6 +4587,26 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The slots are often slightly twisted, so that the machine turns smoothly instead of in small jumps.",
     "el": "Οι εγκοπές είναι συχνά λίγο στριμμένες, ώστε η μηχανή να γυρίζει ομαλά και όχι με μικρά πηδήματα."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L25",
+     "L26",
+     "L27",
+     "L28",
+     "L31",
+     "L32",
+     "L33",
+     "L34"
+    ],
+    "deep": [
+     "L25",
+     "L26",
+     "L27",
+     "L28",
+     "L31"
+    ]
    }
   },
   {
@@ -3807,6 +4657,10 @@ window.M3_COMPONENTS = {
     "slip-rings",
     "mica-cap"
    ],
+   "words": [
+    "commutator",
+    "συλλέκτ*"
+   ],
    "wiki": "Commutator (electric)",
    "what": {
     "en": "A ring of copper segments that acts as a rotating switch.",
@@ -3831,6 +4685,22 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "In service a healthy commutator takes on an even brown film, and the film protects it.",
     "el": "Στη χρήση ο υγιής συλλέκτης αποκτά ένα ομοιόμορφο καφέ στρώμα, και αυτό τον προστατεύει."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L25",
+     "L26",
+     "L27",
+     "L28",
+     "L31",
+     "L32",
+     "L34"
+    ],
+    "deep": [
+     "L25",
+     "L27"
+    ]
    }
   },
   {
@@ -3871,6 +4741,15 @@ window.M3_COMPONENTS = {
     "commutator",
     "slip-rings"
    ],
+   "words": [
+    "carbon brush",
+    "carbon brushes",
+    "brush",
+    "brushes",
+    "ψήκτρ*",
+    "ψηκτρ*",
+    "καρβουνάκι*"
+   ],
    "wiki": "Brush (electric)",
    "what": {
     "en": "Blocks of carbon that carry current between the fixed and the rotating part.",
@@ -3895,6 +4774,25 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The first ones really were brushes, of copper wire. Only the name survived.",
     "el": "Οι πρώτες ήταν όντως βούρτσες από χάλκινο σύρμα. Έμεινε μόνο το όνομα."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L20",
+     "L25",
+     "L26",
+     "L27",
+     "L28",
+     "L30",
+     "L31",
+     "L32",
+     "L34"
+    ],
+    "deep": [
+     "L25",
+     "L26",
+     "L31"
+    ]
    }
   },
   {
@@ -3935,6 +4833,13 @@ window.M3_COMPONENTS = {
     "electromagnet",
     "interpoles"
    ],
+   "words": [
+    "field coil",
+    "field winding",
+    "pole piece",
+    "field frame",
+    "pole shoe"
+   ],
    "wiki": "Field coil",
    "what": {
     "en": "The fixed part that makes the magnetic field of the machine.",
@@ -3959,6 +4864,18 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Every north pole needs a south, so a machine with three main poles does not exist.",
     "el": "Κάθε βόρειος πόλος θέλει έναν νότιο, οπότε μηχανή με τρεις κύριους πόλους δεν υπάρχει."
+   },
+   "seen": {
+    "lessons": [
+     "L16",
+     "L25",
+     "L26",
+     "L27",
+     "L28"
+    ],
+    "deep": [
+     "L26"
+    ]
    }
   },
   {
@@ -3998,6 +4915,10 @@ window.M3_COMPONENTS = {
     "brushes",
     "field-coils"
    ],
+   "words": [
+    "interpole",
+    "compensating winding"
+   ],
    "wiki": "Compensation winding",
    "what": {
     "en": "Extra small poles and windings that stop the brushes from sparking when the load changes.",
@@ -4022,6 +4943,18 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Without them, someone would have to shift the brushes each time the load changed.",
     "el": "Χωρίς αυτά κάποιος θα έπρεπε να μετακινεί τις ψήκτρες σε κάθε αλλαγή φορτίου."
+   },
+   "seen": {
+    "lessons": [
+     "L26",
+     "L28",
+     "L31",
+     "L32",
+     "L34"
+    ],
+    "deep": [
+     "L26"
+    ]
    }
   },
   {
@@ -4078,6 +5011,13 @@ window.M3_COMPONENTS = {
     "compound-wound",
     "universal-motor"
    ],
+   "words": [
+    "series-wound generator",
+    "series-wound",
+    "series motor",
+    "series generator",
+    "κινητήρ* σειράς"
+   ],
    "wiki": "Universal motor",
    "what": {
     "en": "A DC machine whose field coils are in series with the armature. As a motor, it is the strong starter.",
@@ -4102,6 +5042,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Trams and electric trains ran on series motors for most of the 20th century.",
     "el": "Τραμ και ηλεκτρικά τρένα κινούνταν με κινητήρες σειράς στο μεγαλύτερο μέρος του 20ού αιώνα."
+   },
+   "seen": {
+    "lessons": [
+     "L26",
+     "L27",
+     "L32"
+    ],
+    "deep": [
+     "L27"
+    ]
    }
   },
   {
@@ -4148,6 +5098,12 @@ window.M3_COMPONENTS = {
     "compound-wound",
     "voltage-regulator"
    ],
+   "words": [
+    "shunt-wound generator",
+    "shunt-wound",
+    "shunt motor",
+    "shunt generator"
+   ],
    "wiki": "Brushed DC electric motor",
    "what": {
     "en": "A DC machine whose field coils are in parallel with the armature. As a motor, it keeps a steady speed.",
@@ -4172,6 +5128,20 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "\"Shunt\" is an old word for \"parallel\": to turn onto a side track, as on the railways.",
     "el": "Το «shunt» είναι παλιά λέξη για το «παράλληλα»: αλλαγή σε παράπλευρη γραμμή, όπως στα τρένα."
+   },
+   "seen": {
+    "lessons": [
+     "L26",
+     "L27",
+     "L28",
+     "L32",
+     "L34"
+    ],
+    "deep": [
+     "L26",
+     "L27",
+     "L28"
+    ]
    }
   },
   {
@@ -4217,6 +5187,12 @@ window.M3_COMPONENTS = {
     "series-wound",
     "shunt-wound"
    ],
+   "words": [
+    "compound-wound generator",
+    "compound-wound",
+    "compound motor",
+    "compound generator"
+   ],
    "wiki": "Brushed DC electric motor",
    "what": {
     "en": "A DC machine with both a series and a shunt field: a compromise between the two.",
@@ -4241,6 +5217,17 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The differential generator suits arc welding, because its voltage drops sharply when the current rises.",
     "el": "Η διαφορική γεννήτρια ταιριάζει στην ηλεκτροσυγκόλληση, γιατί η τάση της πέφτει απότομα όταν ανεβαίνει το ρεύμα."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L26",
+     "L27"
+    ],
+    "deep": [
+     "L26",
+     "L27"
+    ]
    }
   },
   {
@@ -4295,6 +5282,10 @@ window.M3_COMPONENTS = {
     "series-wound",
     "shunt-wound"
    ],
+   "words": [
+    "DC motor",
+    "κινητήρ* DC"
+   ],
    "wiki": "DC motor",
    "what": {
     "en": "A machine that turns direct current into rotation.",
@@ -4319,6 +5310,22 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Swapping the two supply leads does not reverse a series or shunt motor: both field and armature reverse.",
     "el": "Αν αλλάξεις τα δύο καλώδια τροφοδοσίας, ένας κινητήρας σειράς ή παράλληλος δεν γυρίζει ανάποδα: αντιστρέφονται και το πεδίο και το τύμπανο."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L25",
+     "L26",
+     "L27",
+     "L28",
+     "L32",
+     "L33",
+     "L34"
+    ],
+    "deep": [
+     "L27",
+     "L28"
+    ]
    }
   },
   {
@@ -4371,6 +5378,10 @@ window.M3_COMPONENTS = {
     "series-wound",
     "relay"
    ],
+   "words": [
+    "starter-generator",
+    "starter generator"
+   ],
    "wiki": "Starter (engine)",
    "what": {
     "en": "One machine with two jobs: it starts the turbine engine and then becomes its generator.",
@@ -4395,6 +5406,18 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The Boeing 787 has two on each engine (AC type) and starts its engines electrically, without bleed air.",
     "el": "Το Boeing 787 έχει δύο σε κάθε κινητήρα (τύπου AC) και ξεκινά τους κινητήρες ηλεκτρικά, χωρίς αέρα bleed."
+   },
+   "seen": {
+    "lessons": [
+     "L01",
+     "L12",
+     "L28",
+     "L31",
+     "L34"
+    ],
+    "deep": [
+     "L28"
+    ]
    }
   },
   {
@@ -4456,6 +5479,12 @@ window.M3_COMPONENTS = {
     "csd",
     "slip-rings"
    ],
+   "words": [
+    "alternator",
+    "AC generator",
+    "εναλλακτήρ*",
+    "γεννήτρι* AC"
+   ],
    "wiki": "Alternator",
    "elwiki": "Ηλεκτρική γεννήτρια",
    "what": {
@@ -4481,6 +5510,26 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "400 Hz is used because transformers and motors come out much smaller and lighter than at 50 Hz.",
     "el": "Τα 400 Hz χρησιμοποιούνται γιατί μετασχηματιστές και κινητήρες βγαίνουν πολύ μικρότεροι και ελαφρύτεροι από ό,τι στα 50 Hz."
+   },
+   "seen": {
+    "lessons": [
+     "L04",
+     "L12",
+     "L25",
+     "L29",
+     "L30",
+     "L31",
+     "L32",
+     "L33",
+     "L34",
+     "L35"
+    ],
+    "deep": [
+     "L17",
+     "L18",
+     "L31",
+     "maxwell"
+    ]
    }
   },
   {
@@ -4532,6 +5581,10 @@ window.M3_COMPONENTS = {
     "brushes",
     "alternator"
    ],
+   "words": [
+    "slip ring",
+    "δακτυλίδι* ολίσθησης"
+   ],
    "wiki": "Slip ring",
    "what": {
     "en": "Smooth, unbroken metal rings that carry current to or from a rotating part.",
@@ -4556,6 +5609,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Rotating radar antennas and many wind turbines need them too.",
     "el": "Τα χρειάζονται και οι περιστρεφόμενες κεραίες ραντάρ και πολλές ανεμογεννήτριες."
+   },
+   "seen": {
+    "lessons": [
+     "L25",
+     "L31",
+     "L32",
+     "L34"
+    ],
+    "deep": []
    }
   },
   {
@@ -4605,6 +5667,13 @@ window.M3_COMPONENTS = {
     "rectifier",
     "voltage-regulator"
    ],
+   "words": [
+    "brushless generator",
+    "brushless AC generator",
+    "brushless alternator",
+    "brushless machine",
+    "L31=brushless"
+   ],
    "wiki": "Excitation (magnetic)",
    "what": {
     "en": "The generator of modern airliners: three machines on one shaft and no sliding contacts.",
@@ -4629,6 +5698,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Ordinary carbon brushes wear very fast in the thin, dry air at altitude. Here there is nothing to wear.",
     "el": "Οι κοινές ψήκτρες άνθρακα φθείρονται πολύ γρήγορα στον αραιό, ξηρό αέρα του ύψους. Εδώ δεν υπάρχει τίποτα να φθαρεί."
+   },
+   "seen": {
+    "lessons": [
+     "L30",
+     "L31"
+    ],
+    "deep": [
+     "L31"
+    ]
    }
   },
   {
@@ -4672,6 +5750,10 @@ window.M3_COMPONENTS = {
     "alternator",
     "rectifier"
    ],
+   "words": [
+    "alternator rectifier unit",
+    "alternator-rectifier"
+   ],
    "wiki": "Alternator",
    "what": {
     "en": "An alternator with a built-in rectifier: AC inside, DC at the terminals.",
@@ -4696,6 +5778,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "A car alternator works in the same way.",
     "el": "Ο εναλλακτήρας του αυτοκινήτου δουλεύει με τον ίδιο τρόπο."
+   },
+   "seen": {
+    "lessons": [
+     "L31"
+    ],
+    "deep": []
    }
   },
   {
@@ -4736,6 +5824,10 @@ window.M3_COMPONENTS = {
     "alternator",
     "brushless-generator"
    ],
+   "words": [
+    "constant speed drive",
+    "CSD"
+   ],
    "wiki": "Constant-speed drive",
    "what": {
     "en": "An automatic drive between engine and generator that keeps the generator speed constant.",
@@ -4760,6 +5852,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "CSD and generator in one housing is an IDG. The 787 has neither and lets the frequency vary.",
     "el": "CSD και γεννήτρια σε ένα κέλυφος λέγεται IDG. Το 787 δεν έχει κανένα από τα δύο και αφήνει τη συχνότητα να αλλάζει."
+   },
+   "seen": {
+    "lessons": [
+     "L31",
+     "L33"
+    ],
+    "deep": [
+     "L31"
+    ]
    }
   },
   {
@@ -4799,6 +5900,10 @@ window.M3_COMPONENTS = {
     "squirrel-cage",
     "synchronous-motor"
    ],
+   "words": [
+    "induction motor",
+    "επαγωγικ* κινητήρ*"
+   ],
    "wiki": "Induction motor",
    "what": {
     "en": "The workhorse of AC: a motor with no brushes and no wires to the rotor.",
@@ -4823,6 +5928,19 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "To reverse it, swap any two of the three leads.",
     "el": "Για να γυρίσει ανάποδα, αλλάζεις θέση σε δύο οποιαδήποτε από τα τρία καλώδια."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L18",
+     "L32",
+     "L33",
+     "L34"
+    ],
+    "deep": [
+     "L22",
+     "L32"
+    ]
    }
   },
   {
@@ -4861,6 +5979,11 @@ window.M3_COMPONENTS = {
    "rel": [
     "induction-motor"
    ],
+   "words": [
+    "squirrel cage rotor",
+    "squirrel cage",
+    "κλωβού"
+   ],
    "wiki": "Squirrel-cage rotor",
    "what": {
     "en": "The rotor of an induction motor: bars joined by a ring at each end.",
@@ -4885,6 +6008,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Take away the iron and the bars and rings look like a hamster wheel.",
     "el": "Αν βγάλεις το σίδερο, οι ράβδοι και οι δακτύλιοι μοιάζουν με ρόδα για χάμστερ."
+   },
+   "seen": {
+    "lessons": [
+     "L32"
+    ],
+    "deep": []
    }
   },
   {
@@ -4924,6 +6053,10 @@ window.M3_COMPONENTS = {
     "capacitor-start",
     "induction-motor"
    ],
+   "words": [
+    "shaded pole motor",
+    "shaded pole"
+   ],
    "wiki": "Shaded-pole motor",
    "what": {
     "en": "A very simple and cheap single-phase motor, for small fans.",
@@ -4948,6 +6081,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Many bathroom fans have one.",
     "el": "Πολλοί εξαεριστήρες μπάνιου έχουν έναν."
+   },
+   "seen": {
+    "lessons": [
+     "L12",
+     "L32",
+     "L34"
+    ],
+    "deep": []
    }
   },
   {
@@ -4991,6 +6132,11 @@ window.M3_COMPONENTS = {
     "motor-capacitor",
     "shaded-pole"
    ],
+   "words": [
+    "capacitor start",
+    "split phase",
+    "split-phase motor"
+   ],
    "wiki": "Induction motor",
    "what": {
     "en": "A single-phase motor with a second winding that gets it started.",
@@ -5015,6 +6161,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Give a stuck single-phase motor a push either way and it keeps turning that way. Do not try it with your hand.",
     "el": "Αν σπρώξεις έναν κολλημένο μονοφασικό κινητήρα προς όποια φορά, συνεχίζει προς τα εκεί. Μην το δοκιμάσεις με το χέρι."
+   },
+   "seen": {
+    "lessons": [
+     "L32",
+     "L34"
+    ],
+    "deep": [
+     "L32"
+    ]
    }
   },
   {
@@ -5051,6 +6206,9 @@ window.M3_COMPONENTS = {
     "capacitor-start",
     "electrolytic-cap"
    ],
+   "words": [
+    "starting capacitor"
+   ],
    "wiki": "Motor capacitor",
    "what": {
     "en": "A special capacitor that works on AC for a few seconds, only while a motor starts.",
@@ -5075,6 +6233,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "It is a special electrolytic with no + and −, which is why it can take AC for a short time.",
     "el": "Είναι ειδικός ηλεκτρολυτικός χωρίς + και −, γι' αυτό αντέχει το AC για λίγο."
+   },
+   "seen": {
+    "lessons": [
+     "L32"
+    ],
+    "deep": [
+     "L32"
+    ]
    }
   },
   {
@@ -5118,6 +6284,10 @@ window.M3_COMPONENTS = {
     "induction-motor",
     "alternator"
    ],
+   "words": [
+    "synchronous motor",
+    "σύγχρον* κινητήρ*"
+   ],
    "wiki": "Synchronous motor",
    "what": {
     "en": "A motor that turns at exactly the speed set by the frequency.",
@@ -5142,6 +6312,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Plug-in electric clocks used the mains frequency as their pendulum.",
     "el": "Τα ηλεκτρικά ρολόγια πρίζας είχαν για εκκρεμές τη συχνότητα του δικτύου."
+   },
+   "seen": {
+    "lessons": [
+     "L32",
+     "L34"
+    ],
+    "deep": [
+     "L32"
+    ]
    }
   },
   {
@@ -5178,6 +6357,10 @@ window.M3_COMPONENTS = {
     "series-wound",
     "brushes"
    ],
+   "words": [
+    "universal motor",
+    "AC series motor"
+   ],
    "wiki": "Universal motor",
    "what": {
     "en": "A series motor with brushes that runs on both AC and DC.",
@@ -5202,6 +6385,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The sharp smell near a sparking drill is partly ozone (O₃) made by the sparks.",
     "el": "Η έντονη μυρωδιά δίπλα σε δράπανο που σπινθηρίζει είναι εν μέρει όζον (O₃) από τους σπινθήρες."
+   },
+   "seen": {
+    "lessons": [
+     "L32"
+    ],
+    "deep": [
+     "L32"
+    ]
    }
   },
   {
@@ -5251,6 +6442,12 @@ window.M3_COMPONENTS = {
     "busbar",
     "fuse"
    ],
+   "words": [
+    "American wire gauge",
+    "wire gauge",
+    "wire size"
+   ],
+   "abbr": "AWG",
    "wiki": "American wire gauge",
    "what": {
     "en": "The path of the current. Its thickness is given by a gauge number, AWG.",
@@ -5275,6 +6472,18 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Wire is made thinner by pulling it through smaller and smaller dies. More pulls gave a higher number.",
     "el": "Το σύρμα λεπταίνει τραβώντας το από όλο και μικρότερες μήτρες. Περισσότερα τραβήγματα έδιναν μεγαλύτερο αριθμό."
+   },
+   "seen": {
+    "lessons": [
+     "L09",
+     "L11",
+     "L12",
+     "L13"
+    ],
+    "deep": [
+     "L09",
+     "L11"
+    ]
    }
   },
   {
@@ -5312,6 +6521,11 @@ window.M3_COMPONENTS = {
     "wire",
     "circuit-breaker"
    ],
+   "words": [
+    "bus bar",
+    "busbar",
+    "L08=bus"
+   ],
    "wiki": "Busbar",
    "what": {
     "en": "A thick metal bar that shares the power out to many circuits.",
@@ -5336,6 +6550,17 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "\"Bus\" comes from the Latin omnibus, \"for all\": the same word as the bus you ride.",
     "el": "Το «bus» βγαίνει από το λατινικό omnibus, «για όλους»: η ίδια λέξη με το λεωφορείο."
+   },
+   "seen": {
+    "lessons": [
+     "L08",
+     "L09"
+    ],
+    "deep": [
+     "L09",
+     "L27",
+     "em-skin"
+    ]
    }
   },
   {
@@ -5382,6 +6607,14 @@ window.M3_COMPONENTS = {
     "relay",
     "circuit-breaker"
    ],
+   "words": [
+    "single-pole double-throw",
+    "double-pole double-throw",
+    "διακόπτης",
+    "διακόπτη",
+    "διακόπτες",
+    "διακοπτών"
+   ],
    "wiki": "Switch",
    "elwiki": "Διακόπτης",
    "what": {
@@ -5407,6 +6640,22 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "An open switch has no current, but it has the full source voltage across it.",
     "el": "Ο ανοιχτός διακόπτης δεν έχει ρεύμα, αλλά έχει όλη την τάση της πηγής στα άκρα του."
+   },
+   "seen": {
+    "lessons": [
+     "L27"
+    ],
+    "deep": [
+     "L01",
+     "L03",
+     "L07",
+     "L11",
+     "L14",
+     "L18",
+     "L28",
+     "L32",
+     "em-thomson"
+    ]
    }
   },
   {
@@ -5443,6 +6692,9 @@ window.M3_COMPONENTS = {
     "circuit-breaker",
     "wire"
    ],
+   "words": [
+    "fuse"
+   ],
    "wiki": "Fuse (electrical)",
    "elwiki": "Ηλεκτρική ασφάλεια",
    "what": {
@@ -5468,6 +6720,15 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "It protects the wire, not you: a deadly shock needs far less current than a household fuse lets through.",
     "el": "Προστατεύει το καλώδιο, όχι εσένα: μια θανατηφόρα ηλεκτροπληξία θέλει πολύ λιγότερο ρεύμα από όσο αφήνει μια οικιακή ασφάλεια."
+   },
+   "seen": {
+    "lessons": [
+     "L28"
+    ],
+    "deep": [
+     "L27",
+     "em-thomson"
+    ]
    }
   },
   {
@@ -5509,6 +6770,9 @@ window.M3_COMPONENTS = {
     "switch",
     "busbar"
    ],
+   "words": [
+    "circuit breaker"
+   ],
    "wiki": "Circuit breaker",
    "what": {
     "en": "A switch that opens by itself when the current is too high, and can be reset.",
@@ -5533,6 +6797,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "AC is easier to interrupt than DC: the current passes through zero by itself, and the arc goes out.",
     "el": "Το AC διακόπτεται ευκολότερα από το DC: το ρεύμα περνά μόνο του από το μηδέν, και το τόξο σβήνει."
+   },
+   "seen": {
+    "lessons": [
+     "L20"
+    ],
+    "deep": [
+     "L11"
+    ]
    }
   },
   {
@@ -5572,6 +6844,10 @@ window.M3_COMPONENTS = {
     "brushless-generator",
     "rheostat"
    ],
+   "words": [
+    "voltage regulator",
+    "ρυθμιστ* τάσης"
+   ],
    "wiki": "Voltage regulator",
    "what": {
     "en": "The device that keeps a generator's voltage steady when load and speed change.",
@@ -5596,6 +6872,16 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "Early ones were a vibrating relay that opened and closed the field circuit many times a second.",
     "el": "Οι παλιοί ήταν ένα παλλόμενο ρελέ που ανοιγόκλεινε το κύκλωμα διέγερσης πολλές φορές το δευτερόλεπτο."
+   },
+   "seen": {
+    "lessons": [
+     "L26",
+     "L31"
+    ],
+    "deep": [
+     "L07",
+     "L26"
+    ]
    }
   },
   {
@@ -5655,6 +6941,11 @@ window.M3_COMPONENTS = {
     "commutator",
     "rectifier-unit"
    ],
+   "words": [
+    "rectifier",
+    "bridge rectifier",
+    "ανορθωτ*"
+   ],
    "wiki": "Rectifier",
    "what": {
     "en": "Turns AC into DC with diodes, one-way valves for current.",
@@ -5679,6 +6970,17 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "A commutator does the same job mechanically.",
     "el": "Ο συλλέκτης κάνει την ίδια δουλειά μηχανικά."
+   },
+   "seen": {
+    "lessons": [
+     "L14",
+     "L23",
+     "L31",
+     "L34"
+    ],
+    "deep": [
+     "L23"
+    ]
    }
   },
   {
@@ -5733,6 +7035,15 @@ window.M3_COMPONENTS = {
     "clamp-meter",
     "galvanometer"
    ],
+   "words": [
+    "multimeter",
+    "voltmeter",
+    "ammeter",
+    "ohmmeter",
+    "πολύμετρ*",
+    "βολτόμετρ*",
+    "αμπερόμετρ*"
+   ],
    "wiki": "Multimeter",
    "elwiki": "Πολύμετρο",
    "what": {
@@ -5758,6 +7069,36 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "On the ohms range you can measure your own skin: hold the probes and squeeze harder to see it drop.",
     "el": "Στην κλίμακα ohm μπορείς να μετρήσεις το δέρμα σου: κράτα τους ακροδέκτες και σφίξε για να τη δεις να πέφτει."
+   },
+   "seen": {
+    "lessons": [
+     "L02",
+     "L04",
+     "L05",
+     "L07",
+     "L08",
+     "L09",
+     "L10",
+     "L11",
+     "L12",
+     "L15",
+     "L18",
+     "L20",
+     "L21",
+     "L22",
+     "L23",
+     "L31"
+    ],
+    "deep": [
+     "L06",
+     "L07",
+     "L10",
+     "L15",
+     "L20",
+     "L21",
+     "em-tdr",
+     "em-vectors"
+    ]
    }
   },
   {
@@ -5794,6 +7135,11 @@ window.M3_COMPONENTS = {
     "current-transformer",
     "multimeter"
    ],
+   "words": [
+    "clip-on current-transformer ammeter",
+    "clamp meter",
+    "αμπεροτσιμπίδ*"
+   ],
    "wiki": "Current clamp",
    "what": {
     "en": "An ammeter that measures without cutting the wire: you just close its jaws around it.",
@@ -5818,6 +7164,12 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "The transformer type sees only AC. Models that measure DC use a Hall sensor.",
     "el": "Ο τύπος με μετασχηματιστή βλέπει μόνο AC. Όσες μετρούν DC έχουν αισθητήρα Hall."
+   },
+   "seen": {
+    "lessons": [
+     "L31"
+    ],
+    "deep": []
    }
   },
   {
@@ -5854,6 +7206,10 @@ window.M3_COMPONENTS = {
     "wheatstone",
     "multimeter"
    ],
+   "words": [
+    "galvanometer",
+    "γαλβανόμετρ*"
+   ],
    "wiki": "Galvanometer",
    "elwiki": "Γαλβανόμετρο",
    "what": {
@@ -5879,6 +7235,14 @@ window.M3_COMPONENTS = {
    "fun": {
     "en": "It is named after Luigi Galvani, who made frogs' legs twitch with two metals.",
     "el": "Πήρε το όνομά του από τον Luigi Galvani, που έκανε πόδια βατράχων να κουνιούνται με δύο μέταλλα."
+   },
+   "seen": {
+    "lessons": [
+     "L10"
+    ],
+    "deep": [
+     "maxwell"
+    ]
    }
   }
  ]
