@@ -3,6 +3,7 @@ Heat, light and pressure can also make a voltage. It is small, so most of these 
 
 ## thermocouple | Thermocouple | Θερμοζεύγος
 lesson: L06, L04
+words: thermocouple; θερμοζεύγ*; θερμοζευγ*; θερμοστοιχεί*
 photo: Thermocouple K (2).jpg ; Harke ; Public domain
 photo: Thermocouple0002.jpg ; see the file page ; CC BY-SA 3.0 ; Connected to a multimeter || Συνδεδεμένο σε πολύμετρο
 wiki: Thermocouple
@@ -18,6 +19,7 @@ rel: thermistor
 
 ## solar-cell | Solar (photovoltaic) cell | Ηλιακό (φωτοβολταϊκό) στοιχείο
 lesson: L04, L06
+words: solar cell; photovoltaic cell; solar (photovoltaic) cell; ηλιακ* κυψέλ*; φωτοβολταϊκ*
 photo: Solar cell.png ; Unknown author ; Public domain
 wiki: Solar cell
 what: A thin slice of silicon that turns light directly into electricity. || Ένα λεπτό φύλλο πυριτίου που μετατρέπει το φως απευθείας σε ηλεκτρισμό.
@@ -31,6 +33,7 @@ rel: ldr
 
 ## piezo | Piezoelectric element | Πιεζοηλεκτρικό στοιχείο
 lesson: L04
+words: piezoelectric; piezoelectricity; πιεζοηλεκτρ*
 photo: 2007-07-24 Piezoelectric buzzer.jpg ; Gophi ; CC BY-SA 3.0 ; A piezo buzzer || Πιεζοηλεκτρικός βομβητής
 wiki: Piezoelectricity
 elwiki: Πιεζοηλεκτρισμός

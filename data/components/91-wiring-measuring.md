@@ -3,6 +3,8 @@ What carries the current, what controls it, and what tells you how much there is
 
 ## wire | Wire and cable (AWG) | Σύρμα και καλώδιο (AWG)
 lesson: L09
+words: American wire gauge; wire gauge; wire size
+abbr: AWG
 photo: Stranded lamp wire.jpg ; Scott Ehardt ; Public domain
 diagram: l09/awg-scale.svg
 wiki: American wire gauge
@@ -18,6 +20,7 @@ rel: busbar, fuse
 
 ## busbar | Bus bar | Ζυγός (bus bar)
 lesson: L09, L08
+words: bus bar; busbar; L08=bus
 photo: Busbar in an LT panel.png ; Goldflakes ; CC BY-SA 4.0
 wiki: Busbar
 what: A thick metal bar that shares the power out to many circuits. || Χοντρή μεταλλική μπάρα που μοιράζει την ισχύ σε πολλά κυκλώματα.
@@ -31,6 +34,7 @@ rel: wire, circuit-breaker
 
 ## switch | Switch | Διακόπτης
 lesson: L27
+words: single-pole double-throw; double-pole double-throw; διακόπτης; διακόπτη; διακόπτες; διακοπτών
 photo: Switches-electrical.agr.jpg ; Arnold Reinhold ; CC BY-SA 3.0
 wiki: Switch
 elwiki: Διακόπτης
@@ -46,6 +50,7 @@ rel: relay, circuit-breaker
 
 ## fuse | Fuse | Ασφάλεια (τηκτή)
 lesson: L28
+words: fuse
 photo: Tektronixoscilloscope442backfuse-ccbysawikipedia.jpg ; DeltaFalcon ; CC BY-SA 3.0
 wiki: Fuse (electrical)
 elwiki: Ηλεκτρική ασφάλεια
@@ -60,6 +65,7 @@ rel: circuit-breaker, wire
 
 ## circuit-breaker | Circuit breaker | Αυτόματος διακόπτης (circuit breaker)
 lesson: L20
+words: circuit breaker
 photo: Jtecul.jpg ; see the file page ; CC BY-SA 3.0 ; A household type. In aircraft they are usually small push-pull buttons || Οικιακού τύπου. Στα αεροσκάφη είναι συνήθως μικρά κουμπιά που πετάγονται έξω
 wiki: Circuit breaker
 what: A switch that opens by itself when the current is too high, and can be reset. || Διακόπτης που ανοίγει μόνος του όταν το ρεύμα είναι πολύ μεγάλο, και επαναφέρεται.
@@ -73,6 +79,7 @@ rel: fuse, switch, busbar
 
 ## voltage-regulator | Voltage regulator | Ρυθμιστής τάσης
 lesson: L26, L31
+words: voltage regulator; ρυθμιστ* τάσης
 diagram: l26/shunt.png ; It does the job of the field rheostat, automatically || Κάνει αυτόματα τη δουλειά του ροοστάτη διέγερσης
 wiki: Voltage regulator
 what: The device that keeps a generator's voltage steady when load and speed change. || Η συσκευή που κρατά σταθερή την τάση μιας γεννήτριας όταν αλλάζουν φορτίο και στροφές.
@@ -86,6 +93,7 @@ rel: dc-generator, brushless-generator, rheostat
 
 ## rectifier | Rectifier (diodes) | Ανορθωτής (δίοδοι)
 lesson: L31, L23
+words: rectifier; bridge rectifier; ανορθωτ*
 photo: Brueckengleichrichter IMGP5380.jpg ; Smial ; CC BY-SA 2.0 de ; Bridge rectifiers || Γέφυρες ανόρθωσης
 diagram: l31/rectifier-unit.png ; A three-phase bridge of six diodes || Τριφασική γέφυρα με έξι διόδους
 wiki: Rectifier
@@ -101,6 +109,7 @@ rel: capacitor-filter, commutator, rectifier-unit
 
 ## multimeter | Multimeter | Πολύμετρο
 lesson: L09, L15
+words: multimeter; voltmeter; ammeter; ohmmeter; πολύμετρ*; βολτόμετρ*; αμπερόμετρ*
 photo: YX360TRF(Sanwa).JPG ; KZang ; CC BY-SA 3.0
 diagram: l09/ohm.svg ; Ammeter in series, voltmeter in parallel || Αμπερόμετρο σε σειρά, βολτόμετρο παράλληλα
 wiki: Multimeter
@@ -117,6 +126,7 @@ rel: clamp-meter, galvanometer
 
 ## clamp-meter | Clamp-on ammeter | Αμπεροτσιμπίδα
 lesson: L31
+words: clip-on current-transformer ammeter; clamp meter; αμπεροτσιμπίδ*
 photo: Clampmeter Fluke 337.jpg ; Harke ; Public domain
 wiki: Current clamp
 what: An ammeter that measures without cutting the wire: you just close its jaws around it. || Αμπερόμετρο που μετρά χωρίς να κόψεις το καλώδιο: απλώς κλείνεις τη δαγκάνα γύρω του.
@@ -130,6 +140,7 @@ rel: current-transformer, multimeter
 
 ## galvanometer | Galvanometer | Γαλβανόμετρο
 lesson: L10
+words: galvanometer; γαλβανόμετρ*
 photo: A moving coil galvanometer. Wellcome M0016397.jpg ; Wellcome Collection ; CC BY 4.0
 wiki: Galvanometer
 elwiki: Γαλβανόμετρο

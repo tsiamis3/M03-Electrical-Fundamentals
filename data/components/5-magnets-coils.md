@@ -3,6 +3,7 @@ A current makes a magnetic field, and iron concentrates it. From this come relay
 
 ## permanent-magnet | Permanent magnet | Μόνιμος μαγνήτης
 lesson: L16
+words: permanent magnet; bar magnet; horseshoe magnet; μόνιμ* μαγνήτ*; μόνιμ* μαγνητ*
 photo: Horseshoe magnet metal shavings.jpg ; Maciej J. Mrowinski ; CC BY-SA 4.0
 wiki: Magnet
 elwiki: Μαγνήτης
@@ -18,6 +19,7 @@ rel: electromagnet, compass
 
 ## electromagnet | Electromagnet | Ηλεκτρομαγνήτης
 lesson: L17
+words: electromagnet; ηλεκτρομαγνήτ*
 photo: Electromagnet-with-9V-battery.jpg ; MikeRun ; CC BY-SA 4.0
 wiki: Electromagnet
 elwiki: Ηλεκτρομαγνήτης
@@ -32,6 +34,7 @@ rel: solenoid, relay, field-coils
 
 ## solenoid | Solenoid | Σωληνοειδές
 lesson: L17
+words: solenoid; σωληνοειδ*
 photo: Solenoid coil of a pneumatic valve.jpg ; Sarah Adrita ; CC BY-SA 4.0 ; Solenoid coils on valves || Πηνία σε ηλεκτροβαλβίδες
 wiki: Solenoid (engineering)
 elwiki: Σωληνοειδές
@@ -46,6 +49,7 @@ rel: relay, electromagnet
 
 ## relay | Relay | Ρελέ (ηλεκτρονόμος)
 lesson: L17, L28
+words: relay; ρελέ
 photo: Delta Electronics DPS-350FB A - board 1 - OEG SDT-SS-112M - case removed-3045.jpg ; Raimond Spekking ; CC BY-SA 4.0 ; A small relay with its case removed || Μικρό ρελέ χωρίς το κάλυμμά του
 wiki: Relay
 elwiki: Ηλεκτρονόμος
@@ -60,6 +64,7 @@ rel: solenoid, switch
 
 ## compass | Magnetic compass | Μαγνητική πυξίδα
 lesson: L16
+words: compass; magnetic compass; compasses; πυξίδ*
 photo: Magnetkompass in einer Cessna C172 1262.JPG ; Bin im Garten ; CC BY-SA 3.0 ; Standby compass of a Cessna 172 || Πυξίδα σε Cessna 172
 wiki: Compass
 elwiki: Πυξίδα
@@ -74,6 +79,7 @@ rel: permanent-magnet
 
 ## inductor | Inductor (coil) | Πηνίο
 lesson: L18
+words: inductor; πηνίο; πηνίου; πηνία; πηνίων
 photo: Electronic component inductors.jpg ; Miguel ; CC BY-SA 3.0
 diagram: l18/rl.svg
 wiki: Inductor
@@ -90,6 +96,7 @@ rel: choke, toroid, power-transformer
 
 ## choke | Choke | Πηνίο στραγγαλισμού (choke)
 lesson: L18, L23
+words: choke; στραγγαλιστικ*
 photo: Common mode choke 2A with 20mH inductance.jpg ; Holger Urban ; CC BY-SA 4.0
 diagram: l23/ind-filter.png
 wiki: Choke (electronics)
@@ -104,6 +111,7 @@ rel: inductor, lc-filter
 
 ## toroid | Toroidal inductor | Τοροειδές πηνίο
 lesson: L18
+words: toroid; toroidal; τοροειδ*; τοροειδή*
 photo: Toroidal inductor.jpg ; Peripitus ; CC BY-SA 4.0
 wiki: Toroidal inductors and transformers
 what: An inductor wound on a ring. || Πηνίο τυλιγμένο πάνω σε δακτύλιο.

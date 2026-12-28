@@ -1,8 +1,10 @@
 # cap | Capacitors | Πυκνωτές
+words: capacitor; πυκνωτ*
 Two conductors with an insulator between them. They store charge, block DC and let AC through. They are named after the insulator. || Δύο αγωγοί με έναν μονωτή ανάμεσα. Αποθηκεύουν φορτίο, κόβουν το DC και αφήνουν το AC. Παίρνουν το όνομά τους από τον μονωτή.
 
 ## ceramic-cap | Ceramic capacitor | Κεραμικός πυκνωτής
 lesson: L14
+words: ceramic capacitor; L14=Ceramic; κεραμικ* πυκνωτ*
 photo: Electronic-Component-Ceramic-Capacitor.jpg ; Evan-Amos ; Public domain
 wiki: Ceramic capacitor
 what: A small, cheap capacitor with a ceramic disc as insulator. || Μικρός, φτηνός πυκνωτής με κεραμικό δίσκο για μονωτή.
@@ -17,6 +19,7 @@ rel: mica-cap, film-cap
 
 ## mica-cap | Mica capacitor | Πυκνωτής μίκας
 lesson: L14
+words: mica capacitor; L14=Mica
 photo: Silver mica capacitors.jpg ; Mataresephotos ; CC BY 3.0
 wiki: Silver mica capacitor
 what: A very stable capacitor with thin sheets of mica, a natural mineral, between metal plates. || Πολύ σταθερός πυκνωτής με λεπτά φύλλα μίκας, ενός φυσικού ορυκτού, ανάμεσα σε μεταλλικές πλάκες.
@@ -30,6 +33,7 @@ rel: ceramic-cap, commutator
 
 ## electrolytic-cap | Electrolytic capacitor | Ηλεκτρολυτικός πυκνωτής
 lesson: L14
+words: electrolytic capacitor; electrolytics; L14=Electrolytic; L23=electrolytic; ηλεκτρολυτικ* πυκνωτ*
 photo: Electrolytic capacitors-P1090328.JPG ; Elcap ; CC0
 wiki: Electrolytic capacitor
 what: The large-value capacitor: a can with a + and a − side. || Ο πυκνωτής των μεγάλων τιμών: ένα κουτάκι με πλευρά + και πλευρά −.
@@ -44,6 +48,7 @@ rel: tantalum-cap, capacitor-filter, motor-capacitor
 
 ## tantalum-cap | Tantalum capacitor | Πυκνωτής τανταλίου
 lesson: L14
+words: tantalum capacitor; L14=Tantalum; L14=tantalum; πυκνωτ* τανταλίου
 photo: Tantal-P1100196c.jpg ; Elcap, Jens Both ; CC BY-SA 3.0
 wiki: Tantalum capacitor
 what: A smaller, steadier relative of the electrolytic, made with tantalum. || Ένας μικρότερος και πιο σταθερός συγγενής του ηλεκτρολυτικού, από ταντάλιο.
@@ -57,6 +62,7 @@ rel: electrolytic-cap
 
 ## film-cap | Polyester film capacitor | Πυκνωτής πολυεστερικού φιλμ
 lesson: L14
+words: polyester film; film capacitor
 photo: Wiki-Folkos-P1090317-1.jpg ; Elcap, Jens Both ; CC BY-SA 3.0
 wiki: Film capacitor
 what: A reliable general-purpose capacitor with a thin plastic film as insulator. || Αξιόπιστος πυκνωτής γενικής χρήσης με λεπτό πλαστικό φιλμ για μονωτή.
@@ -71,6 +77,7 @@ rel: ceramic-cap, oil-cap
 
 ## oil-cap | Oil / oil-paper capacitor | Πυκνωτής λαδιού / χαρτιού-λαδιού
 lesson: L14
+words: oil capacitor; oil-paper; L14=Oil / oil-paper
 photo: IPRS HC24XX capacitors.jpg ; Mister rf ; CC BY-SA 4.0
 wiki: Capacitor types
 what: A capacitor for high voltage, with paper soaked in oil as insulator. || Πυκνωτής για υψηλή τάση, με χαρτί ποτισμένο σε λάδι για μονωτή.
@@ -84,6 +91,7 @@ rel: film-cap
 
 ## variable-cap | Variable (tuning) capacitor | Μεταβλητός πυκνωτής
 lesson: L14
+words: variable capacitor; tuning capacitor; L14=Variable; μεταβλητ* πυκνωτ*
 photo: Variable Capacitor.jpg ; Ulfbastel ; CC BY-SA 3.0
 diagram: l14/multi-plate.png
 wiki: Variable capacitor
@@ -98,6 +106,7 @@ rel: trimmer-cap, varactor
 
 ## trimmer-cap | Trimmer capacitor | Πυκνωτής trimmer
 lesson: L14
+words: trimmer; trimmer capacitor
 photo: КВК-2 керамический подстроечный конденсатор, Псков 1982 (03).jpg ; 155LA3 ; CC BY 4.0
 wiki: Trimmer (electronics)
 what: A tiny variable capacitor that is set once with a screwdriver and then left alone. || Μικροσκοπικός μεταβλητός πυκνωτής που ρυθμίζεται μία φορά με κατσαβίδι και μετά μένει έτσι.
@@ -111,6 +120,7 @@ rel: variable-cap
 
 ## varactor | Varactor (varicap diode) | Δίοδος varicap
 lesson: L14
+words: varactor; varicap
 photo: Varicap Diodes.jpg ; Globe Collector ; CC BY-SA 3.0
 wiki: Varicap
 what: A diode used as a capacitor that is adjusted by a voltage instead of a knob. || Δίοδος που χρησιμοποιείται ως πυκνωτής και ρυθμίζεται με τάση αντί με κουμπί.

@@ -1,8 +1,10 @@
 # res | Resistors | Αντιστάτες
+words: resistor; αντιστάτ*; αντιστατών
 They limit current and turn the energy into heat. Some are fixed, some you adjust, some change by themselves. || Περιορίζουν το ρεύμα και κάνουν την ενέργεια θερμότητα. Άλλοι είναι σταθεροί, άλλους τους ρυθμίζεις, κι άλλοι αλλάζουν μόνοι τους.
 
 ## carbon-composition | Carbon composition resistor | Αντιστάτης σύνθεσης άνθρακα
 lesson: L10
+words: carbon composition
 photo: Carbon Composition Resistor 4K7.png ; YoktoBit ; CC BY-SA 4.0
 diagram: l10/resistor-4k7.svg
 wiki: Resistor
@@ -18,6 +20,7 @@ rel: film-resistor, wirewound
 
 ## film-resistor | Film resistor | Αντιστάτης φιλμ
 lesson: L10
+words: film resistor; metal film; carbon film; L10=Film
 photo: Metal film resistor.jpg ; Haragayato, hidro ; CC BY-SA 3.0
 wiki: Resistor
 elwiki: Αντιστάτης
@@ -32,6 +35,7 @@ rel: carbon-composition, wirewound
 
 ## wirewound | Wire-wound resistor | Συρμάτινος αντιστάτης
 lesson: L10
+words: wire-wound; wirewound; συρμάτιν*
 photo: BPR56 5W wirewound resistors.jpg ; Retired electrician ; CC0
 wiki: Resistor
 elwiki: Αντιστάτης
@@ -47,6 +51,7 @@ rel: rheostat, film-resistor
 
 ## rheostat | Rheostat | Ροοστάτης
 lesson: L10
+words: rheostat; ροοστάτ*
 photo: Vintage Rheostat Variable Resistor Bar 12.jpg ; Anglianimports ; CC0
 diagram: l10/rheostat-build.png
 wiki: Potentiometer
@@ -63,6 +68,7 @@ rel: potentiometer
 
 ## potentiometer | Potentiometer | Ποτενσιόμετρο
 lesson: L10
+words: potentiometer; ποτενσιόμετρ*
 photo: Potentiometer.jpg ; Iainf ; CC BY 2.5
 diagram: l10/pot-rotary.png
 wiki: Potentiometer
@@ -79,6 +85,7 @@ rel: rheostat
 
 ## thermistor | Thermistor | Θερμίστορ
 lesson: L10
+words: thermistor; θερμίστορ
 photo: NTC bead.jpg ; Ansgar Hellwig ; CC BY-SA 2.0 de
 wiki: Thermistor
 elwiki: Θερμίστορ
@@ -94,6 +101,8 @@ rel: thermocouple, ldr, vdr
 
 ## ldr | Photoconductive cell (LDR) | Φωτοαντίσταση (LDR)
 lesson: L10, L06
+words: photoconductive cell; photocell; light-dependent resistor; photoresistor; φωτοαντίστασ*; φωτοαντιστάσ*
+abbr: LDR
 photo: Photoresistor with orange background-7536.jpg ; Raimond Spekking ; CC BY-SA 4.0
 diagram: l06/photocell.png
 wiki: Photoresistor
@@ -109,6 +118,8 @@ rel: solar-cell, thermistor
 
 ## vdr | Varistor (VDR) | Βαρίστορ (VDR)
 lesson: L10
+words: varistor; voltage-dependent resistor; βαρίστορ
+abbr: VDR
 photo: Varistor S14K385 photo.jpg ; Michael Schmid ; CC BY-SA 3.0
 wiki: Varistor
 what: A resistor that protects against voltage spikes: it conducts only when the voltage gets too high. || Αντιστάτης που προστατεύει από αιχμές τάσης: άγει μόνο όταν η τάση ανέβει πολύ.
@@ -122,6 +133,7 @@ rel: thermistor
 
 ## wheatstone | Wheatstone bridge | Γέφυρα Wheatstone
 lesson: L10
+words: Wheatstone bridge; γέφυρ* Wheatstone
 diagram: l10/bridge.svg
 wiki: Wheatstone bridge
 elwiki: Γέφυρα Ουΐτστοουν
@@ -136,6 +148,7 @@ rel: strain-gauge, galvanometer
 
 ## strain-gauge | Strain gauge | Αισθητήρας παραμόρφωσης
 lesson: L10
+words: strain gauge
 photo: Unmounted strain gauge.jpg ; Pleriche ; CC BY-SA 4.0
 wiki: Strain gauge
 what: A thin foil zig-zag glued on a part. It shows how much the part stretches. || Ένα λεπτό μεταλλικό ζιγκ-ζαγκ κολλημένο σε ένα εξάρτημα. Δείχνει πόσο τεντώνεται.

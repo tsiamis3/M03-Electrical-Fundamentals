@@ -3,6 +3,7 @@ Generators and motors for alternating current. Most have no commutator, and many
 
 ## alternator | Alternator (AC generator) | Εναλλακτήρας (γεννήτρια AC)
 lesson: L31
+words: alternator; AC generator; εναλλακτήρ*; γεννήτρι* AC
 diagram: l31/revolving-field.png
 diagram: l31/three-phase.png ; Three windings, three voltages 120° apart || Τρία τυλίγματα, τρεις τάσεις με διαφορά 120°
 photo: Murray Alternator with Belt-Driven Exciter.jpg ; Unknown author ; Public domain ; An early alternator with a separate exciter driven by a belt || Παλιός εναλλακτήρας με χωριστή διεγέρτρια που κινείται με ιμάντα
@@ -20,6 +21,7 @@ rel: brushless-generator, csd, slip-rings
 
 ## slip-rings | Slip rings | Δακτυλίδια ολίσθησης
 lesson: L25, L31
+words: slip ring; δακτυλίδι* ολίσθησης
 photo: Sliprings annotated.jpg ; Wtshymanski ; CC BY-SA 3.0
 diagram: l25/elementary.jpg
 wiki: Slip ring
@@ -35,6 +37,7 @@ rel: commutator, brushes, alternator
 
 ## brushless-generator | Brushless AC generator | Γεννήτρια AC χωρίς ψήκτρες
 lesson: L31
+words: brushless generator; brushless AC generator; brushless alternator; brushless machine; L31=brushless
 diagram: l31/revolving-field.png ; The main generator: rotating field, fixed armature || Η κύρια γεννήτρια: περιστρεφόμενο πεδίο, σταθερό τύμπανο
 wiki: Excitation (magnetic)
 what: The generator of modern airliners: three machines on one shaft and no sliding contacts. || Η γεννήτρια των σύγχρονων αεροσκαφών: τρεις μηχανές σε έναν άξονα και καμία συρόμενη επαφή.
@@ -49,6 +52,7 @@ rel: alternator, csd, rectifier, voltage-regulator
 
 ## rectifier-unit | Alternator-rectifier unit | Μονάδα εναλλακτήρα-ανορθωτή
 lesson: L31
+words: alternator rectifier unit; alternator-rectifier
 diagram: l31/rectifier-unit.png
 wiki: Alternator
 what: An alternator with a built-in rectifier: AC inside, DC at the terminals. || Εναλλακτήρας με ενσωματωμένο ανορθωτή: μέσα AC, στους ακροδέκτες DC.
@@ -63,6 +67,7 @@ rel: alternator, rectifier
 
 ## csd | Constant speed drive (CSD) | Μονάδα σταθερών στροφών (CSD)
 lesson: L31
+words: constant speed drive; CSD
 photo: Constant Speed Drive for Boeing 727, Sundstrand Corporation - Museum of Science and Industry (Chicago) - DSC06323.JPG ; Daderot ; CC0 ; CSD of a Boeing 727 || CSD από Boeing 727
 wiki: Constant-speed drive
 what: An automatic drive between engine and generator that keeps the generator speed constant. || Αυτόματη μετάδοση ανάμεσα σε κινητήρα και γεννήτρια που κρατά σταθερές τις στροφές της γεννήτριας.
@@ -76,6 +81,7 @@ rel: alternator, brushless-generator
 
 ## induction-motor | Three-phase induction motor | Τριφασικός επαγωγικός κινητήρας
 lesson: L32
+words: induction motor; επαγωγικ* κινητήρ*
 photo: Silniki by Zureks.jpg ; Zureks ; CC BY-SA 3.0
 diagram: l32/rotating-field.png
 wiki: Induction motor
@@ -90,6 +96,7 @@ rel: squirrel-cage, synchronous-motor
 
 ## squirrel-cage | Squirrel-cage rotor | Ρότορας κλωβού
 lesson: L32
+words: squirrel cage rotor; squirrel cage; κλωβού
 photo: Wirnik by Zureks.jpg ; Zureks ; CC BY-SA 3.0
 diagram: l32/squirrel-cage.png
 wiki: Squirrel-cage rotor
@@ -104,6 +111,7 @@ rel: induction-motor
 
 ## shaded-pole | Shaded-pole motor | Κινητήρας με βραχυκυκλωμένους πόλους
 lesson: L32
+words: shaded pole motor; shaded pole
 photo: Shaded pole motor.jpg ; Meggar ; CC BY-SA 3.0
 diagram: l32/shaded-pole.png
 wiki: Shaded-pole motor
@@ -118,6 +126,7 @@ rel: capacitor-start, induction-motor
 
 ## capacitor-start | Split-phase and capacitor-start motor | Κινητήρας βοηθητικής φάσης και πυκνωτή εκκίνησης
 lesson: L32
+words: capacitor start; split phase; split-phase motor
 photo: Condensatormotor 35W.jpg ; PieterJanR ; CC0 ; A capacitor motor || Κινητήρας με πυκνωτή
 diagram: l32/capacitor-start.png
 wiki: Induction motor
@@ -132,6 +141,7 @@ rel: motor-capacitor, shaded-pole
 
 ## motor-capacitor | Motor start capacitor | Πυκνωτής εκκίνησης κινητήρα
 lesson: L32
+words: starting capacitor
 photo: Motor-Start-Capacitor.jpg ; Elcap ; CC0
 wiki: Motor capacitor
 what: A special capacitor that works on AC for a few seconds, only while a motor starts. || Ειδικός πυκνωτής που δουλεύει σε AC για λίγα δευτερόλεπτα, μόνο όσο ξεκινά ένας κινητήρας.
@@ -145,6 +155,7 @@ rel: capacitor-start, electrolytic-cap
 
 ## synchronous-motor | Synchronous motor | Σύγχρονος κινητήρας
 lesson: L32
+words: synchronous motor; σύγχρον* κινητήρ*
 photo: Single phase low power synchronous clock motor with removed cover.jpg ; Temdor ; CC BY-SA 4.0 ; A small clock motor, opened || Μικρός κινητήρας ρολογιού, ανοιγμένος
 diagram: l32/synchronous.png
 wiki: Synchronous motor
@@ -159,6 +170,7 @@ rel: induction-motor, alternator
 
 ## universal-motor | AC series (universal) motor | Κινητήρας universal (σειράς AC)
 lesson: L32
+words: universal motor; AC series motor
 photo: Universalmotor 3.JPG ; Marrrci ; CC BY-SA 3.0
 wiki: Universal motor
 what: A series motor with brushes that runs on both AC and DC. || Κινητήρας σειράς με ψήκτρες που δουλεύει και σε AC και σε DC.

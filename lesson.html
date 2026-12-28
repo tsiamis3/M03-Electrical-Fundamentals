@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
 <meta name="theme-color" content="#0b1f3a">
 <title>Lesson · M03</title>
-<link rel="stylesheet" href="assets/lab.css?v=9b07f688">
+<link rel="stylesheet" href="assets/lab.css?v=b18d4e76">
 <script src="assets/vendor/marked.min.js?v=b7319d77"></script>
 </head>
 <body>
@@ -28,9 +28,9 @@
 </main>
 <script src="data/lessons.js?v=85ecf24e"></script>
 <script src="data/glossary.js?v=871b79df"></script>
-<script src="data/components.js?v=98de1b26"></script>
+<script src="data/components.js?v=aaaf1165"></script>
 <script src="data/bank.js?v=af60aacd"></script>
-<script src="assets/core.js?v=de08b594"></script>
+<script src="assets/core.js?v=4e92a19b"></script>
 <script>
 // One lesson: the notebook page (lessons/Lxx.md) and the exercises of that lesson.
 class LessonPage {
@@ -47,6 +47,7 @@ class LessonPage {
       const r = await fetch(l.notes, {cache: 'no-cache'});
       if (!r.ok) throw new Error(r.status);
       $('notes').innerHTML = Site.md(await r.text());
+      Components.link($('notes'), this.id);   // components -> links to their pages, first mention per section
       Glossary.link($('notes'));   // acronyms -> glossary links with pop-ups
     } catch (e) {
       $('notes').innerHTML = `<h1>${esc(l.title.en)}</h1><p>The notes file ${esc(l.notes)} could not be loaded. Open the site through a web server (GitHub Pages or <code>python -m http.server</code>), not as a local file.</p>`;
