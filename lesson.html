@@ -8,12 +8,13 @@
 <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
 <meta name="theme-color" content="#0b1f3a">
 <title>Lesson · M03</title>
-<link rel="stylesheet" href="assets/lab.css?v=afd871c9">
+<link rel="stylesheet" href="assets/lab.css?v=9b07f688">
 <script src="assets/vendor/marked.min.js?v=b7319d77"></script>
 </head>
 <body>
 <main>
   <article class="notebook" id="notes"><p>Loading the notes…</p></article>
+  <section class="panel" id="comps" hidden></section>
   <section class="panel" id="exercises">
     <div class="row"><h2 style="margin:0">Exercises</h2><span class="spacer"></span>
       <span class="chips" role="group" aria-label="Mode">
@@ -27,8 +28,9 @@
 </main>
 <script src="data/lessons.js?v=85ecf24e"></script>
 <script src="data/glossary.js?v=871b79df"></script>
+<script src="data/components.js?v=a670cf20"></script>
 <script src="data/bank.js?v=af60aacd"></script>
-<script src="assets/core.js?v=30bae071"></script>
+<script src="assets/core.js?v=9e90194b"></script>
 <script>
 // One lesson: the notebook page (lessons/Lxx.md) and the exercises of that lesson.
 class LessonPage {
@@ -56,6 +58,13 @@ class LessonPage {
     this.quiz = new Quiz($('quiz'), qs, {mode, key: 'lesson-' + this.id, bank: this.bank});
     this.quiz.render();
   }
+  // Pictures of the components taught in this lesson, each a link to its own page.
+  components() {
+    const cs = this.lesson && this.lesson.status === 'published' ? Components.inLesson(this.id) : [];
+    $('comps').hidden = !cs.length;
+    $('comps').innerHTML = `<h2>${Lang.t({en: 'Components in this lesson', el: 'Εξαρτήματα του μαθήματος'})}</h2><div class="comp-strip">` +
+      cs.map(c => `<a href="${Components.href(c)}"><span class="pic">${Components.img(c.media[0], '', 330)}</span>${Lang.t(c.name)}</a>`).join('') + '</div>';
+  }
   pager() {
     const all = Site.lessons(), i = all.indexOf(this.lesson);
     const link = (l, t) => l ? `<a class="btn alt" href="lesson.html?id=${l.id}">${t}: ${esc(l.title.en)}</a>` : '';
@@ -65,7 +74,9 @@ class LessonPage {
     const l = this.lesson;
     Site.header(l ? `${esc(Site.unitName(l.unit))}${l.unit && l.unit !== 'R' ? ' · ' : ''}Lesson ${l.n}, ${esc(Site.fmtDate(l.date))}` : 'Lesson');
     if (l) document.title = `L${l.n} ${l.title.en} · M03`;
-    this.loadNotes(); this.startQuiz('practice'); if (l) this.pager();
+    this.loadNotes(); this.components(); this.startQuiz('practice');
+    document.addEventListener('langchange', () => this.components());
+    if (l) this.pager();
     if (l && l.deep && l.status === 'published')
       $('deeplink').innerHTML = `<a class="btn alt" href="deep.html?id=${l.id}">Going deeper: the physics behind this lesson</a>`;
     document.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => {

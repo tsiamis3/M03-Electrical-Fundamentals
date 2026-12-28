@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<meta name="theme-color" content="#0b1f3a">
+<title>Components · M03</title>
+<link rel="stylesheet" href="assets/lab.css?v=9b07f688">
+</head>
+<body>
+<main>
+  <section class="panel">
+    <label for="q" id="qlabel">Search</label><input id="q" type="search" placeholder="relay, μπαταρία, choke…" style="width:100%">
+    <p class="mute small" id="count" aria-live="polite"></p>
+    <p class="chips" id="cats" role="group" aria-label="Group"></p>
+  </section>
+  <div id="list"></div>
+</main>
+<script src="data/lessons.js?v=85ecf24e"></script>
+<script src="data/components.js?v=a670cf20"></script>
+<script src="assets/core.js?v=9e90194b"></script>
+<script>
+// Catalogue of every component in the notes, grouped, with a picture and a search box.
+// components.html#cap opens with one group selected.
+class ComponentsPage {
+  constructor() {
+    this.data = Components.data();
+    const h = location.hash.slice(1);
+    this.group = this.data.groups.some(g => g.id === h) ? h : null;
+  }
+  // Search in both languages, without accents: "μπαταρια" finds "μπαταρία".
+  static norm(s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  match(c, q) {
+    return !q || ComponentsPage.norm([c.id, c.name.en, c.name.el, c.what.en, c.what.el, c.use.en, c.use.el].join(' ')).includes(q);
+  }
+  chips() {
+    $('cats').innerHTML = [{id: null, title: {en: 'All', el: 'Όλα'}}, ...this.data.groups].map(g =>
+      `<button type="button" class="chip" data-g="${g.id || ''}" aria-pressed="${g.id === this.group}">${esc(Lang.get() === 'el' ? g.title.el : g.title.en)}</button>`).join('');
+    $('cats').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+      this.group = b.dataset.g || null;
+      history.replaceState(null, '', this.group ? '#' + this.group : location.pathname);
+      this.render();
+    }));
+  }
+  render() {
+    this.chips();
+    const q = ComponentsPage.norm($('q').value.trim());
+    let n = 0;
+    $('list').innerHTML = this.data.groups.filter(g => !this.group || g.id === this.group).map(g => {
+      const cs = this.data.items.filter(c => c.g === g.id && this.match(c, q));
+      n += cs.length;
+      return cs.length ? `<section class="panel" id="${g.id}"><h2>${Lang.t(g.title)}</h2><p class="mute">${Lang.t(g.intro)}</p>
+        <div class="comp-grid">${cs.map(c => Components.card(c)).join('')}</div></section>` : '';
+    }).join('') || `<section class="panel"><p>${Lang.t({en: 'Nothing found. Try a shorter word.', el: 'Δεν βρέθηκε τίποτα. Δοκίμασε μια πιο μικρή λέξη.'})}</p></section>`;
+    $('count').textContent = Lang.get() === 'el' ? `${n} από ${this.data.items.length} εξαρτήματα` : `${n} of ${this.data.items.length} components`;
+    $('qlabel').textContent = Lang.get() === 'el' ? 'Αναζήτηση' : 'Search';
+  }
+  init() {
+    Site.header('Every component in the notes: what it looks like, what it is and what it does.');
+    $('q').addEventListener('input', () => this.render());
+    document.addEventListener('langchange', () => this.render());
+    this.render();
+  }
+}
+new ComponentsPage().init();
+</script>
+</body>
+</html>
