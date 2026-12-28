@@ -376,10 +376,29 @@ class EMPlots:
         fig.tight_layout()
         self.save(fig, "maxwell-profiles")
 
+    # ---------------------------------------------------------------- Thomson's principle
+    def thomson_split(self):
+        """Heat of every KCL-allowed split of I between R1 and R2; the real split is the minimum."""
+        I, R1, R2 = 4.0, 1.0, 3.0
+        heat = lambda i1: R1 * i1**2 + R2 * (I - i1)**2
+        x = np.linspace(0, I, 200)
+        real = I * R2 / (R1 + R2)
+        fig, ax = plt.subplots(figsize=(7, 4))
+        ax.plot(x, heat(x), color=self.COPPER, lw=2.2)
+        for i1, text, pos in ((I / 2, "μισό-μισό: 16 W", (1.95, 25)), (I, "όλο από την R₁: 16 W", (2.95, 21))):
+            ax.plot([i1], [heat(i1)], "s", color=self.BLUE)
+            ax.annotate(text, (i1, heat(i1)), pos, color=self.BLUE, arrowprops=dict(arrowstyle="->", color=self.BLUE))
+        ax.plot([real], [heat(real)], "o", color=self.RED, ms=8)
+        ax.annotate("πραγματικό: 12 W", (real, heat(real)), (2.35, 4), color=self.RED,
+                    arrowprops=dict(arrowstyle="->", color=self.RED))
+        ax.set_xlabel("ρεύμα I₁ στην R₁ (A)"); ax.set_ylabel("συνολική θερμότητα P (W)")
+        ax.set_ylim(0, 50)
+        self.save(fig, "thomson-split")
+
 
 if __name__ == "__main__":
     plots = EMPlots()
-    names = ["poynting", "skin", "hysteresis", "paschen", "lightning", "antenna", "tdr", "shielding", "relativity", "vectors", "solenoid", "maxwell_profiles"]
+    names = ["poynting", "skin", "hysteresis", "paschen", "lightning", "antenna", "tdr", "shielding", "relativity", "vectors", "solenoid", "maxwell_profiles", "thomson_split"]
     want = sys.argv[1:]
     for n in names:
         if not want or any(w in n for w in want):
